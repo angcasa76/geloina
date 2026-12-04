@@ -1,0 +1,4231 @@
+[
+ {
+  "id": "tech-prog-lang",
+  "text": "Name a programming language (like Python)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Python",
+    "tier": "alex"
+   },
+   {
+    "name": "Java",
+    "tier": "alex"
+   },
+   {
+    "name": "JavaScript",
+    "tier": "alex",
+    "aliases": [
+     "JS"
+    ]
+   },
+   {
+    "name": "C++",
+    "tier": "meelad",
+    "aliases": [
+     "cpp"
+    ]
+   },
+   {
+    "name": "C",
+    "tier": "meelad"
+   },
+   {
+    "name": "HTML",
+    "tier": "meelad"
+   },
+   {
+    "name": "C#",
+    "tier": "meelad",
+    "aliases": [
+     "C sharp"
+    ]
+   },
+   {
+    "name": "SQL",
+    "tier": "niall"
+   },
+   {
+    "name": "Swift",
+    "tier": "niall"
+   },
+   {
+    "name": "Ruby",
+    "tier": "niall"
+   },
+   {
+    "name": "PHP",
+    "tier": "niall"
+   },
+   {
+    "name": "CSS",
+    "tier": "niall"
+   },
+   {
+    "name": "TypeScript",
+    "tier": "niall",
+    "aliases": [
+     "TS"
+    ]
+   },
+   {
+    "name": "Go",
+    "tier": "ryan",
+    "aliases": [
+     "Golang"
+    ]
+   },
+   {
+    "name": "Rust",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kotlin",
+    "tier": "ryan"
+   },
+   {
+    "name": "R",
+    "tier": "ryan"
+   },
+   {
+    "name": "MATLAB",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scratch",
+    "tier": "ryan"
+   },
+   {
+    "name": "Assembly",
+    "tier": "ryan",
+    "aliases": [
+     "assembly language",
+     "asm"
+    ]
+   },
+   {
+    "name": "Bash",
+    "tier": "ryan",
+    "aliases": [
+     "shell"
+    ]
+   },
+   {
+    "name": "Visual Basic",
+    "tier": "ryan",
+    "aliases": [
+     "VB",
+     "VBA"
+    ]
+   },
+   {
+    "name": "Perl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lua",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dart",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scala",
+    "tier": "ryan"
+   },
+   {
+    "name": "COBOL",
+    "tier": "triston"
+   },
+   {
+    "name": "Fortran",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pascal",
+    "tier": "gelo"
+   },
+   {
+    "name": "BASIC",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lisp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scheme",
+    "tier": "gelo"
+   },
+   {
+    "name": "Racket",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clojure",
+    "tier": "gelo"
+   },
+   {
+    "name": "Haskell",
+    "tier": "gelo"
+   },
+   {
+    "name": "OCaml",
+    "tier": "gelo"
+   },
+   {
+    "name": "F#",
+    "tier": "gelo"
+   },
+   {
+    "name": "Erlang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elixir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prolog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smalltalk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Objective-C",
+    "tier": "gelo",
+    "aliases": [
+     "Objective C"
+    ]
+   },
+   {
+    "name": "Groovy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Julia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zig",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crystal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elm",
+    "tier": "gelo"
+   },
+   {
+    "name": "PureScript",
+    "tier": "gelo"
+   },
+   {
+    "name": "ReasonML",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Algol",
+    "tier": "gelo"
+   },
+   {
+    "name": "APL",
+    "tier": "gelo"
+   },
+   {
+    "name": "Simula",
+    "tier": "gelo"
+   },
+   {
+    "name": "Forth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Logo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Delphi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Haxe",
+    "tier": "gelo"
+   },
+   {
+    "name": "ActionScript",
+    "tier": "gelo"
+   },
+   {
+    "name": "CoffeeScript",
+    "tier": "gelo"
+   },
+   {
+    "name": "PowerShell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zsh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fish",
+    "tier": "gelo"
+   },
+   {
+    "name": "AWK",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tcl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Verilog",
+    "tier": "gelo"
+   },
+   {
+    "name": "VHDL",
+    "tier": "gelo"
+   },
+   {
+    "name": "Solidity",
+    "tier": "gelo"
+   },
+   {
+    "name": "GLSL",
+    "tier": "gelo"
+   },
+   {
+    "name": "HLSL",
+    "tier": "gelo"
+   },
+   {
+    "name": "CUDA",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mojo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carbon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gleam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Odin",
+    "tier": "gelo"
+   },
+   {
+    "name": "V",
+    "tier": "gelo"
+   },
+   {
+    "name": "D",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raku",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hack",
+    "tier": "gelo"
+   },
+   {
+    "name": "ABAP",
+    "tier": "gelo"
+   },
+   {
+    "name": "RPG",
+    "tier": "gelo"
+   },
+   {
+    "name": "PL/I",
+    "tier": "gelo"
+   },
+   {
+    "name": "Modula-2",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eiffel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oberon",
+    "tier": "gelo"
+   },
+   {
+    "name": "LabVIEW",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ladder logic",
+    "tier": "gelo"
+   },
+   {
+    "name": "GDScript",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arduino",
+    "tier": "gelo"
+   },
+   {
+    "name": "Processing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wolfram",
+    "tier": "gelo",
+    "aliases": [
+     "Mathematica"
+    ]
+   },
+   {
+    "name": "SAS",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stata",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malbolge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whitespace",
+    "tier": "gelo"
+   },
+   {
+    "name": "LOLCODE",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shakespeare Programming Language",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chef",
+    "tier": "gelo"
+   },
+   {
+    "name": "Befunge",
+    "tier": "gelo"
+   },
+   {
+    "name": "ArnoldC",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "English",
+   "Binary code",
+   "Code"
+  ]
+ },
+ {
+  "id": "tech-app",
+  "text": "Name a video game you can play on a phone (like Candy Crush)",
+  "answers": [
+   {
+    "name": "Candy Crush",
+    "tier": "alex",
+    "aliases": [
+     "Candy Crush Saga"
+    ]
+   },
+   {
+    "name": "Subway Surfers",
+    "tier": "alex"
+   },
+   {
+    "name": "Clash of Clans",
+    "tier": "alex"
+   },
+   {
+    "name": "Pokémon Go",
+    "tier": "alex",
+    "aliases": [
+     "Pokemon Go"
+    ]
+   },
+   {
+    "name": "Angry Birds",
+    "tier": "alex"
+   },
+   {
+    "name": "Clash Royale",
+    "tier": "meelad"
+   },
+   {
+    "name": "Temple Run",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fruit Ninja",
+    "tier": "meelad"
+   },
+   {
+    "name": "Among Us",
+    "tier": "meelad"
+   },
+   {
+    "name": "Minecraft",
+    "tier": "meelad",
+    "aliases": [
+     "Minecraft Pocket Edition"
+    ]
+   },
+   {
+    "name": "Roblox",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fortnite",
+    "tier": "meelad"
+   },
+   {
+    "name": "Call of Duty: Mobile",
+    "tier": "meelad",
+    "aliases": [
+     "COD Mobile"
+    ]
+   },
+   {
+    "name": "PUBG Mobile",
+    "tier": "meelad",
+    "aliases": [
+     "PUBG"
+    ]
+   },
+   {
+    "name": "Genshin Impact",
+    "tier": "meelad"
+   },
+   {
+    "name": "Brawl Stars",
+    "tier": "meelad"
+   },
+   {
+    "name": "Flappy Bird",
+    "tier": "meelad"
+   },
+   {
+    "name": "Doodle Jump",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cut the Rope",
+    "tier": "meelad"
+   },
+   {
+    "name": "Plants vs. Zombies",
+    "tier": "meelad",
+    "aliases": [
+     "Plants vs Zombies"
+    ]
+   },
+   {
+    "name": "Geometry Dash",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wordle",
+    "tier": "meelad"
+   },
+   {
+    "name": "8 Ball Pool",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hay Day",
+    "tier": "meelad"
+   },
+   {
+    "name": "Monopoly Go",
+    "tier": "meelad",
+    "aliases": [
+     "Monopoly GO!"
+    ]
+   },
+   {
+    "name": "Royal Match",
+    "tier": "meelad"
+   },
+   {
+    "name": "Words with Friends",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jetpack Joyride",
+    "tier": "meelad"
+   },
+   {
+    "name": "Crossy Road",
+    "tier": "niall"
+   },
+   {
+    "name": "Hill Climb Racing",
+    "tier": "niall"
+   },
+   {
+    "name": "Shadow Fight",
+    "tier": "niall"
+   },
+   {
+    "name": "Asphalt 9",
+    "tier": "niall",
+    "aliases": [
+     "Asphalt"
+    ]
+   },
+   {
+    "name": "Mobile Legends",
+    "tier": "niall",
+    "aliases": [
+     "Mobile Legends: Bang Bang"
+    ]
+   },
+   {
+    "name": "Free Fire",
+    "tier": "niall",
+    "aliases": [
+     "Garena Free Fire"
+    ]
+   },
+   {
+    "name": "Marvel Snap",
+    "tier": "niall"
+   },
+   {
+    "name": "Pokémon Unite",
+    "tier": "niall"
+   },
+   {
+    "name": "Mario Kart Tour",
+    "tier": "niall"
+   },
+   {
+    "name": "Super Mario Run",
+    "tier": "niall"
+   },
+   {
+    "name": "Fire Emblem Heroes",
+    "tier": "niall"
+   },
+   {
+    "name": "Animal Crossing: Pocket Camp",
+    "tier": "niall"
+   },
+   {
+    "name": "Monument Valley",
+    "tier": "niall"
+   },
+   {
+    "name": "Alto's Adventure",
+    "tier": "niall"
+   },
+   {
+    "name": "Stardew Valley",
+    "tier": "niall"
+   },
+   {
+    "name": "Terraria",
+    "tier": "niall"
+   },
+   {
+    "name": "Hearthstone",
+    "tier": "niall"
+   },
+   {
+    "name": "Raid: Shadow Legends",
+    "tier": "niall"
+   },
+   {
+    "name": "Coin Master",
+    "tier": "niall"
+   },
+   {
+    "name": "Homescapes",
+    "tier": "niall"
+   },
+   {
+    "name": "Gardenscapes",
+    "tier": "niall"
+   },
+   {
+    "name": "Toon Blast",
+    "tier": "niall"
+   },
+   {
+    "name": "Township",
+    "tier": "niall"
+   },
+   {
+    "name": "Fallout Shelter",
+    "tier": "niall"
+   },
+   {
+    "name": "Pokémon TCG Pocket",
+    "tier": "niall"
+   },
+   {
+    "name": "Honor of Kings",
+    "tier": "niall"
+   },
+   {
+    "name": "Arena of Valor",
+    "tier": "niall"
+   },
+   {
+    "name": "Clash Mini",
+    "tier": "niall"
+   },
+   {
+    "name": "Talking Tom",
+    "tier": "niall",
+    "aliases": [
+     "My Talking Tom"
+    ]
+   },
+   {
+    "name": "Piano Tiles",
+    "tier": "niall"
+   },
+   {
+    "name": "Smash Hit",
+    "tier": "niall"
+   },
+   {
+    "name": "Agar.io",
+    "tier": "niall"
+   },
+   {
+    "name": "Slither.io",
+    "tier": "niall"
+   },
+   {
+    "name": "Helix Jump",
+    "tier": "niall"
+   },
+   {
+    "name": "Stack",
+    "tier": "niall"
+   },
+   {
+    "name": "Tetris",
+    "tier": "niall"
+   },
+   {
+    "name": "Bejeweled",
+    "tier": "niall"
+   },
+   {
+    "name": "Solitaire",
+    "tier": "niall"
+   },
+   {
+    "name": "Sudoku",
+    "tier": "niall"
+   },
+   {
+    "name": "Trivia Crack",
+    "tier": "niall"
+   },
+   {
+    "name": "Florence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Threes!",
+    "tier": "ryan"
+   },
+   {
+    "name": "Reigns",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lara Croft Go",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hitman Go",
+    "tier": "ryan"
+   },
+   {
+    "name": "Device 6",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sky: Children of the Light",
+    "tier": "ryan"
+   },
+   {
+    "name": "Infinity Blade",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tiny Wings",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jetpack Joyride 2",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kingdom Rush",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bloons TD 6",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dead Trigger",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Room",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ridiculous Fishing",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sky Force",
+    "tier": "ryan"
+   },
+   {
+    "name": "Squad Busters",
+    "tier": "ryan"
+   },
+   {
+    "name": "Archero",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "generic": [
+   "game"
+  ],
+  "reject": [
+   "TikTok",
+   "Instagram",
+   "Snapchat"
+  ]
+ },
+ {
+  "id": "tech-company",
+  "text": "Name a tech company",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Apple",
+    "tier": "alex"
+   },
+   {
+    "name": "Google",
+    "tier": "alex"
+   },
+   {
+    "name": "Microsoft",
+    "tier": "alex"
+   },
+   {
+    "name": "Amazon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Meta",
+    "tier": "meelad",
+    "aliases": [
+     "Facebook"
+    ]
+   },
+   {
+    "name": "Samsung",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tesla",
+    "tier": "meelad"
+   },
+   {
+    "name": "Netflix",
+    "tier": "niall"
+   },
+   {
+    "name": "Nvidia",
+    "tier": "niall"
+   },
+   {
+    "name": "Intel",
+    "tier": "niall"
+   },
+   {
+    "name": "IBM",
+    "tier": "niall"
+   },
+   {
+    "name": "Sony",
+    "tier": "niall"
+   },
+   {
+    "name": "Dell",
+    "tier": "niall"
+   },
+   {
+    "name": "HP",
+    "tier": "niall",
+    "aliases": [
+     "Hewlett-Packard"
+    ]
+   },
+   {
+    "name": "OpenAI",
+    "tier": "niall"
+   },
+   {
+    "name": "X",
+    "tier": "niall",
+    "aliases": [
+     "Twitter"
+    ]
+   },
+   {
+    "name": "Uber",
+    "tier": "ryan"
+   },
+   {
+    "name": "Airbnb",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spotify",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oracle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cisco",
+    "tier": "ryan"
+   },
+   {
+    "name": "AMD",
+    "tier": "ryan"
+   },
+   {
+    "name": "Qualcomm",
+    "tier": "ryan"
+   },
+   {
+    "name": "Adobe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Salesforce",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shopify",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lenovo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Asus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Acer",
+    "tier": "ryan"
+   },
+   {
+    "name": "LG",
+    "tier": "ryan"
+   },
+   {
+    "name": "Huawei",
+    "tier": "ryan"
+   },
+   {
+    "name": "Xiaomi",
+    "tier": "ryan"
+   },
+   {
+    "name": "ByteDance",
+    "tier": "ryan",
+    "aliases": [
+     "TikTok"
+    ]
+   },
+   {
+    "name": "Tencent",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alibaba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Baidu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snap",
+    "tier": "ryan",
+    "aliases": [
+     "Snapchat"
+    ]
+   },
+   {
+    "name": "Pinterest",
+    "tier": "ryan"
+   },
+   {
+    "name": "Reddit",
+    "tier": "ryan"
+   },
+   {
+    "name": "LinkedIn",
+    "tier": "ryan"
+   },
+   {
+    "name": "PayPal",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stripe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zoom",
+    "tier": "ryan"
+   },
+   {
+    "name": "Slack",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dropbox",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anthropic",
+    "tier": "ryan"
+   },
+   {
+    "name": "SpaceX",
+    "tier": "ryan"
+   },
+   {
+    "name": "Logitech",
+    "tier": "ryan"
+   },
+   {
+    "name": "Canon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nintendo",
+    "tier": "ryan"
+   },
+   {
+    "name": "BlackBerry",
+    "tier": "ryan",
+    "aliases": [
+     "RIM",
+     "Research In Motion"
+    ]
+   },
+   {
+    "name": "Nokia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Motorola",
+    "tier": "ryan"
+   },
+   {
+    "name": "Xerox PARC",
+    "tier": "triston"
+   },
+   {
+    "name": "Texas Instruments",
+    "tier": "gelo",
+    "aliases": [
+     "TI"
+    ]
+   },
+   {
+    "name": "Broadcom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Micron",
+    "tier": "gelo"
+   },
+   {
+    "name": "SK Hynix",
+    "tier": "gelo"
+   },
+   {
+    "name": "TSMC",
+    "tier": "gelo"
+   },
+   {
+    "name": "ASML",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arm",
+    "tier": "gelo",
+    "aliases": [
+     "ARM Holdings"
+    ]
+   },
+   {
+    "name": "MediaTek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Foxconn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Panasonic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toshiba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hitachi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fujitsu",
+    "tier": "gelo"
+   },
+   {
+    "name": "NEC",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sharp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Philips",
+    "tier": "gelo"
+   },
+   {
+    "name": "Siemens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ericsson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Juniper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Palo Alto Networks",
+    "tier": "gelo"
+   },
+   {
+    "name": "CrowdStrike",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fortinet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cloudflare",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akamai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Okta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Twilio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atlassian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Workday",
+    "tier": "gelo"
+   },
+   {
+    "name": "ServiceNow",
+    "tier": "gelo"
+   },
+   {
+    "name": "SAP",
+    "tier": "gelo"
+   },
+   {
+    "name": "Intuit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Autodesk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dassault Systemes",
+    "tier": "gelo",
+    "aliases": [
+     "Dassault"
+    ]
+   },
+   {
+    "name": "SolidWorks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Unity",
+    "tier": "gelo"
+   },
+   {
+    "name": "Epic Games",
+    "tier": "gelo",
+    "aliases": [
+     "Epic"
+    ]
+   },
+   {
+    "name": "Valve",
+    "tier": "gelo"
+   },
+   {
+    "name": "Electronic Arts",
+    "tier": "gelo",
+    "aliases": [
+     "EA"
+    ]
+   },
+   {
+    "name": "Activision Blizzard",
+    "tier": "gelo",
+    "aliases": [
+     "Activision",
+     "Blizzard"
+    ]
+   },
+   {
+    "name": "Ubisoft",
+    "tier": "gelo"
+   },
+   {
+    "name": "Riot Games",
+    "tier": "gelo",
+    "aliases": [
+     "Riot"
+    ]
+   },
+   {
+    "name": "Roblox",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rockstar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Square Enix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sega",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bandai Namco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Capcom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Konami",
+    "tier": "gelo"
+   },
+   {
+    "name": "Palantir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Snowflake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Databricks",
+    "tier": "gelo"
+   },
+   {
+    "name": "MongoDB",
+    "tier": "gelo"
+   },
+   {
+    "name": "GitHub",
+    "tier": "gelo"
+   },
+   {
+    "name": "GitLab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Red Hat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canonical",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mozilla",
+    "tier": "gelo"
+   },
+   {
+    "name": "DuckDuckGo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yahoo",
+    "tier": "gelo"
+   },
+   {
+    "name": "AOL",
+    "tier": "gelo"
+   },
+   {
+    "name": "MySpace",
+    "tier": "gelo"
+   },
+   {
+    "name": "Friendster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Napster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kodak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Polaroid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Garmin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fitbit",
+    "tier": "gelo"
+   },
+   {
+    "name": "GoPro",
+    "tier": "gelo"
+   },
+   {
+    "name": "DJI",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bose",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sonos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beats",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dyson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roomba",
+    "tier": "gelo",
+    "aliases": [
+     "iRobot"
+    ]
+   },
+   {
+    "name": "Ring",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nest",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peloton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wealthsimple",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cohere",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hootsuite",
+    "tier": "gelo"
+   },
+   {
+    "name": "OpenText",
+    "tier": "gelo"
+   },
+   {
+    "name": "Constellation Software",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kinaxis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lightspeed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nuvei",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wattpad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kik",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corel",
+    "tier": "gelo"
+   },
+   {
+    "name": "ATI",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nortel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ubiquiti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rogers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Telus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Verizon",
+    "tier": "gelo"
+   },
+   {
+    "name": "AT&T",
+    "tier": "gelo"
+   },
+   {
+    "name": "T-Mobile",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vodafone",
+    "tier": "gelo"
+   },
+   {
+    "name": "DeepMind",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mistral",
+    "tier": "gelo"
+   },
+   {
+    "name": "xAI",
+    "tier": "gelo"
+   },
+   {
+    "name": "Perplexity",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hugging Face",
+    "tier": "gelo"
+   },
+   {
+    "name": "Midjourney",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stability AI",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scale AI",
+    "tier": "gelo"
+   },
+   {
+    "name": "Character AI",
+    "tier": "gelo"
+   },
+   {
+    "name": "Inflection",
+    "tier": "gelo"
+   },
+   {
+    "name": "Instacart",
+    "tier": "gelo"
+   },
+   {
+    "name": "DoorDash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lyft",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Didi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rakuten",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mercado Libre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea Limited",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coupang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Naver",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kakao",
+    "tier": "gelo"
+   },
+   {
+    "name": "Line",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yandex",
+    "tier": "gelo"
+   },
+   {
+    "name": "Infosys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wipro",
+    "tier": "gelo"
+   },
+   {
+    "name": "TCS",
+    "tier": "gelo",
+    "aliases": [
+     "Tata Consultancy Services"
+    ]
+   },
+   {
+    "name": "Accenture",
+    "tier": "gelo"
+   },
+   {
+    "name": "Capgemini",
+    "tier": "gelo"
+   },
+   {
+    "name": "CGI",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xerox",
+    "tier": "gelo"
+   },
+   {
+    "name": "Commodore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atari",
+    "tier": "gelo"
+   },
+   {
+    "name": "Compaq",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sun Microsystems",
+    "tier": "gelo",
+    "aliases": [
+     "Sun"
+    ]
+   },
+   {
+    "name": "Silicon Graphics",
+    "tier": "gelo",
+    "aliases": [
+     "SGI"
+    ]
+   },
+   {
+    "name": "Palm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Netscape",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Tech",
+   "Company",
+   "Startup"
+  ]
+ },
+ {
+  "id": "tech-computer-part",
+  "text": "Name a part of a computer (like the CPU)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Keyboard",
+    "tier": "alex"
+   },
+   {
+    "name": "Mouse",
+    "tier": "alex"
+   },
+   {
+    "name": "Monitor",
+    "tier": "alex",
+    "aliases": [
+     "screen",
+     "display"
+    ]
+   },
+   {
+    "name": "CPU",
+    "tier": "meelad",
+    "aliases": [
+     "processor",
+     "central processing unit"
+    ]
+   },
+   {
+    "name": "RAM",
+    "tier": "meelad",
+    "aliases": [
+     "memory"
+    ]
+   },
+   {
+    "name": "Hard drive",
+    "tier": "meelad",
+    "aliases": [
+     "hard disk",
+     "HDD"
+    ]
+   },
+   {
+    "name": "Motherboard",
+    "tier": "niall"
+   },
+   {
+    "name": "GPU",
+    "tier": "niall",
+    "aliases": [
+     "graphics card",
+     "video card"
+    ]
+   },
+   {
+    "name": "Power supply",
+    "tier": "niall",
+    "aliases": [
+     "PSU"
+    ]
+   },
+   {
+    "name": "SSD",
+    "tier": "niall",
+    "aliases": [
+     "solid state drive"
+    ]
+   },
+   {
+    "name": "Fan",
+    "tier": "niall",
+    "aliases": [
+     "cooling fan"
+    ]
+   },
+   {
+    "name": "USB port",
+    "tier": "ryan",
+    "aliases": [
+     "USB"
+    ]
+   },
+   {
+    "name": "Speakers",
+    "tier": "ryan"
+   },
+   {
+    "name": "Webcam",
+    "tier": "ryan",
+    "aliases": [
+     "camera"
+    ]
+   },
+   {
+    "name": "Microphone",
+    "tier": "ryan",
+    "aliases": [
+     "mic"
+    ]
+   },
+   {
+    "name": "Battery",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trackpad",
+    "tier": "ryan",
+    "aliases": [
+     "touchpad"
+    ]
+   },
+   {
+    "name": "Case",
+    "tier": "ryan",
+    "aliases": [
+     "tower"
+    ]
+   },
+   {
+    "name": "Heat sink",
+    "tier": "ryan",
+    "aliases": [
+     "heatsink"
+    ]
+   },
+   {
+    "name": "Charger",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cables",
+    "tier": "ryan"
+   },
+   {
+    "name": "HDMI port",
+    "tier": "ryan",
+    "aliases": [
+     "HDMI"
+    ]
+   },
+   {
+    "name": "Ethernet port",
+    "tier": "ryan",
+    "aliases": [
+     "ethernet"
+    ]
+   },
+   {
+    "name": "Wi-Fi card",
+    "tier": "ryan",
+    "aliases": [
+     "WiFi card",
+     "network card",
+     "NIC"
+    ]
+   },
+   {
+    "name": "Sound card",
+    "tier": "ryan"
+   },
+   {
+    "name": "Optical drive",
+    "tier": "ryan",
+    "aliases": [
+     "CD drive",
+     "DVD drive",
+     "disc drive"
+    ]
+   },
+   {
+    "name": "Headphone jack",
+    "tier": "ryan",
+    "aliases": [
+     "audio jack"
+    ]
+   },
+   {
+    "name": "Power button",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hinge",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thermal paste",
+    "tier": "triston"
+   },
+   {
+    "name": "BIOS",
+    "tier": "gelo",
+    "aliases": [
+     "UEFI"
+    ]
+   },
+   {
+    "name": "CMOS battery",
+    "tier": "gelo",
+    "aliases": [
+     "CMOS"
+    ]
+   },
+   {
+    "name": "Chipset",
+    "tier": "gelo"
+   },
+   {
+    "name": "Northbridge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Southbridge",
+    "tier": "gelo"
+   },
+   {
+    "name": "PCIe slot",
+    "tier": "gelo",
+    "aliases": [
+     "PCI slot",
+     "expansion slot"
+    ]
+   },
+   {
+    "name": "DIMM slot",
+    "tier": "gelo",
+    "aliases": [
+     "RAM slot"
+    ]
+   },
+   {
+    "name": "M.2 slot",
+    "tier": "gelo",
+    "aliases": [
+     "M.2"
+    ]
+   },
+   {
+    "name": "SATA",
+    "tier": "gelo",
+    "aliases": [
+     "SATA cable"
+    ]
+   },
+   {
+    "name": "NVMe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cache",
+    "tier": "gelo",
+    "aliases": [
+     "L1 cache",
+     "L2 cache",
+     "L3 cache"
+    ]
+   },
+   {
+    "name": "Registers",
+    "tier": "gelo"
+   },
+   {
+    "name": "ALU",
+    "tier": "gelo",
+    "aliases": [
+     "arithmetic logic unit"
+    ]
+   },
+   {
+    "name": "Control unit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clock",
+    "tier": "gelo",
+    "aliases": [
+     "system clock"
+    ]
+   },
+   {
+    "name": "Bus",
+    "tier": "gelo",
+    "aliases": [
+     "data bus"
+    ]
+   },
+   {
+    "name": "Socket",
+    "tier": "gelo",
+    "aliases": [
+     "CPU socket"
+    ]
+   },
+   {
+    "name": "Liquid cooler",
+    "tier": "gelo",
+    "aliases": [
+     "AIO",
+     "water cooling"
+    ]
+   },
+   {
+    "name": "Radiator",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thermal pad",
+    "tier": "gelo"
+   },
+   {
+    "name": "VRM",
+    "tier": "gelo"
+   },
+   {
+    "name": "Capacitor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Transistor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Circuit board",
+    "tier": "gelo",
+    "aliases": [
+     "PCB"
+    ]
+   },
+   {
+    "name": "Floppy drive",
+    "tier": "gelo",
+    "aliases": [
+     "floppy disk"
+    ]
+   },
+   {
+    "name": "Zip drive",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tape drive",
+    "tier": "gelo"
+   },
+   {
+    "name": "DisplayPort",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thunderbolt",
+    "tier": "gelo"
+   },
+   {
+    "name": "USB-C",
+    "tier": "gelo"
+   },
+   {
+    "name": "Card reader",
+    "tier": "gelo",
+    "aliases": [
+     "SD card reader"
+    ]
+   },
+   {
+    "name": "Bluetooth adapter",
+    "tier": "gelo",
+    "aliases": [
+     "Bluetooth"
+    ]
+   },
+   {
+    "name": "KVM switch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Docking station",
+    "tier": "gelo",
+    "aliases": [
+     "dock"
+    ]
+   },
+   {
+    "name": "Surge protector",
+    "tier": "gelo"
+   },
+   {
+    "name": "UPS",
+    "tier": "gelo"
+   },
+   {
+    "name": "Router",
+    "tier": "gelo"
+   },
+   {
+    "name": "Modem",
+    "tier": "gelo"
+   },
+   {
+    "name": "Printer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scanner",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joystick",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gamepad",
+    "tier": "gelo",
+    "aliases": [
+     "controller"
+    ]
+   },
+   {
+    "name": "Stylus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Graphics tablet",
+    "tier": "gelo",
+    "aliases": [
+     "drawing tablet"
+    ]
+   },
+   {
+    "name": "Touchscreen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Keycaps",
+    "tier": "gelo"
+   },
+   {
+    "name": "Switches",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spacebar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Enter key",
+    "tier": "gelo"
+   },
+   {
+    "name": "Escape key",
+    "tier": "gelo"
+   },
+   {
+    "name": "Function keys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Num pad",
+    "tier": "gelo",
+    "aliases": [
+     "numpad"
+    ]
+   },
+   {
+    "name": "LED lights",
+    "tier": "gelo",
+    "aliases": [
+     "RGB"
+    ]
+   },
+   {
+    "name": "Bezel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kickstand",
+    "tier": "gelo"
+   },
+   {
+    "name": "Firmware",
+    "tier": "gelo"
+   },
+   {
+    "name": "Operating system",
+    "tier": "gelo",
+    "aliases": [
+     "OS"
+    ]
+   },
+   {
+    "name": "Drivers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hard drive platter",
+    "tier": "gelo",
+    "aliases": [
+     "platter"
+    ]
+   },
+   {
+    "name": "Read/write head",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flash memory",
+    "tier": "gelo"
+   },
+   {
+    "name": "ROM",
+    "tier": "gelo"
+   },
+   {
+    "name": "VRAM",
+    "tier": "gelo"
+   },
+   {
+    "name": "NPU",
+    "tier": "gelo"
+   },
+   {
+    "name": "TPU",
+    "tier": "gelo"
+   },
+   {
+    "name": "FPGA",
+    "tier": "gelo"
+   },
+   {
+    "name": "Daughterboard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Riser card",
+    "tier": "gelo"
+   },
+   {
+    "name": "Backplate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Front panel",
+    "tier": "gelo"
+   },
+   {
+    "name": "I/O shield",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dust filter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cable management",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chassis",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Phone",
+   "Screen protector"
+  ]
+ },
+ {
+  "id": "tech-social-network",
+  "text": "Name a social media platform",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Instagram",
+    "tier": "alex"
+   },
+   {
+    "name": "TikTok",
+    "tier": "alex"
+   },
+   {
+    "name": "Facebook",
+    "tier": "alex"
+   },
+   {
+    "name": "Snapchat",
+    "tier": "meelad"
+   },
+   {
+    "name": "X",
+    "tier": "meelad",
+    "aliases": [
+     "Twitter"
+    ]
+   },
+   {
+    "name": "YouTube",
+    "tier": "meelad"
+   },
+   {
+    "name": "Reddit",
+    "tier": "niall"
+   },
+   {
+    "name": "LinkedIn",
+    "tier": "niall"
+   },
+   {
+    "name": "Pinterest",
+    "tier": "niall"
+   },
+   {
+    "name": "Discord",
+    "tier": "niall"
+   },
+   {
+    "name": "Threads",
+    "tier": "niall"
+   },
+   {
+    "name": "BeReal",
+    "tier": "niall",
+    "aliases": [
+     "Be Real"
+    ]
+   },
+   {
+    "name": "Tumblr",
+    "tier": "ryan"
+   },
+   {
+    "name": "Twitch",
+    "tier": "ryan"
+   },
+   {
+    "name": "WhatsApp",
+    "tier": "ryan"
+   },
+   {
+    "name": "Telegram",
+    "tier": "ryan"
+   },
+   {
+    "name": "WeChat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Myspace",
+    "tier": "ryan",
+    "aliases": [
+     "MySpace"
+    ]
+   },
+   {
+    "name": "Vine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bluesky",
+    "tier": "ryan"
+   },
+   {
+    "name": "Clubhouse",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mastodon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quora",
+    "tier": "ryan"
+   },
+   {
+    "name": "Weibo",
+    "tier": "ryan"
+   },
+   {
+    "name": "VK",
+    "tier": "ryan",
+    "aliases": [
+     "VKontakte"
+    ]
+   },
+   {
+    "name": "Truth Social",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rumble",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kick",
+    "tier": "ryan"
+   },
+   {
+    "name": "Friendster",
+    "tier": "triston"
+   },
+   {
+    "name": "Google+",
+    "tier": "gelo",
+    "aliases": [
+     "Google Plus"
+    ]
+   },
+   {
+    "name": "Orkut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bebo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hi5",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xanga",
+    "tier": "gelo"
+   },
+   {
+    "name": "LiveJournal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ask.fm",
+    "tier": "gelo",
+    "aliases": [
+     "Ask fm"
+    ]
+   },
+   {
+    "name": "Yik Yak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Periscope",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meerkat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Path",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ello",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vero",
+    "tier": "gelo"
+   },
+   {
+    "name": "Parler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gettr",
+    "tier": "gelo"
+   },
+   {
+    "name": "Minds",
+    "tier": "gelo"
+   },
+   {
+    "name": "Diaspora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steemit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lemmon8",
+    "tier": "gelo",
+    "aliases": [
+     "Lemon8"
+    ]
+   },
+   {
+    "name": "Likee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Triller",
+    "tier": "gelo"
+   },
+   {
+    "name": "Byte",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dispo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Poparazzi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Houseparty",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kik",
+    "tier": "gelo"
+   },
+   {
+    "name": "Line",
+    "tier": "gelo"
+   },
+   {
+    "name": "KakaoTalk",
+    "tier": "gelo",
+    "aliases": [
+     "Kakao"
+    ]
+   },
+   {
+    "name": "Viber",
+    "tier": "gelo"
+   },
+   {
+    "name": "Signal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skype",
+    "tier": "gelo"
+   },
+   {
+    "name": "MSN Messenger",
+    "tier": "gelo",
+    "aliases": [
+     "MSN"
+    ]
+   },
+   {
+    "name": "AIM",
+    "tier": "gelo",
+    "aliases": [
+     "AOL Instant Messenger"
+    ]
+   },
+   {
+    "name": "ICQ",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yahoo Messenger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Digg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Slashdot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Delicious",
+    "tier": "gelo"
+   },
+   {
+    "name": "StumbleUpon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flickr",
+    "tier": "gelo"
+   },
+   {
+    "name": "Photobucket",
+    "tier": "gelo"
+   },
+   {
+    "name": "DeviantArt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Behance",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dribbble",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goodreads",
+    "tier": "gelo"
+   },
+   {
+    "name": "Letterboxd",
+    "tier": "gelo"
+   },
+   {
+    "name": "Strava",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nextdoor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Patreon",
+    "tier": "gelo"
+   },
+   {
+    "name": "OnlyFans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Substack",
+    "tier": "gelo"
+   },
+   {
+    "name": "Medium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blogger",
+    "tier": "gelo"
+   },
+   {
+    "name": "WordPress",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xiaohongshu",
+    "tier": "gelo",
+    "aliases": [
+     "RedNote",
+     "Little Red Book"
+    ]
+   },
+   {
+    "name": "Douyin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bilibili",
+    "tier": "gelo"
+   },
+   {
+    "name": "QQ",
+    "tier": "gelo"
+   },
+   {
+    "name": "Qzone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Renren",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mixi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cyworld",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hyves",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nasza Klasa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tuenti",
+    "tier": "gelo"
+   },
+   {
+    "name": "StudiVZ",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skyrock",
+    "tier": "gelo"
+   },
+   {
+    "name": "Habbo",
+    "tier": "gelo",
+    "aliases": [
+     "Habbo Hotel"
+    ]
+   },
+   {
+    "name": "Club Penguin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neopets",
+    "tier": "gelo"
+   },
+   {
+    "name": "Second Life",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roblox",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steam Community",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xbox Live",
+    "tier": "gelo"
+   },
+   {
+    "name": "PlayStation Network",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plurk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jaiku",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pownce",
+    "tier": "gelo"
+   },
+   {
+    "name": "Foursquare",
+    "tier": "gelo",
+    "aliases": [
+     "Swarm"
+    ]
+   },
+   {
+    "name": "Yelp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vimeo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dailymotion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kickstarter",
+    "tier": "gelo"
+   },
+   {
+    "name": "GoFundMe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Glassdoor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stack Overflow",
+    "tier": "gelo"
+   },
+   {
+    "name": "GitHub",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hacker News",
+    "tier": "gelo"
+   },
+   {
+    "name": "4chan",
+    "tier": "gelo"
+   },
+   {
+    "name": "9GAG",
+    "tier": "gelo"
+   },
+   {
+    "name": "Imgur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fark",
+    "tier": "gelo"
+   },
+   {
+    "name": "Something Awful",
+    "tier": "gelo"
+   },
+   {
+    "name": "Newgrounds",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wattpad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fanfiction.net",
+    "tier": "gelo"
+   },
+   {
+    "name": "Archive of Our Own",
+    "tier": "gelo",
+    "aliases": [
+     "AO3"
+    ]
+   },
+   {
+    "name": "Character.AI",
+    "tier": "gelo"
+   },
+   {
+    "name": "Replika",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Internet",
+   "Google",
+   "Email"
+  ]
+ },
+ {
+  "id": "tech-file-extension",
+  "text": "Name a file extension (like .pdf)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "PDF",
+    "tier": "alex"
+   },
+   {
+    "name": "JPEG",
+    "tier": "alex",
+    "aliases": [
+     "JPG"
+    ]
+   },
+   {
+    "name": "PNG",
+    "tier": "meelad"
+   },
+   {
+    "name": "MP3",
+    "tier": "meelad"
+   },
+   {
+    "name": "MP4",
+    "tier": "meelad"
+   },
+   {
+    "name": "DOCX",
+    "tier": "meelad",
+    "aliases": [
+     "doc",
+     "Word document"
+    ]
+   },
+   {
+    "name": "GIF",
+    "tier": "niall"
+   },
+   {
+    "name": "TXT",
+    "tier": "niall",
+    "aliases": [
+     "text file"
+    ]
+   },
+   {
+    "name": "XLSX",
+    "tier": "niall",
+    "aliases": [
+     "xls",
+     "Excel file"
+    ]
+   },
+   {
+    "name": "PPTX",
+    "tier": "niall",
+    "aliases": [
+     "ppt",
+     "PowerPoint"
+    ]
+   },
+   {
+    "name": "ZIP",
+    "tier": "niall"
+   },
+   {
+    "name": "EXE",
+    "tier": "niall"
+   },
+   {
+    "name": "HTML",
+    "tier": "niall",
+    "aliases": [
+     "htm"
+    ]
+   },
+   {
+    "name": "CSV",
+    "tier": "ryan"
+   },
+   {
+    "name": "JSON",
+    "tier": "ryan"
+   },
+   {
+    "name": "MOV",
+    "tier": "ryan"
+   },
+   {
+    "name": "WAV",
+    "tier": "ryan"
+   },
+   {
+    "name": "PY",
+    "tier": "ryan",
+    "aliases": [
+     "Python file"
+    ]
+   },
+   {
+    "name": "JS",
+    "tier": "ryan",
+    "aliases": [
+     "JavaScript file"
+    ]
+   },
+   {
+    "name": "CSS",
+    "tier": "ryan"
+   },
+   {
+    "name": "JAVA",
+    "tier": "ryan"
+   },
+   {
+    "name": "CPP",
+    "tier": "ryan"
+   },
+   {
+    "name": "SVG",
+    "tier": "ryan"
+   },
+   {
+    "name": "WEBP",
+    "tier": "ryan"
+   },
+   {
+    "name": "HEIC",
+    "tier": "ryan"
+   },
+   {
+    "name": "ISO",
+    "tier": "ryan"
+   },
+   {
+    "name": "DMG",
+    "tier": "ryan"
+   },
+   {
+    "name": "APK",
+    "tier": "ryan"
+   },
+   {
+    "name": "XML",
+    "tier": "ryan"
+   },
+   {
+    "name": "MKV",
+    "tier": "ryan"
+   },
+   {
+    "name": "AVI",
+    "tier": "ryan"
+   },
+   {
+    "name": "RAR",
+    "tier": "ryan"
+   },
+   {
+    "name": "TIFF",
+    "tier": "ryan",
+    "aliases": [
+     "TIF"
+    ]
+   },
+   {
+    "name": "BMP",
+    "tier": "ryan"
+   },
+   {
+    "name": "ICO",
+    "tier": "ryan"
+   },
+   {
+    "name": "PSD",
+    "tier": "ryan"
+   },
+   {
+    "name": "AI",
+    "tier": "ryan"
+   },
+   {
+    "name": "MD",
+    "tier": "ryan",
+    "aliases": [
+     "Markdown"
+    ]
+   },
+   {
+    "name": "SQL",
+    "tier": "ryan"
+   },
+   {
+    "name": "DB",
+    "tier": "ryan"
+   },
+   {
+    "name": "LOG",
+    "tier": "ryan"
+   },
+   {
+    "name": "INI",
+    "tier": "ryan"
+   },
+   {
+    "name": "BAT",
+    "tier": "ryan"
+   },
+   {
+    "name": "SH",
+    "tier": "ryan"
+   },
+   {
+    "name": "JAR",
+    "tier": "ryan"
+   },
+   {
+    "name": ".bin",
+    "tier": "triston",
+    "aliases": [
+     "BIN"
+    ]
+   },
+   {
+    "name": "7Z",
+    "tier": "gelo"
+   },
+   {
+    "name": "TAR",
+    "tier": "gelo"
+   },
+   {
+    "name": "GZ",
+    "tier": "gelo",
+    "aliases": [
+     "gzip"
+    ]
+   },
+   {
+    "name": "TGZ",
+    "tier": "gelo"
+   },
+   {
+    "name": "BZ2",
+    "tier": "gelo"
+   },
+   {
+    "name": "XZ",
+    "tier": "gelo"
+   },
+   {
+    "name": "DEB",
+    "tier": "gelo"
+   },
+   {
+    "name": "RPM",
+    "tier": "gelo"
+   },
+   {
+    "name": "MSI",
+    "tier": "gelo"
+   },
+   {
+    "name": "APPX",
+    "tier": "gelo"
+   },
+   {
+    "name": "IPA",
+    "tier": "gelo"
+   },
+   {
+    "name": "DLL",
+    "tier": "gelo"
+   },
+   {
+    "name": "SO",
+    "tier": "gelo"
+   },
+   {
+    "name": "DYLIB",
+    "tier": "gelo"
+   },
+   {
+    "name": "LIB",
+    "tier": "gelo"
+   },
+   {
+    "name": "O",
+    "tier": "gelo",
+    "aliases": [
+     "object file"
+    ]
+   },
+   {
+    "name": "OBJ",
+    "tier": "gelo"
+   },
+   {
+    "name": "STL",
+    "tier": "gelo"
+   },
+   {
+    "name": "STEP",
+    "tier": "gelo",
+    "aliases": [
+     "STP"
+    ]
+   },
+   {
+    "name": "IGES",
+    "tier": "gelo",
+    "aliases": [
+     "IGS"
+    ]
+   },
+   {
+    "name": "SLDPRT",
+    "tier": "gelo"
+   },
+   {
+    "name": "SLDASM",
+    "tier": "gelo"
+   },
+   {
+    "name": "SLDDRW",
+    "tier": "gelo"
+   },
+   {
+    "name": "DWG",
+    "tier": "gelo"
+   },
+   {
+    "name": "DXF",
+    "tier": "gelo"
+   },
+   {
+    "name": "FBX",
+    "tier": "gelo"
+   },
+   {
+    "name": "BLEND",
+    "tier": "gelo"
+   },
+   {
+    "name": "GLB",
+    "tier": "gelo"
+   },
+   {
+    "name": "GLTF",
+    "tier": "gelo"
+   },
+   {
+    "name": "USDZ",
+    "tier": "gelo"
+   },
+   {
+    "name": "3DS",
+    "tier": "gelo"
+   },
+   {
+    "name": "MAX",
+    "tier": "gelo"
+   },
+   {
+    "name": "MA",
+    "tier": "gelo"
+   },
+   {
+    "name": "UNITYPACKAGE",
+    "tier": "gelo"
+   },
+   {
+    "name": "PREFAB",
+    "tier": "gelo"
+   },
+   {
+    "name": "ASSET",
+    "tier": "gelo"
+   },
+   {
+    "name": "TS",
+    "tier": "gelo"
+   },
+   {
+    "name": "TSX",
+    "tier": "gelo"
+   },
+   {
+    "name": "JSX",
+    "tier": "gelo"
+   },
+   {
+    "name": "VUE",
+    "tier": "gelo"
+   },
+   {
+    "name": "GO",
+    "tier": "gelo"
+   },
+   {
+    "name": "RS",
+    "tier": "gelo"
+   },
+   {
+    "name": "RB",
+    "tier": "gelo"
+   },
+   {
+    "name": "PHP",
+    "tier": "gelo"
+   },
+   {
+    "name": "PL",
+    "tier": "gelo"
+   },
+   {
+    "name": "LUA",
+    "tier": "gelo"
+   },
+   {
+    "name": "DART",
+    "tier": "gelo"
+   },
+   {
+    "name": "KT",
+    "tier": "gelo"
+   },
+   {
+    "name": "SWIFT",
+    "tier": "gelo"
+   },
+   {
+    "name": "M",
+    "tier": "gelo"
+   },
+   {
+    "name": "H",
+    "tier": "gelo"
+   },
+   {
+    "name": "C",
+    "tier": "gelo"
+   },
+   {
+    "name": "CS",
+    "tier": "gelo"
+   },
+   {
+    "name": "VB",
+    "tier": "gelo"
+   },
+   {
+    "name": "R",
+    "tier": "gelo"
+   },
+   {
+    "name": "JL",
+    "tier": "gelo"
+   },
+   {
+    "name": "HS",
+    "tier": "gelo"
+   },
+   {
+    "name": "SCALA",
+    "tier": "gelo"
+   },
+   {
+    "name": "CLJ",
+    "tier": "gelo"
+   },
+   {
+    "name": "EX",
+    "tier": "gelo"
+   },
+   {
+    "name": "ERL",
+    "tier": "gelo"
+   },
+   {
+    "name": "ASM",
+    "tier": "gelo"
+   },
+   {
+    "name": "YAML",
+    "tier": "gelo",
+    "aliases": [
+     "YML"
+    ]
+   },
+   {
+    "name": "TOML",
+    "tier": "gelo"
+   },
+   {
+    "name": "CFG",
+    "tier": "gelo"
+   },
+   {
+    "name": "CONF",
+    "tier": "gelo"
+   },
+   {
+    "name": "ENV",
+    "tier": "gelo"
+   },
+   {
+    "name": "LOCK",
+    "tier": "gelo"
+   },
+   {
+    "name": "GITIGNORE",
+    "tier": "gelo"
+   },
+   {
+    "name": "DOCKERFILE",
+    "tier": "gelo"
+   },
+   {
+    "name": "MAKEFILE",
+    "tier": "gelo"
+   },
+   {
+    "name": "IPYNB",
+    "tier": "gelo"
+   },
+   {
+    "name": "RMD",
+    "tier": "gelo"
+   },
+   {
+    "name": "TEX",
+    "tier": "gelo"
+   },
+   {
+    "name": "BIB",
+    "tier": "gelo"
+   },
+   {
+    "name": "RTF",
+    "tier": "gelo"
+   },
+   {
+    "name": "ODT",
+    "tier": "gelo"
+   },
+   {
+    "name": "ODS",
+    "tier": "gelo"
+   },
+   {
+    "name": "ODP",
+    "tier": "gelo"
+   },
+   {
+    "name": "PAGES",
+    "tier": "gelo"
+   },
+   {
+    "name": "NUMBERS",
+    "tier": "gelo"
+   },
+   {
+    "name": "KEY",
+    "tier": "gelo"
+   },
+   {
+    "name": "EPUB",
+    "tier": "gelo"
+   },
+   {
+    "name": "MOBI",
+    "tier": "gelo"
+   },
+   {
+    "name": "AZW",
+    "tier": "gelo"
+   },
+   {
+    "name": "DJVU",
+    "tier": "gelo"
+   },
+   {
+    "name": "XPS",
+    "tier": "gelo"
+   },
+   {
+    "name": "EML",
+    "tier": "gelo"
+   },
+   {
+    "name": "MSG",
+    "tier": "gelo"
+   },
+   {
+    "name": "PST",
+    "tier": "gelo"
+   },
+   {
+    "name": "ICS",
+    "tier": "gelo"
+   },
+   {
+    "name": "VCF",
+    "tier": "gelo"
+   },
+   {
+    "name": "TORRENT",
+    "tier": "gelo"
+   },
+   {
+    "name": "CRDOWNLOAD",
+    "tier": "gelo"
+   },
+   {
+    "name": "PART",
+    "tier": "gelo"
+   },
+   {
+    "name": "TMP",
+    "tier": "gelo"
+   },
+   {
+    "name": "BAK",
+    "tier": "gelo"
+   },
+   {
+    "name": "SWP",
+    "tier": "gelo"
+   },
+   {
+    "name": "DS_STORE",
+    "tier": "gelo"
+   },
+   {
+    "name": "THUMBS.DB",
+    "tier": "gelo",
+    "aliases": [
+     "thumbs db"
+    ]
+   },
+   {
+    "name": "LNK",
+    "tier": "gelo"
+   },
+   {
+    "name": "URL",
+    "tier": "gelo"
+   },
+   {
+    "name": "WEBLOC",
+    "tier": "gelo"
+   },
+   {
+    "name": "SRT",
+    "tier": "gelo"
+   },
+   {
+    "name": "VTT",
+    "tier": "gelo"
+   },
+   {
+    "name": "ASS",
+    "tier": "gelo"
+   },
+   {
+    "name": "FLAC",
+    "tier": "gelo"
+   },
+   {
+    "name": "AAC",
+    "tier": "gelo"
+   },
+   {
+    "name": "OGG",
+    "tier": "gelo"
+   },
+   {
+    "name": "OPUS",
+    "tier": "gelo"
+   },
+   {
+    "name": "M4A",
+    "tier": "gelo"
+   },
+   {
+    "name": "AIFF",
+    "tier": "gelo"
+   },
+   {
+    "name": "MIDI",
+    "tier": "gelo",
+    "aliases": [
+     "MID"
+    ]
+   },
+   {
+    "name": "WMA",
+    "tier": "gelo"
+   },
+   {
+    "name": "WMV",
+    "tier": "gelo"
+   },
+   {
+    "name": "FLV",
+    "tier": "gelo"
+   },
+   {
+    "name": "WEBM",
+    "tier": "gelo"
+   },
+   {
+    "name": "M4V",
+    "tier": "gelo"
+   },
+   {
+    "name": "3GP",
+    "tier": "gelo"
+   },
+   {
+    "name": "MPEG",
+    "tier": "gelo",
+    "aliases": [
+     "MPG"
+    ]
+   },
+   {
+    "name": "VOB",
+    "tier": "gelo"
+   },
+   {
+    "name": "RAW",
+    "tier": "gelo"
+   },
+   {
+    "name": "CR2",
+    "tier": "gelo"
+   },
+   {
+    "name": "NEF",
+    "tier": "gelo"
+   },
+   {
+    "name": "ARW",
+    "tier": "gelo"
+   },
+   {
+    "name": "DNG",
+    "tier": "gelo"
+   },
+   {
+    "name": "HEIF",
+    "tier": "gelo"
+   },
+   {
+    "name": "AVIF",
+    "tier": "gelo"
+   },
+   {
+    "name": "JFIF",
+    "tier": "gelo"
+   },
+   {
+    "name": "EPS",
+    "tier": "gelo"
+   },
+   {
+    "name": "INDD",
+    "tier": "gelo"
+   },
+   {
+    "name": "XD",
+    "tier": "gelo"
+   },
+   {
+    "name": "FIG",
+    "tier": "gelo",
+    "aliases": [
+     "Figma file"
+    ]
+   },
+   {
+    "name": "SKETCH",
+    "tier": "gelo"
+   },
+   {
+    "name": "TTF",
+    "tier": "gelo"
+   },
+   {
+    "name": "OTF",
+    "tier": "gelo"
+   },
+   {
+    "name": "WOFF",
+    "tier": "gelo"
+   },
+   {
+    "name": "WOFF2",
+    "tier": "gelo"
+   },
+   {
+    "name": "FON",
+    "tier": "gelo"
+   },
+   {
+    "name": "SAV",
+    "tier": "gelo"
+   },
+   {
+    "name": "ROM",
+    "tier": "gelo"
+   },
+   {
+    "name": "NES",
+    "tier": "gelo"
+   },
+   {
+    "name": "GBA",
+    "tier": "gelo"
+   },
+   {
+    "name": "Z64",
+    "tier": "gelo"
+   },
+   {
+    "name": "CIA",
+    "tier": "gelo"
+   },
+   {
+    "name": "NSP",
+    "tier": "gelo"
+   },
+   {
+    "name": "VPK",
+    "tier": "gelo"
+   },
+   {
+    "name": "PAK",
+    "tier": "gelo"
+   },
+   {
+    "name": "WAD",
+    "tier": "gelo"
+   },
+   {
+    "name": "BSP",
+    "tier": "gelo"
+   },
+   {
+    "name": "MCWORLD",
+    "tier": "gelo"
+   },
+   {
+    "name": "LITEMATIC",
+    "tier": "gelo"
+   },
+   {
+    "name": "NBT",
+    "tier": "gelo"
+   },
+   {
+    "name": "PEM",
+    "tier": "gelo"
+   },
+   {
+    "name": "KEY file",
+    "tier": "gelo"
+   },
+   {
+    "name": "CRT",
+    "tier": "gelo"
+   },
+   {
+    "name": "CER",
+    "tier": "gelo"
+   },
+   {
+    "name": "PFX",
+    "tier": "gelo"
+   },
+   {
+    "name": "P12",
+    "tier": "gelo"
+   },
+   {
+    "name": "GPG",
+    "tier": "gelo"
+   },
+   {
+    "name": "ASC",
+    "tier": "gelo"
+   },
+   {
+    "name": "SIG",
+    "tier": "gelo"
+   },
+   {
+    "name": "HASH",
+    "tier": "gelo"
+   },
+   {
+    "name": "SHA256",
+    "tier": "gelo"
+   },
+   {
+    "name": "MD5",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "File",
+   "Folder",
+   "Document"
+  ]
+ },
+ {
+  "id": "tech-video-game-console",
+  "text": "Name a video game console",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "PlayStation",
+    "tier": "alex",
+    "aliases": [
+     "PS1"
+    ]
+   },
+   {
+    "name": "Xbox",
+    "tier": "alex"
+   },
+   {
+    "name": "Nintendo Switch",
+    "tier": "alex",
+    "aliases": [
+     "Switch"
+    ]
+   },
+   {
+    "name": "PS5",
+    "tier": "meelad",
+    "aliases": [
+     "PlayStation 5"
+    ]
+   },
+   {
+    "name": "PS4",
+    "tier": "meelad",
+    "aliases": [
+     "PlayStation 4"
+    ]
+   },
+   {
+    "name": "Wii",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nintendo DS",
+    "tier": "meelad",
+    "aliases": [
+     "DS"
+    ]
+   },
+   {
+    "name": "Nintendo 64",
+    "tier": "niall",
+    "aliases": [
+     "N64"
+    ]
+   },
+   {
+    "name": "Game Boy",
+    "tier": "niall",
+    "aliases": [
+     "Gameboy"
+    ]
+   },
+   {
+    "name": "Xbox 360",
+    "tier": "niall",
+    "aliases": [
+     "360"
+    ]
+   },
+   {
+    "name": "PS2",
+    "tier": "niall",
+    "aliases": [
+     "PlayStation 2"
+    ]
+   },
+   {
+    "name": "PS3",
+    "tier": "niall",
+    "aliases": [
+     "PlayStation 3"
+    ]
+   },
+   {
+    "name": "GameCube",
+    "tier": "niall",
+    "aliases": [
+     "Game Cube"
+    ]
+   },
+   {
+    "name": "Switch 2",
+    "tier": "niall",
+    "aliases": [
+     "Nintendo Switch 2"
+    ]
+   },
+   {
+    "name": "Xbox One",
+    "tier": "niall"
+   },
+   {
+    "name": "Xbox Series X",
+    "tier": "niall",
+    "aliases": [
+     "Series X"
+    ]
+   },
+   {
+    "name": "NES",
+    "tier": "ryan",
+    "aliases": [
+     "Nintendo Entertainment System"
+    ]
+   },
+   {
+    "name": "SNES",
+    "tier": "ryan",
+    "aliases": [
+     "Super Nintendo"
+    ]
+   },
+   {
+    "name": "Sega Genesis",
+    "tier": "ryan",
+    "aliases": [
+     "Genesis",
+     "Mega Drive"
+    ]
+   },
+   {
+    "name": "Wii U",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nintendo 3DS",
+    "tier": "ryan",
+    "aliases": [
+     "3DS"
+    ]
+   },
+   {
+    "name": "PSP",
+    "tier": "ryan",
+    "aliases": [
+     "PlayStation Portable"
+    ]
+   },
+   {
+    "name": "PS Vita",
+    "tier": "ryan",
+    "aliases": [
+     "Vita"
+    ]
+   },
+   {
+    "name": "Game Boy Advance",
+    "tier": "ryan",
+    "aliases": [
+     "GBA"
+    ]
+   },
+   {
+    "name": "Game Boy Color",
+    "tier": "ryan",
+    "aliases": [
+     "GBC"
+    ]
+   },
+   {
+    "name": "Steam Deck",
+    "tier": "ryan"
+   },
+   {
+    "name": "Atari 2600",
+    "tier": "ryan",
+    "aliases": [
+     "Atari"
+    ]
+   },
+   {
+    "name": "Xbox Series S",
+    "tier": "ryan",
+    "aliases": [
+     "Series S"
+    ]
+   },
+   {
+    "name": "Sega Dreamcast",
+    "tier": "ryan",
+    "aliases": [
+     "Dreamcast"
+    ]
+   },
+   {
+    "name": "Virtual Boy",
+    "tier": "triston"
+   },
+   {
+    "name": "Sega Saturn",
+    "tier": "gelo",
+    "aliases": [
+     "Saturn"
+    ]
+   },
+   {
+    "name": "Sega Master System",
+    "tier": "gelo",
+    "aliases": [
+     "Master System"
+    ]
+   },
+   {
+    "name": "Game Gear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sega CD",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sega 32X",
+    "tier": "gelo",
+    "aliases": [
+     "32X"
+    ]
+   },
+   {
+    "name": "Nomad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atari 5200",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atari 7800",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atari Jaguar",
+    "tier": "gelo",
+    "aliases": [
+     "Jaguar"
+    ]
+   },
+   {
+    "name": "Atari Lynx",
+    "tier": "gelo",
+    "aliases": [
+     "Lynx"
+    ]
+   },
+   {
+    "name": "ColecoVision",
+    "tier": "gelo"
+   },
+   {
+    "name": "Intellivision",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magnavox Odyssey",
+    "tier": "gelo",
+    "aliases": [
+     "Odyssey"
+    ]
+   },
+   {
+    "name": "Fairchild Channel F",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vectrex",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neo Geo",
+    "tier": "gelo"
+   },
+   {
+    "name": "TurboGrafx-16",
+    "tier": "gelo",
+    "aliases": [
+     "TurboGrafx",
+     "PC Engine"
+    ]
+   },
+   {
+    "name": "3DO",
+    "tier": "gelo"
+   },
+   {
+    "name": "Philips CD-i",
+    "tier": "gelo",
+    "aliases": [
+     "CD-i"
+    ]
+   },
+   {
+    "name": "Nintendo DSi",
+    "tier": "gelo",
+    "aliases": [
+     "DSi"
+    ]
+   },
+   {
+    "name": "DS Lite",
+    "tier": "gelo"
+   },
+   {
+    "name": "New 3DS",
+    "tier": "gelo"
+   },
+   {
+    "name": "2DS",
+    "tier": "gelo"
+   },
+   {
+    "name": "Game & Watch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pokemon Mini",
+    "tier": "gelo"
+   },
+   {
+    "name": "N-Gage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ouya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nvidia Shield",
+    "tier": "gelo"
+   },
+   {
+    "name": "Google Stadia",
+    "tier": "gelo",
+    "aliases": [
+     "Stadia"
+    ]
+   },
+   {
+    "name": "Amazon Luna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meta Quest",
+    "tier": "gelo",
+    "aliases": [
+     "Oculus Quest",
+     "Quest"
+    ]
+   },
+   {
+    "name": "PlayStation VR",
+    "tier": "gelo",
+    "aliases": [
+     "PSVR"
+    ]
+   },
+   {
+    "name": "Valve Index",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apple Vision Pro",
+    "tier": "gelo"
+   },
+   {
+    "name": "ROG Ally",
+    "tier": "gelo",
+    "aliases": [
+     "Asus ROG Ally"
+    ]
+   },
+   {
+    "name": "Legion Go",
+    "tier": "gelo"
+   },
+   {
+    "name": "Analogue Pocket",
+    "tier": "gelo"
+   },
+   {
+    "name": "Evercade",
+    "tier": "gelo"
+   },
+   {
+    "name": "Playdate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Switch Lite",
+    "tier": "gelo",
+    "aliases": [
+     "Nintendo Switch Lite"
+    ]
+   },
+   {
+    "name": "Switch OLED",
+    "tier": "gelo"
+   },
+   {
+    "name": "PS One",
+    "tier": "gelo",
+    "aliases": [
+     "PSone"
+    ]
+   },
+   {
+    "name": "PS2 Slim",
+    "tier": "gelo"
+   },
+   {
+    "name": "PS4 Pro",
+    "tier": "gelo"
+   },
+   {
+    "name": "PS5 Pro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xbox One X",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xbox One S",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wii Mini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Famicom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Super Famicom",
+    "tier": "gelo"
+   },
+   {
+    "name": "WonderSwan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neo Geo Pocket",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pippin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tiger Electronics",
+    "tier": "gelo",
+    "aliases": [
+     "Tiger handheld"
+    ]
+   },
+   {
+    "name": "Tamagotchi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leapster",
+    "tier": "gelo"
+   },
+   {
+    "name": "VTech V.Smile",
+    "tier": "gelo",
+    "aliases": [
+     "V.Smile"
+    ]
+   },
+   {
+    "name": "Commodore 64",
+    "tier": "gelo",
+    "aliases": [
+     "C64"
+    ]
+   },
+   {
+    "name": "Amiga",
+    "tier": "gelo"
+   },
+   {
+    "name": "ZX Spectrum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arcade cabinet",
+    "tier": "gelo",
+    "aliases": [
+     "arcade"
+    ]
+   }
+  ],
+  "reject": [
+   "Computer",
+   "PC",
+   "iPhone",
+   "Steam"
+  ]
+ }
+]

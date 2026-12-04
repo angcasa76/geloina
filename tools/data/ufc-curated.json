@@ -1,0 +1,422 @@
+{
+ "tiers": {
+  "conor mcgregor": "alex",
+  "jon jones": "alex",
+  "khabib nurmagomedov": "alex",
+  "israel adesanya": "meelad",
+  "georges st pierre": "meelad",
+  "ronda rousey": "meelad",
+  "anderson silva": "meelad",
+  "alex pereira": "meelad",
+  "islam makhachev": "meelad",
+  "francis ngannou": "niall",
+  "daniel cormier": "niall",
+  "nate diaz": "niall",
+  "nick diaz": "niall",
+  "jorge masvidal": "niall",
+  "kamaru usman": "niall",
+  "dustin poirier": "niall",
+  "justin gaethje": "niall",
+  "max holloway": "niall",
+  "sean omalley": "niall",
+  "chuck liddell": "niall",
+  "brock lesnar": "niall",
+  "amanda nunes": "niall",
+  "charles oliveira": "niall",
+  "ilia topuria": "niall",
+  "alexander volkanovski": "niall",
+  "tom aspinall": "ryan",
+  "stipe miocic": "niall",
+  "dricus du plessis": "ryan",
+  "leon edwards": "ryan",
+  "colby covington": "ryan",
+  "henry cejudo": "ryan",
+  "demetrious johnson": "ryan",
+  "jose aldo": "ryan",
+  "cain velasquez": "ryan",
+  "junior dos santos": "ryan",
+  "tito ortiz": "ryan",
+  "randy couture": "ryan",
+  "matt hughes": "ryan",
+  "bj penn": "ryan",
+  "frankie edgar": "ryan",
+  "michael bisping": "ryan",
+  "rashad evans": "ryan",
+  "lyoto machida": "ryan",
+  "mauricio rua": "ryan",
+  "quinton jackson": "ryan",
+  "vitor belfort": "ryan",
+  "robbie lawler": "ryan",
+  "tyron woodley": "ryan",
+  "donald cerrone": "ryan",
+  "tony ferguson": "ryan",
+  "paddy pimblett": "ryan",
+  "merab dvalishvili": "ryan",
+  "sean strickland": "ryan",
+  "khamzat chimaev": "ryan",
+  "belal muhammad": "ryan",
+  "jiri prochazka": "ryan",
+  "jamahal hill": "ryan",
+  "petr yan": "ryan",
+  "aljamain sterling": "ryan",
+  "brandon moreno": "ryan",
+  "deiveson figueiredo": "ryan",
+  "arman tsarukyan": "ryan",
+  "bo nickal": "ryan",
+  "michael chandler": "ryan",
+  "derrick lewis": "ryan",
+  "ciryl gane": "ryan",
+  "jared cannonier": "ryan",
+  "royce gracie": "triston",
+  "ken shamrock": "triston",
+  "dan severn": "gelo",
+  "mark coleman": "gelo",
+  "frank shamrock": "gelo",
+  "pat miletich": "gelo",
+  "jens pulver": "gelo",
+  "bas rutten": "gelo",
+  "forrest griffin": "gelo",
+  "stephan bonnar": "gelo",
+  "rich franklin": "gelo",
+  "dan henderson": "gelo",
+  "wanderlei silva": "gelo",
+  "mirko cro cop": "gelo",
+  "fedor emelianenko": "gelo",
+  "alistair overeem": "gelo",
+  "mark hunt": "gelo",
+  "roy nelson": "gelo",
+  "frank mir": "gelo",
+  "shane carwin": "gelo",
+  "josh koscheck": "gelo",
+  "jon fitch": "gelo",
+  "carlos condit": "gelo",
+  "johny hendricks": "gelo",
+  "rory macdonald": "gelo",
+  "stephen thompson": "gelo",
+  "gilbert burns": "gelo",
+  "kevin lee": "gelo",
+  "eddie alvarez": "gelo",
+  "rafael dos anjos": "gelo",
+  "anthony pettis": "gelo",
+  "benson henderson": "gelo",
+  "gray maynard": "gelo",
+  "kenny florian": "gelo",
+  "diego sanchez": "gelo",
+  "clay guida": "gelo",
+  "urijah faber": "gelo",
+  "dominick cruz": "gelo",
+  "tj dillashaw": "gelo",
+  "cody garbrandt": "gelo",
+  "renan barao": "gelo",
+  "chad mendes": "gelo",
+  "yair rodriguez": "gelo",
+  "brian ortega": "gelo",
+  "zabit magomedsharipov": "gelo",
+  "chan sung jung": "gelo",
+  "calvin kattar": "gelo",
+  "gegard mousasi": "gelo",
+  "luke rockhold": "gelo",
+  "chris weidman": "gelo",
+  "yoel romero": "gelo",
+  "paulo costa": "gelo",
+  "robert whittaker": "gelo",
+  "marvin vettori": "gelo",
+  "kelvin gastelum": "gelo",
+  "glover teixeira": "gelo",
+  "magomed ankalaev": "gelo",
+  "anthony smith": "gelo",
+  "thiago santos": "gelo",
+  "volkan oezdemir": "gelo",
+  "curtis blaydes": "gelo",
+  "sergei pavlovich": "gelo",
+  "alexander volkov": "gelo",
+  "shavkat rakhmonov": "gelo",
+  "jack della maddalena": "gelo",
+  "ian machado garry": "gelo",
+  "movsar evloev": "gelo",
+  "diego lopes": "gelo",
+  "umar nurmagomedov": "gelo",
+  "mackenzie dern": "gelo",
+  "holly holm": "ryan",
+  "cris cyborg": "ryan",
+  "miesha tate": "ryan",
+  "valentina shevchenko": "ryan",
+  "joanna jedrzejczyk": "ryan",
+  "rose namajunas": "ryan",
+  "zhang weili": "ryan",
+  "julianna pena": "ryan",
+  "kayla harrison": "ryan",
+  "raquel pennington": "gelo",
+  "tatiana suarez": "gelo",
+  "alexa grasso": "ryan",
+  "erin blanchfield": "gelo",
+  "manon fiorot": "gelo",
+  "shogun rua": "ryan",
+  "rampage jackson": "ryan",
+  "maurice smith": "gelo",
+  "kevin randleman": "gelo",
+  "josh barnett": "gelo",
+  "ricco rodriguez": "gelo",
+  "tim sylvia": "gelo",
+  "andrei arlovski": "gelo",
+  "carlos newton": "gelo",
+  "sean sherk": "gelo",
+  "evan tanner": "gelo",
+  "dave menne": "gelo",
+  "murilo bustamante": "gelo",
+  "fabricio werdum": "gelo",
+  "germaine de randamie": "gelo",
+  "nicco montano": "gelo",
+  "carla esparza": "gelo"
+ },
+ "aliases": {
+  "conor mcgregor": [
+   "McGregor",
+   "Conor"
+  ],
+  "jon jones": [
+   "Bones Jones"
+  ],
+  "khabib nurmagomedov": [
+   "Khabib"
+  ],
+  "israel adesanya": [
+   "Adesanya",
+   "Izzy"
+  ],
+  "georges st pierre": [
+   "GSP",
+   "Georges St Pierre"
+  ],
+  "ronda rousey": [
+   "Rousey"
+  ],
+  "alex pereira": [
+   "Poatan"
+  ],
+  "islam makhachev": [
+   "Makhachev"
+  ],
+  "francis ngannou": [
+   "Ngannou"
+  ],
+  "daniel cormier": [
+   "DC",
+   "Cormier"
+  ],
+  "jorge masvidal": [
+   "Masvidal"
+  ],
+  "kamaru usman": [
+   "Usman"
+  ],
+  "dustin poirier": [
+   "Poirier"
+  ],
+  "justin gaethje": [
+   "Gaethje"
+  ],
+  "max holloway": [
+   "Holloway"
+  ],
+  "sean omalley": [
+   "Suga"
+  ],
+  "chuck liddell": [
+   "Liddell"
+  ],
+  "brock lesnar": [
+   "Lesnar"
+  ],
+  "amanda nunes": [
+   "Nunes"
+  ],
+  "charles oliveira": [
+   "Do Bronx"
+  ],
+  "ilia topuria": [
+   "Topuria"
+  ],
+  "alexander volkanovski": [
+   "Volk",
+   "Volkanovski"
+  ],
+  "tom aspinall": [
+   "Aspinall"
+  ],
+  "stipe miocic": [
+   "Stipe"
+  ],
+  "dricus du plessis": [
+   "Du Plessis",
+   "DDP"
+  ],
+  "leon edwards": [
+   "Leon"
+  ],
+  "colby covington": [
+   "Covington"
+  ],
+  "henry cejudo": [
+   "Cejudo"
+  ],
+  "demetrious johnson": [
+   "Mighty Mouse"
+  ],
+  "jose aldo": [
+   "Aldo"
+  ],
+  "cain velasquez": [
+   "Velasquez"
+  ],
+  "junior dos santos": [
+   "JDS"
+  ],
+  "randy couture": [
+   "Couture"
+  ],
+  "bj penn": [
+   "B.J. Penn"
+  ],
+  "michael bisping": [
+   "Bisping"
+  ],
+  "lyoto machida": [
+   "Machida"
+  ],
+  "mauricio rua": [
+   "Shogun"
+  ],
+  "quinton jackson": [
+   "Rampage Jackson"
+  ],
+  "robbie lawler": [
+   "Lawler"
+  ],
+  "tyron woodley": [
+   "Woodley"
+  ],
+  "donald cerrone": [
+   "Cowboy Cerrone"
+  ],
+  "tony ferguson": [
+   "Ferguson"
+  ],
+  "paddy pimblett": [
+   "Paddy the Baddie"
+  ],
+  "merab dvalishvili": [
+   "Merab"
+  ],
+  "sean strickland": [
+   "Strickland"
+  ],
+  "khamzat chimaev": [
+   "Chimaev",
+   "Borz"
+  ],
+  "belal muhammad": [
+   "Belal"
+  ],
+  "jiri prochazka": [
+   "Prochazka"
+  ],
+  "aljamain sterling": [
+   "Aljo"
+  ],
+  "michael chandler": [
+   "Chandler"
+  ],
+  "derrick lewis": [
+   "The Black Beast"
+  ],
+  "ciryl gane": [
+   "Gane"
+  ],
+  "royce gracie": [
+   "Gracie"
+  ],
+  "forrest griffin": [
+   "Griffin"
+  ],
+  "dan henderson": [
+   "Hendo"
+  ],
+  "wanderlei silva": [
+   "Wanderlei"
+  ],
+  "mirko cro cop": [
+   "Cro Cop"
+  ],
+  "fedor emelianenko": [
+   "Fedor"
+  ],
+  "alistair overeem": [
+   "Overeem"
+  ],
+  "stephen thompson": [
+   "Wonderboy"
+  ],
+  "rafael dos anjos": [
+   "RDA"
+  ],
+  "anthony pettis": [
+   "Showtime Pettis"
+  ],
+  "benson henderson": [
+   "Bendo"
+  ],
+  "urijah faber": [
+   "Faber"
+  ],
+  "dominick cruz": [
+   "Cruz"
+  ],
+  "chan sung jung": [
+   "Korean Zombie"
+  ],
+  "chris weidman": [
+   "Weidman"
+  ],
+  "robert whittaker": [
+   "Whittaker"
+  ],
+  "magomed ankalaev": [
+   "Ankalaev"
+  ],
+  "jack della maddalena": [
+   "JDM"
+  ],
+  "ian machado garry": [
+   "Ian Garry"
+  ],
+  "cris cyborg": [
+   "Cris Justino"
+  ],
+  "valentina shevchenko": [
+   "Bullet"
+  ],
+  "joanna jedrzejczyk": [
+   "Joanna"
+  ],
+  "rose namajunas": [
+   "Thug Rose"
+  ],
+  "zhang weili": [
+   "Weili"
+  ],
+  "shogun rua": [
+   "Mauricio Rua",
+   "Shogun"
+  ],
+  "rampage jackson": [
+   "Quinton Jackson"
+  ],
+  "ken shamrock": [
+   "Shamrock"
+  ],
+  "fabricio werdum": [
+   "Werdum"
+  ]
+ }
+}

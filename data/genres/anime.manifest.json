@@ -1,0 +1,1 @@
+{"prompts":[{"id":"ani-series","text":"Name an anime","when":"all-time","chunk":"genres/anime/0.json","variants":[]},{"id":"ani-character","text":"Name an anime character","when":"all-time","chunk":"genres/anime/1.json","variants":[]}]}

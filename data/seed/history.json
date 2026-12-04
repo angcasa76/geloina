@@ -1,0 +1,3545 @@
+[
+ {
+  "id": "hist-us-president",
+  "text": "Name a US president",
+  "answers": [
+   {
+    "name": "George Washington",
+    "tier": "alex",
+    "aliases": [
+     "Washington"
+    ]
+   },
+   {
+    "name": "Abraham Lincoln",
+    "tier": "alex",
+    "aliases": [
+     "Lincoln"
+    ]
+   },
+   {
+    "name": "Barack Obama",
+    "tier": "meelad",
+    "aliases": [
+     "Obama"
+    ]
+   },
+   {
+    "name": "Donald Trump",
+    "tier": "meelad",
+    "aliases": [
+     "Trump"
+    ]
+   },
+   {
+    "name": "John F. Kennedy",
+    "tier": "niall",
+    "aliases": [
+     "Kennedy",
+     "JFK"
+    ]
+   },
+   {
+    "name": "Joe Biden",
+    "tier": "niall",
+    "aliases": [
+     "Biden"
+    ]
+   },
+   {
+    "name": "Ronald Reagan",
+    "tier": "niall",
+    "aliases": [
+     "Reagan"
+    ]
+   },
+   {
+    "name": "Thomas Jefferson",
+    "tier": "ryan",
+    "aliases": [
+     "Jefferson"
+    ]
+   },
+   {
+    "name": "Franklin D. Roosevelt",
+    "tier": "ryan",
+    "aliases": [
+     "FDR",
+     "Franklin Roosevelt"
+    ]
+   },
+   {
+    "name": "Theodore Roosevelt",
+    "tier": "ryan",
+    "aliases": [
+     "Teddy Roosevelt",
+     "Roosevelt"
+    ]
+   },
+   {
+    "name": "Bill Clinton",
+    "tier": "ryan",
+    "aliases": [
+     "Clinton"
+    ]
+   },
+   {
+    "name": "George W. Bush",
+    "tier": "ryan",
+    "aliases": [
+     "George Bush",
+     "Bush"
+    ]
+   },
+   {
+    "name": "Richard Nixon",
+    "tier": "ryan",
+    "aliases": [
+     "Nixon"
+    ]
+   },
+   {
+    "name": "William Henry Harrison",
+    "tier": "triston"
+   },
+   {
+    "name": "John Adams",
+    "tier": "gelo"
+   },
+   {
+    "name": "James Madison",
+    "tier": "gelo",
+    "aliases": [
+     "Madison"
+    ]
+   },
+   {
+    "name": "James Monroe",
+    "tier": "gelo",
+    "aliases": [
+     "Monroe"
+    ]
+   },
+   {
+    "name": "John Quincy Adams",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andrew Jackson",
+    "tier": "gelo",
+    "aliases": [
+     "Jackson"
+    ]
+   },
+   {
+    "name": "Martin Van Buren",
+    "tier": "gelo",
+    "aliases": [
+     "Van Buren"
+    ]
+   },
+   {
+    "name": "John Tyler",
+    "tier": "gelo",
+    "aliases": [
+     "Tyler"
+    ]
+   },
+   {
+    "name": "James K. Polk",
+    "tier": "gelo",
+    "aliases": [
+     "Polk"
+    ]
+   },
+   {
+    "name": "Zachary Taylor",
+    "tier": "gelo",
+    "aliases": [
+     "Taylor"
+    ]
+   },
+   {
+    "name": "Millard Fillmore",
+    "tier": "gelo",
+    "aliases": [
+     "Fillmore"
+    ]
+   },
+   {
+    "name": "Franklin Pierce",
+    "tier": "gelo",
+    "aliases": [
+     "Pierce"
+    ]
+   },
+   {
+    "name": "James Buchanan",
+    "tier": "gelo",
+    "aliases": [
+     "Buchanan"
+    ]
+   },
+   {
+    "name": "Andrew Johnson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ulysses S. Grant",
+    "tier": "gelo",
+    "aliases": [
+     "Grant"
+    ]
+   },
+   {
+    "name": "Rutherford B. Hayes",
+    "tier": "gelo",
+    "aliases": [
+     "Hayes"
+    ]
+   },
+   {
+    "name": "James Garfield",
+    "tier": "gelo",
+    "aliases": [
+     "Garfield"
+    ]
+   },
+   {
+    "name": "Chester Arthur",
+    "tier": "gelo",
+    "aliases": [
+     "Arthur"
+    ]
+   },
+   {
+    "name": "Grover Cleveland",
+    "tier": "gelo",
+    "aliases": [
+     "Cleveland"
+    ]
+   },
+   {
+    "name": "Benjamin Harrison",
+    "tier": "gelo"
+   },
+   {
+    "name": "William McKinley",
+    "tier": "gelo",
+    "aliases": [
+     "McKinley"
+    ]
+   },
+   {
+    "name": "William Howard Taft",
+    "tier": "gelo",
+    "aliases": [
+     "Taft"
+    ]
+   },
+   {
+    "name": "Woodrow Wilson",
+    "tier": "gelo",
+    "aliases": [
+     "Wilson"
+    ]
+   },
+   {
+    "name": "Warren G. Harding",
+    "tier": "gelo",
+    "aliases": [
+     "Harding"
+    ]
+   },
+   {
+    "name": "Calvin Coolidge",
+    "tier": "gelo",
+    "aliases": [
+     "Coolidge"
+    ]
+   },
+   {
+    "name": "Herbert Hoover",
+    "tier": "gelo",
+    "aliases": [
+     "Hoover"
+    ]
+   },
+   {
+    "name": "Harry S. Truman",
+    "tier": "gelo",
+    "aliases": [
+     "Truman"
+    ]
+   },
+   {
+    "name": "Dwight D. Eisenhower",
+    "tier": "gelo",
+    "aliases": [
+     "Eisenhower",
+     "Ike"
+    ]
+   },
+   {
+    "name": "Lyndon B. Johnson",
+    "tier": "gelo",
+    "aliases": [
+     "LBJ"
+    ]
+   },
+   {
+    "name": "Gerald Ford",
+    "tier": "gelo",
+    "aliases": [
+     "Ford"
+    ]
+   },
+   {
+    "name": "Jimmy Carter",
+    "tier": "gelo",
+    "aliases": [
+     "Carter"
+    ]
+   },
+   {
+    "name": "George H. W. Bush",
+    "tier": "gelo",
+    "aliases": [
+     "Bush Sr"
+    ]
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Benjamin Franklin",
+   "Alexander Hamilton",
+   "Hillary Clinton",
+   "Kamala Harris",
+   "Bernie Sanders"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "hist-empire",
+  "text": "Name an empire from history (like the Ottoman Empire)",
+  "answers": [
+   {
+    "name": "Roman Empire",
+    "tier": "alex",
+    "aliases": [
+     "Roman",
+     "Rome"
+    ]
+   },
+   {
+    "name": "British Empire",
+    "tier": "meelad",
+    "aliases": [
+     "British"
+    ]
+   },
+   {
+    "name": "Ottoman Empire",
+    "tier": "niall",
+    "aliases": [
+     "Ottoman"
+    ]
+   },
+   {
+    "name": "Mongol Empire",
+    "tier": "niall",
+    "aliases": [
+     "Mongol",
+     "Mongols"
+    ]
+   },
+   {
+    "name": "Persian Empire",
+    "tier": "ryan",
+    "aliases": [
+     "Persia",
+     "Achaemenid Empire"
+    ]
+   },
+   {
+    "name": "Byzantine Empire",
+    "tier": "ryan",
+    "aliases": [
+     "Byzantine"
+    ]
+   },
+   {
+    "name": "Aztec Empire",
+    "tier": "ryan",
+    "aliases": [
+     "Aztec",
+     "Aztecs"
+    ]
+   },
+   {
+    "name": "Inca Empire",
+    "tier": "ryan",
+    "aliases": [
+     "Inca",
+     "Incas"
+    ]
+   },
+   {
+    "name": "Egyptian Empire",
+    "tier": "ryan",
+    "aliases": [
+     "Egyptian",
+     "Ancient Egypt"
+    ]
+   },
+   {
+    "name": "Holy Roman Empire",
+    "tier": "triston"
+   },
+   {
+    "name": "Mali Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Mali"
+    ]
+   },
+   {
+    "name": "Songhai Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Songhai"
+    ]
+   },
+   {
+    "name": "Ghana Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ethiopian Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Abyssinia"
+    ]
+   },
+   {
+    "name": "Zulu Kingdom",
+    "tier": "gelo",
+    "aliases": [
+     "Zulu Empire"
+    ]
+   },
+   {
+    "name": "Mughal Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Mughal"
+    ]
+   },
+   {
+    "name": "Maurya Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Maurya"
+    ]
+   },
+   {
+    "name": "Gupta Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Gupta"
+    ]
+   },
+   {
+    "name": "Khmer Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Khmer"
+    ]
+   },
+   {
+    "name": "Han Dynasty",
+    "tier": "gelo",
+    "aliases": [
+     "Han"
+    ]
+   },
+   {
+    "name": "Qing Dynasty",
+    "tier": "gelo",
+    "aliases": [
+     "Qing"
+    ]
+   },
+   {
+    "name": "Ming Dynasty",
+    "tier": "gelo",
+    "aliases": [
+     "Ming"
+    ]
+   },
+   {
+    "name": "Tang Dynasty",
+    "tier": "gelo",
+    "aliases": [
+     "Tang"
+    ]
+   },
+   {
+    "name": "Japanese Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Empire of Japan"
+    ]
+   },
+   {
+    "name": "Russian Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Tsarist Russia"
+    ]
+   },
+   {
+    "name": "Austro-Hungarian Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Austria-Hungary",
+     "Austrian Empire"
+    ]
+   },
+   {
+    "name": "German Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Second Reich"
+    ]
+   },
+   {
+    "name": "Spanish Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Spanish"
+    ]
+   },
+   {
+    "name": "Portuguese Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "French Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Napoleonic Empire"
+    ]
+   },
+   {
+    "name": "Dutch Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carolingian Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Carolingian"
+    ]
+   },
+   {
+    "name": "Seleucid Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ptolemaic Kingdom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Macedonian Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Alexander's empire"
+    ]
+   },
+   {
+    "name": "Assyrian Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Assyria"
+    ]
+   },
+   {
+    "name": "Babylonian Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Babylon"
+    ]
+   },
+   {
+    "name": "Akkadian Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hittite Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Hittites"
+    ]
+   },
+   {
+    "name": "Parthian Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sasanian Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Sassanid"
+    ]
+   },
+   {
+    "name": "Abbasid Caliphate",
+    "tier": "gelo",
+    "aliases": [
+     "Abbasids"
+    ]
+   },
+   {
+    "name": "Umayyad Caliphate",
+    "tier": "gelo",
+    "aliases": [
+     "Umayyads"
+    ]
+   },
+   {
+    "name": "Rashidun Caliphate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Timurid Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Safavid Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kushan Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carthaginian Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Carthage"
+    ]
+   },
+   {
+    "name": "Benin Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maratha Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vijayanagara Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Majapahit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Srivijaya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toltec Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Olmec",
+    "tier": "gelo"
+   }
+  ],
+  "when": "all-time",
+  "generic": [
+   "empire",
+   "the"
+  ],
+  "reject": [
+   "Empire",
+   "Star Wars",
+   "Galactic Empire"
+  ]
+ },
+ {
+  "id": "hist-civilization",
+  "text": "Name an ancient civilization (like the Maya)",
+  "answers": [
+   {
+    "name": "Ancient Egypt",
+    "tier": "alex",
+    "aliases": [
+     "Egyptians",
+     "Egypt"
+    ]
+   },
+   {
+    "name": "Ancient Rome",
+    "tier": "meelad",
+    "aliases": [
+     "Romans",
+     "Rome"
+    ]
+   },
+   {
+    "name": "Ancient Greece",
+    "tier": "meelad",
+    "aliases": [
+     "Greeks",
+     "Greece"
+    ]
+   },
+   {
+    "name": "Maya",
+    "tier": "niall",
+    "aliases": [
+     "Mayans",
+     "Mayan"
+    ]
+   },
+   {
+    "name": "Aztecs",
+    "tier": "niall",
+    "aliases": [
+     "Aztec"
+    ]
+   },
+   {
+    "name": "Inca",
+    "tier": "ryan",
+    "aliases": [
+     "Incas"
+    ]
+   },
+   {
+    "name": "Mesopotamia",
+    "tier": "ryan",
+    "aliases": [
+     "Mesopotamians"
+    ]
+   },
+   {
+    "name": "Vikings",
+    "tier": "ryan",
+    "aliases": [
+     "Norse"
+    ]
+   },
+   {
+    "name": "Persians",
+    "tier": "ryan",
+    "aliases": [
+     "Persia"
+    ]
+   },
+   {
+    "name": "Ancient China",
+    "tier": "ryan",
+    "aliases": [
+     "China"
+    ]
+   },
+   {
+    "name": "Indus Valley",
+    "tier": "triston",
+    "aliases": [
+     "Harappan",
+     "Indus Valley civilization"
+    ]
+   },
+   {
+    "name": "Sumerians",
+    "tier": "gelo",
+    "aliases": [
+     "Sumer"
+    ]
+   },
+   {
+    "name": "Babylonians",
+    "tier": "gelo",
+    "aliases": [
+     "Babylon"
+    ]
+   },
+   {
+    "name": "Assyrians",
+    "tier": "gelo",
+    "aliases": [
+     "Assyria"
+    ]
+   },
+   {
+    "name": "Akkadians",
+    "tier": "gelo",
+    "aliases": [
+     "Akkad"
+    ]
+   },
+   {
+    "name": "Hittites",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phoenicians",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carthaginians",
+    "tier": "gelo",
+    "aliases": [
+     "Carthage"
+    ]
+   },
+   {
+    "name": "Minoans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mycenaeans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Etruscans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Celts",
+    "tier": "gelo"
+   },
+   {
+    "name": "Olmecs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toltecs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zapotecs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nazca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moche",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chavin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Khmer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kush",
+    "tier": "gelo",
+    "aliases": [
+     "Kushites",
+     "Nubia"
+    ]
+   },
+   {
+    "name": "Aksum",
+    "tier": "gelo",
+    "aliases": [
+     "Axum"
+    ]
+   },
+   {
+    "name": "Great Zimbabwe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hebrews",
+    "tier": "gelo",
+    "aliases": [
+     "Israelites"
+    ]
+   },
+   {
+    "name": "Elamites",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scythians",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mohenjo-daro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shang dynasty",
+    "tier": "gelo",
+    "aliases": [
+     "Shang"
+    ]
+   },
+   {
+    "name": "Zhou dynasty",
+    "tier": "gelo",
+    "aliases": [
+     "Zhou"
+    ]
+   },
+   {
+    "name": "Jomon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Norte Chico",
+    "tier": "gelo",
+    "aliases": [
+     "Caral"
+    ]
+   },
+   {
+    "name": "Ancestral Puebloans",
+    "tier": "gelo",
+    "aliases": [
+     "Anasazi"
+    ]
+   },
+   {
+    "name": "Mississippian",
+    "tier": "gelo",
+    "aliases": [
+     "Cahokia"
+    ]
+   },
+   {
+    "name": "Polynesians",
+    "tier": "gelo"
+   },
+   {
+    "name": "Huns",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gauls",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thracians",
+    "tier": "gelo"
+   },
+   {
+    "name": "Minoan",
+    "tier": "gelo"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Atlantis",
+   "Civilization",
+   "Narnia"
+  ]
+ },
+ {
+  "id": "hist-explorer",
+  "text": "Name an explorer (like Magellan)",
+  "answers": [
+   {
+    "name": "Christopher Columbus",
+    "tier": "alex",
+    "aliases": [
+     "Columbus"
+    ]
+   },
+   {
+    "name": "Marco Polo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ferdinand Magellan",
+    "tier": "meelad",
+    "aliases": [
+     "Magellan"
+    ]
+   },
+   {
+    "name": "Vasco da Gama",
+    "tier": "niall",
+    "aliases": [
+     "da Gama"
+    ]
+   },
+   {
+    "name": "Jacques Cartier",
+    "tier": "niall",
+    "aliases": [
+     "Cartier"
+    ]
+   },
+   {
+    "name": "Neil Armstrong",
+    "tier": "niall",
+    "aliases": [
+     "Armstrong"
+    ]
+   },
+   {
+    "name": "Leif Erikson",
+    "tier": "ryan",
+    "aliases": [
+     "Leif Ericson",
+     "Leif Eriksson"
+    ]
+   },
+   {
+    "name": "Lewis and Clark",
+    "tier": "ryan",
+    "aliases": [
+     "Meriwether Lewis",
+     "William Clark"
+    ]
+   },
+   {
+    "name": "Captain James Cook",
+    "tier": "ryan",
+    "aliases": [
+     "James Cook",
+     "Cook"
+    ]
+   },
+   {
+    "name": "Samuel de Champlain",
+    "tier": "ryan",
+    "aliases": [
+     "Champlain"
+    ]
+   },
+   {
+    "name": "Henry Hudson",
+    "tier": "ryan",
+    "aliases": [
+     "Hudson"
+    ]
+   },
+   {
+    "name": "Amerigo Vespucci",
+    "tier": "ryan",
+    "aliases": [
+     "Vespucci"
+    ]
+   },
+   {
+    "name": "Hernan Cortes",
+    "tier": "ryan",
+    "aliases": [
+     "Cortes"
+    ]
+   },
+   {
+    "name": "Francisco Pizarro",
+    "tier": "ryan",
+    "aliases": [
+     "Pizarro"
+    ]
+   },
+   {
+    "name": "Roald Amundsen",
+    "tier": "ryan",
+    "aliases": [
+     "Amundsen"
+    ]
+   },
+   {
+    "name": "Edmund Hillary",
+    "tier": "ryan",
+    "aliases": [
+     "Hillary"
+    ]
+   },
+   {
+    "name": "Ibn Battuta",
+    "tier": "triston"
+   },
+   {
+    "name": "Ernest Shackleton",
+    "tier": "gelo",
+    "aliases": [
+     "Shackleton"
+    ]
+   },
+   {
+    "name": "Robert Falcon Scott",
+    "tier": "gelo",
+    "aliases": [
+     "Scott"
+    ]
+   },
+   {
+    "name": "Robert Peary",
+    "tier": "gelo",
+    "aliases": [
+     "Peary"
+    ]
+   },
+   {
+    "name": "Matthew Henson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tenzing Norgay",
+    "tier": "gelo",
+    "aliases": [
+     "Tenzing"
+    ]
+   },
+   {
+    "name": "John Cabot",
+    "tier": "gelo",
+    "aliases": [
+     "Cabot",
+     "Giovanni Caboto"
+    ]
+   },
+   {
+    "name": "Sebastian Cabot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bartolomeu Dias",
+    "tier": "gelo",
+    "aliases": [
+     "Dias"
+    ]
+   },
+   {
+    "name": "Zheng He",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hernando de Soto",
+    "tier": "gelo",
+    "aliases": [
+     "de Soto"
+    ]
+   },
+   {
+    "name": "Juan Ponce de Leon",
+    "tier": "gelo",
+    "aliases": [
+     "Ponce de Leon"
+    ]
+   },
+   {
+    "name": "Francisco de Orellana",
+    "tier": "gelo",
+    "aliases": [
+     "Orellana"
+    ]
+   },
+   {
+    "name": "Vasco Nunez de Balboa",
+    "tier": "gelo",
+    "aliases": [
+     "Balboa"
+    ]
+   },
+   {
+    "name": "Abel Tasman",
+    "tier": "gelo",
+    "aliases": [
+     "Tasman"
+    ]
+   },
+   {
+    "name": "Willem Barentsz",
+    "tier": "gelo",
+    "aliases": [
+     "Barents"
+    ]
+   },
+   {
+    "name": "Vitus Bering",
+    "tier": "gelo",
+    "aliases": [
+     "Bering"
+    ]
+   },
+   {
+    "name": "John Franklin",
+    "tier": "gelo",
+    "aliases": [
+     "Franklin"
+    ]
+   },
+   {
+    "name": "David Livingstone",
+    "tier": "gelo",
+    "aliases": [
+     "Livingstone"
+    ]
+   },
+   {
+    "name": "Henry Morton Stanley",
+    "tier": "gelo",
+    "aliases": [
+     "Stanley"
+    ]
+   },
+   {
+    "name": "Mungo Park",
+    "tier": "gelo"
+   },
+   {
+    "name": "Richard Burton",
+    "tier": "gelo"
+   },
+   {
+    "name": "John Hanning Speke",
+    "tier": "gelo",
+    "aliases": [
+     "Speke"
+    ]
+   },
+   {
+    "name": "Alexander Mackenzie",
+    "tier": "gelo",
+    "aliases": [
+     "Mackenzie"
+    ]
+   },
+   {
+    "name": "Simon Fraser",
+    "tier": "gelo",
+    "aliases": [
+     "Fraser"
+    ]
+   },
+   {
+    "name": "David Thompson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samuel Hearne",
+    "tier": "gelo",
+    "aliases": [
+     "Hearne"
+    ]
+   },
+   {
+    "name": "Martin Frobisher",
+    "tier": "gelo",
+    "aliases": [
+     "Frobisher"
+    ]
+   },
+   {
+    "name": "Francis Drake",
+    "tier": "gelo",
+    "aliases": [
+     "Drake"
+    ]
+   },
+   {
+    "name": "Walter Raleigh",
+    "tier": "gelo",
+    "aliases": [
+     "Raleigh"
+    ]
+   },
+   {
+    "name": "Erik the Red",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yuri Gagarin",
+    "tier": "gelo",
+    "aliases": [
+     "Gagarin"
+    ]
+   },
+   {
+    "name": "Jacques Cousteau",
+    "tier": "gelo",
+    "aliases": [
+     "Cousteau"
+    ]
+   },
+   {
+    "name": "Amelia Earhart",
+    "tier": "gelo",
+    "aliases": [
+     "Earhart"
+    ]
+   },
+   {
+    "name": "Sacagawea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hanno the Navigator",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xuanzang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alexander von Humboldt",
+    "tier": "gelo",
+    "aliases": [
+     "Humboldt"
+    ]
+   },
+   {
+    "name": "Charles Darwin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fridtjof Nansen",
+    "tier": "gelo",
+    "aliases": [
+     "Nansen"
+    ]
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Dora",
+   "Dora the Explorer",
+   "Explorer"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "hist-canada-pm",
+  "text": "Name a Canadian prime minister",
+  "answers": [
+   {
+    "name": "Justin Trudeau",
+    "tier": "alex",
+    "aliases": [
+     "Trudeau"
+    ]
+   },
+   {
+    "name": "Pierre Trudeau",
+    "tier": "meelad",
+    "aliases": [
+     "Pierre Elliott Trudeau"
+    ]
+   },
+   {
+    "name": "Stephen Harper",
+    "tier": "meelad",
+    "aliases": [
+     "Harper"
+    ]
+   },
+   {
+    "name": "John A. Macdonald",
+    "tier": "meelad",
+    "aliases": [
+     "John A Macdonald",
+     "Macdonald"
+    ]
+   },
+   {
+    "name": "Mark Carney",
+    "tier": "niall",
+    "aliases": [
+     "Carney"
+    ]
+   },
+   {
+    "name": "Jean Chretien",
+    "tier": "niall",
+    "aliases": [
+     "Chretien"
+    ]
+   },
+   {
+    "name": "Brian Mulroney",
+    "tier": "niall",
+    "aliases": [
+     "Mulroney"
+    ]
+   },
+   {
+    "name": "Lester Pearson",
+    "tier": "ryan",
+    "aliases": [
+     "Pearson",
+     "Lester B. Pearson"
+    ]
+   },
+   {
+    "name": "Wilfrid Laurier",
+    "tier": "ryan",
+    "aliases": [
+     "Laurier"
+    ]
+   },
+   {
+    "name": "Paul Martin",
+    "tier": "ryan",
+    "aliases": [
+     "Martin"
+    ]
+   },
+   {
+    "name": "William Lyon Mackenzie King",
+    "tier": "ryan",
+    "aliases": [
+     "Mackenzie King",
+     "King"
+    ]
+   },
+   {
+    "name": "Kim Campbell",
+    "tier": "triston",
+    "aliases": [
+     "Campbell"
+    ]
+   },
+   {
+    "name": "Alexander Mackenzie",
+    "tier": "gelo"
+   },
+   {
+    "name": "John Abbott",
+    "tier": "gelo",
+    "aliases": [
+     "Abbott"
+    ]
+   },
+   {
+    "name": "John Thompson",
+    "tier": "gelo",
+    "aliases": [
+     "Thompson"
+    ]
+   },
+   {
+    "name": "Mackenzie Bowell",
+    "tier": "gelo",
+    "aliases": [
+     "Bowell"
+    ]
+   },
+   {
+    "name": "Charles Tupper",
+    "tier": "gelo",
+    "aliases": [
+     "Tupper"
+    ]
+   },
+   {
+    "name": "Robert Borden",
+    "tier": "gelo",
+    "aliases": [
+     "Borden"
+    ]
+   },
+   {
+    "name": "Arthur Meighen",
+    "tier": "gelo",
+    "aliases": [
+     "Meighen"
+    ]
+   },
+   {
+    "name": "R. B. Bennett",
+    "tier": "gelo",
+    "aliases": [
+     "Bennett",
+     "Richard Bedford Bennett"
+    ]
+   },
+   {
+    "name": "Louis St. Laurent",
+    "tier": "gelo",
+    "aliases": [
+     "St Laurent",
+     "Saint Laurent"
+    ]
+   },
+   {
+    "name": "John Diefenbaker",
+    "tier": "gelo",
+    "aliases": [
+     "Diefenbaker"
+    ]
+   },
+   {
+    "name": "Joe Clark",
+    "tier": "gelo",
+    "aliases": [
+     "Clark"
+    ]
+   },
+   {
+    "name": "John Turner",
+    "tier": "gelo",
+    "aliases": [
+     "Turner"
+    ]
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Doug Ford",
+   "Justin Bieber",
+   "Pierre Poilievre",
+   "Jagmeet Singh"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "hist-greece-rome",
+  "text": "Name a person from ancient Greece or Rome (like Plato)",
+  "answers": [
+   {
+    "name": "Julius Caesar",
+    "tier": "alex",
+    "aliases": [
+     "Caesar"
+    ]
+   },
+   {
+    "name": "Alexander the Great",
+    "tier": "meelad",
+    "aliases": [
+     "Alexander"
+    ]
+   },
+   {
+    "name": "Socrates",
+    "tier": "niall"
+   },
+   {
+    "name": "Plato",
+    "tier": "niall"
+   },
+   {
+    "name": "Aristotle",
+    "tier": "niall"
+   },
+   {
+    "name": "Cleopatra",
+    "tier": "niall"
+   },
+   {
+    "name": "Augustus",
+    "tier": "ryan",
+    "aliases": [
+     "Octavian",
+     "Caesar Augustus"
+    ]
+   },
+   {
+    "name": "Nero",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mark Antony",
+    "tier": "ryan",
+    "aliases": [
+     "Marc Antony"
+    ]
+   },
+   {
+    "name": "Spartacus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Homer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pythagoras",
+    "tier": "ryan"
+   },
+   {
+    "name": "Archimedes",
+    "tier": "ryan"
+   },
+   {
+    "name": "Leonidas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Diogenes",
+    "tier": "triston"
+   },
+   {
+    "name": "Pericles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Solon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Draco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Themistocles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Herodotus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thucydides",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xenophon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hippocrates",
+    "tier": "gelo"
+   },
+   {
+    "name": "Euclid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sophocles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Euripides",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aeschylus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aristophanes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sappho",
+    "tier": "gelo"
+   },
+   {
+    "name": "Epicurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zeno",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heraclitus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Democritus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thales",
+    "tier": "gelo"
+   },
+   {
+    "name": "Philip II of Macedon",
+    "tier": "gelo",
+    "aliases": [
+     "Philip of Macedon"
+    ]
+   },
+   {
+    "name": "Hannibal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scipio Africanus",
+    "tier": "gelo",
+    "aliases": [
+     "Scipio"
+    ]
+   },
+   {
+    "name": "Cicero",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seneca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marcus Aurelius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caligula",
+    "tier": "gelo"
+   },
+   {
+    "name": "Claudius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tiberius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hadrian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trajan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Constantine",
+    "tier": "gelo",
+    "aliases": [
+     "Constantine the Great"
+    ]
+   },
+   {
+    "name": "Diocletian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Commodus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vespasian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pompey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crassus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brutus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cassius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Virgil",
+    "tier": "gelo",
+    "aliases": [
+     "Vergil"
+    ]
+   },
+   {
+    "name": "Ovid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horace",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pliny the Elder",
+    "tier": "gelo",
+    "aliases": [
+     "Pliny"
+    ]
+   },
+   {
+    "name": "Livy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tacitus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Romulus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Remus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cato",
+    "tier": "gelo"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Hercules movie",
+   "Zeus",
+   "Jesus"
+  ]
+ },
+ {
+  "id": "hist-war",
+  "text": "Name a war (like the War of 1812)",
+  "answers": [
+   {
+    "name": "World War II",
+    "tier": "alex",
+    "aliases": [
+     "World War 2",
+     "WW2",
+     "WWII",
+     "Second World War"
+    ]
+   },
+   {
+    "name": "World War I",
+    "tier": "meelad",
+    "aliases": [
+     "World War 1",
+     "WW1",
+     "WWI",
+     "First World War",
+     "Great War"
+    ]
+   },
+   {
+    "name": "Vietnam War",
+    "tier": "meelad",
+    "aliases": [
+     "Vietnam"
+    ]
+   },
+   {
+    "name": "American Civil War",
+    "tier": "niall",
+    "aliases": [
+     "Civil War"
+    ]
+   },
+   {
+    "name": "Cold War",
+    "tier": "niall"
+   },
+   {
+    "name": "Korean War",
+    "tier": "niall",
+    "aliases": [
+     "Korea"
+    ]
+   },
+   {
+    "name": "Revolutionary War",
+    "tier": "ryan",
+    "aliases": [
+     "American Revolution",
+     "American Revolutionary War",
+     "War of Independence"
+    ]
+   },
+   {
+    "name": "War of 1812",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gulf War",
+    "tier": "ryan"
+   },
+   {
+    "name": "Iraq War",
+    "tier": "ryan"
+   },
+   {
+    "name": "Napoleonic Wars",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hundred Years' War",
+    "tier": "ryan",
+    "aliases": [
+     "Hundred Years War"
+    ]
+   },
+   {
+    "name": "Trojan War",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anglo-Zanzibar War",
+    "tier": "triston"
+   },
+   {
+    "name": "Crimean War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boer War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Franco-Prussian War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seven Years' War",
+    "tier": "gelo",
+    "aliases": [
+     "Seven Years War",
+     "French and Indian War"
+    ]
+   },
+   {
+    "name": "Thirty Years' War",
+    "tier": "gelo",
+    "aliases": [
+     "Thirty Years War"
+    ]
+   },
+   {
+    "name": "Wars of the Roses",
+    "tier": "gelo"
+   },
+   {
+    "name": "English Civil War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spanish Civil War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peloponnesian War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Punic Wars",
+    "tier": "gelo",
+    "aliases": [
+     "Punic War"
+    ]
+   },
+   {
+    "name": "Persian Wars",
+    "tier": "gelo",
+    "aliases": [
+     "Greco-Persian Wars"
+    ]
+   },
+   {
+    "name": "Crusades",
+    "tier": "gelo"
+   },
+   {
+    "name": "Opium Wars",
+    "tier": "gelo",
+    "aliases": [
+     "Opium War"
+    ]
+   },
+   {
+    "name": "Boxer Rebellion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Russo-Japanese War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sino-Japanese War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mexican-American War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spanish-American War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Falklands War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Six-Day War",
+    "tier": "gelo",
+    "aliases": [
+     "Six Day War"
+    ]
+   },
+   {
+    "name": "Yom Kippur War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iran-Iraq War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bosnian War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kosovo War",
+    "tier": "gelo"
+   },
+   {
+    "name": "War in Afghanistan",
+    "tier": "gelo",
+    "aliases": [
+     "Afghanistan War"
+    ]
+   },
+   {
+    "name": "Soviet-Afghan War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Russo-Ukrainian War",
+    "tier": "gelo",
+    "aliases": [
+     "Ukraine war"
+    ]
+   },
+   {
+    "name": "Emu War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pastry War",
+    "tier": "gelo"
+   },
+   {
+    "name": "War of Jenkins' Ear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Football War",
+    "tier": "gelo"
+   },
+   {
+    "name": "War of the Spanish Succession",
+    "tier": "gelo"
+   },
+   {
+    "name": "Great Northern War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Irish War of Independence",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fenian Raids",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rwandan Civil War",
+    "tier": "gelo"
+   },
+   {
+    "name": "Algerian War",
+    "tier": "gelo"
+   }
+  ],
+  "when": "all-time",
+  "generic": [
+   "war",
+   "the"
+  ],
+  "reject": [
+   "Star Wars",
+   "Cold Stone",
+   "War"
+  ]
+ },
+ {
+  "id": "hist-royal",
+  "text": "Name a king, queen or royal from history (like Cleopatra)",
+  "answers": [
+   {
+    "name": "Queen Elizabeth II",
+    "tier": "alex",
+    "aliases": [
+     "Elizabeth II",
+     "Queen Elizabeth"
+    ]
+   },
+   {
+    "name": "King Charles III",
+    "tier": "meelad",
+    "aliases": [
+     "Charles III",
+     "King Charles"
+    ]
+   },
+   {
+    "name": "Henry VIII",
+    "tier": "meelad",
+    "aliases": [
+     "Henry the Eighth"
+    ]
+   },
+   {
+    "name": "Queen Victoria",
+    "tier": "niall",
+    "aliases": [
+     "Victoria"
+    ]
+   },
+   {
+    "name": "Princess Diana",
+    "tier": "niall",
+    "aliases": [
+     "Diana",
+     "Princess of Wales"
+    ]
+   },
+   {
+    "name": "Cleopatra",
+    "tier": "niall"
+   },
+   {
+    "name": "Prince William",
+    "tier": "niall",
+    "aliases": [
+     "William"
+    ]
+   },
+   {
+    "name": "Louis XIV",
+    "tier": "ryan",
+    "aliases": [
+     "Sun King"
+    ]
+   },
+   {
+    "name": "Marie Antoinette",
+    "tier": "ryan"
+   },
+   {
+    "name": "Napoleon",
+    "tier": "ryan",
+    "aliases": [
+     "Napoleon Bonaparte"
+    ]
+   },
+   {
+    "name": "King Arthur",
+    "tier": "ryan",
+    "aliases": [
+     "Arthur"
+    ]
+   },
+   {
+    "name": "Elizabeth I",
+    "tier": "ryan",
+    "aliases": [
+     "Queen Elizabeth I"
+    ]
+   },
+   {
+    "name": "Prince Harry",
+    "tier": "ryan",
+    "aliases": [
+     "Harry"
+    ]
+   },
+   {
+    "name": "Tutankhamun",
+    "tier": "ryan",
+    "aliases": [
+     "King Tut",
+     "Tut"
+    ]
+   },
+   {
+    "name": "Mary Queen of Scots",
+    "tier": "ryan"
+   },
+   {
+    "name": "Catherine the Great",
+    "tier": "ryan"
+   },
+   {
+    "name": "Richard the Lionheart",
+    "tier": "ryan",
+    "aliases": [
+     "Richard I"
+    ]
+   },
+   {
+    "name": "Queen Nefertiti",
+    "tier": "triston",
+    "aliases": [
+     "Nefertiti"
+    ]
+   },
+   {
+    "name": "Ramses II",
+    "tier": "gelo",
+    "aliases": [
+     "Ramesses"
+    ]
+   },
+   {
+    "name": "Hatshepsut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akhenaten",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charlemagne",
+    "tier": "gelo"
+   },
+   {
+    "name": "William the Conqueror",
+    "tier": "gelo",
+    "aliases": [
+     "William I"
+    ]
+   },
+   {
+    "name": "Alfred the Great",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edward VIII",
+    "tier": "gelo"
+   },
+   {
+    "name": "George VI",
+    "tier": "gelo"
+   },
+   {
+    "name": "George III",
+    "tier": "gelo"
+   },
+   {
+    "name": "George V",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edward VII",
+    "tier": "gelo"
+   },
+   {
+    "name": "Henry V",
+    "tier": "gelo"
+   },
+   {
+    "name": "Richard III",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anne Boleyn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Catherine of Aragon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bloody Mary",
+    "tier": "gelo",
+    "aliases": [
+     "Mary I"
+    ]
+   },
+   {
+    "name": "Isabella I",
+    "tier": "gelo",
+    "aliases": [
+     "Queen Isabella"
+    ]
+   },
+   {
+    "name": "Ferdinand II",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peter the Great",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ivan the Terrible",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nicholas II",
+    "tier": "gelo",
+    "aliases": [
+     "Tsar Nicholas"
+    ]
+   },
+   {
+    "name": "Anastasia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kaiser Wilhelm",
+    "tier": "gelo",
+    "aliases": [
+     "Wilhelm II"
+    ]
+   },
+   {
+    "name": "Franz Joseph",
+    "tier": "gelo"
+   },
+   {
+    "name": "Suleiman the Magnificent",
+    "tier": "gelo",
+    "aliases": [
+     "Suleiman"
+    ]
+   },
+   {
+    "name": "Montezuma",
+    "tier": "gelo",
+    "aliases": [
+     "Moctezuma"
+    ]
+   },
+   {
+    "name": "Atahualpa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shaka Zulu",
+    "tier": "gelo",
+    "aliases": [
+     "Shaka"
+    ]
+   },
+   {
+    "name": "Haile Selassie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mansa Musa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akbar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shah Jahan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Emperor Hirohito",
+    "tier": "gelo",
+    "aliases": [
+     "Hirohito"
+    ]
+   },
+   {
+    "name": "Puyi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kublai Khan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Genghis Khan",
+    "tier": "gelo"
+   },
+   {
+    "name": "King Solomon",
+    "tier": "gelo",
+    "aliases": [
+     "Solomon"
+    ]
+   },
+   {
+    "name": "King David",
+    "tier": "gelo"
+   },
+   {
+    "name": "Herod",
+    "tier": "gelo"
+   },
+   {
+    "name": "Queen of Sheba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boudica",
+    "tier": "gelo",
+    "aliases": [
+     "Boadicea"
+    ]
+   },
+   {
+    "name": "Macbeth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Robert the Bruce",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kamehameha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Queen Liliuokalani",
+    "tier": "gelo",
+    "aliases": [
+     "Liliuokalani"
+    ]
+   },
+   {
+    "name": "Prince Philip",
+    "tier": "gelo"
+   },
+   {
+    "name": "Princess Margaret",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kate Middleton",
+    "tier": "gelo",
+    "aliases": [
+     "Catherine Princess of Wales",
+     "Kate"
+    ]
+   },
+   {
+    "name": "Meghan Markle",
+    "tier": "gelo",
+    "aliases": [
+     "Meghan"
+    ]
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Queen (band)",
+   "Burger King",
+   "Dairy Queen"
+  ]
+ },
+ {
+  "id": "hist-former-country",
+  "text": "Name a country that no longer exists (like the Soviet Union)",
+  "answers": [
+   {
+    "name": "Soviet Union",
+    "tier": "alex",
+    "aliases": [
+     "USSR"
+    ]
+   },
+   {
+    "name": "Yugoslavia",
+    "tier": "alex"
+   },
+   {
+    "name": "Prussia",
+    "tier": "alex"
+   },
+   {
+    "name": "East Germany",
+    "tier": "meelad",
+    "aliases": [
+     "GDR"
+    ]
+   },
+   {
+    "name": "West Germany",
+    "tier": "meelad"
+   },
+   {
+    "name": "Czechoslovakia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ottoman Empire",
+    "tier": "meelad"
+   },
+   {
+    "name": "Roman Empire",
+    "tier": "meelad"
+   },
+   {
+    "name": "Austria-Hungary",
+    "tier": "meelad",
+    "aliases": [
+     "Austro-Hungarian Empire"
+    ]
+   },
+   {
+    "name": "Persia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Byzantine Empire",
+    "tier": "niall"
+   },
+   {
+    "name": "Holy Roman Empire",
+    "tier": "niall"
+   },
+   {
+    "name": "Rhodesia",
+    "tier": "niall"
+   },
+   {
+    "name": "Zaire",
+    "tier": "niall"
+   },
+   {
+    "name": "Siam",
+    "tier": "niall"
+   },
+   {
+    "name": "Ceylon",
+    "tier": "niall"
+   },
+   {
+    "name": "South Vietnam",
+    "tier": "niall"
+   },
+   {
+    "name": "Kingdom of Hawaii",
+    "tier": "niall",
+    "aliases": [
+     "Hawaii"
+    ]
+   },
+   {
+    "name": "Republic of Texas",
+    "tier": "niall",
+    "aliases": [
+     "Texas"
+    ]
+   },
+   {
+    "name": "Babylon",
+    "tier": "niall",
+    "aliases": [
+     "Babylonia"
+    ]
+   },
+   {
+    "name": "Sparta",
+    "tier": "niall"
+   },
+   {
+    "name": "Mesopotamia",
+    "tier": "niall"
+   },
+   {
+    "name": "Gran Colombia",
+    "tier": "niall"
+   },
+   {
+    "name": "Serbia and Montenegro",
+    "tier": "ryan"
+   },
+   {
+    "name": "Abyssinia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kingdom of Sardinia",
+    "tier": "ryan",
+    "aliases": [
+     "Sardinia"
+    ]
+   },
+   {
+    "name": "Kingdom of the Two Sicilies",
+    "tier": "ryan",
+    "aliases": [
+     "Two Sicilies"
+    ]
+   },
+   {
+    "name": "Republic of Venice",
+    "tier": "ryan",
+    "aliases": [
+     "Venice"
+    ]
+   },
+   {
+    "name": "Bohemia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Burma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dominion of Newfoundland",
+    "tier": "ryan",
+    "aliases": [
+     "Newfoundland"
+    ]
+   },
+   {
+    "name": "United Arab Republic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tanganyika",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zanzibar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Upper Volta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dahomey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Biafra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carthage",
+    "tier": "ryan"
+   },
+   {
+    "name": "North Yemen",
+    "tier": "gelo"
+   },
+   {
+    "name": "South Yemen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sikkim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bavaria",
+    "tier": "gelo",
+    "aliases": [
+     "Kingdom of Bavaria"
+    ]
+   },
+   {
+    "name": "Saxony",
+    "tier": "gelo",
+    "aliases": [
+     "Kingdom of Saxony"
+    ]
+   },
+   {
+    "name": "Kingdom of Kongo",
+    "tier": "gelo",
+    "aliases": [
+     "Kongo"
+    ]
+   },
+   {
+    "name": "Assyria",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kingdom of Aksum",
+    "tier": "gelo",
+    "aliases": [
+     "Aksum"
+    ]
+   },
+   {
+    "name": "Great Zimbabwe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mali Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Songhai Empire",
+    "tier": "gelo",
+    "aliases": [
+     "Songhai"
+    ]
+   },
+   {
+    "name": "Khmer Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ayutthaya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kingdom of Scotland",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kingdom of Jerusalem",
+    "tier": "gelo"
+   },
+   {
+    "name": "Golden Horde",
+    "tier": "gelo"
+   },
+   {
+    "name": "Livonia",
+    "tier": "gelo"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Russia",
+   "Germany",
+   "England",
+   "Canada",
+   "Scotland",
+   "Wales",
+   "Tibet"
+  ]
+ },
+ {
+  "id": "hist-revolution",
+  "text": "Name a revolution from history (like the French Revolution)",
+  "answers": [
+   {
+    "name": "American Revolution",
+    "tier": "alex"
+   },
+   {
+    "name": "French Revolution",
+    "tier": "alex"
+   },
+   {
+    "name": "Industrial Revolution",
+    "tier": "alex"
+   },
+   {
+    "name": "Russian Revolution",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cuban Revolution",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chinese Revolution",
+    "tier": "meelad",
+    "aliases": [
+     "Chinese Communist Revolution"
+    ]
+   },
+   {
+    "name": "Mexican Revolution",
+    "tier": "meelad"
+   },
+   {
+    "name": "Haitian Revolution",
+    "tier": "meelad"
+   },
+   {
+    "name": "Iranian Revolution",
+    "tier": "meelad",
+    "aliases": [
+     "Islamic Revolution"
+    ]
+   },
+   {
+    "name": "Glorious Revolution",
+    "tier": "niall"
+   },
+   {
+    "name": "Cultural Revolution",
+    "tier": "niall"
+   },
+   {
+    "name": "October Revolution",
+    "tier": "niall",
+    "aliases": [
+     "Bolshevik Revolution"
+    ]
+   },
+   {
+    "name": "Scientific Revolution",
+    "tier": "niall"
+   },
+   {
+    "name": "Agricultural Revolution",
+    "tier": "niall",
+    "aliases": [
+     "Neolithic Revolution"
+    ]
+   },
+   {
+    "name": "Digital Revolution",
+    "tier": "niall"
+   },
+   {
+    "name": "Quiet Revolution",
+    "tier": "niall"
+   },
+   {
+    "name": "Texas Revolution",
+    "tier": "niall"
+   },
+   {
+    "name": "Revolutions of 1848",
+    "tier": "niall",
+    "aliases": [
+     "1848 Revolutions"
+    ]
+   },
+   {
+    "name": "Velvet Revolution",
+    "tier": "niall"
+   },
+   {
+    "name": "February Revolution",
+    "tier": "ryan"
+   },
+   {
+    "name": "Russian Revolution of 1905",
+    "tier": "ryan",
+    "aliases": [
+     "1905 Revolution"
+    ]
+   },
+   {
+    "name": "Xinhai Revolution",
+    "tier": "ryan",
+    "aliases": [
+     "1911 Revolution"
+    ]
+   },
+   {
+    "name": "Hungarian Revolution",
+    "tier": "ryan",
+    "aliases": [
+     "Hungarian Revolution of 1956"
+    ]
+   },
+   {
+    "name": "Carnation Revolution",
+    "tier": "ryan"
+   },
+   {
+    "name": "Orange Revolution",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rose Revolution",
+    "tier": "ryan"
+   },
+   {
+    "name": "Egyptian Revolution",
+    "tier": "ryan",
+    "aliases": [
+     "Egyptian Revolution of 2011"
+    ]
+   },
+   {
+    "name": "Tunisian Revolution",
+    "tier": "ryan",
+    "aliases": [
+     "Jasmine Revolution"
+    ]
+   },
+   {
+    "name": "People Power Revolution",
+    "tier": "ryan",
+    "aliases": [
+     "EDSA Revolution"
+    ]
+   },
+   {
+    "name": "Green Revolution",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sexual Revolution",
+    "tier": "ryan"
+   },
+   {
+    "name": "Greek War of Independence",
+    "tier": "ryan",
+    "aliases": [
+     "Greek Revolution"
+    ]
+   },
+   {
+    "name": "Copernican Revolution",
+    "tier": "triston"
+   },
+   {
+    "name": "German Revolution",
+    "tier": "gelo",
+    "aliases": [
+     "German Revolution of 1918"
+    ]
+   },
+   {
+    "name": "Spanish Revolution",
+    "tier": "gelo",
+    "aliases": [
+     "Spanish Revolution of 1936"
+    ]
+   },
+   {
+    "name": "Young Turk Revolution",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meiji Revolution",
+    "tier": "gelo",
+    "aliases": [
+     "Meiji Restoration"
+    ]
+   },
+   {
+    "name": "Belgian Revolution",
+    "tier": "gelo"
+   },
+   {
+    "name": "Philippine Revolution",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nicaraguan Revolution",
+    "tier": "gelo",
+    "aliases": [
+     "Sandinista Revolution"
+    ]
+   },
+   {
+    "name": "Singing Revolution",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saffron Revolution",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cedar Revolution",
+    "tier": "gelo"
+   },
+   {
+    "name": "Euromaidan",
+    "tier": "gelo",
+    "aliases": [
+     "Revolution of Dignity"
+    ]
+   }
+  ],
+  "when": "all-time",
+  "generic": [
+   "revolution",
+   "the"
+  ],
+  "reject": [
+   "Revolution",
+   "Civil War",
+   "World War I",
+   "World War II"
+  ]
+ },
+ {
+  "id": "hist-british-monarch",
+  "text": "Name an English or British monarch since 1066 (like Henry VIII)",
+  "answers": [
+   {
+    "name": "Elizabeth II",
+    "tier": "alex",
+    "aliases": [
+     "Queen Elizabeth II"
+    ]
+   },
+   {
+    "name": "Henry VIII",
+    "tier": "alex"
+   },
+   {
+    "name": "Victoria",
+    "tier": "alex",
+    "aliases": [
+     "Queen Victoria"
+    ]
+   },
+   {
+    "name": "Charles III",
+    "tier": "alex",
+    "aliases": [
+     "King Charles III"
+    ]
+   },
+   {
+    "name": "Elizabeth I",
+    "tier": "alex",
+    "aliases": [
+     "Queen Elizabeth I"
+    ]
+   },
+   {
+    "name": "William the Conqueror",
+    "tier": "meelad",
+    "aliases": [
+     "William I"
+    ]
+   },
+   {
+    "name": "George III",
+    "tier": "meelad"
+   },
+   {
+    "name": "Richard III",
+    "tier": "meelad"
+   },
+   {
+    "name": "Richard the Lionheart",
+    "tier": "meelad",
+    "aliases": [
+     "Richard I"
+    ]
+   },
+   {
+    "name": "Mary I",
+    "tier": "meelad",
+    "aliases": [
+     "Bloody Mary"
+    ]
+   },
+   {
+    "name": "Edward VIII",
+    "tier": "meelad"
+   },
+   {
+    "name": "George VI",
+    "tier": "meelad"
+   },
+   {
+    "name": "George V",
+    "tier": "meelad"
+   },
+   {
+    "name": "James I",
+    "tier": "meelad"
+   },
+   {
+    "name": "Charles I",
+    "tier": "meelad"
+   },
+   {
+    "name": "Charles II",
+    "tier": "meelad"
+   },
+   {
+    "name": "Henry VII",
+    "tier": "meelad"
+   },
+   {
+    "name": "Henry V",
+    "tier": "meelad"
+   },
+   {
+    "name": "John",
+    "tier": "meelad",
+    "aliases": [
+     "King John"
+    ]
+   },
+   {
+    "name": "Anne",
+    "tier": "meelad",
+    "aliases": [
+     "Queen Anne"
+    ]
+   },
+   {
+    "name": "William II",
+    "tier": "niall"
+   },
+   {
+    "name": "Henry I",
+    "tier": "niall"
+   },
+   {
+    "name": "Stephen",
+    "tier": "niall"
+   },
+   {
+    "name": "Henry II",
+    "tier": "niall"
+   },
+   {
+    "name": "Henry III",
+    "tier": "niall"
+   },
+   {
+    "name": "Edward I",
+    "tier": "niall"
+   },
+   {
+    "name": "Edward II",
+    "tier": "niall"
+   },
+   {
+    "name": "Edward III",
+    "tier": "niall"
+   },
+   {
+    "name": "Richard II",
+    "tier": "niall"
+   },
+   {
+    "name": "Henry IV",
+    "tier": "niall"
+   },
+   {
+    "name": "Henry VI",
+    "tier": "niall"
+   },
+   {
+    "name": "Edward IV",
+    "tier": "niall"
+   },
+   {
+    "name": "Edward V",
+    "tier": "niall"
+   },
+   {
+    "name": "Edward VI",
+    "tier": "niall"
+   },
+   {
+    "name": "Lady Jane Grey",
+    "tier": "niall",
+    "aliases": [
+     "Jane"
+    ]
+   },
+   {
+    "name": "Mary II",
+    "tier": "niall"
+   },
+   {
+    "name": "William III",
+    "tier": "niall",
+    "aliases": [
+     "William of Orange"
+    ]
+   },
+   {
+    "name": "James II",
+    "tier": "niall"
+   },
+   {
+    "name": "George I",
+    "tier": "niall"
+   },
+   {
+    "name": "George II",
+    "tier": "niall"
+   },
+   {
+    "name": "George IV",
+    "tier": "niall"
+   },
+   {
+    "name": "William IV",
+    "tier": "niall"
+   },
+   {
+    "name": "Edward VII",
+    "tier": "niall"
+   },
+   {
+    "name": "Matilda",
+    "tier": "ryan",
+    "aliases": [
+     "Empress Matilda"
+    ]
+   }
+  ],
+  "when": "since 1066",
+  "reject": [
+   "Prince Charles",
+   "Prince William",
+   "Prince Harry",
+   "Princess Diana",
+   "Oliver Cromwell",
+   "Arthur"
+  ]
+ },
+ {
+  "id": "hist-roman-emperor",
+  "text": "Name a Roman emperor (up to the fall of Rome in 476)",
+  "answers": [
+   {
+    "name": "Augustus",
+    "tier": "alex",
+    "aliases": [
+     "Caesar Augustus",
+     "Octavian"
+    ]
+   },
+   {
+    "name": "Nero",
+    "tier": "alex"
+   },
+   {
+    "name": "Caligula",
+    "tier": "alex"
+   },
+   {
+    "name": "Marcus Aurelius",
+    "tier": "alex"
+   },
+   {
+    "name": "Constantine",
+    "tier": "alex",
+    "aliases": [
+     "Constantine the Great"
+    ]
+   },
+   {
+    "name": "Tiberius",
+    "tier": "meelad"
+   },
+   {
+    "name": "Claudius",
+    "tier": "meelad"
+   },
+   {
+    "name": "Commodus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hadrian",
+    "tier": "meelad"
+   },
+   {
+    "name": "Trajan",
+    "tier": "meelad"
+   },
+   {
+    "name": "Vespasian",
+    "tier": "meelad"
+   },
+   {
+    "name": "Titus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Domitian",
+    "tier": "meelad"
+   },
+   {
+    "name": "Diocletian",
+    "tier": "meelad"
+   },
+   {
+    "name": "Julian",
+    "tier": "meelad",
+    "aliases": [
+     "Julian the Apostate"
+    ]
+   },
+   {
+    "name": "Theodosius",
+    "tier": "meelad",
+    "aliases": [
+     "Theodosius I"
+    ]
+   },
+   {
+    "name": "Galba",
+    "tier": "niall"
+   },
+   {
+    "name": "Otho",
+    "tier": "niall"
+   },
+   {
+    "name": "Vitellius",
+    "tier": "niall"
+   },
+   {
+    "name": "Nerva",
+    "tier": "niall"
+   },
+   {
+    "name": "Antoninus Pius",
+    "tier": "niall"
+   },
+   {
+    "name": "Lucius Verus",
+    "tier": "niall"
+   },
+   {
+    "name": "Pertinax",
+    "tier": "niall"
+   },
+   {
+    "name": "Didius Julianus",
+    "tier": "niall"
+   },
+   {
+    "name": "Septimius Severus",
+    "tier": "niall"
+   },
+   {
+    "name": "Caracalla",
+    "tier": "niall"
+   },
+   {
+    "name": "Geta",
+    "tier": "niall"
+   },
+   {
+    "name": "Macrinus",
+    "tier": "niall"
+   },
+   {
+    "name": "Elagabalus",
+    "tier": "niall"
+   },
+   {
+    "name": "Severus Alexander",
+    "tier": "niall"
+   },
+   {
+    "name": "Maximinus Thrax",
+    "tier": "niall"
+   },
+   {
+    "name": "Gordian III",
+    "tier": "niall"
+   },
+   {
+    "name": "Philip the Arab",
+    "tier": "niall"
+   },
+   {
+    "name": "Decius",
+    "tier": "niall"
+   },
+   {
+    "name": "Valerian",
+    "tier": "niall"
+   },
+   {
+    "name": "Gallienus",
+    "tier": "niall"
+   },
+   {
+    "name": "Claudius Gothicus",
+    "tier": "niall",
+    "aliases": [
+     "Claudius II"
+    ]
+   },
+   {
+    "name": "Aurelian",
+    "tier": "niall"
+   },
+   {
+    "name": "Probus",
+    "tier": "niall"
+   },
+   {
+    "name": "Carus",
+    "tier": "niall"
+   },
+   {
+    "name": "Maximian",
+    "tier": "niall"
+   },
+   {
+    "name": "Constantius Chlorus",
+    "tier": "niall",
+    "aliases": [
+     "Constantius I"
+    ]
+   },
+   {
+    "name": "Galerius",
+    "tier": "niall"
+   },
+   {
+    "name": "Licinius",
+    "tier": "niall"
+   },
+   {
+    "name": "Constantius II",
+    "tier": "niall"
+   },
+   {
+    "name": "Constans",
+    "tier": "niall"
+   },
+   {
+    "name": "Constantine II",
+    "tier": "niall"
+   },
+   {
+    "name": "Jovian",
+    "tier": "niall"
+   },
+   {
+    "name": "Valentinian I",
+    "tier": "niall"
+   },
+   {
+    "name": "Valens",
+    "tier": "niall"
+   },
+   {
+    "name": "Gratian",
+    "tier": "niall"
+   },
+   {
+    "name": "Honorius",
+    "tier": "niall"
+   },
+   {
+    "name": "Arcadius",
+    "tier": "niall"
+   },
+   {
+    "name": "Valentinian III",
+    "tier": "niall"
+   },
+   {
+    "name": "Romulus Augustulus",
+    "tier": "niall"
+   },
+   {
+    "name": "Pupienus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Balbinus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gordian I",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gordian II",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trebonianus Gallus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aemilianus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quintillus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tacitus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Florian",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carinus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Numerian",
+    "tier": "ryan"
+   },
+   {
+    "name": "Severus II",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maxentius",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maximinus Daza",
+    "tier": "ryan",
+    "aliases": [
+     "Maximinus II"
+    ]
+   },
+   {
+    "name": "Valentinian II",
+    "tier": "ryan"
+   },
+   {
+    "name": "Magnus Maximus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Petronius Maximus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Avitus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Majorian",
+    "tier": "ryan"
+   },
+   {
+    "name": "Libius Severus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anthemius",
+    "tier": "ryan"
+   },
+   {
+    "name": "Olybrius",
+    "tier": "ryan"
+   },
+   {
+    "name": "Glycerius",
+    "tier": "ryan"
+   },
+   {
+    "name": "Julius Nepos",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Julius Caesar",
+   "Caesar",
+   "Romulus",
+   "Mark Antony",
+   "Cicero",
+   "Pompey"
+  ]
+ }
+]

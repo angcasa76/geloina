@@ -1,0 +1,110 @@
+[
+  {
+    "id": "geography",
+    "name": "Geography"
+  },
+  {
+    "id": "science",
+    "name": "Science"
+  },
+  {
+    "id": "nature",
+    "name": "Nature and Animals"
+  },
+  {
+    "id": "food",
+    "name": "Food and Drink"
+  },
+  {
+    "id": "history",
+    "name": "History"
+  },
+  {
+    "id": "sport",
+    "name": "Sport"
+  },
+  {
+    "id": "film-tv",
+    "name": "Film and TV"
+  },
+  {
+    "id": "music",
+    "name": "Music"
+  },
+  {
+    "id": "arts-lit",
+    "name": "Art and Literature"
+  },
+  {
+    "id": "language",
+    "name": "Language and Words"
+  },
+  {
+    "id": "technology",
+    "name": "Technology"
+  },
+  {
+    "id": "space",
+    "name": "Space"
+  },
+  {
+    "id": "body",
+    "name": "The Human Body"
+  },
+  {
+    "id": "mythology-religion",
+    "name": "Mythology and Religion"
+  },
+  {
+    "id": "transport",
+    "name": "Cars and Transport"
+  },
+  {
+    "id": "business-brands",
+    "name": "Business and Brands"
+  },
+  {
+    "id": "games-toys",
+    "name": "Games and Toys"
+  },
+  {
+    "id": "everyday",
+    "name": "Everyday Life"
+  },
+  {
+    "id": "nfl",
+    "name": "NFL"
+  },
+  {
+    "id": "nba",
+    "name": "NBA"
+  },
+  {
+    "id": "soccer",
+    "name": "Soccer"
+  },
+  {
+    "id": "ufc",
+    "name": "UFC and Martial Arts"
+  },
+  {
+    "id": "music-modern",
+    "name": "Music since 2000"
+  },
+  {
+    "id": "characters",
+    "name": "Characters"
+  },
+  {
+    "id": "anime",
+    "name": "Anime"
+  },
+  {
+    "id": "twists",
+    "name": "Twists"
+  },
+  {
+    "id": "oddballs",
+    "name": "Oddly Specific"
+  }
+]

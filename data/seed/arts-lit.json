@@ -1,0 +1,4316 @@
+[
+ {
+  "id": "art-painter",
+  "text": "Name a painter (like Van Gogh)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Leonardo da Vinci",
+    "tier": "alex",
+    "aliases": [
+     "da Vinci",
+     "Leonardo"
+    ]
+   },
+   {
+    "name": "Pablo Picasso",
+    "tier": "alex",
+    "aliases": [
+     "Picasso"
+    ]
+   },
+   {
+    "name": "Vincent van Gogh",
+    "tier": "alex",
+    "aliases": [
+     "van Gogh"
+    ]
+   },
+   {
+    "name": "Michelangelo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Claude Monet",
+    "tier": "meelad",
+    "aliases": [
+     "Monet"
+    ]
+   },
+   {
+    "name": "Bob Ross",
+    "tier": "meelad"
+   },
+   {
+    "name": "Salvador Dali",
+    "tier": "niall",
+    "aliases": [
+     "Dali"
+    ]
+   },
+   {
+    "name": "Rembrandt",
+    "tier": "niall"
+   },
+   {
+    "name": "Andy Warhol",
+    "tier": "niall",
+    "aliases": [
+     "Warhol"
+    ]
+   },
+   {
+    "name": "Frida Kahlo",
+    "tier": "niall",
+    "aliases": [
+     "Kahlo"
+    ]
+   },
+   {
+    "name": "Raphael",
+    "tier": "ryan"
+   },
+   {
+    "name": "Edvard Munch",
+    "tier": "ryan",
+    "aliases": [
+     "Munch"
+    ]
+   },
+   {
+    "name": "Georgia O'Keeffe",
+    "tier": "ryan",
+    "aliases": [
+     "O'Keeffe",
+     "Okeeffe"
+    ]
+   },
+   {
+    "name": "Jackson Pollock",
+    "tier": "ryan",
+    "aliases": [
+     "Pollock"
+    ]
+   },
+   {
+    "name": "Henri Matisse",
+    "tier": "ryan",
+    "aliases": [
+     "Matisse"
+    ]
+   },
+   {
+    "name": "Johannes Vermeer",
+    "tier": "ryan",
+    "aliases": [
+     "Vermeer"
+    ]
+   },
+   {
+    "name": "Gustav Klimt",
+    "tier": "ryan",
+    "aliases": [
+     "Klimt"
+    ]
+   },
+   {
+    "name": "Banksy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Edgar Degas",
+    "tier": "ryan",
+    "aliases": [
+     "Degas"
+    ]
+   },
+   {
+    "name": "Pierre-Auguste Renoir",
+    "tier": "ryan",
+    "aliases": [
+     "Renoir"
+    ]
+   },
+   {
+    "name": "Paul Cezanne",
+    "tier": "ryan",
+    "aliases": [
+     "Cezanne"
+    ]
+   },
+   {
+    "name": "Keith Haring",
+    "tier": "ryan",
+    "aliases": [
+     "Haring"
+    ]
+   },
+   {
+    "name": "Jean-Michel Basquiat",
+    "tier": "ryan",
+    "aliases": [
+     "Basquiat"
+    ]
+   },
+   {
+    "name": "Rene Magritte",
+    "tier": "ryan",
+    "aliases": [
+     "Magritte"
+    ]
+   },
+   {
+    "name": "Caravaggio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Botticelli",
+    "tier": "ryan",
+    "aliases": [
+     "Sandro Botticelli"
+    ]
+   },
+   {
+    "name": "Hieronymus Bosch",
+    "tier": "triston",
+    "aliases": [
+     "Bosch"
+    ]
+   },
+   {
+    "name": "Titian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tintoretto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Giotto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Donatello",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jan van Eyck",
+    "tier": "gelo",
+    "aliases": [
+     "van Eyck"
+    ]
+   },
+   {
+    "name": "Pieter Bruegel",
+    "tier": "gelo",
+    "aliases": [
+     "Bruegel",
+     "Brueghel"
+    ]
+   },
+   {
+    "name": "Albrecht Durer",
+    "tier": "gelo",
+    "aliases": [
+     "Durer"
+    ]
+   },
+   {
+    "name": "Hans Holbein",
+    "tier": "gelo",
+    "aliases": [
+     "Holbein"
+    ]
+   },
+   {
+    "name": "El Greco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Diego Velazquez",
+    "tier": "gelo",
+    "aliases": [
+     "Velazquez"
+    ]
+   },
+   {
+    "name": "Francisco Goya",
+    "tier": "gelo",
+    "aliases": [
+     "Goya"
+    ]
+   },
+   {
+    "name": "Peter Paul Rubens",
+    "tier": "gelo",
+    "aliases": [
+     "Rubens"
+    ]
+   },
+   {
+    "name": "Anthony van Dyck",
+    "tier": "gelo",
+    "aliases": [
+     "van Dyck"
+    ]
+   },
+   {
+    "name": "Frans Hals",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nicolas Poussin",
+    "tier": "gelo",
+    "aliases": [
+     "Poussin"
+    ]
+   },
+   {
+    "name": "J.M.W. Turner",
+    "tier": "gelo",
+    "aliases": [
+     "Turner"
+    ]
+   },
+   {
+    "name": "John Constable",
+    "tier": "gelo",
+    "aliases": [
+     "Constable"
+    ]
+   },
+   {
+    "name": "Thomas Gainsborough",
+    "tier": "gelo",
+    "aliases": [
+     "Gainsborough"
+    ]
+   },
+   {
+    "name": "Caspar David Friedrich",
+    "tier": "gelo",
+    "aliases": [
+     "Friedrich"
+    ]
+   },
+   {
+    "name": "Eugene Delacroix",
+    "tier": "gelo",
+    "aliases": [
+     "Delacroix"
+    ]
+   },
+   {
+    "name": "Jacques-Louis David",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edouard Manet",
+    "tier": "gelo",
+    "aliases": [
+     "Manet"
+    ]
+   },
+   {
+    "name": "Camille Pissarro",
+    "tier": "gelo",
+    "aliases": [
+     "Pissarro"
+    ]
+   },
+   {
+    "name": "Berthe Morisot",
+    "tier": "gelo",
+    "aliases": [
+     "Morisot"
+    ]
+   },
+   {
+    "name": "Mary Cassatt",
+    "tier": "gelo",
+    "aliases": [
+     "Cassatt"
+    ]
+   },
+   {
+    "name": "Paul Gauguin",
+    "tier": "gelo",
+    "aliases": [
+     "Gauguin"
+    ]
+   },
+   {
+    "name": "Georges Seurat",
+    "tier": "gelo",
+    "aliases": [
+     "Seurat"
+    ]
+   },
+   {
+    "name": "Henri de Toulouse-Lautrec",
+    "tier": "gelo",
+    "aliases": [
+     "Toulouse-Lautrec",
+     "Toulouse Lautrec"
+    ]
+   },
+   {
+    "name": "Egon Schiele",
+    "tier": "gelo",
+    "aliases": [
+     "Schiele"
+    ]
+   },
+   {
+    "name": "Wassily Kandinsky",
+    "tier": "gelo",
+    "aliases": [
+     "Kandinsky"
+    ]
+   },
+   {
+    "name": "Paul Klee",
+    "tier": "gelo",
+    "aliases": [
+     "Klee"
+    ]
+   },
+   {
+    "name": "Piet Mondrian",
+    "tier": "gelo",
+    "aliases": [
+     "Mondrian"
+    ]
+   },
+   {
+    "name": "Kazimir Malevich",
+    "tier": "gelo",
+    "aliases": [
+     "Malevich"
+    ]
+   },
+   {
+    "name": "Marc Chagall",
+    "tier": "gelo",
+    "aliases": [
+     "Chagall"
+    ]
+   },
+   {
+    "name": "Joan Miro",
+    "tier": "gelo",
+    "aliases": [
+     "Miro"
+    ]
+   },
+   {
+    "name": "Amedeo Modigliani",
+    "tier": "gelo",
+    "aliases": [
+     "Modigliani"
+    ]
+   },
+   {
+    "name": "Edward Hopper",
+    "tier": "gelo",
+    "aliases": [
+     "Hopper"
+    ]
+   },
+   {
+    "name": "Grant Wood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Norman Rockwell",
+    "tier": "gelo",
+    "aliases": [
+     "Rockwell"
+    ]
+   },
+   {
+    "name": "Mark Rothko",
+    "tier": "gelo",
+    "aliases": [
+     "Rothko"
+    ]
+   },
+   {
+    "name": "Willem de Kooning",
+    "tier": "gelo",
+    "aliases": [
+     "de Kooning"
+    ]
+   },
+   {
+    "name": "Roy Lichtenstein",
+    "tier": "gelo",
+    "aliases": [
+     "Lichtenstein"
+    ]
+   },
+   {
+    "name": "David Hockney",
+    "tier": "gelo",
+    "aliases": [
+     "Hockney"
+    ]
+   },
+   {
+    "name": "Francis Bacon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lucian Freud",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gerhard Richter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yayoi Kusama",
+    "tier": "gelo",
+    "aliases": [
+     "Kusama"
+    ]
+   },
+   {
+    "name": "Katsushika Hokusai",
+    "tier": "gelo",
+    "aliases": [
+     "Hokusai"
+    ]
+   },
+   {
+    "name": "Hiroshige",
+    "tier": "gelo"
+   },
+   {
+    "name": "Diego Rivera",
+    "tier": "gelo",
+    "aliases": [
+     "Rivera"
+    ]
+   },
+   {
+    "name": "Tom Thomson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lawren Harris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Emily Carr",
+    "tier": "gelo"
+   },
+   {
+    "name": "A.Y. Jackson",
+    "tier": "gelo",
+    "aliases": [
+     "AY Jackson"
+    ]
+   },
+   {
+    "name": "Group of Seven",
+    "tier": "gelo"
+   },
+   {
+    "name": "Norval Morrisseau",
+    "tier": "gelo",
+    "aliases": [
+     "Morrisseau"
+    ]
+   },
+   {
+    "name": "Alex Colville",
+    "tier": "gelo",
+    "aliases": [
+     "Colville"
+    ]
+   },
+   {
+    "name": "Kent Monkman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maud Lewis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jean-Paul Riopelle",
+    "tier": "gelo",
+    "aliases": [
+     "Riopelle"
+    ]
+   },
+   {
+    "name": "William Kurelek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Artemisia Gentileschi",
+    "tier": "gelo",
+    "aliases": [
+     "Gentileschi"
+    ]
+   },
+   {
+    "name": "Fra Angelico",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paolo Uccello",
+    "tier": "gelo",
+    "aliases": [
+     "Uccello"
+    ]
+   },
+   {
+    "name": "Andrea Mantegna",
+    "tier": "gelo",
+    "aliases": [
+     "Mantegna"
+    ]
+   },
+   {
+    "name": "John Singer Sargent",
+    "tier": "gelo",
+    "aliases": [
+     "Sargent"
+    ]
+   },
+   {
+    "name": "James McNeill Whistler",
+    "tier": "gelo",
+    "aliases": [
+     "Whistler"
+    ]
+   },
+   {
+    "name": "Winslow Homer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thomas Cole",
+    "tier": "gelo"
+   },
+   {
+    "name": "Albert Bierstadt",
+    "tier": "gelo",
+    "aliases": [
+     "Bierstadt"
+    ]
+   },
+   {
+    "name": "Andrew Wyeth",
+    "tier": "gelo",
+    "aliases": [
+     "Wyeth"
+    ]
+   },
+   {
+    "name": "Jasper Johns",
+    "tier": "gelo"
+   },
+   {
+    "name": "Robert Rauschenberg",
+    "tier": "gelo",
+    "aliases": [
+     "Rauschenberg"
+    ]
+   },
+   {
+    "name": "Cy Twombly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jean Arp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Max Ernst",
+    "tier": "gelo"
+   },
+   {
+    "name": "Giorgio de Chirico",
+    "tier": "gelo",
+    "aliases": [
+     "de Chirico"
+    ]
+   },
+   {
+    "name": "Bridget Riley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tamara de Lempicka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kehinde Wiley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amy Sherald",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hilma af Klint",
+    "tier": "gelo"
+   },
+   {
+    "name": "Odilon Redon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Henri Rousseau",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alphonse Mucha",
+    "tier": "gelo",
+    "aliases": [
+     "Mucha"
+    ]
+   },
+   {
+    "name": "William Blake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dante Gabriel Rossetti",
+    "tier": "gelo",
+    "aliases": [
+     "Rossetti"
+    ]
+   },
+   {
+    "name": "John William Waterhouse",
+    "tier": "gelo",
+    "aliases": [
+     "Waterhouse"
+    ]
+   },
+   {
+    "name": "Thomas Kinkade",
+    "tier": "gelo",
+    "aliases": [
+     "Kinkade"
+    ]
+   },
+   {
+    "name": "Leroy Neiman",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Painter"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "art-shakespeare",
+  "text": "Name a Shakespeare play",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Romeo and Juliet",
+    "tier": "alex"
+   },
+   {
+    "name": "Hamlet",
+    "tier": "alex"
+   },
+   {
+    "name": "Macbeth",
+    "tier": "meelad"
+   },
+   {
+    "name": "Othello",
+    "tier": "meelad"
+   },
+   {
+    "name": "A Midsummer Night's Dream",
+    "tier": "meelad",
+    "aliases": [
+     "Midsummer Night's Dream",
+     "Midsummer"
+    ]
+   },
+   {
+    "name": "King Lear",
+    "tier": "niall"
+   },
+   {
+    "name": "Julius Caesar",
+    "tier": "niall"
+   },
+   {
+    "name": "The Tempest",
+    "tier": "niall",
+    "aliases": [
+     "Tempest"
+    ]
+   },
+   {
+    "name": "Much Ado About Nothing",
+    "tier": "niall",
+    "aliases": [
+     "Much Ado"
+    ]
+   },
+   {
+    "name": "Twelfth Night",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Merchant of Venice",
+    "tier": "ryan",
+    "aliases": [
+     "Merchant of Venice"
+    ]
+   },
+   {
+    "name": "Richard III",
+    "tier": "ryan"
+   },
+   {
+    "name": "Henry V",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Taming of the Shrew",
+    "tier": "ryan",
+    "aliases": [
+     "Taming of the Shrew"
+    ]
+   },
+   {
+    "name": "As You Like It",
+    "tier": "ryan"
+   },
+   {
+    "name": "Antony and Cleopatra",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Winter's Tale",
+    "tier": "ryan",
+    "aliases": [
+     "Winters Tale"
+    ]
+   },
+   {
+    "name": "Titus Andronicus",
+    "tier": "triston"
+   },
+   {
+    "name": "Coriolanus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cymbeline",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pericles",
+    "tier": "gelo",
+    "aliases": [
+     "Pericles, Prince of Tyre"
+    ]
+   },
+   {
+    "name": "Timon of Athens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Troilus and Cressida",
+    "tier": "gelo"
+   },
+   {
+    "name": "Measure for Measure",
+    "tier": "gelo"
+   },
+   {
+    "name": "All's Well That Ends Well",
+    "tier": "gelo",
+    "aliases": [
+     "Alls Well That Ends Well"
+    ]
+   },
+   {
+    "name": "Love's Labour's Lost",
+    "tier": "gelo",
+    "aliases": [
+     "Loves Labours Lost"
+    ]
+   },
+   {
+    "name": "The Comedy of Errors",
+    "tier": "gelo",
+    "aliases": [
+     "Comedy of Errors"
+    ]
+   },
+   {
+    "name": "The Two Gentlemen of Verona",
+    "tier": "gelo",
+    "aliases": [
+     "Two Gentlemen of Verona"
+    ]
+   },
+   {
+    "name": "The Merry Wives of Windsor",
+    "tier": "gelo",
+    "aliases": [
+     "Merry Wives of Windsor"
+    ]
+   },
+   {
+    "name": "Richard II",
+    "tier": "gelo"
+   },
+   {
+    "name": "Henry IV",
+    "tier": "gelo",
+    "aliases": [
+     "Henry IV Part 1",
+     "Henry IV Part 2"
+    ]
+   },
+   {
+    "name": "Henry VI",
+    "tier": "gelo",
+    "aliases": [
+     "Henry VI Part 1",
+     "Henry VI Part 2",
+     "Henry VI Part 3"
+    ]
+   },
+   {
+    "name": "Henry VIII",
+    "tier": "gelo"
+   },
+   {
+    "name": "King John",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Two Noble Kinsmen",
+    "tier": "gelo",
+    "aliases": [
+     "Two Noble Kinsmen"
+    ]
+   },
+   {
+    "name": "Edward III",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cardenio",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Shakespeare",
+   "Globe",
+   "Sonnet",
+   "Canterbury Tales",
+   "Pride and Prejudice"
+  ]
+ },
+ {
+  "id": "art-novel",
+  "text": "Name a novel (like Pride and Prejudice)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "To Kill a Mockingbird",
+    "tier": "alex"
+   },
+   {
+    "name": "Pride and Prejudice",
+    "tier": "alex"
+   },
+   {
+    "name": "1984",
+    "tier": "meelad",
+    "aliases": [
+     "Nineteen Eighty-Four"
+    ]
+   },
+   {
+    "name": "The Great Gatsby",
+    "tier": "meelad",
+    "aliases": [
+     "Great Gatsby"
+    ]
+   },
+   {
+    "name": "Moby-Dick",
+    "tier": "meelad",
+    "aliases": [
+     "Moby Dick"
+    ]
+   },
+   {
+    "name": "The Catcher in the Rye",
+    "tier": "niall",
+    "aliases": [
+     "Catcher in the Rye"
+    ]
+   },
+   {
+    "name": "Of Mice and Men",
+    "tier": "niall"
+   },
+   {
+    "name": "Frankenstein",
+    "tier": "niall"
+   },
+   {
+    "name": "Lord of the Flies",
+    "tier": "niall"
+   },
+   {
+    "name": "Little Women",
+    "tier": "niall"
+   },
+   {
+    "name": "Jane Eyre",
+    "tier": "niall"
+   },
+   {
+    "name": "Animal Farm",
+    "tier": "niall"
+   },
+   {
+    "name": "War and Peace",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crime and Punishment",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wuthering Heights",
+    "tier": "ryan"
+   },
+   {
+    "name": "Great Expectations",
+    "tier": "ryan"
+   },
+   {
+    "name": "A Tale of Two Cities",
+    "tier": "ryan",
+    "aliases": [
+     "Tale of Two Cities"
+    ]
+   },
+   {
+    "name": "Don Quixote",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Odyssey",
+    "tier": "ryan",
+    "aliases": [
+     "Odyssey"
+    ]
+   },
+   {
+    "name": "Brave New World",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fahrenheit 451",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Grapes of Wrath",
+    "tier": "ryan",
+    "aliases": [
+     "Grapes of Wrath"
+    ]
+   },
+   {
+    "name": "Dracula",
+    "tier": "ryan"
+   },
+   {
+    "name": "Les Miserables",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anna Karenina",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Hobbit",
+    "tier": "ryan",
+    "aliases": [
+     "Hobbit"
+    ]
+   },
+   {
+    "name": "The Lord of the Rings",
+    "tier": "ryan",
+    "aliases": [
+     "Lord of the Rings"
+    ]
+   },
+   {
+    "name": "Oliver Twist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Of Human Bondage",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Picture of Dorian Gray",
+    "tier": "ryan",
+    "aliases": [
+     "Picture of Dorian Gray",
+     "Dorian Gray"
+    ]
+   },
+   {
+    "name": "Gulliver's Travels",
+    "tier": "ryan",
+    "aliases": [
+     "Gullivers Travels"
+    ]
+   },
+   {
+    "name": "Treasure Island",
+    "tier": "ryan"
+   },
+   {
+    "name": "Robinson Crusoe",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Count of Monte Cristo",
+    "tier": "ryan",
+    "aliases": [
+     "Count of Monte Cristo"
+    ]
+   },
+   {
+    "name": "Ulysses",
+    "tier": "triston"
+   },
+   {
+    "name": "Middlemarch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sense and Sensibility",
+    "tier": "gelo"
+   },
+   {
+    "name": "Emma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Persuasion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mansfield Park",
+    "tier": "gelo"
+   },
+   {
+    "name": "Northanger Abbey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bleak House",
+    "tier": "gelo"
+   },
+   {
+    "name": "David Copperfield",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hard Times",
+    "tier": "gelo"
+   },
+   {
+    "name": "A Christmas Carol",
+    "tier": "gelo",
+    "aliases": [
+     "Christmas Carol"
+    ]
+   },
+   {
+    "name": "The Brothers Karamazov",
+    "tier": "gelo",
+    "aliases": [
+     "Brothers Karamazov"
+    ]
+   },
+   {
+    "name": "The Idiot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Notes from Underground",
+    "tier": "gelo"
+   },
+   {
+    "name": "Madame Bovary",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Three Musketeers",
+    "tier": "gelo",
+    "aliases": [
+     "Three Musketeers"
+    ]
+   },
+   {
+    "name": "The Hunchback of Notre-Dame",
+    "tier": "gelo",
+    "aliases": [
+     "Hunchback of Notre Dame"
+    ]
+   },
+   {
+    "name": "Twenty Thousand Leagues Under the Sea",
+    "tier": "gelo",
+    "aliases": [
+     "20000 Leagues Under the Sea"
+    ]
+   },
+   {
+    "name": "Around the World in Eighty Days",
+    "tier": "gelo",
+    "aliases": [
+     "Around the World in 80 Days"
+    ]
+   },
+   {
+    "name": "Journey to the Center of the Earth",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Scarlet Letter",
+    "tier": "gelo",
+    "aliases": [
+     "Scarlet Letter"
+    ]
+   },
+   {
+    "name": "Adventures of Huckleberry Finn",
+    "tier": "gelo",
+    "aliases": [
+     "Huckleberry Finn",
+     "Huck Finn"
+    ]
+   },
+   {
+    "name": "The Adventures of Tom Sawyer",
+    "tier": "gelo",
+    "aliases": [
+     "Tom Sawyer"
+    ]
+   },
+   {
+    "name": "Uncle Tom's Cabin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heart of Darkness",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lord Jim",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Time Machine",
+    "tier": "gelo"
+   },
+   {
+    "name": "The War of the Worlds",
+    "tier": "gelo",
+    "aliases": [
+     "War of the Worlds"
+    ]
+   },
+   {
+    "name": "Dr. Jekyll and Mr. Hyde",
+    "tier": "gelo",
+    "aliases": [
+     "Jekyll and Hyde",
+     "Strange Case of Dr Jekyll and Mr Hyde"
+    ]
+   },
+   {
+    "name": "The Call of the Wild",
+    "tier": "gelo",
+    "aliases": [
+     "Call of the Wild"
+    ]
+   },
+   {
+    "name": "White Fang",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Old Man and the Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "A Farewell to Arms",
+    "tier": "gelo"
+   },
+   {
+    "name": "For Whom the Bell Tolls",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Sun Also Rises",
+    "tier": "gelo"
+   },
+   {
+    "name": "East of Eden",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Sound and the Fury",
+    "tier": "gelo"
+   },
+   {
+    "name": "As I Lay Dying",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mrs Dalloway",
+    "tier": "gelo",
+    "aliases": [
+     "Mrs. Dalloway"
+    ]
+   },
+   {
+    "name": "To the Lighthouse",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Bell Jar",
+    "tier": "gelo",
+    "aliases": [
+     "Bell Jar"
+    ]
+   },
+   {
+    "name": "Catch-22",
+    "tier": "gelo",
+    "aliases": [
+     "Catch 22"
+    ]
+   },
+   {
+    "name": "Slaughterhouse-Five",
+    "tier": "gelo",
+    "aliases": [
+     "Slaughterhouse Five"
+    ]
+   },
+   {
+    "name": "One Hundred Years of Solitude",
+    "tier": "gelo"
+   },
+   {
+    "name": "Things Fall Apart",
+    "tier": "gelo"
+   },
+   {
+    "name": "Invisible Man",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beloved",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Color Purple",
+    "tier": "gelo",
+    "aliases": [
+     "Color Purple"
+    ]
+   },
+   {
+    "name": "Lolita",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Stranger",
+    "tier": "gelo",
+    "aliases": [
+     "L'Etranger"
+    ]
+   },
+   {
+    "name": "The Metamorphosis",
+    "tier": "gelo",
+    "aliases": [
+     "Metamorphosis"
+    ]
+   },
+   {
+    "name": "The Trial",
+    "tier": "gelo"
+   },
+   {
+    "name": "Siddhartha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steppenwolf",
+    "tier": "gelo"
+   },
+   {
+    "name": "All Quiet on the Western Front",
+    "tier": "gelo"
+   },
+   {
+    "name": "Doctor Zhivago",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Master and Margarita",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rebecca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anne of Green Gables",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Handmaid's Tale",
+    "tier": "gelo",
+    "aliases": [
+     "Handmaids Tale"
+    ]
+   },
+   {
+    "name": "The Divine Comedy",
+    "tier": "gelo",
+    "aliases": [
+     "Divine Comedy",
+     "Inferno"
+    ]
+   },
+   {
+    "name": "The Iliad",
+    "tier": "gelo",
+    "aliases": [
+     "Iliad"
+    ]
+   },
+   {
+    "name": "Paradise Lost",
+    "tier": "gelo"
+   },
+   {
+    "name": "Candide",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Little Prince",
+    "tier": "gelo",
+    "aliases": [
+     "Little Prince"
+    ]
+   },
+   {
+    "name": "Alice's Adventures in Wonderland",
+    "tier": "gelo",
+    "aliases": [
+     "Alice in Wonderland"
+    ]
+   },
+   {
+    "name": "Peter Pan",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Secret Garden",
+    "tier": "gelo",
+    "aliases": [
+     "Secret Garden"
+    ]
+   },
+   {
+    "name": "Black Beauty",
+    "tier": "gelo"
+   },
+   {
+    "name": "Watership Down",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Wind in the Willows",
+    "tier": "gelo",
+    "aliases": [
+     "Wind in the Willows"
+    ]
+   },
+   {
+    "name": "Fellowship of the Ring",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dune",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gone with the Wind",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tess of the d'Urbervilles",
+    "tier": "gelo",
+    "aliases": [
+     "Tess"
+    ]
+   },
+   {
+    "name": "Far from the Madding Crowd",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vanity Fair",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kidnapped",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ivanhoe",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Last of the Mohicans",
+    "tier": "gelo",
+    "aliases": [
+     "Last of the Mohicans"
+    ]
+   },
+   {
+    "name": "The Jungle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Native Son",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Awakening",
+    "tier": "gelo"
+   },
+   {
+    "name": "Their Eyes Were Watching God",
+    "tier": "gelo"
+   },
+   {
+    "name": "A Clockwork Orange",
+    "tier": "gelo",
+    "aliases": [
+     "Clockwork Orange"
+    ]
+   },
+   {
+    "name": "The Outsiders",
+    "tier": "gelo",
+    "aliases": [
+     "Outsiders"
+    ]
+   },
+   {
+    "name": "The Giver",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Bible",
+   "Harry Potter",
+   "Twilight",
+   "Hamlet",
+   "Romeo and Juliet"
+  ]
+ },
+ {
+  "id": "art-author",
+  "text": "Name a novelist (like Stephen King)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "William Shakespeare",
+    "tier": "alex",
+    "aliases": [
+     "Shakespeare"
+    ]
+   },
+   {
+    "name": "J.K. Rowling",
+    "tier": "alex",
+    "aliases": [
+     "JK Rowling",
+     "Rowling"
+    ]
+   },
+   {
+    "name": "Stephen King",
+    "tier": "meelad"
+   },
+   {
+    "name": "Charles Dickens",
+    "tier": "meelad",
+    "aliases": [
+     "Dickens"
+    ]
+   },
+   {
+    "name": "Jane Austen",
+    "tier": "meelad",
+    "aliases": [
+     "Austen"
+    ]
+   },
+   {
+    "name": "Mark Twain",
+    "tier": "niall",
+    "aliases": [
+     "Twain"
+    ]
+   },
+   {
+    "name": "George Orwell",
+    "tier": "niall",
+    "aliases": [
+     "Orwell"
+    ]
+   },
+   {
+    "name": "Ernest Hemingway",
+    "tier": "niall",
+    "aliases": [
+     "Hemingway"
+    ]
+   },
+   {
+    "name": "J.R.R. Tolkien",
+    "tier": "niall",
+    "aliases": [
+     "Tolkien",
+     "JRR Tolkien"
+    ]
+   },
+   {
+    "name": "Dr. Seuss",
+    "tier": "niall",
+    "aliases": [
+     "Dr Seuss"
+    ]
+   },
+   {
+    "name": "Edgar Allan Poe",
+    "tier": "niall",
+    "aliases": [
+     "Poe"
+    ]
+   },
+   {
+    "name": "Roald Dahl",
+    "tier": "niall",
+    "aliases": [
+     "Dahl"
+    ]
+   },
+   {
+    "name": "F. Scott Fitzgerald",
+    "tier": "ryan",
+    "aliases": [
+     "Fitzgerald",
+     "Scott Fitzgerald"
+    ]
+   },
+   {
+    "name": "Leo Tolstoy",
+    "tier": "ryan",
+    "aliases": [
+     "Tolstoy"
+    ]
+   },
+   {
+    "name": "Fyodor Dostoevsky",
+    "tier": "ryan",
+    "aliases": [
+     "Dostoevsky"
+    ]
+   },
+   {
+    "name": "Agatha Christie",
+    "tier": "ryan",
+    "aliases": [
+     "Christie"
+    ]
+   },
+   {
+    "name": "Margaret Atwood",
+    "tier": "ryan",
+    "aliases": [
+     "Atwood"
+    ]
+   },
+   {
+    "name": "Harper Lee",
+    "tier": "ryan"
+   },
+   {
+    "name": "John Steinbeck",
+    "tier": "ryan",
+    "aliases": [
+     "Steinbeck"
+    ]
+   },
+   {
+    "name": "Oscar Wilde",
+    "tier": "ryan",
+    "aliases": [
+     "Wilde"
+    ]
+   },
+   {
+    "name": "C.S. Lewis",
+    "tier": "ryan",
+    "aliases": [
+     "CS Lewis"
+    ]
+   },
+   {
+    "name": "Homer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Virginia Woolf",
+    "tier": "ryan",
+    "aliases": [
+     "Woolf"
+    ]
+   },
+   {
+    "name": "Mary Shelley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Emily Bronte",
+    "tier": "ryan"
+   },
+   {
+    "name": "Charlotte Bronte",
+    "tier": "ryan"
+   },
+   {
+    "name": "Victor Hugo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Toni Morrison",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maya Angelou",
+    "tier": "ryan"
+   },
+   {
+    "name": "George R.R. Martin",
+    "tier": "ryan",
+    "aliases": [
+     "George RR Martin"
+    ]
+   },
+   {
+    "name": "Rick Riordan",
+    "tier": "ryan",
+    "aliases": [
+     "Riordan"
+    ]
+   },
+   {
+    "name": "Suzanne Collins",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dan Brown",
+    "tier": "ryan"
+   },
+   {
+    "name": "John Green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Colleen Hoover",
+    "tier": "ryan"
+   },
+   {
+    "name": "James Joyce",
+    "tier": "triston",
+    "aliases": [
+     "Joyce"
+    ]
+   },
+   {
+    "name": "Herman Melville",
+    "tier": "gelo",
+    "aliases": [
+     "Melville"
+    ]
+   },
+   {
+    "name": "Nathaniel Hawthorne",
+    "tier": "gelo",
+    "aliases": [
+     "Hawthorne"
+    ]
+   },
+   {
+    "name": "Emily Dickinson",
+    "tier": "gelo",
+    "aliases": [
+     "Dickinson"
+    ]
+   },
+   {
+    "name": "Walt Whitman",
+    "tier": "gelo",
+    "aliases": [
+     "Whitman"
+    ]
+   },
+   {
+    "name": "Henry David Thoreau",
+    "tier": "gelo",
+    "aliases": [
+     "Thoreau"
+    ]
+   },
+   {
+    "name": "Ralph Waldo Emerson",
+    "tier": "gelo",
+    "aliases": [
+     "Emerson"
+    ]
+   },
+   {
+    "name": "Jack London",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kurt Vonnegut",
+    "tier": "gelo",
+    "aliases": [
+     "Vonnegut"
+    ]
+   },
+   {
+    "name": "Ray Bradbury",
+    "tier": "gelo",
+    "aliases": [
+     "Bradbury"
+    ]
+   },
+   {
+    "name": "Isaac Asimov",
+    "tier": "gelo",
+    "aliases": [
+     "Asimov"
+    ]
+   },
+   {
+    "name": "Philip K. Dick",
+    "tier": "gelo",
+    "aliases": [
+     "Philip K Dick"
+    ]
+   },
+   {
+    "name": "Frank Herbert",
+    "tier": "gelo",
+    "aliases": [
+     "Herbert"
+    ]
+   },
+   {
+    "name": "Arthur C. Clarke",
+    "tier": "gelo",
+    "aliases": [
+     "Arthur C Clarke"
+    ]
+   },
+   {
+    "name": "H.G. Wells",
+    "tier": "gelo",
+    "aliases": [
+     "HG Wells"
+    ]
+   },
+   {
+    "name": "Jules Verne",
+    "tier": "gelo",
+    "aliases": [
+     "Verne"
+    ]
+   },
+   {
+    "name": "Aldous Huxley",
+    "tier": "gelo",
+    "aliases": [
+     "Huxley"
+    ]
+   },
+   {
+    "name": "William Faulkner",
+    "tier": "gelo",
+    "aliases": [
+     "Faulkner"
+    ]
+   },
+   {
+    "name": "Cormac McCarthy",
+    "tier": "gelo",
+    "aliases": [
+     "McCarthy"
+    ]
+   },
+   {
+    "name": "Salinger",
+    "tier": "gelo",
+    "aliases": [
+     "J.D. Salinger",
+     "JD Salinger"
+    ]
+   },
+   {
+    "name": "Vladimir Nabokov",
+    "tier": "gelo",
+    "aliases": [
+     "Nabokov"
+    ]
+   },
+   {
+    "name": "Franz Kafka",
+    "tier": "gelo",
+    "aliases": [
+     "Kafka"
+    ]
+   },
+   {
+    "name": "Albert Camus",
+    "tier": "gelo",
+    "aliases": [
+     "Camus"
+    ]
+   },
+   {
+    "name": "Jean-Paul Sartre",
+    "tier": "gelo",
+    "aliases": [
+     "Sartre"
+    ]
+   },
+   {
+    "name": "Gabriel Garcia Marquez",
+    "tier": "gelo",
+    "aliases": [
+     "Garcia Marquez"
+    ]
+   },
+   {
+    "name": "Jorge Luis Borges",
+    "tier": "gelo",
+    "aliases": [
+     "Borges"
+    ]
+   },
+   {
+    "name": "Haruki Murakami",
+    "tier": "gelo",
+    "aliases": [
+     "Murakami"
+    ]
+   },
+   {
+    "name": "Chinua Achebe",
+    "tier": "gelo",
+    "aliases": [
+     "Achebe"
+    ]
+   },
+   {
+    "name": "Chimamanda Ngozi Adichie",
+    "tier": "gelo",
+    "aliases": [
+     "Adichie"
+    ]
+   },
+   {
+    "name": "Salman Rushdie",
+    "tier": "gelo",
+    "aliases": [
+     "Rushdie"
+    ]
+   },
+   {
+    "name": "Kazuo Ishiguro",
+    "tier": "gelo",
+    "aliases": [
+     "Ishiguro"
+    ]
+   },
+   {
+    "name": "Ian McEwan",
+    "tier": "gelo",
+    "aliases": [
+     "McEwan"
+    ]
+   },
+   {
+    "name": "Zadie Smith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sylvia Plath",
+    "tier": "gelo",
+    "aliases": [
+     "Plath"
+    ]
+   },
+   {
+    "name": "Dante Alighieri",
+    "tier": "gelo",
+    "aliases": [
+     "Dante"
+    ]
+   },
+   {
+    "name": "Geoffrey Chaucer",
+    "tier": "gelo",
+    "aliases": [
+     "Chaucer"
+    ]
+   },
+   {
+    "name": "John Milton",
+    "tier": "gelo",
+    "aliases": [
+     "Milton"
+    ]
+   },
+   {
+    "name": "Miguel de Cervantes",
+    "tier": "gelo",
+    "aliases": [
+     "Cervantes"
+    ]
+   },
+   {
+    "name": "Alexandre Dumas",
+    "tier": "gelo",
+    "aliases": [
+     "Dumas"
+    ]
+   },
+   {
+    "name": "Gustave Flaubert",
+    "tier": "gelo",
+    "aliases": [
+     "Flaubert"
+    ]
+   },
+   {
+    "name": "Anton Chekhov",
+    "tier": "gelo",
+    "aliases": [
+     "Chekhov"
+    ]
+   },
+   {
+    "name": "Ivan Turgenev",
+    "tier": "gelo",
+    "aliases": [
+     "Turgenev"
+    ]
+   },
+   {
+    "name": "Nikolai Gogol",
+    "tier": "gelo",
+    "aliases": [
+     "Gogol"
+    ]
+   },
+   {
+    "name": "Alexander Pushkin",
+    "tier": "gelo",
+    "aliases": [
+     "Pushkin"
+    ]
+   },
+   {
+    "name": "Thomas Hardy",
+    "tier": "gelo"
+   },
+   {
+    "name": "George Eliot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lewis Carroll",
+    "tier": "gelo",
+    "aliases": [
+     "Carroll"
+    ]
+   },
+   {
+    "name": "Rudyard Kipling",
+    "tier": "gelo",
+    "aliases": [
+     "Kipling"
+    ]
+   },
+   {
+    "name": "Robert Louis Stevenson",
+    "tier": "gelo",
+    "aliases": [
+     "Stevenson"
+    ]
+   },
+   {
+    "name": "Arthur Conan Doyle",
+    "tier": "gelo",
+    "aliases": [
+     "Conan Doyle"
+    ]
+   },
+   {
+    "name": "Bram Stoker",
+    "tier": "gelo",
+    "aliases": [
+     "Stoker"
+    ]
+   },
+   {
+    "name": "Joseph Conrad",
+    "tier": "gelo",
+    "aliases": [
+     "Conrad"
+    ]
+   },
+   {
+    "name": "E.M. Forster",
+    "tier": "gelo",
+    "aliases": [
+     "EM Forster"
+    ]
+   },
+   {
+    "name": "D.H. Lawrence",
+    "tier": "gelo",
+    "aliases": [
+     "DH Lawrence"
+    ]
+   },
+   {
+    "name": "Evelyn Waugh",
+    "tier": "gelo",
+    "aliases": [
+     "Waugh"
+    ]
+   },
+   {
+    "name": "Graham Greene",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ian Fleming",
+    "tier": "gelo",
+    "aliases": [
+     "Fleming"
+    ]
+   },
+   {
+    "name": "John le Carre",
+    "tier": "gelo",
+    "aliases": [
+     "le Carre"
+    ]
+   },
+   {
+    "name": "Terry Pratchett",
+    "tier": "gelo",
+    "aliases": [
+     "Pratchett"
+    ]
+   },
+   {
+    "name": "Neil Gaiman",
+    "tier": "gelo",
+    "aliases": [
+     "Gaiman"
+    ]
+   },
+   {
+    "name": "Douglas Adams",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ursula K. Le Guin",
+    "tier": "gelo",
+    "aliases": [
+     "Le Guin"
+    ]
+   },
+   {
+    "name": "Octavia Butler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brandon Sanderson",
+    "tier": "gelo",
+    "aliases": [
+     "Sanderson"
+    ]
+   },
+   {
+    "name": "Lois Lowry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Judy Blume",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beverly Cleary",
+    "tier": "gelo"
+   },
+   {
+    "name": "E.B. White",
+    "tier": "gelo",
+    "aliases": [
+     "EB White"
+    ]
+   },
+   {
+    "name": "Shel Silverstein",
+    "tier": "gelo"
+   },
+   {
+    "name": "Robert Munsch",
+    "tier": "gelo",
+    "aliases": [
+     "Munsch"
+    ]
+   },
+   {
+    "name": "L.M. Montgomery",
+    "tier": "gelo",
+    "aliases": [
+     "LM Montgomery",
+     "Lucy Maud Montgomery"
+    ]
+   },
+   {
+    "name": "Alice Munro",
+    "tier": "gelo",
+    "aliases": [
+     "Munro"
+    ]
+   },
+   {
+    "name": "Michael Ondaatje",
+    "tier": "gelo",
+    "aliases": [
+     "Ondaatje"
+    ]
+   },
+   {
+    "name": "Yann Martel",
+    "tier": "gelo",
+    "aliases": [
+     "Martel"
+    ]
+   },
+   {
+    "name": "Mordecai Richler",
+    "tier": "gelo",
+    "aliases": [
+     "Richler"
+    ]
+   },
+   {
+    "name": "Farley Mowat",
+    "tier": "gelo",
+    "aliases": [
+     "Mowat"
+    ]
+   },
+   {
+    "name": "Robertson Davies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rupi Kaur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sally Rooney",
+    "tier": "gelo",
+    "aliases": [
+     "Rooney"
+    ]
+   },
+   {
+    "name": "Paulo Coelho",
+    "tier": "gelo",
+    "aliases": [
+     "Coelho"
+    ]
+   },
+   {
+    "name": "James Patterson",
+    "tier": "gelo",
+    "aliases": [
+     "Patterson"
+    ]
+   },
+   {
+    "name": "John Grisham",
+    "tier": "gelo",
+    "aliases": [
+     "Grisham"
+    ]
+   },
+   {
+    "name": "Danielle Steel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nora Roberts",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tom Clancy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Michael Crichton",
+    "tier": "gelo",
+    "aliases": [
+     "Crichton"
+    ]
+   },
+   {
+    "name": "R.L. Stine",
+    "tier": "gelo",
+    "aliases": [
+     "RL Stine"
+    ]
+   },
+   {
+    "name": "Jeff Kinney",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dav Pilkey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sarah J. Maas",
+    "tier": "gelo",
+    "aliases": [
+     "Sarah J Maas"
+    ]
+   },
+   {
+    "name": "Stephenie Meyer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Veronica Roth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Khaled Hosseini",
+    "tier": "gelo",
+    "aliases": [
+     "Hosseini"
+    ]
+   },
+   {
+    "name": "Yuval Noah Harari",
+    "tier": "gelo",
+    "aliases": [
+     "Harari"
+    ]
+   },
+   {
+    "name": "Malcolm Gladwell",
+    "tier": "gelo",
+    "aliases": [
+     "Gladwell"
+    ]
+   },
+   {
+    "name": "Sun Tzu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plato",
+    "tier": "gelo"
+   },
+   {
+    "name": "Confucius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Machiavelli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Voltaire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rousseau",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goethe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Friedrich Nietzsche",
+    "tier": "gelo",
+    "aliases": [
+     "Nietzsche"
+    ]
+   }
+  ],
+  "reject": [
+   "Author"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "art-landmark",
+  "text": "Name a UNESCO World Heritage Site (like the Great Wall of China)",
+  "answers": [
+   {
+    "name": "Great Wall of China",
+    "tier": "alex",
+    "aliases": [
+     "Great Wall",
+     "The Great Wall"
+    ]
+   },
+   {
+    "name": "Taj Mahal",
+    "tier": "alex"
+   },
+   {
+    "name": "Statue of Liberty",
+    "tier": "alex"
+   },
+   {
+    "name": "Machu Picchu",
+    "tier": "alex"
+   },
+   {
+    "name": "Pyramids of Giza",
+    "tier": "alex",
+    "aliases": [
+     "Pyramids",
+     "Great Pyramid of Giza",
+     "Giza pyramids"
+    ]
+   },
+   {
+    "name": "Stonehenge",
+    "tier": "meelad"
+   },
+   {
+    "name": "Colosseum",
+    "tier": "meelad",
+    "aliases": [
+     "Historic Centre of Rome"
+    ]
+   },
+   {
+    "name": "Grand Canyon",
+    "tier": "meelad",
+    "aliases": [
+     "Grand Canyon National Park"
+    ]
+   },
+   {
+    "name": "Great Barrier Reef",
+    "tier": "meelad"
+   },
+   {
+    "name": "Acropolis",
+    "tier": "meelad",
+    "aliases": [
+     "Acropolis of Athens",
+     "Parthenon"
+    ]
+   },
+   {
+    "name": "Angkor Wat",
+    "tier": "meelad",
+    "aliases": [
+     "Angkor"
+    ]
+   },
+   {
+    "name": "Petra",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chichen Itza",
+    "tier": "meelad"
+   },
+   {
+    "name": "Yellowstone",
+    "tier": "meelad",
+    "aliases": [
+     "Yellowstone National Park"
+    ]
+   },
+   {
+    "name": "Galápagos Islands",
+    "tier": "meelad",
+    "aliases": [
+     "Galapagos",
+     "Galapagos Islands"
+    ]
+   },
+   {
+    "name": "Venice",
+    "tier": "meelad",
+    "aliases": [
+     "Venice and its Lagoon"
+    ]
+   },
+   {
+    "name": "Versailles",
+    "tier": "meelad",
+    "aliases": [
+     "Palace of Versailles"
+    ]
+   },
+   {
+    "name": "Vatican City",
+    "tier": "meelad",
+    "aliases": [
+     "Vatican"
+    ]
+   },
+   {
+    "name": "Sydney Opera House",
+    "tier": "meelad"
+   },
+   {
+    "name": "Banff National Park",
+    "tier": "meelad",
+    "aliases": [
+     "Banff",
+     "Canadian Rocky Mountain Parks"
+    ]
+   },
+   {
+    "name": "Kremlin",
+    "tier": "meelad",
+    "aliases": [
+     "Red Square",
+     "Kremlin and Red Square"
+    ]
+   },
+   {
+    "name": "Forbidden City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Alhambra",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mont-Saint-Michel",
+    "tier": "meelad",
+    "aliases": [
+     "Mont Saint Michel"
+    ]
+   },
+   {
+    "name": "Old Quebec",
+    "tier": "meelad",
+    "aliases": [
+     "Historic District of Old Québec",
+     "Quebec City"
+    ]
+   },
+   {
+    "name": "Rideau Canal",
+    "tier": "meelad"
+   },
+   {
+    "name": "Easter Island",
+    "tier": "meelad",
+    "aliases": [
+     "Rapa Nui"
+    ]
+   },
+   {
+    "name": "Serengeti",
+    "tier": "meelad",
+    "aliases": [
+     "Serengeti National Park"
+    ]
+   },
+   {
+    "name": "Victoria Falls",
+    "tier": "meelad"
+   },
+   {
+    "name": "Everglades",
+    "tier": "meelad",
+    "aliases": [
+     "Everglades National Park"
+    ]
+   },
+   {
+    "name": "Kilimanjaro",
+    "tier": "meelad",
+    "aliases": [
+     "Mount Kilimanjaro",
+     "Kilimanjaro National Park"
+    ]
+   },
+   {
+    "name": "Terracotta Army",
+    "tier": "niall",
+    "aliases": [
+     "Mausoleum of the First Qin Emperor"
+    ]
+   },
+   {
+    "name": "Mount Fuji",
+    "tier": "niall",
+    "aliases": [
+     "Fuji"
+    ]
+   },
+   {
+    "name": "Hagia Sophia",
+    "tier": "niall",
+    "aliases": [
+     "Historic Areas of Istanbul",
+     "Istanbul"
+    ]
+   },
+   {
+    "name": "Persepolis",
+    "tier": "niall"
+   },
+   {
+    "name": "Pompeii",
+    "tier": "niall"
+   },
+   {
+    "name": "Ha Long Bay",
+    "tier": "niall",
+    "aliases": [
+     "Halong Bay"
+    ]
+   },
+   {
+    "name": "Teotihuacan",
+    "tier": "niall"
+   },
+   {
+    "name": "Borobudur",
+    "tier": "niall"
+   },
+   {
+    "name": "Dubrovnik",
+    "tier": "niall"
+   },
+   {
+    "name": "Prague",
+    "tier": "niall",
+    "aliases": [
+     "Historic Centre of Prague"
+    ]
+   },
+   {
+    "name": "Florence",
+    "tier": "niall",
+    "aliases": [
+     "Historic Centre of Florence"
+    ]
+   },
+   {
+    "name": "Cologne Cathedral",
+    "tier": "niall"
+   },
+   {
+    "name": "Notre-Dame",
+    "tier": "niall",
+    "aliases": [
+     "Paris, Banks of the Seine"
+    ]
+   },
+   {
+    "name": "Tower of London",
+    "tier": "niall"
+   },
+   {
+    "name": "Westminster",
+    "tier": "niall",
+    "aliases": [
+     "Palace of Westminster",
+     "Westminster Abbey"
+    ]
+   },
+   {
+    "name": "Edinburgh",
+    "tier": "niall",
+    "aliases": [
+     "Old and New Towns of Edinburgh"
+    ]
+   },
+   {
+    "name": "Bath",
+    "tier": "niall",
+    "aliases": [
+     "City of Bath"
+    ]
+   },
+   {
+    "name": "Abu Simbel",
+    "tier": "niall"
+   },
+   {
+    "name": "Valley of the Kings",
+    "tier": "niall",
+    "aliases": [
+     "Thebes",
+     "Luxor"
+    ]
+   },
+   {
+    "name": "Iguazu Falls",
+    "tier": "niall",
+    "aliases": [
+     "Iguazu National Park"
+    ]
+   },
+   {
+    "name": "Cappadocia",
+    "tier": "niall",
+    "aliases": [
+     "Göreme National Park"
+    ]
+   },
+   {
+    "name": "Uluru",
+    "tier": "niall",
+    "aliases": [
+     "Uluru-Kata Tjuta"
+    ]
+   },
+   {
+    "name": "Kakadu",
+    "tier": "niall"
+   },
+   {
+    "name": "Yosemite",
+    "tier": "niall",
+    "aliases": [
+     "Yosemite National Park"
+    ]
+   },
+   {
+    "name": "Redwood National Park",
+    "tier": "niall",
+    "aliases": [
+     "Redwoods"
+    ]
+   },
+   {
+    "name": "Mesa Verde",
+    "tier": "niall"
+   },
+   {
+    "name": "Independence Hall",
+    "tier": "niall"
+   },
+   {
+    "name": "L'Anse aux Meadows",
+    "tier": "niall"
+   },
+   {
+    "name": "Gros Morne",
+    "tier": "niall",
+    "aliases": [
+     "Gros Morne National Park"
+    ]
+   },
+   {
+    "name": "Dinosaur Provincial Park",
+    "tier": "niall"
+   },
+   {
+    "name": "Head-Smashed-In Buffalo Jump",
+    "tier": "niall"
+   },
+   {
+    "name": "Nahanni",
+    "tier": "niall",
+    "aliases": [
+     "Nahanni National Park"
+    ]
+   },
+   {
+    "name": "Lunenburg",
+    "tier": "niall",
+    "aliases": [
+     "Old Town Lunenburg"
+    ]
+   },
+   {
+    "name": "Joggins Fossil Cliffs",
+    "tier": "niall"
+   },
+   {
+    "name": "Mistaken Point",
+    "tier": "niall"
+   },
+   {
+    "name": "Tikal",
+    "tier": "niall"
+   },
+   {
+    "name": "Great Zimbabwe",
+    "tier": "niall"
+   },
+   {
+    "name": "Timbuktu",
+    "tier": "niall"
+   },
+   {
+    "name": "Lalibela",
+    "tier": "niall"
+   },
+   {
+    "name": "Robben Island",
+    "tier": "niall"
+   },
+   {
+    "name": "Ngorongoro",
+    "tier": "niall"
+   },
+   {
+    "name": "Komodo National Park",
+    "tier": "niall",
+    "aliases": [
+     "Komodo"
+    ]
+   },
+   {
+    "name": "Sagrada Família",
+    "tier": "niall",
+    "aliases": [
+     "Works of Antoni Gaudí"
+    ]
+   },
+   {
+    "name": "Pisa",
+    "tier": "niall",
+    "aliases": [
+     "Piazza del Duomo, Pisa",
+     "Leaning Tower of Pisa"
+    ]
+   },
+   {
+    "name": "Amalfi Coast",
+    "tier": "niall"
+   },
+   {
+    "name": "Cinque Terre",
+    "tier": "niall"
+   },
+   {
+    "name": "Meteora",
+    "tier": "niall"
+   },
+   {
+    "name": "Delphi",
+    "tier": "niall"
+   },
+   {
+    "name": "Olympia",
+    "tier": "niall"
+   },
+   {
+    "name": "Mount Athos",
+    "tier": "niall"
+   },
+   {
+    "name": "Auschwitz",
+    "tier": "niall",
+    "aliases": [
+     "Auschwitz-Birkenau"
+    ]
+   },
+   {
+    "name": "Hiroshima Peace Memorial",
+    "tier": "niall",
+    "aliases": [
+     "Genbaku Dome"
+    ]
+   },
+   {
+    "name": "Himeji Castle",
+    "tier": "niall"
+   },
+   {
+    "name": "Kyoto",
+    "tier": "niall",
+    "aliases": [
+     "Historic Monuments of Ancient Kyoto"
+    ]
+   },
+   {
+    "name": "Potala Palace",
+    "tier": "niall"
+   },
+   {
+    "name": "Summer Palace",
+    "tier": "niall"
+   },
+   {
+    "name": "Temple of Heaven",
+    "tier": "niall"
+   },
+   {
+    "name": "Bagan",
+    "tier": "niall"
+   },
+   {
+    "name": "Ellora Caves",
+    "tier": "niall"
+   },
+   {
+    "name": "Ajanta Caves",
+    "tier": "niall"
+   },
+   {
+    "name": "Red Fort",
+    "tier": "niall"
+   },
+   {
+    "name": "Qutub Minar",
+    "tier": "niall",
+    "aliases": [
+     "Qutb Minar"
+    ]
+   },
+   {
+    "name": "Hampi",
+    "tier": "niall"
+   },
+   {
+    "name": "Sigiriya",
+    "tier": "niall"
+   },
+   {
+    "name": "Lake Baikal",
+    "tier": "niall"
+   },
+   {
+    "name": "Jungfrau",
+    "tier": "niall",
+    "aliases": [
+     "Swiss Alps Jungfrau-Aletsch"
+    ]
+   },
+   {
+    "name": "Dolomites",
+    "tier": "niall"
+   },
+   {
+    "name": "Plitvice Lakes",
+    "tier": "niall",
+    "aliases": [
+     "Plitvice"
+    ]
+   },
+   {
+    "name": "Wadden Sea",
+    "tier": "niall"
+   },
+   {
+    "name": "Giant's Causeway",
+    "tier": "niall"
+   },
+   {
+    "name": "Skellig Michael",
+    "tier": "niall"
+   },
+   {
+    "name": "Brú na Bóinne",
+    "tier": "niall",
+    "aliases": [
+     "Newgrange"
+    ]
+   },
+   {
+    "name": "Göbekli Tepe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nan Madol",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rock Islands",
+    "tier": "ryan",
+    "aliases": [
+     "Rock Islands Southern Lagoon"
+    ]
+   },
+   {
+    "name": "Socotra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tsingy de Bemaraha",
+    "tier": "ryan"
+   },
+   {
+    "name": "Okavango Delta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ennedi Massif",
+    "tier": "ryan"
+   },
+   {
+    "name": "SGang Gwaay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wood Buffalo National Park",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kluane",
+    "tier": "ryan"
+   },
+   {
+    "name": "Waterton Glacier",
+    "tier": "ryan",
+    "aliases": [
+     "Waterton Lakes"
+    ]
+   },
+   {
+    "name": "Miguasha",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pimachiowin Aki",
+    "tier": "ryan"
+   },
+   {
+    "name": "Writing-on-Stone",
+    "tier": "ryan",
+    "aliases": [
+     "Áísínai'pi"
+    ]
+   },
+   {
+    "name": "Landscape of Grand Pré",
+    "tier": "ryan",
+    "aliases": [
+     "Grand Pré"
+    ]
+   },
+   {
+    "name": "Red Bay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tr'ondëk-Klondike",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anticosti",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cahokia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chaco Canyon",
+    "tier": "ryan",
+    "aliases": [
+     "Chaco Culture"
+    ]
+   },
+   {
+    "name": "Poverty Point",
+    "tier": "ryan"
+   },
+   {
+    "name": "Taos Pueblo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carlsbad Caverns",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mammoth Cave",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hawaii Volcanoes",
+    "tier": "ryan"
+   },
+   {
+    "name": "Papahānaumokuākea",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sian Ka'an",
+    "tier": "ryan"
+   },
+   {
+    "name": "Monte Albán",
+    "tier": "ryan"
+   },
+   {
+    "name": "Palenque",
+    "tier": "ryan"
+   },
+   {
+    "name": "Uxmal",
+    "tier": "ryan"
+   },
+   {
+    "name": "Copán",
+    "tier": "ryan"
+   },
+   {
+    "name": "Caral",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chan Chan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nazca Lines",
+    "tier": "ryan",
+    "aliases": [
+     "Lines and Geoglyphs of Nasca"
+    ]
+   },
+   {
+    "name": "Potosí",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ouro Preto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brasília",
+    "tier": "ryan"
+   },
+   {
+    "name": "Valparaíso",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rila Monastery",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kizhi Pogost",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bryggen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Urnes Stave Church",
+    "tier": "ryan"
+   },
+   {
+    "name": "Skara Brae",
+    "tier": "ryan",
+    "aliases": [
+     "Heart of Neolithic Orkney"
+    ]
+   },
+   {
+    "name": "St Kilda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hadrian's Wall",
+    "tier": "ryan",
+    "aliases": [
+     "Frontiers of the Roman Empire"
+    ]
+   }
+  ],
+  "when": "current",
+  "reject": [
+   "Eiffel Tower",
+   "CN Tower",
+   "Empire State Building",
+   "Burj Khalifa",
+   "Golden Gate Bridge"
+  ]
+ },
+ {
+  "id": "art-poet",
+  "text": "Name a poet (like Robert Frost)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "William Shakespeare",
+    "tier": "alex",
+    "aliases": [
+     "Shakespeare"
+    ]
+   },
+   {
+    "name": "Robert Frost",
+    "tier": "alex",
+    "aliases": [
+     "Frost"
+    ]
+   },
+   {
+    "name": "Edgar Allan Poe",
+    "tier": "meelad",
+    "aliases": [
+     "Poe"
+    ]
+   },
+   {
+    "name": "Maya Angelou",
+    "tier": "meelad",
+    "aliases": [
+     "Angelou"
+    ]
+   },
+   {
+    "name": "Emily Dickinson",
+    "tier": "meelad",
+    "aliases": [
+     "Dickinson"
+    ]
+   },
+   {
+    "name": "Shel Silverstein",
+    "tier": "niall",
+    "aliases": [
+     "Silverstein"
+    ]
+   },
+   {
+    "name": "Walt Whitman",
+    "tier": "niall",
+    "aliases": [
+     "Whitman"
+    ]
+   },
+   {
+    "name": "Dr. Seuss",
+    "tier": "niall",
+    "aliases": [
+     "Dr Seuss"
+    ]
+   },
+   {
+    "name": "Langston Hughes",
+    "tier": "niall",
+    "aliases": [
+     "Hughes"
+    ]
+   },
+   {
+    "name": "Rupi Kaur",
+    "tier": "niall"
+   },
+   {
+    "name": "William Wordsworth",
+    "tier": "ryan",
+    "aliases": [
+     "Wordsworth"
+    ]
+   },
+   {
+    "name": "John Keats",
+    "tier": "ryan",
+    "aliases": [
+     "Keats"
+    ]
+   },
+   {
+    "name": "Lord Byron",
+    "tier": "ryan",
+    "aliases": [
+     "Byron"
+    ]
+   },
+   {
+    "name": "Percy Bysshe Shelley",
+    "tier": "ryan",
+    "aliases": [
+     "Percy Shelley"
+    ]
+   },
+   {
+    "name": "Homer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dante",
+    "tier": "ryan",
+    "aliases": [
+     "Dante Alighieri"
+    ]
+   },
+   {
+    "name": "Rumi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sylvia Plath",
+    "tier": "ryan",
+    "aliases": [
+     "Plath"
+    ]
+   },
+   {
+    "name": "T.S. Eliot",
+    "tier": "ryan",
+    "aliases": [
+     "TS Eliot"
+    ]
+   },
+   {
+    "name": "Pablo Neruda",
+    "tier": "ryan",
+    "aliases": [
+     "Neruda"
+    ]
+   },
+   {
+    "name": "Robert Burns",
+    "tier": "ryan",
+    "aliases": [
+     "Burns"
+    ]
+   },
+   {
+    "name": "William Blake",
+    "tier": "ryan",
+    "aliases": [
+     "Blake"
+    ]
+   },
+   {
+    "name": "Amanda Gorman",
+    "tier": "ryan"
+   },
+   {
+    "name": "E.E. Cummings",
+    "tier": "ryan",
+    "aliases": [
+     "EE Cummings",
+     "e e cummings"
+    ]
+   },
+   {
+    "name": "Dylan Thomas",
+    "tier": "ryan"
+   },
+   {
+    "name": "John McCrae",
+    "tier": "triston"
+   },
+   {
+    "name": "Samuel Taylor Coleridge",
+    "tier": "gelo",
+    "aliases": [
+     "Coleridge"
+    ]
+   },
+   {
+    "name": "Alfred Lord Tennyson",
+    "tier": "gelo",
+    "aliases": [
+     "Tennyson"
+    ]
+   },
+   {
+    "name": "Elizabeth Barrett Browning",
+    "tier": "gelo"
+   },
+   {
+    "name": "Robert Browning",
+    "tier": "gelo"
+   },
+   {
+    "name": "Christina Rossetti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gerard Manley Hopkins",
+    "tier": "gelo",
+    "aliases": [
+     "Hopkins"
+    ]
+   },
+   {
+    "name": "W.B. Yeats",
+    "tier": "gelo",
+    "aliases": [
+     "Yeats",
+     "WB Yeats"
+    ]
+   },
+   {
+    "name": "Seamus Heaney",
+    "tier": "gelo",
+    "aliases": [
+     "Heaney"
+    ]
+   },
+   {
+    "name": "Ted Hughes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Philip Larkin",
+    "tier": "gelo",
+    "aliases": [
+     "Larkin"
+    ]
+   },
+   {
+    "name": "W.H. Auden",
+    "tier": "gelo",
+    "aliases": [
+     "Auden",
+     "WH Auden"
+    ]
+   },
+   {
+    "name": "Wilfred Owen",
+    "tier": "gelo",
+    "aliases": [
+     "Owen"
+    ]
+   },
+   {
+    "name": "Siegfried Sassoon",
+    "tier": "gelo",
+    "aliases": [
+     "Sassoon"
+    ]
+   },
+   {
+    "name": "Rupert Brooke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rudyard Kipling",
+    "tier": "gelo",
+    "aliases": [
+     "Kipling"
+    ]
+   },
+   {
+    "name": "John Donne",
+    "tier": "gelo",
+    "aliases": [
+     "Donne"
+    ]
+   },
+   {
+    "name": "John Milton",
+    "tier": "gelo",
+    "aliases": [
+     "Milton"
+    ]
+   },
+   {
+    "name": "Geoffrey Chaucer",
+    "tier": "gelo",
+    "aliases": [
+     "Chaucer"
+    ]
+   },
+   {
+    "name": "Edmund Spenser",
+    "tier": "gelo",
+    "aliases": [
+     "Spenser"
+    ]
+   },
+   {
+    "name": "Alexander Pope",
+    "tier": "gelo",
+    "aliases": [
+     "Pope"
+    ]
+   },
+   {
+    "name": "Andrew Marvell",
+    "tier": "gelo",
+    "aliases": [
+     "Marvell"
+    ]
+   },
+   {
+    "name": "Ezra Pound",
+    "tier": "gelo",
+    "aliases": [
+     "Pound"
+    ]
+   },
+   {
+    "name": "Wallace Stevens",
+    "tier": "gelo"
+   },
+   {
+    "name": "William Carlos Williams",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carl Sandburg",
+    "tier": "gelo",
+    "aliases": [
+     "Sandburg"
+    ]
+   },
+   {
+    "name": "Allen Ginsberg",
+    "tier": "gelo",
+    "aliases": [
+     "Ginsberg"
+    ]
+   },
+   {
+    "name": "Jack Kerouac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charles Bukowski",
+    "tier": "gelo",
+    "aliases": [
+     "Bukowski"
+    ]
+   },
+   {
+    "name": "Anne Sexton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elizabeth Bishop",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mary Oliver",
+    "tier": "gelo"
+   },
+   {
+    "name": "Billy Collins",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gwendolyn Brooks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Audre Lorde",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ocean Vuong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Louise Gluck",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rainer Maria Rilke",
+    "tier": "gelo",
+    "aliases": [
+     "Rilke"
+    ]
+   },
+   {
+    "name": "Charles Baudelaire",
+    "tier": "gelo",
+    "aliases": [
+     "Baudelaire"
+    ]
+   },
+   {
+    "name": "Arthur Rimbaud",
+    "tier": "gelo",
+    "aliases": [
+     "Rimbaud"
+    ]
+   },
+   {
+    "name": "Paul Verlaine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Victor Hugo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Johann Wolfgang von Goethe",
+    "tier": "gelo",
+    "aliases": [
+     "Goethe"
+    ]
+   },
+   {
+    "name": "Alexander Pushkin",
+    "tier": "gelo",
+    "aliases": [
+     "Pushkin"
+    ]
+   },
+   {
+    "name": "Anna Akhmatova",
+    "tier": "gelo",
+    "aliases": [
+     "Akhmatova"
+    ]
+   },
+   {
+    "name": "Federico Garcia Lorca",
+    "tier": "gelo",
+    "aliases": [
+     "Lorca"
+    ]
+   },
+   {
+    "name": "Octavio Paz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rabindranath Tagore",
+    "tier": "gelo",
+    "aliases": [
+     "Tagore"
+    ]
+   },
+   {
+    "name": "Kahlil Gibran",
+    "tier": "gelo",
+    "aliases": [
+     "Gibran"
+    ]
+   },
+   {
+    "name": "Hafez",
+    "tier": "gelo"
+   },
+   {
+    "name": "Omar Khayyam",
+    "tier": "gelo",
+    "aliases": [
+     "Khayyam"
+    ]
+   },
+   {
+    "name": "Li Bai",
+    "tier": "gelo",
+    "aliases": [
+     "Li Po"
+    ]
+   },
+   {
+    "name": "Du Fu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Matsuo Basho",
+    "tier": "gelo",
+    "aliases": [
+     "Basho"
+    ]
+   },
+   {
+    "name": "Sappho",
+    "tier": "gelo"
+   },
+   {
+    "name": "Virgil",
+    "tier": "gelo",
+    "aliases": [
+     "Vergil"
+    ]
+   },
+   {
+    "name": "Ovid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horace",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leonard Cohen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Margaret Atwood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Michael Ondaatje",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pauline Johnson",
+    "tier": "gelo",
+    "aliases": [
+     "E. Pauline Johnson"
+    ]
+   },
+   {
+    "name": "Robert Service",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anne Carson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dionne Brand",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atticus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lang Leav",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edward Lear",
+    "tier": "gelo",
+    "aliases": [
+     "Lear"
+    ]
+   },
+   {
+    "name": "Lewis Carroll",
+    "tier": "gelo",
+    "aliases": [
+     "Carroll"
+    ]
+   },
+   {
+    "name": "Ogden Nash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Henry Wadsworth Longfellow",
+    "tier": "gelo",
+    "aliases": [
+     "Longfellow"
+    ]
+   },
+   {
+    "name": "Oliver Wendell Holmes",
+    "tier": "gelo"
+   },
+   {
+    "name": "John Greenleaf Whittier",
+    "tier": "gelo"
+   },
+   {
+    "name": "Emma Lazarus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phillis Wheatley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paul Laurence Dunbar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joy Harjo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tupac Shakur",
+    "tier": "gelo",
+    "aliases": [
+     "Tupac"
+    ]
+   }
+  ],
+  "reject": [
+   "Poem"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "art-musical",
+  "text": "Name a stage musical (like Hamilton)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Hamilton",
+    "tier": "alex"
+   },
+   {
+    "name": "The Phantom of the Opera",
+    "tier": "alex",
+    "aliases": [
+     "Phantom of the Opera",
+     "Phantom"
+    ]
+   },
+   {
+    "name": "Les Miserables",
+    "tier": "meelad",
+    "aliases": [
+     "Les Mis"
+    ]
+   },
+   {
+    "name": "Wicked",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cats",
+    "tier": "meelad"
+   },
+   {
+    "name": "The Lion King",
+    "tier": "meelad",
+    "aliases": [
+     "Lion King"
+    ]
+   },
+   {
+    "name": "Mamma Mia!",
+    "tier": "niall",
+    "aliases": [
+     "Mamma Mia"
+    ]
+   },
+   {
+    "name": "Grease",
+    "tier": "niall"
+   },
+   {
+    "name": "Chicago",
+    "tier": "niall"
+   },
+   {
+    "name": "Rent",
+    "tier": "niall"
+   },
+   {
+    "name": "Mean Girls",
+    "tier": "niall"
+   },
+   {
+    "name": "Hairspray",
+    "tier": "niall"
+   },
+   {
+    "name": "Dear Evan Hansen",
+    "tier": "niall"
+   },
+   {
+    "name": "Six",
+    "tier": "niall"
+   },
+   {
+    "name": "West Side Story",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Sound of Music",
+    "tier": "ryan",
+    "aliases": [
+     "Sound of Music"
+    ]
+   },
+   {
+    "name": "Annie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cabaret",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fiddler on the Roof",
+    "tier": "ryan"
+   },
+   {
+    "name": "Into the Woods",
+    "tier": "ryan"
+   },
+   {
+    "name": "Matilda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Book of Mormon",
+    "tier": "ryan",
+    "aliases": [
+     "The Book of Mormon"
+    ]
+   },
+   {
+    "name": "Beauty and the Beast",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aladdin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Frozen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moulin Rouge!",
+    "tier": "ryan",
+    "aliases": [
+     "Moulin Rouge"
+    ]
+   },
+   {
+    "name": "Hadestown",
+    "tier": "ryan"
+   },
+   {
+    "name": "Come From Away",
+    "tier": "ryan"
+   },
+   {
+    "name": "Heathers",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jesus Christ Superstar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Joseph and the Amazing Technicolor Dreamcoat",
+    "tier": "ryan",
+    "aliases": [
+     "Joseph"
+    ]
+   },
+   {
+    "name": "Mary Poppins",
+    "tier": "ryan"
+   },
+   {
+    "name": "Waitress",
+    "tier": "ryan"
+   },
+   {
+    "name": "Legally Blonde",
+    "tier": "ryan"
+   },
+   {
+    "name": "Starlight Express",
+    "tier": "triston"
+   },
+   {
+    "name": "Oklahoma!",
+    "tier": "gelo",
+    "aliases": [
+     "Oklahoma"
+    ]
+   },
+   {
+    "name": "Carousel",
+    "tier": "gelo"
+   },
+   {
+    "name": "South Pacific",
+    "tier": "gelo"
+   },
+   {
+    "name": "The King and I",
+    "tier": "gelo",
+    "aliases": [
+     "King and I"
+    ]
+   },
+   {
+    "name": "My Fair Lady",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guys and Dolls",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hello, Dolly!",
+    "tier": "gelo",
+    "aliases": [
+     "Hello Dolly"
+    ]
+   },
+   {
+    "name": "Funny Girl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gypsy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sweeney Todd",
+    "tier": "gelo"
+   },
+   {
+    "name": "Company",
+    "tier": "gelo"
+   },
+   {
+    "name": "Follies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sunday in the Park with George",
+    "tier": "gelo"
+   },
+   {
+    "name": "A Little Night Music",
+    "tier": "gelo"
+   },
+   {
+    "name": "Evita",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miss Saigon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sunset Boulevard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aspects of Love",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chorus Line",
+    "tier": "gelo",
+    "aliases": [
+     "A Chorus Line"
+    ]
+   },
+   {
+    "name": "Pippin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Godspell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hair",
+    "tier": "gelo"
+   },
+   {
+    "name": "Little Shop of Horrors",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Rocky Horror Show",
+    "tier": "gelo",
+    "aliases": [
+     "Rocky Horror"
+    ]
+   },
+   {
+    "name": "Spamalot",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Producers",
+    "tier": "gelo",
+    "aliases": [
+     "Producers"
+    ]
+   },
+   {
+    "name": "Avenue Q",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spring Awakening",
+    "tier": "gelo"
+   },
+   {
+    "name": "Next to Normal",
+    "tier": "gelo"
+   },
+   {
+    "name": "In the Heights",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kinky Boots",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fun Home",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Color Purple",
+    "tier": "gelo"
+   },
+   {
+    "name": "Once",
+    "tier": "gelo"
+   },
+   {
+    "name": "Newsies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Billy Elliot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shrek the Musical",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charlie and the Chocolate Factory",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anastasia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bat Out of Hell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jersey Boys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beautiful",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tina",
+    "tier": "gelo"
+   },
+   {
+    "name": "MJ the Musical",
+    "tier": "gelo"
+   },
+   {
+    "name": "& Juliet",
+    "tier": "gelo",
+    "aliases": [
+     "And Juliet"
+    ]
+   },
+   {
+    "name": "Kimberly Akimbo",
+    "tier": "gelo"
+   },
+   {
+    "name": "SpongeBob the Musical",
+    "tier": "gelo"
+   },
+   {
+    "name": "Back to the Future the Musical",
+    "tier": "gelo"
+   },
+   {
+    "name": "Harry Potter and the Cursed Child",
+    "tier": "gelo",
+    "aliases": [
+     "Cursed Child"
+    ]
+   },
+   {
+    "name": "Mrs. Doubtfire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tootsie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dreamgirls",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ragtime",
+    "tier": "gelo"
+   },
+   {
+    "name": "Man of La Mancha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Camelot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brigadoon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kiss Me, Kate",
+    "tier": "gelo",
+    "aliases": [
+     "Kiss Me Kate"
+    ]
+   },
+   {
+    "name": "Anything Goes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Show Boat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Porgy and Bess",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bye Bye Birdie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Damn Yankees",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Music Man",
+    "tier": "gelo",
+    "aliases": [
+     "Music Man"
+    ]
+   },
+   {
+    "name": "How to Succeed in Business Without Really Trying",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thoroughly Modern Millie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Urinetown",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bring It On",
+    "tier": "gelo"
+   },
+   {
+    "name": "Be More Chill",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Last Five Years",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tick, Tick... Boom!",
+    "tier": "gelo",
+    "aliases": [
+     "Tick Tick Boom"
+    ]
+   },
+   {
+    "name": "Sweet Charity",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jagged Little Pill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Suffs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maybe Happy Ending",
+    "tier": "gelo"
+   },
+   {
+    "name": "Death Becomes Her",
+    "tier": "gelo"
+   },
+   {
+    "name": "Operation Mincemeat",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Musical",
+   "Opera",
+   "Ballet",
+   "Concert"
+  ]
+ }
+]

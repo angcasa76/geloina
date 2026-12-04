@@ -1,0 +1,726 @@
+[
+ {
+  "id": "sample-planet-moon",
+  "text": "Name a moon in our solar system",
+  "when": "current",
+  "answers": [
+   {
+    "name": "Miranda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ariel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Umbriel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hyperion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phoebe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iapetus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nereid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deimos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Enceladus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Triton",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oberon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Titania",
+    "tier": "ryan"
+   },
+   {
+    "name": "Callisto",
+    "tier": "niall"
+   },
+   {
+    "name": "Phobos",
+    "tier": "niall"
+   },
+   {
+    "name": "Ganymede",
+    "tier": "meelad"
+   },
+   {
+    "name": "Io",
+    "tier": "meelad"
+   },
+   {
+    "name": "Europa",
+    "tier": "triston"
+   },
+   {
+    "name": "The Moon",
+    "tier": "alex",
+    "aliases": [
+     "Luna",
+     "Earth's moon"
+    ]
+   },
+   {
+    "name": "Titan",
+    "tier": "alex"
+   }
+  ]
+ },
+ {
+  "id": "sample-primary",
+  "text": "Name a colour of the rainbow or a shade of it",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Vermilion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cerulean",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chartreuse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Periwinkle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amaranth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saffron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Turquoise",
+    "tier": "ryan"
+   },
+   {
+    "name": "Magenta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crimson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scarlet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Navy",
+    "tier": "niall",
+    "aliases": [
+     "navy blue"
+    ]
+   },
+   {
+    "name": "Lime",
+    "tier": "niall"
+   },
+   {
+    "name": "Maroon",
+    "tier": "niall"
+   },
+   {
+    "name": "Purple",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pink",
+    "tier": "meelad"
+   },
+   {
+    "name": "Indigo",
+    "tier": "triston"
+   },
+   {
+    "name": "Red",
+    "tier": "alex"
+   },
+   {
+    "name": "Orange",
+    "tier": "alex"
+   },
+   {
+    "name": "Yellow",
+    "tier": "alex"
+   },
+   {
+    "name": "Green",
+    "tier": "alex"
+   },
+   {
+    "name": "Blue",
+    "tier": "alex"
+   },
+   {
+    "name": "Violet",
+    "tier": "alex"
+   }
+  ]
+ },
+ {
+  "id": "sample-chess",
+  "text": "Name a chess term",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Rank",
+    "tier": "gelo"
+   },
+   {
+    "name": "File",
+    "tier": "gelo"
+   },
+   {
+    "name": "En passant",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zugzwang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fianchetto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zwischenzug",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gambit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fork",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skewer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Castling",
+    "tier": "ryan",
+    "aliases": [
+     "castle"
+    ]
+   },
+   {
+    "name": "Stalemate",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rook",
+    "tier": "niall",
+    "aliases": [
+     "castle piece"
+    ]
+   },
+   {
+    "name": "Bishop",
+    "tier": "niall"
+   },
+   {
+    "name": "Knight",
+    "tier": "niall"
+   },
+   {
+    "name": "Pawn",
+    "tier": "meelad"
+   },
+   {
+    "name": "Queen",
+    "tier": "meelad"
+   },
+   {
+    "name": "Checkmate",
+    "tier": "triston",
+    "aliases": [
+     "mate"
+    ]
+   },
+   {
+    "name": "King",
+    "tier": "alex"
+   },
+   {
+    "name": "Check",
+    "tier": "alex"
+   },
+   {
+    "name": "Board",
+    "tier": "alex"
+   }
+  ]
+ },
+ {
+  "id": "sample-instrument",
+  "text": "Name a string instrument",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Sitar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lyre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oud",
+    "tier": "gelo"
+   },
+   {
+    "name": "Balalaika",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lute",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zither",
+    "tier": "gelo"
+   },
+   {
+    "name": "Koto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dulcimer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bouzouki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Harp",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mandolin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Banjo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ukulele",
+    "tier": "ryan",
+    "aliases": [
+     "uke"
+    ]
+   },
+   {
+    "name": "Double bass",
+    "tier": "niall",
+    "aliases": [
+     "bass",
+     "upright bass"
+    ]
+   },
+   {
+    "name": "Viola",
+    "tier": "niall"
+   },
+   {
+    "name": "Cello",
+    "tier": "meelad",
+    "aliases": [
+     "violoncello"
+    ]
+   },
+   {
+    "name": "Harpsichord",
+    "tier": "triston"
+   },
+   {
+    "name": "Guitar",
+    "tier": "alex"
+   },
+   {
+    "name": "Violin",
+    "tier": "alex",
+    "aliases": [
+     "fiddle"
+    ]
+   },
+   {
+    "name": "Piano",
+    "tier": "alex"
+   }
+  ]
+ },
+ {
+  "id": "sample-bone",
+  "text": "Name a bone in the human body",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Hyoid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scaphoid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stapes",
+    "tier": "gelo",
+    "aliases": [
+     "stirrup"
+    ]
+   },
+   {
+    "name": "Incus",
+    "tier": "gelo",
+    "aliases": [
+     "anvil"
+    ]
+   },
+   {
+    "name": "Malleus",
+    "tier": "gelo",
+    "aliases": [
+     "hammer"
+    ]
+   },
+   {
+    "name": "Coccyx",
+    "tier": "gelo",
+    "aliases": [
+     "tailbone"
+    ]
+   },
+   {
+    "name": "Sacrum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Patella",
+    "tier": "gelo",
+    "aliases": [
+     "kneecap"
+    ]
+   },
+   {
+    "name": "Clavicle",
+    "tier": "ryan",
+    "aliases": [
+     "collarbone"
+    ]
+   },
+   {
+    "name": "Scapula",
+    "tier": "ryan",
+    "aliases": [
+     "shoulder blade"
+    ]
+   },
+   {
+    "name": "Sternum",
+    "tier": "ryan",
+    "aliases": [
+     "breastbone"
+    ]
+   },
+   {
+    "name": "Mandible",
+    "tier": "ryan",
+    "aliases": [
+     "jaw",
+     "jawbone"
+    ]
+   },
+   {
+    "name": "Tibia",
+    "tier": "niall",
+    "aliases": [
+     "shin bone",
+     "shinbone"
+    ]
+   },
+   {
+    "name": "Fibula",
+    "tier": "niall"
+   },
+   {
+    "name": "Radius",
+    "tier": "niall"
+   },
+   {
+    "name": "Ulna",
+    "tier": "niall"
+   },
+   {
+    "name": "Humerus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pelvis",
+    "tier": "meelad",
+    "aliases": [
+     "hip bone"
+    ]
+   },
+   {
+    "name": "Femur",
+    "tier": "triston",
+    "aliases": [
+     "thigh bone"
+    ]
+   },
+   {
+    "name": "Skull",
+    "tier": "alex",
+    "aliases": [
+     "cranium"
+    ]
+   },
+   {
+    "name": "Rib",
+    "tier": "alex"
+   },
+   {
+    "name": "Spine",
+    "tier": "alex",
+    "aliases": [
+     "vertebra",
+     "backbone"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sample-cheese",
+  "text": "Name a cheese",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Raclette",
+    "tier": "gelo"
+   },
+   {
+    "name": "Halloumi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manchego",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taleggio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Comte",
+    "tier": "gelo"
+   },
+   {
+    "name": "Emmental",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gruyere",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gouda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Camembert",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ricotta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Parmesan",
+    "tier": "niall",
+    "aliases": [
+     "parmigiano reggiano"
+    ]
+   },
+   {
+    "name": "Feta",
+    "tier": "niall"
+   },
+   {
+    "name": "Provolone",
+    "tier": "niall"
+   },
+   {
+    "name": "Swiss",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mozzarella",
+    "tier": "meelad"
+   },
+   {
+    "name": "Stilton",
+    "tier": "triston"
+   },
+   {
+    "name": "Cheddar",
+    "tier": "alex"
+   },
+   {
+    "name": "American",
+    "tier": "alex"
+   },
+   {
+    "name": "Cream cheese",
+    "tier": "alex"
+   }
+  ]
+ },
+ {
+  "id": "sample-ocean",
+  "text": "Name a sea or ocean",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Sargasso Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coral Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tasman Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bering Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weddell Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ross Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Celebes Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arctic Ocean",
+    "tier": "ryan",
+    "aliases": [
+     "Arctic"
+    ]
+   },
+   {
+    "name": "Southern Ocean",
+    "tier": "ryan",
+    "aliases": [
+     "Antarctic Ocean"
+    ]
+   },
+   {
+    "name": "Caspian Sea",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dead Sea",
+    "tier": "ryan"
+   },
+   {
+    "name": "Red Sea",
+    "tier": "niall"
+   },
+   {
+    "name": "Black Sea",
+    "tier": "niall"
+   },
+   {
+    "name": "North Sea",
+    "tier": "niall"
+   },
+   {
+    "name": "Caribbean Sea",
+    "tier": "meelad",
+    "aliases": [
+     "Caribbean"
+    ]
+   },
+   {
+    "name": "Mediterranean Sea",
+    "tier": "meelad",
+    "aliases": [
+     "Mediterranean"
+    ]
+   },
+   {
+    "name": "Baltic Sea",
+    "tier": "triston"
+   },
+   {
+    "name": "Pacific Ocean",
+    "tier": "alex",
+    "aliases": [
+     "Pacific"
+    ]
+   },
+   {
+    "name": "Atlantic Ocean",
+    "tier": "alex",
+    "aliases": [
+     "Atlantic"
+    ]
+   },
+   {
+    "name": "Indian Ocean",
+    "tier": "alex"
+   }
+  ]
+ }
+]

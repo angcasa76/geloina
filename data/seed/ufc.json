@@ -1,0 +1,430 @@
+[
+ {
+  "id": "ufc-martial-art",
+  "text": "Name a martial art or combat sport (like judo)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Karate",
+    "tier": "alex"
+   },
+   {
+    "name": "Boxing",
+    "tier": "alex"
+   },
+   {
+    "name": "Kung fu",
+    "tier": "alex"
+   },
+   {
+    "name": "Taekwondo",
+    "tier": "meelad",
+    "aliases": [
+     "tae kwon do"
+    ]
+   },
+   {
+    "name": "Judo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jiu-jitsu",
+    "tier": "meelad",
+    "aliases": [
+     "Brazilian jiu-jitsu",
+     "BJJ",
+     "jiu jitsu"
+    ]
+   },
+   {
+    "name": "MMA",
+    "tier": "meelad",
+    "aliases": [
+     "mixed martial arts"
+    ]
+   },
+   {
+    "name": "Wrestling",
+    "tier": "meelad"
+   },
+   {
+    "name": "Kickboxing",
+    "tier": "meelad"
+   },
+   {
+    "name": "Muay Thai",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sumo",
+    "tier": "niall"
+   },
+   {
+    "name": "Fencing",
+    "tier": "niall"
+   },
+   {
+    "name": "Aikido",
+    "tier": "niall"
+   },
+   {
+    "name": "Krav Maga",
+    "tier": "niall"
+   },
+   {
+    "name": "Capoeira",
+    "tier": "niall"
+   },
+   {
+    "name": "Kendo",
+    "tier": "niall"
+   },
+   {
+    "name": "Tai chi",
+    "tier": "niall"
+   },
+   {
+    "name": "Wing Chun",
+    "tier": "niall"
+   },
+   {
+    "name": "Jeet Kune Do",
+    "tier": "niall"
+   },
+   {
+    "name": "Sambo",
+    "tier": "niall"
+   },
+   {
+    "name": "Savate",
+    "tier": "niall"
+   },
+   {
+    "name": "Kenpo",
+    "tier": "niall",
+    "aliases": [
+     "kempo"
+    ]
+   },
+   {
+    "name": "Hapkido",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ninjutsu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Silat",
+    "tier": "ryan",
+    "aliases": [
+     "pencak silat"
+    ]
+   },
+   {
+    "name": "Escrima",
+    "tier": "ryan",
+    "aliases": [
+     "Eskrima",
+     "Arnis",
+     "Kali"
+    ]
+   },
+   {
+    "name": "Lethwei",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shotokan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kyokushin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sanda",
+    "tier": "ryan",
+    "aliases": [
+     "sanshou"
+    ]
+   },
+   {
+    "name": "Catch wrestling",
+    "tier": "ryan"
+   },
+   {
+    "name": "Greco-Roman wrestling",
+    "tier": "ryan"
+   },
+   {
+    "name": "Freestyle wrestling",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lucha libre",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pankration",
+    "tier": "ryan"
+   },
+   {
+    "name": "Iaido",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kyudo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jujutsu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shaolin kung fu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hung Gar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Baguazhang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Xingyiquan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bokator",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dambe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kalaripayattu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vale tudo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Glima",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shuai jiao",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kurash",
+    "tier": "ryan"
+   },
+   {
+    "name": "Systema",
+    "tier": "ryan"
+   },
+   {
+    "name": "Combat sambo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bartitsu",
+    "tier": "triston"
+   },
+   {
+    "name": "Bajiquan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Choy Li Fut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Praying Mantis kung fu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eagle Claw",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monkey kung fu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Drunken boxing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wushu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tang Soo Do",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kuk Sool Won",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ssireum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taekkyon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kudo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shorinji Kempo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goju-ryu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wado-ryu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shito-ryu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uechi-ryu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Okinawan karate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kobudo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bojutsu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Naginatajutsu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sojutsu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kenjutsu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Battodo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Krabi krabong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Muay Boran",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pradal serey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yaw-Yan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Defendo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Combat Hapkido",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kajukenbo",
+    "tier": "gelo"
+   },
+   {
+    "name": "American Kenpo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hwa Rang Do",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gatka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mallakhamb",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pehlwani",
+    "tier": "gelo",
+    "aliases": [
+     "kushti"
+    ]
+   },
+   {
+    "name": "Zurkhaneh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Laamb",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nguni stick fighting",
+    "tier": "gelo"
+   },
+   {
+    "name": "Collar-and-elbow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canne de combat",
+    "tier": "gelo"
+   },
+   {
+    "name": "La Canne",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jogo do pau",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bataireacht",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shin kicking",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Yoga",
+   "Pilates",
+   "Dance"
+  ]
+ }
+]

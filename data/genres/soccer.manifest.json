@@ -1,0 +1,1 @@
+{"prompts":[{"id":"soc-national","text":"Name a country that has played in a men's World Cup","when":"all-time","chunk":"genres/soccer/0.json","variants":[]},{"id":"soc-ballon","text":"Name a Ballon d'Or winner","when":"all-time","chunk":"genres/soccer/0.json","variants":[]}]}

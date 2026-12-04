@@ -1,0 +1,3913 @@
+[
+ {
+  "id": "myth-greek-god",
+  "text": "Name a Greek or Roman god or goddess",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Zeus",
+    "tier": "alex"
+   },
+   {
+    "name": "Poseidon",
+    "tier": "alex"
+   },
+   {
+    "name": "Hades",
+    "tier": "alex"
+   },
+   {
+    "name": "Athena",
+    "tier": "meelad"
+   },
+   {
+    "name": "Apollo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Aphrodite",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ares",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hermes",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hera",
+    "tier": "niall"
+   },
+   {
+    "name": "Artemis",
+    "tier": "niall"
+   },
+   {
+    "name": "Jupiter",
+    "tier": "niall"
+   },
+   {
+    "name": "Mars",
+    "tier": "niall"
+   },
+   {
+    "name": "Venus",
+    "tier": "niall"
+   },
+   {
+    "name": "Neptune",
+    "tier": "niall"
+   },
+   {
+    "name": "Cronus",
+    "tier": "niall",
+    "aliases": [
+     "Kronos"
+    ]
+   },
+   {
+    "name": "Dionysus",
+    "tier": "niall"
+   },
+   {
+    "name": "Hephaestus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Demeter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Persephone",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hestia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mercury",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pluto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Minerva",
+    "tier": "ryan"
+   },
+   {
+    "name": "Diana",
+    "tier": "ryan"
+   },
+   {
+    "name": "Juno",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cupid",
+    "tier": "ryan",
+    "aliases": [
+     "Eros"
+    ]
+   },
+   {
+    "name": "Bacchus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vulcan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Saturn",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gaia",
+    "tier": "ryan",
+    "aliases": [
+     "Gaea"
+    ]
+   },
+   {
+    "name": "Nike",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hercules",
+    "tier": "ryan",
+    "aliases": [
+     "Heracles"
+    ]
+   },
+   {
+    "name": "Janus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hecate",
+    "tier": "triston"
+   },
+   {
+    "name": "Uranus",
+    "tier": "gelo",
+    "aliases": [
+     "Ouranos"
+    ]
+   },
+   {
+    "name": "Rhea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oceanus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tethys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hyperion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Theia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mnemosyne",
+    "tier": "gelo"
+   },
+   {
+    "name": "Themis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prometheus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Epimetheus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atlas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Helios",
+    "tier": "gelo"
+   },
+   {
+    "name": "Selene",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nyx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Erebus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chaos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tartarus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thanatos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hypnos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Morpheus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nemesis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tyche",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hebe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Priapus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Asclepius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Triton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Proteus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nereus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amphitrite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aeolus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boreas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zephyrus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Notus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Metis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dione",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phobos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deimos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Harmonia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Psyche",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ceres",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vesta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fortuna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aurora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sol",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Somnus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Faunus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pomona",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quirinus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Terminus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bellona",
+    "tier": "gelo"
+   },
+   {
+    "name": "Victoria",
+    "tier": "gelo"
+   },
+   {
+    "name": "Proserpina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orcus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dis Pater",
+    "tier": "gelo"
+   },
+   {
+    "name": "Muses",
+    "tier": "gelo",
+    "aliases": [
+     "the Muses"
+    ]
+   },
+   {
+    "name": "Calliope",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fates",
+    "tier": "gelo",
+    "aliases": [
+     "Moirai"
+    ]
+   },
+   {
+    "name": "Furies",
+    "tier": "gelo",
+    "aliases": [
+     "Erinyes"
+    ]
+   },
+   {
+    "name": "Graces",
+    "tier": "gelo",
+    "aliases": [
+     "Charites"
+    ]
+   },
+   {
+    "name": "Hecatoncheires",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "God",
+   "Jesus",
+   "Thor",
+   "Odin"
+  ]
+ },
+ {
+  "id": "myth-norse-other",
+  "text": "Name a god or goddess from any mythology except Greek or Roman (like Thor)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Thor",
+    "tier": "alex"
+   },
+   {
+    "name": "Odin",
+    "tier": "alex"
+   },
+   {
+    "name": "Loki",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ra",
+    "tier": "meelad"
+   },
+   {
+    "name": "Anubis",
+    "tier": "meelad"
+   },
+   {
+    "name": "Freya",
+    "tier": "niall",
+    "aliases": [
+     "Freyja"
+    ]
+   },
+   {
+    "name": "Isis",
+    "tier": "niall"
+   },
+   {
+    "name": "Osiris",
+    "tier": "niall"
+   },
+   {
+    "name": "Horus",
+    "tier": "niall"
+   },
+   {
+    "name": "Frigg",
+    "tier": "niall",
+    "aliases": [
+     "Frigga"
+    ]
+   },
+   {
+    "name": "Shiva",
+    "tier": "niall"
+   },
+   {
+    "name": "Vishnu",
+    "tier": "niall"
+   },
+   {
+    "name": "Baldur",
+    "tier": "ryan",
+    "aliases": [
+     "Balder"
+    ]
+   },
+   {
+    "name": "Heimdall",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tyr",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Set",
+    "tier": "ryan",
+    "aliases": [
+     "Seth"
+    ]
+   },
+   {
+    "name": "Thoth",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bastet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ganesh",
+    "tier": "ryan",
+    "aliases": [
+     "Ganesha"
+    ]
+   },
+   {
+    "name": "Brahma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Krishna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kali",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lakshmi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quetzalcoatl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Amaterasu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hanuman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Durga",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sobek",
+    "tier": "triston"
+   },
+   {
+    "name": "Freyr",
+    "tier": "gelo",
+    "aliases": [
+     "Frey"
+    ]
+   },
+   {
+    "name": "Bragi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Idun",
+    "tier": "gelo",
+    "aliases": [
+     "Idunn"
+    ]
+   },
+   {
+    "name": "Njord",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skadi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vidar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vali",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hod",
+    "tier": "gelo",
+    "aliases": [
+     "Hodr"
+    ]
+   },
+   {
+    "name": "Forseti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ullr",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sif",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jord",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ran",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aegir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mimir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fenrir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jormungandr",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hathor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ptah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amun",
+    "tier": "gelo",
+    "aliases": [
+     "Amun-Ra",
+     "Amon"
+    ]
+   },
+   {
+    "name": "Aten",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Geb",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tefnut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nephthys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sekhmet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Khnum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Khonsu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ma'at",
+    "tier": "gelo",
+    "aliases": [
+     "Maat"
+    ]
+   },
+   {
+    "name": "Hapi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apep",
+    "tier": "gelo",
+    "aliases": [
+     "Apophis"
+    ]
+   },
+   {
+    "name": "Taweret",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saraswati",
+    "tier": "gelo"
+   },
+   {
+    "name": "Parvati",
+    "tier": "gelo"
+   },
+   {
+    "name": "Indra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Agni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Varuna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Surya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yama",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rama",
+    "tier": "gelo"
+   },
+   {
+    "name": "Murugan",
+    "tier": "gelo",
+    "aliases": [
+     "Kartikeya"
+    ]
+   },
+   {
+    "name": "Ayyappa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tlaloc",
+    "tier": "gelo"
+   },
+   {
+    "name": "Huitzilopochtli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tezcatlipoca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xipe Totec",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mictlantecuhtli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coatlicue",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kukulkan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Itzamna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Inti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Viracocha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pachamama",
+    "tier": "gelo"
+   },
+   {
+    "name": "Susanoo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tsukuyomi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Izanagi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Izanami",
+    "tier": "gelo"
+   },
+   {
+    "name": "Inari",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raijin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fujin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hachiman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Benzaiten",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jade Emperor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guanyin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nuwa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pangu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sun Wukong",
+    "tier": "gelo",
+    "aliases": [
+     "Monkey King"
+    ]
+   },
+   {
+    "name": "Marduk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ishtar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Inanna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Enlil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Enki",
+    "tier": "gelo",
+    "aliases": [
+     "Ea"
+    ]
+   },
+   {
+    "name": "Anu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tiamat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gilgamesh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moloch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dagon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Astarte",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ahura Mazda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mithra",
+    "tier": "gelo",
+    "aliases": [
+     "Mithras"
+    ]
+   },
+   {
+    "name": "Ahriman",
+    "tier": "gelo",
+    "aliases": [
+     "Angra Mainyu"
+    ]
+   },
+   {
+    "name": "Dagda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lugh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Morrigan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brigid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Danu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cernunnos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Perun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Veles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Svarog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dazbog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ukko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ilmatar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Olorun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shango",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oshun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ogun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yemoja",
+    "tier": "gelo",
+    "aliases": [
+     "Yemaja"
+    ]
+   },
+   {
+    "name": "Eshu",
+    "tier": "gelo",
+    "aliases": [
+     "Elegua"
+    ]
+   },
+   {
+    "name": "Anansi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nyame",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mawu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Unkulunkulu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pele",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maui",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tangaroa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Papatuanuku",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ranginui",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sedna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nanabozho",
+    "tier": "gelo",
+    "aliases": [
+     "Nanabush"
+    ]
+   },
+   {
+    "name": "Raven",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coyote",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gitche Manitou",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Zeus",
+   "Poseidon",
+   "Athena",
+   "Apollo",
+   "Jesus"
+  ]
+ },
+ {
+  "id": "myth-creature",
+  "text": "Name a mythical creature (like a dragon)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Dragon",
+    "tier": "alex"
+   },
+   {
+    "name": "Unicorn",
+    "tier": "alex"
+   },
+   {
+    "name": "Mermaid",
+    "tier": "meelad"
+   },
+   {
+    "name": "Vampire",
+    "tier": "meelad"
+   },
+   {
+    "name": "Werewolf",
+    "tier": "meelad"
+   },
+   {
+    "name": "Phoenix",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bigfoot",
+    "tier": "meelad",
+    "aliases": [
+     "Sasquatch"
+    ]
+   },
+   {
+    "name": "Centaur",
+    "tier": "niall"
+   },
+   {
+    "name": "Minotaur",
+    "tier": "niall"
+   },
+   {
+    "name": "Pegasus",
+    "tier": "niall"
+   },
+   {
+    "name": "Griffin",
+    "tier": "niall",
+    "aliases": [
+     "gryphon"
+    ]
+   },
+   {
+    "name": "Fairy",
+    "tier": "niall"
+   },
+   {
+    "name": "Goblin",
+    "tier": "niall"
+   },
+   {
+    "name": "Troll",
+    "tier": "niall"
+   },
+   {
+    "name": "Medusa",
+    "tier": "niall"
+   },
+   {
+    "name": "Cyclops",
+    "tier": "niall"
+   },
+   {
+    "name": "Kraken",
+    "tier": "niall"
+   },
+   {
+    "name": "Loch Ness Monster",
+    "tier": "niall",
+    "aliases": [
+     "Nessie"
+    ]
+   },
+   {
+    "name": "Yeti",
+    "tier": "niall"
+   },
+   {
+    "name": "Hydra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sphinx",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cerberus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chimera",
+    "tier": "ryan"
+   },
+   {
+    "name": "Basilisk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Leprechaun",
+    "tier": "ryan"
+   },
+   {
+    "name": "Elf",
+    "tier": "ryan",
+    "aliases": [
+     "elves"
+    ]
+   },
+   {
+    "name": "Dwarf",
+    "tier": "ryan",
+    "aliases": [
+     "dwarves"
+    ]
+   },
+   {
+    "name": "Gnome",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ogre",
+    "tier": "ryan"
+   },
+   {
+    "name": "Giant",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ghost",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zombie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Siren",
+    "tier": "ryan"
+   },
+   {
+    "name": "Harpy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Banshee",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wendigo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chupacabra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mothman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Satyr",
+    "tier": "ryan",
+    "aliases": [
+     "faun"
+    ]
+   },
+   {
+    "name": "Genie",
+    "tier": "ryan",
+    "aliases": [
+     "djinn",
+     "jinn"
+    ]
+   },
+   {
+    "name": "Golem",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ogopogo",
+    "tier": "triston"
+   },
+   {
+    "name": "Kelpie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Selkie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nymph",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dryad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Naiad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gorgon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hippogriff",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manticore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cockatrice",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wyvern",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leviathan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Behemoth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ziz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roc",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thunderbird",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jackalope",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kitsune",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tanuki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kappa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tengu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yokai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kirin",
+    "tier": "gelo",
+    "aliases": [
+     "qilin"
+    ]
+   },
+   {
+    "name": "Fenghuang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baku",
+    "tier": "gelo"
+   },
+   {
+    "name": "Naga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Garuda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rakshasa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vetala",
+    "tier": "gelo"
+   },
+   {
+    "name": "Makara",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bunyip",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yowie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Drop bear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taniwha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lamia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Empusa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Echidna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Typhon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scylla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charybdis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ladon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Python",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fafnir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sleipnir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fenrir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jormungandr",
+    "tier": "gelo",
+    "aliases": [
+     "Midgard Serpent"
+    ]
+   },
+   {
+    "name": "Ratatoskr",
+    "tier": "gelo"
+   },
+   {
+    "name": "Valkyrie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Draugr",
+    "tier": "gelo"
+   },
+   {
+    "name": "Huldra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nisse",
+    "tier": "gelo",
+    "aliases": [
+     "tomte"
+    ]
+   },
+   {
+    "name": "Nokken",
+    "tier": "gelo",
+    "aliases": [
+     "Nix"
+    ]
+   },
+   {
+    "name": "Mare",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brownie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boggart",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pixie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sprite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Changeling",
+    "tier": "gelo"
+   },
+   {
+    "name": "Will-o'-the-wisp",
+    "tier": "gelo",
+    "aliases": [
+     "will o the wisp"
+    ]
+   },
+   {
+    "name": "Dullahan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pooka",
+    "tier": "gelo",
+    "aliases": [
+     "puca"
+    ]
+   },
+   {
+    "name": "Black Shuck",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hellhound",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barghest",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wyrm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lindworm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tarasque",
+    "tier": "gelo"
+   },
+   {
+    "name": "Questing Beast",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gargoyle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Succubus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Incubus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Imp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Demon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Angel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cherub",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seraph",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ifrit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghoul",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rusalka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baba Yaga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Firebird",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zmey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alkonost",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sirin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leshy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Domovoi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kikimora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wolpertinger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Krampus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tatzelwurm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nuckelavee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cu Sith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cait Sith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Encantado",
+    "tier": "gelo"
+   },
+   {
+    "name": "Curupira",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tikbalang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aswang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manananggal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duwende",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wakwak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Penanggalan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pontianak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jiangshi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hulijing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bake-kujira",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kuchisake-onna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jorogumo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nue",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rokurokubi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ittan-momen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tsuchinoko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skinwalker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pukwudgie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Memegwesi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mishipeshu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uktena",
+    "tier": "gelo"
+   },
+   {
+    "name": "Piasa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jersey Devil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flatwoods monster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dover demon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Champ",
+    "tier": "gelo",
+    "aliases": [
+     "Champy"
+    ]
+   },
+   {
+    "name": "Igopogo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cadborosaurus",
+    "tier": "gelo",
+    "aliases": [
+     "Caddy"
+    ]
+   },
+   {
+    "name": "Memphre",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Dinosaur",
+   "Godzilla"
+  ]
+ },
+ {
+  "id": "myth-religion",
+  "text": "Name a religion or belief system",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Christianity",
+    "tier": "alex",
+    "aliases": [
+     "Christian"
+    ]
+   },
+   {
+    "name": "Islam",
+    "tier": "alex",
+    "aliases": [
+     "Muslim"
+    ]
+   },
+   {
+    "name": "Judaism",
+    "tier": "meelad",
+    "aliases": [
+     "Jewish"
+    ]
+   },
+   {
+    "name": "Hinduism",
+    "tier": "meelad",
+    "aliases": [
+     "Hindu"
+    ]
+   },
+   {
+    "name": "Buddhism",
+    "tier": "meelad",
+    "aliases": [
+     "Buddhist"
+    ]
+   },
+   {
+    "name": "Sikhism",
+    "tier": "niall",
+    "aliases": [
+     "Sikh"
+    ]
+   },
+   {
+    "name": "Catholicism",
+    "tier": "niall",
+    "aliases": [
+     "Catholic",
+     "Roman Catholic"
+    ]
+   },
+   {
+    "name": "Atheism",
+    "tier": "niall"
+   },
+   {
+    "name": "Agnosticism",
+    "tier": "niall",
+    "aliases": [
+     "agnostic"
+    ]
+   },
+   {
+    "name": "Protestantism",
+    "tier": "ryan",
+    "aliases": [
+     "Protestant"
+    ]
+   },
+   {
+    "name": "Orthodox",
+    "tier": "ryan",
+    "aliases": [
+     "Eastern Orthodox"
+    ]
+   },
+   {
+    "name": "Mormonism",
+    "tier": "ryan",
+    "aliases": [
+     "Mormon",
+     "Latter-day Saints",
+     "LDS"
+    ]
+   },
+   {
+    "name": "Jehovah's Witnesses",
+    "tier": "ryan",
+    "aliases": [
+     "Jehovahs Witness"
+    ]
+   },
+   {
+    "name": "Shinto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Taoism",
+    "tier": "ryan",
+    "aliases": [
+     "Daoism"
+    ]
+   },
+   {
+    "name": "Confucianism",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jainism",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zoroastrianism",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bahai",
+    "tier": "ryan",
+    "aliases": [
+     "Baha'i",
+     "Bahá'í Faith"
+    ]
+   },
+   {
+    "name": "Scientology",
+    "tier": "ryan"
+   },
+   {
+    "name": "Paganism",
+    "tier": "ryan",
+    "aliases": [
+     "pagan"
+    ]
+   },
+   {
+    "name": "Wicca",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rastafari",
+    "tier": "ryan",
+    "aliases": [
+     "Rastafarianism"
+    ]
+   },
+   {
+    "name": "Pastafarianism",
+    "tier": "triston",
+    "aliases": [
+     "Church of the Flying Spaghetti Monster"
+    ]
+   },
+   {
+    "name": "Sunni",
+    "tier": "gelo",
+    "aliases": [
+     "Sunni Islam"
+    ]
+   },
+   {
+    "name": "Shia",
+    "tier": "gelo",
+    "aliases": [
+     "Shia Islam",
+     "Shiite"
+    ]
+   },
+   {
+    "name": "Sufism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anglican",
+    "tier": "gelo",
+    "aliases": [
+     "Anglicanism"
+    ]
+   },
+   {
+    "name": "Lutheran",
+    "tier": "gelo",
+    "aliases": [
+     "Lutheranism"
+    ]
+   },
+   {
+    "name": "Baptist",
+    "tier": "gelo"
+   },
+   {
+    "name": "Methodist",
+    "tier": "gelo"
+   },
+   {
+    "name": "Presbyterian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pentecostal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Evangelical",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quaker",
+    "tier": "gelo",
+    "aliases": [
+     "Quakers",
+     "Society of Friends"
+    ]
+   },
+   {
+    "name": "Amish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mennonite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hutterite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seventh-day Adventist",
+    "tier": "gelo",
+    "aliases": [
+     "Adventist"
+    ]
+   },
+   {
+    "name": "Christian Science",
+    "tier": "gelo"
+   },
+   {
+    "name": "Unitarian",
+    "tier": "gelo",
+    "aliases": [
+     "Unitarian Universalism"
+    ]
+   },
+   {
+    "name": "Coptic",
+    "tier": "gelo",
+    "aliases": [
+     "Coptic Christianity"
+    ]
+   },
+   {
+    "name": "Greek Orthodox",
+    "tier": "gelo"
+   },
+   {
+    "name": "Russian Orthodox",
+    "tier": "gelo"
+   },
+   {
+    "name": "Calvinism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Episcopalian",
+    "tier": "gelo"
+   },
+   {
+    "name": "United Church",
+    "tier": "gelo"
+   },
+   {
+    "name": "Salvation Army",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orthodox Judaism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reform Judaism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Conservative Judaism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hasidism",
+    "tier": "gelo",
+    "aliases": [
+     "Hasidic"
+    ]
+   },
+   {
+    "name": "Kabbalah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zen",
+    "tier": "gelo",
+    "aliases": [
+     "Zen Buddhism"
+    ]
+   },
+   {
+    "name": "Theravada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mahayana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tibetan Buddhism",
+    "tier": "gelo",
+    "aliases": [
+     "Vajrayana"
+    ]
+   },
+   {
+    "name": "Vaishnavism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shaivism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shaktism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hare Krishna",
+    "tier": "gelo",
+    "aliases": [
+     "ISKCON"
+    ]
+   },
+   {
+    "name": "Druze",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yazidism",
+    "tier": "gelo",
+    "aliases": [
+     "Yazidi"
+    ]
+   },
+   {
+    "name": "Alawite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ahmadiyya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samaritanism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mandaeism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manichaeism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gnosticism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Animism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shamanism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Druidism",
+    "tier": "gelo",
+    "aliases": [
+     "druid"
+    ]
+   },
+   {
+    "name": "Asatru",
+    "tier": "gelo",
+    "aliases": [
+     "Norse paganism",
+     "heathenry"
+    ]
+   },
+   {
+    "name": "Hellenism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kemetism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Voodoo",
+    "tier": "gelo",
+    "aliases": [
+     "Vodou",
+     "vodun"
+    ]
+   },
+   {
+    "name": "Santeria",
+    "tier": "gelo"
+   },
+   {
+    "name": "Candomble",
+    "tier": "gelo"
+   },
+   {
+    "name": "Umbanda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cao Dai",
+    "tier": "gelo",
+    "aliases": [
+     "Caodaism"
+    ]
+   },
+   {
+    "name": "Falun Gong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tenrikyo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cheondoism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Juche",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pantheism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Humanism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Satanism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raelism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eckankar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jediism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spiritualism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neo-paganism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Indigenous spirituality",
+    "tier": "gelo"
+   },
+   {
+    "name": "Longhouse religion",
+    "tier": "gelo",
+    "aliases": [
+     "Code of Handsome Lake"
+    ]
+   }
+  ],
+  "reject": [
+   "Religion",
+   "God",
+   "Cult",
+   "Atheist"
+  ]
+ },
+ {
+  "id": "myth-bible-figure",
+  "text": "Name a person from the Bible",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Jesus",
+    "tier": "alex",
+    "aliases": [
+     "Jesus Christ",
+     "Christ"
+    ]
+   },
+   {
+    "name": "Moses",
+    "tier": "alex"
+   },
+   {
+    "name": "Adam",
+    "tier": "meelad"
+   },
+   {
+    "name": "Eve",
+    "tier": "meelad"
+   },
+   {
+    "name": "Noah",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mary",
+    "tier": "meelad",
+    "aliases": [
+     "Virgin Mary"
+    ]
+   },
+   {
+    "name": "Abraham",
+    "tier": "meelad"
+   },
+   {
+    "name": "David",
+    "tier": "meelad",
+    "aliases": [
+     "King David"
+    ]
+   },
+   {
+    "name": "Joseph",
+    "tier": "niall"
+   },
+   {
+    "name": "Goliath",
+    "tier": "niall"
+   },
+   {
+    "name": "Peter",
+    "tier": "niall",
+    "aliases": [
+     "Saint Peter",
+     "Simon Peter"
+    ]
+   },
+   {
+    "name": "Paul",
+    "tier": "niall",
+    "aliases": [
+     "Saint Paul",
+     "Apostle Paul"
+    ]
+   },
+   {
+    "name": "Judas",
+    "tier": "niall",
+    "aliases": [
+     "Judas Iscariot"
+    ]
+   },
+   {
+    "name": "John the Baptist",
+    "tier": "niall"
+   },
+   {
+    "name": "Solomon",
+    "tier": "niall",
+    "aliases": [
+     "King Solomon"
+    ]
+   },
+   {
+    "name": "Samson",
+    "tier": "niall"
+   },
+   {
+    "name": "Cain",
+    "tier": "niall"
+   },
+   {
+    "name": "Abel",
+    "tier": "niall"
+   },
+   {
+    "name": "Isaac",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jacob",
+    "tier": "ryan"
+   },
+   {
+    "name": "Esau",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sarah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rebekah",
+    "tier": "ryan",
+    "aliases": [
+     "Rebecca"
+    ]
+   },
+   {
+    "name": "Rachel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Leah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ruth",
+    "tier": "ryan"
+   },
+   {
+    "name": "Esther",
+    "tier": "ryan"
+   },
+   {
+    "name": "Daniel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jonah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Job",
+    "tier": "ryan"
+   },
+   {
+    "name": "Elijah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Elisha",
+    "tier": "ryan"
+   },
+   {
+    "name": "Isaiah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jeremiah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ezekiel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lazarus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mary Magdalene",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pontius Pilate",
+    "tier": "ryan",
+    "aliases": [
+     "Pilate"
+    ]
+   },
+   {
+    "name": "Herod",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thomas",
+    "tier": "ryan",
+    "aliases": [
+     "Doubting Thomas"
+    ]
+   },
+   {
+    "name": "Matthew",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mark",
+    "tier": "ryan"
+   },
+   {
+    "name": "Luke",
+    "tier": "ryan"
+   },
+   {
+    "name": "John",
+    "tier": "ryan"
+   },
+   {
+    "name": "Delilah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gabriel",
+    "tier": "ryan",
+    "aliases": [
+     "Angel Gabriel"
+    ]
+   },
+   {
+    "name": "Lucifer",
+    "tier": "ryan",
+    "aliases": [
+     "Satan",
+     "the Devil"
+    ]
+   },
+   {
+    "name": "Methuselah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pharaoh",
+    "tier": "ryan"
+   },
+   {
+    "name": "Melchizedek",
+    "tier": "triston"
+   },
+   {
+    "name": "Seth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Enoch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lamech",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shem",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ham",
+    "tier": "gelo"
+   },
+   {
+    "name": "Japheth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lot's wife",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hagar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ishmael",
+    "tier": "gelo"
+   },
+   {
+    "name": "Laban",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dinah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reuben",
+    "tier": "gelo"
+   },
+   {
+    "name": "Simeon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Levi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Judah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Benjamin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Naphtali",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Asher",
+    "tier": "gelo"
+   },
+   {
+    "name": "Issachar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zebulun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ephraim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manasseh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aaron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miriam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joshua",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caleb",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rahab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deborah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gideon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jephthah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samuel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saul",
+    "tier": "gelo",
+    "aliases": [
+     "King Saul"
+    ]
+   },
+   {
+    "name": "Jonathan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bathsheba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uriah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Absalom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nathan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rehoboam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jeroboam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ahab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jezebel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Naboth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hezekiah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Josiah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nebuchadnezzar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Belshazzar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Darius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cyrus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shadrach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meshach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Abednego",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ezra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nehemiah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mordecai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Haman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boaz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Naomi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hosea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Obadiah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Micah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nahum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Habakkuk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zephaniah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Haggai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zechariah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malachi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zacchaeus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nicodemus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Martha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mary of Bethany",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barabbas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caiaphas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andrew",
+    "tier": "gelo"
+   },
+   {
+    "name": "James",
+    "tier": "gelo"
+   },
+   {
+    "name": "Philip",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bartholomew",
+    "tier": "gelo",
+    "aliases": [
+     "Nathanael"
+    ]
+   },
+   {
+    "name": "Thaddeus",
+    "tier": "gelo",
+    "aliases": [
+     "Jude"
+    ]
+   },
+   {
+    "name": "Simon the Zealot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Matthias",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stephen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barnabas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Timothy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Titus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Philemon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Onesimus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lydia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Priscilla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aquila",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apollos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cornelius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ananias",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sapphira",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tabitha",
+    "tier": "gelo",
+    "aliases": [
+     "Dorcas"
+    ]
+   },
+   {
+    "name": "Elizabeth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joseph of Arimathea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Salome",
+    "tier": "gelo"
+   },
+   {
+    "name": "Herodias",
+    "tier": "gelo"
+   },
+   {
+    "name": "Michael",
+    "tier": "gelo",
+    "aliases": [
+     "Archangel Michael"
+    ]
+   },
+   {
+    "name": "Raphael",
+    "tier": "gelo"
+   },
+   {
+    "name": "Legion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Behemoth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leviathan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magi",
+    "tier": "gelo",
+    "aliases": [
+     "three wise men",
+     "wise men"
+    ]
+   },
+   {
+    "name": "Good Samaritan",
+    "tier": "gelo",
+    "aliases": [
+     "the Good Samaritan"
+    ]
+   },
+   {
+    "name": "Prodigal Son",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Zeus",
+   "Muhammad",
+   "Buddha",
+   "Santa Claus"
+  ]
+ },
+ {
+  "id": "myth-holiday",
+  "text": "Name a holiday celebrated in Canada (like Thanksgiving)",
+  "answers": [
+   {
+    "name": "Christmas",
+    "tier": "alex"
+   },
+   {
+    "name": "Canada Day",
+    "tier": "alex"
+   },
+   {
+    "name": "Thanksgiving",
+    "tier": "alex"
+   },
+   {
+    "name": "Halloween",
+    "tier": "alex"
+   },
+   {
+    "name": "New Year's Day",
+    "tier": "alex",
+    "aliases": [
+     "New Year's",
+     "New Years"
+    ]
+   },
+   {
+    "name": "Easter",
+    "tier": "meelad"
+   },
+   {
+    "name": "Good Friday",
+    "tier": "meelad"
+   },
+   {
+    "name": "Victoria Day",
+    "tier": "meelad"
+   },
+   {
+    "name": "Labour Day",
+    "tier": "meelad"
+   },
+   {
+    "name": "Remembrance Day",
+    "tier": "meelad"
+   },
+   {
+    "name": "Boxing Day",
+    "tier": "meelad"
+   },
+   {
+    "name": "Valentine's Day",
+    "tier": "meelad",
+    "aliases": [
+     "Valentines Day"
+    ]
+   },
+   {
+    "name": "St. Patrick's Day",
+    "tier": "meelad",
+    "aliases": [
+     "St Patrick's Day"
+    ]
+   },
+   {
+    "name": "Family Day",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mother's Day",
+    "tier": "meelad",
+    "aliases": [
+     "Mothers Day"
+    ]
+   },
+   {
+    "name": "Father's Day",
+    "tier": "meelad",
+    "aliases": [
+     "Fathers Day"
+    ]
+   },
+   {
+    "name": "Civic Holiday",
+    "tier": "meelad"
+   },
+   {
+    "name": "Easter Monday",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hanukkah",
+    "tier": "meelad",
+    "aliases": [
+     "Chanukah"
+    ]
+   },
+   {
+    "name": "Diwali",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lunar New Year",
+    "tier": "meelad",
+    "aliases": [
+     "Chinese New Year"
+    ]
+   },
+   {
+    "name": "Eid",
+    "tier": "meelad",
+    "aliases": [
+     "Eid al-Fitr"
+    ]
+   },
+   {
+    "name": "National Day for Truth and Reconciliation",
+    "tier": "niall",
+    "aliases": [
+     "Orange Shirt Day"
+    ]
+   },
+   {
+    "name": "National Indigenous Peoples Day",
+    "tier": "niall"
+   },
+   {
+    "name": "Saint-Jean-Baptiste Day",
+    "tier": "niall",
+    "aliases": [
+     "Fête nationale",
+     "St. Jean Baptiste Day"
+    ]
+   },
+   {
+    "name": "Simcoe Day",
+    "tier": "niall"
+   },
+   {
+    "name": "Heritage Day",
+    "tier": "niall"
+   },
+   {
+    "name": "Louis Riel Day",
+    "tier": "niall"
+   },
+   {
+    "name": "Islander Day",
+    "tier": "niall"
+   },
+   {
+    "name": "Nova Scotia Heritage Day",
+    "tier": "niall"
+   },
+   {
+    "name": "Groundhog Day",
+    "tier": "niall"
+   },
+   {
+    "name": "Earth Day",
+    "tier": "niall"
+   },
+   {
+    "name": "April Fools' Day",
+    "tier": "niall",
+    "aliases": [
+     "April Fools Day"
+    ]
+   },
+   {
+    "name": "Pride",
+    "tier": "niall",
+    "aliases": [
+     "Pride Month"
+    ]
+   },
+   {
+    "name": "Mardi Gras",
+    "tier": "niall"
+   },
+   {
+    "name": "Passover",
+    "tier": "niall"
+   },
+   {
+    "name": "Rosh Hashanah",
+    "tier": "niall"
+   },
+   {
+    "name": "Yom Kippur",
+    "tier": "niall"
+   },
+   {
+    "name": "Vaisakhi",
+    "tier": "niall"
+   },
+   {
+    "name": "Eid al-Adha",
+    "tier": "niall"
+   },
+   {
+    "name": "Christmas Eve",
+    "tier": "niall"
+   },
+   {
+    "name": "New Year's Eve",
+    "tier": "niall"
+   },
+   {
+    "name": "Discovery Day",
+    "tier": "ryan"
+   },
+   {
+    "name": "Natal Day",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gold Cup and Saucer Day",
+    "tier": "ryan"
+   },
+   {
+    "name": "Orangemen's Day",
+    "tier": "ryan"
+   },
+   {
+    "name": "Flag Day",
+    "tier": "ryan",
+    "aliases": [
+     "National Flag of Canada Day"
+    ]
+   },
+   {
+    "name": "Emancipation Day",
+    "tier": "ryan"
+   },
+   {
+    "name": "Holi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Navratri",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kwanzaa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ramadan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sukkot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Purim",
+    "tier": "ryan"
+   },
+   {
+    "name": "Epiphany",
+    "tier": "ryan",
+    "aliases": [
+     "Three Kings Day"
+    ]
+   },
+   {
+    "name": "Ash Wednesday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pentecost",
+    "tier": "ryan"
+   }
+  ],
+  "when": "current",
+  "generic": [
+   "day"
+  ],
+  "reject": [
+   "Fourth of July / Independence Day",
+   "Bastille Day",
+   "Guy Fawkes Night"
+  ]
+ },
+ {
+  "id": "myth-mythical-place",
+  "text": "Name a fictional city or town (like Gotham City)",
+  "answers": [
+   {
+    "name": "Gotham City",
+    "tier": "alex",
+    "aliases": [
+     "Gotham"
+    ]
+   },
+   {
+    "name": "Springfield",
+    "tier": "alex"
+   },
+   {
+    "name": "Metropolis",
+    "tier": "alex"
+   },
+   {
+    "name": "Hogsmeade",
+    "tier": "alex"
+   },
+   {
+    "name": "Bikini Bottom",
+    "tier": "alex"
+   },
+   {
+    "name": "Emerald City",
+    "tier": "meelad",
+    "aliases": [
+     "Oz"
+    ]
+   },
+   {
+    "name": "Bedrock",
+    "tier": "meelad"
+   },
+   {
+    "name": "Smallville",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hill Valley",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hawkins",
+    "tier": "meelad"
+   },
+   {
+    "name": "Quahog",
+    "tier": "meelad"
+   },
+   {
+    "name": "South Park",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pawnee",
+    "tier": "meelad"
+   },
+   {
+    "name": "Stars Hollow",
+    "tier": "meelad"
+   },
+   {
+    "name": "Riverdale",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sunnydale",
+    "tier": "meelad"
+   },
+   {
+    "name": "Townsville",
+    "tier": "meelad"
+   },
+   {
+    "name": "Duckburg",
+    "tier": "meelad"
+   },
+   {
+    "name": "Whoville",
+    "tier": "meelad"
+   },
+   {
+    "name": "Los Santos",
+    "tier": "meelad"
+   },
+   {
+    "name": "Liberty City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Vice City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rapture",
+    "tier": "meelad"
+   },
+   {
+    "name": "Raccoon City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Silent Hill",
+    "tier": "meelad"
+   },
+   {
+    "name": "Zootopia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Arendelle",
+    "tier": "meelad"
+   },
+   {
+    "name": "Agrabah",
+    "tier": "meelad"
+   },
+   {
+    "name": "Minas Tirith",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rivendell",
+    "tier": "meelad"
+   },
+   {
+    "name": "King's Landing",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bree",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hobbiton",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lake-town",
+    "tier": "meelad",
+    "aliases": [
+     "Esgaroth"
+    ]
+   },
+   {
+    "name": "Edoras",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mos Eisley",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bespin",
+    "tier": "meelad",
+    "aliases": [
+     "Cloud City"
+    ]
+   },
+   {
+    "name": "Capitol",
+    "tier": "meelad",
+    "aliases": [
+     "The Capitol"
+    ]
+   },
+   {
+    "name": "Pallet Town",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cerulean City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Viridian City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pewter City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Celadon City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lavender Town",
+    "tier": "meelad"
+   },
+   {
+    "name": "Derry",
+    "tier": "niall"
+   },
+   {
+    "name": "Castle Rock",
+    "tier": "niall"
+   },
+   {
+    "name": "Twin Peaks",
+    "tier": "niall"
+   },
+   {
+    "name": "Mayberry",
+    "tier": "niall"
+   },
+   {
+    "name": "Cabot Cove",
+    "tier": "niall"
+   },
+   {
+    "name": "Dillon",
+    "tier": "niall"
+   },
+   {
+    "name": "Haddonfield",
+    "tier": "niall"
+   },
+   {
+    "name": "Amity Island",
+    "tier": "niall",
+    "aliases": [
+     "Amity"
+    ]
+   },
+   {
+    "name": "Bon Temps",
+    "tier": "niall"
+   },
+   {
+    "name": "Mystic Falls",
+    "tier": "niall"
+   },
+   {
+    "name": "Storybrooke",
+    "tier": "niall"
+   },
+   {
+    "name": "Lawndale",
+    "tier": "niall"
+   },
+   {
+    "name": "Arlen",
+    "tier": "niall"
+   },
+   {
+    "name": "Shelbyville",
+    "tier": "niall"
+   },
+   {
+    "name": "Capital City",
+    "tier": "niall"
+   },
+   {
+    "name": "Ogdenville",
+    "tier": "niall"
+   },
+   {
+    "name": "Central City",
+    "tier": "niall"
+   },
+   {
+    "name": "Star City",
+    "tier": "niall"
+   },
+   {
+    "name": "Coast City",
+    "tier": "niall"
+   },
+   {
+    "name": "Keystone City",
+    "tier": "niall"
+   },
+   {
+    "name": "Bludhaven",
+    "tier": "niall"
+   },
+   {
+    "name": "Midway City",
+    "tier": "niall"
+   },
+   {
+    "name": "Arkham",
+    "tier": "niall"
+   },
+   {
+    "name": "Innsmouth",
+    "tier": "niall"
+   },
+   {
+    "name": "Dunwich",
+    "tier": "niall"
+   },
+   {
+    "name": "Lilliput",
+    "tier": "niall"
+   },
+   {
+    "name": "Macondo",
+    "tier": "niall"
+   },
+   {
+    "name": "Ankh-Morpork",
+    "tier": "niall"
+   },
+   {
+    "name": "Lankhmar",
+    "tier": "niall"
+   },
+   {
+    "name": "Braavos",
+    "tier": "niall"
+   },
+   {
+    "name": "Meereen",
+    "tier": "niall"
+   },
+   {
+    "name": "Oldtown",
+    "tier": "niall"
+   },
+   {
+    "name": "Minas Morgul",
+    "tier": "niall"
+   },
+   {
+    "name": "Dale",
+    "tier": "niall"
+   },
+   {
+    "name": "Ba Sing Se",
+    "tier": "niall"
+   },
+   {
+    "name": "Republic City",
+    "tier": "niall"
+   },
+   {
+    "name": "Midgar",
+    "tier": "niall"
+   },
+   {
+    "name": "Zanarkand",
+    "tier": "niall"
+   },
+   {
+    "name": "Columbia",
+    "tier": "niall"
+   },
+   {
+    "name": "City 17",
+    "tier": "niall"
+   },
+   {
+    "name": "Novigrad",
+    "tier": "niall"
+   },
+   {
+    "name": "Whiterun",
+    "tier": "niall"
+   },
+   {
+    "name": "Solitude",
+    "tier": "niall"
+   },
+   {
+    "name": "Riften",
+    "tier": "niall"
+   },
+   {
+    "name": "Windhelm",
+    "tier": "niall"
+   },
+   {
+    "name": "Markarth",
+    "tier": "niall"
+   },
+   {
+    "name": "Night City",
+    "tier": "niall"
+   },
+   {
+    "name": "Pallet",
+    "tier": "niall"
+   },
+   {
+    "name": "Goldenrod City",
+    "tier": "niall"
+   },
+   {
+    "name": "Saffron City",
+    "tier": "niall"
+   },
+   {
+    "name": "Lumiose City",
+    "tier": "niall"
+   },
+   {
+    "name": "Castelia City",
+    "tier": "niall"
+   },
+   {
+    "name": "Hearthome City",
+    "tier": "niall"
+   },
+   {
+    "name": "Radiator Springs",
+    "tier": "niall"
+   },
+   {
+    "name": "Monstropolis",
+    "tier": "niall"
+   },
+   {
+    "name": "Toontown",
+    "tier": "niall"
+   },
+   {
+    "name": "Halloween Town",
+    "tier": "niall"
+   },
+   {
+    "name": "Pleasantville",
+    "tier": "niall"
+   },
+   {
+    "name": "Bedford Falls",
+    "tier": "niall"
+   },
+   {
+    "name": "Shermer",
+    "tier": "niall"
+   },
+   {
+    "name": "Sweet Valley",
+    "tier": "niall"
+   },
+   {
+    "name": "Cicely",
+    "tier": "niall"
+   },
+   {
+    "name": "Grover's Corners",
+    "tier": "ryan"
+   },
+   {
+    "name": "Winesburg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lake Wobegon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peyton Place",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gopher Prairie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Middlemarch",
+    "tier": "ryan"
+   },
+   {
+    "name": "Casterbridge",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cranford",
+    "tier": "ryan"
+   },
+   {
+    "name": "Barchester",
+    "tier": "ryan"
+   },
+   {
+    "name": "Llareggub",
+    "tier": "ryan"
+   },
+   {
+    "name": "Erewhon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shangri-La",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brigadoon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Camelot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lyonesse",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ys",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brobdingnag",
+    "tier": "ryan"
+   },
+   {
+    "name": "Laputa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gormenghast",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ankh",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tashbaan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cair Paravel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anvard",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "generic": [
+   "city",
+   "town"
+  ],
+  "reject": [
+   "Toronto",
+   "Chicago",
+   "London"
+  ]
+ }
+]

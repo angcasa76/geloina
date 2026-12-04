@@ -1,0 +1,2568 @@
+[
+ {
+  "id": "lang-language",
+  "text": "Name a language",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "English",
+    "tier": "alex"
+   },
+   {
+    "name": "French",
+    "tier": "alex"
+   },
+   {
+    "name": "Spanish",
+    "tier": "alex"
+   },
+   {
+    "name": "Chinese",
+    "tier": "meelad",
+    "aliases": [
+     "Mandarin"
+    ]
+   },
+   {
+    "name": "German",
+    "tier": "meelad"
+   },
+   {
+    "name": "Italian",
+    "tier": "meelad"
+   },
+   {
+    "name": "Japanese",
+    "tier": "meelad"
+   },
+   {
+    "name": "Arabic",
+    "tier": "niall"
+   },
+   {
+    "name": "Russian",
+    "tier": "niall"
+   },
+   {
+    "name": "Portuguese",
+    "tier": "niall"
+   },
+   {
+    "name": "Hindi",
+    "tier": "niall"
+   },
+   {
+    "name": "Korean",
+    "tier": "niall"
+   },
+   {
+    "name": "Latin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Greek",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dutch",
+    "tier": "ryan"
+   },
+   {
+    "name": "Swedish",
+    "tier": "ryan"
+   },
+   {
+    "name": "Polish",
+    "tier": "ryan"
+   },
+   {
+    "name": "Turkish",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hebrew",
+    "tier": "ryan"
+   },
+   {
+    "name": "Urdu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Punjabi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bengali",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tagalog",
+    "tier": "ryan",
+    "aliases": [
+     "Filipino"
+    ]
+   },
+   {
+    "name": "Vietnamese",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cantonese",
+    "tier": "ryan"
+   },
+   {
+    "name": "Farsi",
+    "tier": "ryan",
+    "aliases": [
+     "Persian"
+    ]
+   },
+   {
+    "name": "Ukrainian",
+    "tier": "ryan"
+   },
+   {
+    "name": "Irish",
+    "tier": "ryan",
+    "aliases": [
+     "Gaelic"
+    ]
+   },
+   {
+    "name": "Swahili",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sign language",
+    "tier": "ryan",
+    "aliases": [
+     "ASL",
+     "American Sign Language"
+    ]
+   },
+   {
+    "name": "Esperanto",
+    "tier": "triston"
+   },
+   {
+    "name": "Klingon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elvish",
+    "tier": "gelo",
+    "aliases": [
+     "Sindarin",
+     "Quenya"
+    ]
+   },
+   {
+    "name": "Dothraki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Norwegian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Danish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Finnish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Icelandic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Estonian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Latvian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lithuanian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Czech",
+    "tier": "gelo"
+   },
+   {
+    "name": "Slovak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hungarian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Romanian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bulgarian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Serbian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Croatian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bosnian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Slovenian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Albanian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Macedonian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Armenian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Georgian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Azerbaijani",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kazakh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uzbek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mongolian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tibetan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nepali",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sinhala",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tamil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Telugu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kannada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malayalam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marathi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gujarati",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pashto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kurdish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amharic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Somali",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yoruba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Igbo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hausa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zulu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xhosa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Afrikaans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malagasy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lao",
+    "tier": "gelo"
+   },
+   {
+    "name": "Khmer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Burmese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Indonesian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Javanese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maori",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hawaiian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samoan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tongan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cree",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ojibwe",
+    "tier": "gelo",
+    "aliases": [
+     "Anishinaabemowin"
+    ]
+   },
+   {
+    "name": "Inuktitut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mohawk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Navajo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cherokee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quechua",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guarani",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nahuatl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mayan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Basque",
+    "tier": "gelo"
+   },
+   {
+    "name": "Catalan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Galician",
+    "tier": "gelo"
+   },
+   {
+    "name": "Welsh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scottish Gaelic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Breton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maltese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yiddish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sanskrit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aramaic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ancient Greek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Old English",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coptic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hieroglyphics",
+    "tier": "gelo",
+    "aliases": [
+     "Egyptian"
+    ]
+   },
+   {
+    "name": "Haitian Creole",
+    "tier": "gelo",
+    "aliases": [
+     "Creole"
+    ]
+   },
+   {
+    "name": "Patois",
+    "tier": "gelo",
+    "aliases": [
+     "Jamaican Patois"
+    ]
+   },
+   {
+    "name": "Luxembourgish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Faroese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sami",
+    "tier": "gelo"
+   },
+   {
+    "name": "Romansh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frisian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corsican",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tatar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chechen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uyghur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hmong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wolof",
+    "tier": "gelo"
+   },
+   {
+    "name": "Twi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lingala",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kinyarwanda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shona",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sesotho",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tigrinya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oromo",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Language",
+   "Canadian",
+   "American",
+   "Australian",
+   "Latino"
+  ],
+  "broad": true
+ },
+ {
+  "id": "lang-palindrome",
+  "text": "Name a word that's spelled the same backwards (like level)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Racecar",
+    "tier": "alex",
+    "aliases": [
+     "race car"
+    ]
+   },
+   {
+    "name": "Mom",
+    "tier": "alex"
+   },
+   {
+    "name": "Dad",
+    "tier": "alex"
+   },
+   {
+    "name": "Kayak",
+    "tier": "meelad"
+   },
+   {
+    "name": "Level",
+    "tier": "meelad"
+   },
+   {
+    "name": "Noon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wow",
+    "tier": "meelad"
+   },
+   {
+    "name": "Madam",
+    "tier": "niall"
+   },
+   {
+    "name": "Civic",
+    "tier": "niall"
+   },
+   {
+    "name": "Radar",
+    "tier": "niall"
+   },
+   {
+    "name": "Refer",
+    "tier": "niall"
+   },
+   {
+    "name": "Pop",
+    "tier": "niall"
+   },
+   {
+    "name": "Rotor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stats",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tenet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Eye",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bob",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hannah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Otto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nun",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sees",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peep",
+    "tier": "ryan"
+   },
+   {
+    "name": "Deed",
+    "tier": "ryan"
+   },
+   {
+    "name": "Did",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gag",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pup",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Solos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sagas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rever",
+    "tier": "ryan"
+   },
+   {
+    "name": "Minim",
+    "tier": "ryan"
+   },
+   {
+    "name": "Redder",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tattarrattat",
+    "tier": "triston"
+   },
+   {
+    "name": "Rotator",
+    "tier": "gelo"
+   },
+   {
+    "name": "Repaper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reviver",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deified",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malayalam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Detartrated",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hallah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kook",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bib",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ewe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gig",
+    "tier": "gelo"
+   },
+   {
+    "name": "Huh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pip",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pap",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ava",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eve",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Abba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lol",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sexes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shahs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kinnikinnik",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ere",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ono",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dewed",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Palindrome",
+   "Word",
+   "Backwards"
+  ]
+ },
+ {
+  "id": "lang-rhyme-cat",
+  "text": "Name a word that rhymes with CAT",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Hat",
+    "tier": "alex"
+   },
+   {
+    "name": "Bat",
+    "tier": "alex"
+   },
+   {
+    "name": "Rat",
+    "tier": "alex"
+   },
+   {
+    "name": "Mat",
+    "tier": "alex"
+   },
+   {
+    "name": "Sat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pat",
+    "tier": "meelad"
+   },
+   {
+    "name": "That",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Flat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Splat",
+    "tier": "niall"
+   },
+   {
+    "name": "Brat",
+    "tier": "niall"
+   },
+   {
+    "name": "Gnat",
+    "tier": "niall"
+   },
+   {
+    "name": "Vat",
+    "tier": "niall"
+   },
+   {
+    "name": "Spat",
+    "tier": "niall"
+   },
+   {
+    "name": "Slat",
+    "tier": "niall"
+   },
+   {
+    "name": "Drat",
+    "tier": "niall"
+   },
+   {
+    "name": "Scat",
+    "tier": "niall"
+   },
+   {
+    "name": "Tat",
+    "tier": "niall"
+   },
+   {
+    "name": "Nat",
+    "tier": "niall"
+   },
+   {
+    "name": "Acrobat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Diplomat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doormat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Format",
+    "tier": "ryan"
+   },
+   {
+    "name": "Combat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thermostat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Habitat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aristocrat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Democrat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bureaucrat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wombat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Copycat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Laundromat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Welcome mat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Top hat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hard hat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Baseball bat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fruit bat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dingbat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chitchat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tit for tat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ziggurat",
+    "tier": "triston"
+   },
+   {
+    "name": "Caveat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cravat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thereat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whereat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plutocrat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Technocrat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Autocrat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meritocrat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hellcat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bobcat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Polecat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tomcat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wildcat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fat cat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Muskrat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Packrat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lab rat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nonfat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lowfat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Old hat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cowboy hat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sun hat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bucket hat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hardhat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Matt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pratt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Platt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ratatat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rat-a-tat",
+    "tier": "gelo",
+    "aliases": [
+     "rat a tat"
+    ]
+   },
+   {
+    "name": "Pitapat",
+    "tier": "gelo",
+    "aliases": [
+     "pitter-pat"
+    ]
+   },
+   {
+    "name": "Begat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sabbat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ararat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jehoshaphat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Montserrat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rabat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Surat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sprat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cushat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fiat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hazmat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Placemat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heliostat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rheostat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aerostat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hydrostat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gyrostat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cryostat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Photostat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bathmat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yoga mat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Floor mat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mouse mat",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Cat",
+   "Rhyme"
+  ]
+ },
+ {
+  "id": "lang-collective",
+  "text": "Name a group name for animals (like a pride of lions)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Pack",
+    "tier": "alex",
+    "aliases": [
+     "pack of wolves"
+    ]
+   },
+   {
+    "name": "Herd",
+    "tier": "alex"
+   },
+   {
+    "name": "Flock",
+    "tier": "alex"
+   },
+   {
+    "name": "School",
+    "tier": "alex",
+    "aliases": [
+     "school of fish"
+    ]
+   },
+   {
+    "name": "Pride",
+    "tier": "meelad",
+    "aliases": [
+     "pride of lions"
+    ]
+   },
+   {
+    "name": "Swarm",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pod",
+    "tier": "meelad",
+    "aliases": [
+     "pod of whales"
+    ]
+   },
+   {
+    "name": "Colony",
+    "tier": "niall"
+   },
+   {
+    "name": "Gaggle",
+    "tier": "niall",
+    "aliases": [
+     "gaggle of geese"
+    ]
+   },
+   {
+    "name": "Litter",
+    "tier": "niall"
+   },
+   {
+    "name": "Hive",
+    "tier": "niall"
+   },
+   {
+    "name": "Troop",
+    "tier": "niall"
+   },
+   {
+    "name": "Parliament",
+    "tier": "ryan",
+    "aliases": [
+     "parliament of owls"
+    ]
+   },
+   {
+    "name": "Murmuration",
+    "tier": "ryan",
+    "aliases": [
+     "murmuration of starlings"
+    ]
+   },
+   {
+    "name": "Crash",
+    "tier": "ryan",
+    "aliases": [
+     "crash of rhinos"
+    ]
+   },
+   {
+    "name": "Tower",
+    "tier": "ryan",
+    "aliases": [
+     "tower of giraffes"
+    ]
+   },
+   {
+    "name": "Shiver",
+    "tier": "ryan",
+    "aliases": [
+     "shiver of sharks"
+    ]
+   },
+   {
+    "name": "Army",
+    "tier": "ryan",
+    "aliases": [
+     "army of ants"
+    ]
+   },
+   {
+    "name": "Bloat",
+    "tier": "ryan",
+    "aliases": [
+     "bloat of hippos"
+    ]
+   },
+   {
+    "name": "Dazzle",
+    "tier": "ryan",
+    "aliases": [
+     "dazzle of zebras"
+    ]
+   },
+   {
+    "name": "Business",
+    "tier": "ryan",
+    "aliases": [
+     "business of ferrets"
+    ]
+   },
+   {
+    "name": "Clowder",
+    "tier": "ryan",
+    "aliases": [
+     "clowder of cats"
+    ]
+   },
+   {
+    "name": "Pack of dogs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nest",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brood",
+    "tier": "ryan"
+   },
+   {
+    "name": "Drove",
+    "tier": "ryan"
+   },
+   {
+    "name": "Team",
+    "tier": "ryan"
+   },
+   {
+    "name": "Murder",
+    "tier": "triston",
+    "aliases": [
+     "murder of crows"
+    ]
+   },
+   {
+    "name": "Exaltation",
+    "tier": "gelo",
+    "aliases": [
+     "exaltation of larks"
+    ]
+   },
+   {
+    "name": "Unkindness",
+    "tier": "gelo",
+    "aliases": [
+     "unkindness of ravens"
+    ]
+   },
+   {
+    "name": "Ambush",
+    "tier": "gelo",
+    "aliases": [
+     "ambush of tigers"
+    ]
+   },
+   {
+    "name": "Streak",
+    "tier": "gelo",
+    "aliases": [
+     "streak of tigers"
+    ]
+   },
+   {
+    "name": "Leap",
+    "tier": "gelo",
+    "aliases": [
+     "leap of leopards"
+    ]
+   },
+   {
+    "name": "Coalition",
+    "tier": "gelo",
+    "aliases": [
+     "coalition of cheetahs"
+    ]
+   },
+   {
+    "name": "Cackle",
+    "tier": "gelo",
+    "aliases": [
+     "cackle of hyenas"
+    ]
+   },
+   {
+    "name": "Sleuth",
+    "tier": "gelo",
+    "aliases": [
+     "sleuth of bears",
+     "sloth of bears"
+    ]
+   },
+   {
+    "name": "Prickle",
+    "tier": "gelo",
+    "aliases": [
+     "prickle of porcupines"
+    ]
+   },
+   {
+    "name": "Mischief",
+    "tier": "gelo",
+    "aliases": [
+     "mischief of mice",
+     "mischief of rats"
+    ]
+   },
+   {
+    "name": "Romp",
+    "tier": "gelo",
+    "aliases": [
+     "romp of otters"
+    ]
+   },
+   {
+    "name": "Raft",
+    "tier": "gelo",
+    "aliases": [
+     "raft of otters"
+    ]
+   },
+   {
+    "name": "Wake",
+    "tier": "gelo",
+    "aliases": [
+     "wake of vultures",
+     "kettle of vultures"
+    ]
+   },
+   {
+    "name": "Convocation",
+    "tier": "gelo",
+    "aliases": [
+     "convocation of eagles"
+    ]
+   },
+   {
+    "name": "Charm",
+    "tier": "gelo",
+    "aliases": [
+     "charm of finches",
+     "charm of hummingbirds"
+    ]
+   },
+   {
+    "name": "Ostentation",
+    "tier": "gelo",
+    "aliases": [
+     "ostentation of peacocks",
+     "muster of peacocks"
+    ]
+   },
+   {
+    "name": "Skulk",
+    "tier": "gelo",
+    "aliases": [
+     "skulk of foxes"
+    ]
+   },
+   {
+    "name": "Leash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kindle",
+    "tier": "gelo",
+    "aliases": [
+     "kindle of kittens"
+    ]
+   },
+   {
+    "name": "Cete",
+    "tier": "gelo",
+    "aliases": [
+     "cete of badgers"
+    ]
+   },
+   {
+    "name": "Caravan",
+    "tier": "gelo",
+    "aliases": [
+     "caravan of camels"
+    ]
+   },
+   {
+    "name": "Memory",
+    "tier": "gelo",
+    "aliases": [
+     "memory of elephants"
+    ]
+   },
+   {
+    "name": "Parade",
+    "tier": "gelo",
+    "aliases": [
+     "parade of elephants"
+    ]
+   },
+   {
+    "name": "Implausibility",
+    "tier": "gelo",
+    "aliases": [
+     "implausibility of gnus"
+    ]
+   },
+   {
+    "name": "Rhumba",
+    "tier": "gelo",
+    "aliases": [
+     "rhumba of rattlesnakes"
+    ]
+   },
+   {
+    "name": "Knot",
+    "tier": "gelo",
+    "aliases": [
+     "knot of toads"
+    ]
+   },
+   {
+    "name": "Army of frogs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bask",
+    "tier": "gelo",
+    "aliases": [
+     "bask of crocodiles"
+    ]
+   },
+   {
+    "name": "Float",
+    "tier": "gelo",
+    "aliases": [
+     "float of crocodiles"
+    ]
+   },
+   {
+    "name": "Smack",
+    "tier": "gelo",
+    "aliases": [
+     "smack of jellyfish"
+    ]
+   },
+   {
+    "name": "Bale",
+    "tier": "gelo",
+    "aliases": [
+     "bale of turtles"
+    ]
+   },
+   {
+    "name": "Lounge",
+    "tier": "gelo",
+    "aliases": [
+     "lounge of lizards"
+    ]
+   },
+   {
+    "name": "Band",
+    "tier": "gelo",
+    "aliases": [
+     "band of gorillas"
+    ]
+   },
+   {
+    "name": "Barrel",
+    "tier": "gelo",
+    "aliases": [
+     "barrel of monkeys"
+    ]
+   },
+   {
+    "name": "Congress",
+    "tier": "gelo",
+    "aliases": [
+     "congress of baboons"
+    ]
+   },
+   {
+    "name": "Obstinacy",
+    "tier": "gelo",
+    "aliases": [
+     "obstinacy of buffalo"
+    ]
+   },
+   {
+    "name": "Gang of elk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Husk",
+    "tier": "gelo",
+    "aliases": [
+     "husk of hares"
+    ]
+   },
+   {
+    "name": "Fluffle",
+    "tier": "gelo",
+    "aliases": [
+     "fluffle of rabbits"
+    ]
+   },
+   {
+    "name": "Warren",
+    "tier": "gelo"
+   },
+   {
+    "name": "Labour",
+    "tier": "gelo",
+    "aliases": [
+     "labour of moles"
+    ]
+   },
+   {
+    "name": "Scurry",
+    "tier": "gelo",
+    "aliases": [
+     "scurry of squirrels"
+    ]
+   },
+   {
+    "name": "Dray",
+    "tier": "gelo",
+    "aliases": [
+     "drey"
+    ]
+   },
+   {
+    "name": "Bevy",
+    "tier": "gelo",
+    "aliases": [
+     "bevy of quails"
+    ]
+   },
+   {
+    "name": "Covey",
+    "tier": "gelo",
+    "aliases": [
+     "covey of partridges"
+    ]
+   },
+   {
+    "name": "Siege",
+    "tier": "gelo",
+    "aliases": [
+     "siege of herons"
+    ]
+   },
+   {
+    "name": "Flamboyance",
+    "tier": "gelo",
+    "aliases": [
+     "flamboyance of flamingos"
+    ]
+   },
+   {
+    "name": "Pandemonium",
+    "tier": "gelo",
+    "aliases": [
+     "pandemonium of parrots"
+    ]
+   },
+   {
+    "name": "Paddling",
+    "tier": "gelo",
+    "aliases": [
+     "paddling of ducks"
+    ]
+   },
+   {
+    "name": "Raft of ducks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gulp",
+    "tier": "gelo",
+    "aliases": [
+     "gulp of cormorants"
+    ]
+   },
+   {
+    "name": "Waddle",
+    "tier": "gelo",
+    "aliases": [
+     "waddle of penguins",
+     "huddle of penguins"
+    ]
+   },
+   {
+    "name": "Rookery",
+    "tier": "gelo"
+   },
+   {
+    "name": "Descent",
+    "tier": "gelo",
+    "aliases": [
+     "descent of woodpeckers"
+    ]
+   },
+   {
+    "name": "Fling",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cloud",
+    "tier": "gelo",
+    "aliases": [
+     "cloud of bats",
+     "cloud of gnats"
+    ]
+   },
+   {
+    "name": "Business of flies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grist",
+    "tier": "gelo",
+    "aliases": [
+     "grist of bees"
+    ]
+   },
+   {
+    "name": "Kaleidoscope",
+    "tier": "gelo",
+    "aliases": [
+     "kaleidoscope of butterflies"
+    ]
+   },
+   {
+    "name": "Rabble",
+    "tier": "gelo"
+   },
+   {
+    "name": "Intrusion",
+    "tier": "gelo",
+    "aliases": [
+     "intrusion of cockroaches"
+    ]
+   },
+   {
+    "name": "Clutter",
+    "tier": "gelo",
+    "aliases": [
+     "clutter of spiders"
+    ]
+   },
+   {
+    "name": "Bloom",
+    "tier": "gelo",
+    "aliases": [
+     "bloom of jellyfish"
+    ]
+   },
+   {
+    "name": "Cast",
+    "tier": "gelo",
+    "aliases": [
+     "cast of crabs"
+    ]
+   },
+   {
+    "name": "Consortium",
+    "tier": "gelo",
+    "aliases": [
+     "consortium of crabs"
+    ]
+   },
+   {
+    "name": "Run",
+    "tier": "gelo",
+    "aliases": [
+     "run of salmon"
+    ]
+   },
+   {
+    "name": "Shoal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fever",
+    "tier": "gelo",
+    "aliases": [
+     "fever of stingrays"
+    ]
+   },
+   {
+    "name": "Stable",
+    "tier": "gelo"
+   },
+   {
+    "name": "String",
+    "tier": "gelo",
+    "aliases": [
+     "string of horses"
+    ]
+   },
+   {
+    "name": "Harras",
+    "tier": "gelo"
+   },
+   {
+    "name": "Team of horses",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yoke",
+    "tier": "gelo",
+    "aliases": [
+     "yoke of oxen"
+    ]
+   },
+   {
+    "name": "Trip",
+    "tier": "gelo",
+    "aliases": [
+     "trip of goats"
+    ]
+   },
+   {
+    "name": "Tribe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flock of sheep",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sounder",
+    "tier": "gelo",
+    "aliases": [
+     "sounder of swine",
+     "sounder of boars"
+    ]
+   },
+   {
+    "name": "Passel",
+    "tier": "gelo",
+    "aliases": [
+     "passel of hogs"
+    ]
+   },
+   {
+    "name": "Mob",
+    "tier": "gelo",
+    "aliases": [
+     "mob of kangaroos"
+    ]
+   },
+   {
+    "name": "Troop of kangaroos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Herd of cattle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kennel",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Group",
+   "Bunch"
+  ]
+ },
+ {
+  "id": "lang-long-word",
+  "text": "Name a word with 12 or more letters",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Supercalifragilisticexpialidocious",
+    "tier": "alex"
+   },
+   {
+    "name": "Antidisestablishmentarianism",
+    "tier": "meelad"
+   },
+   {
+    "name": "Encyclopedia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Extraordinary",
+    "tier": "meelad"
+   },
+   {
+    "name": "Communication",
+    "tier": "meelad"
+   },
+   {
+    "name": "Responsibility",
+    "tier": "niall"
+   },
+   {
+    "name": "Relationship",
+    "tier": "niall"
+   },
+   {
+    "name": "Understanding",
+    "tier": "niall"
+   },
+   {
+    "name": "Independence",
+    "tier": "niall"
+   },
+   {
+    "name": "Congratulations",
+    "tier": "niall"
+   },
+   {
+    "name": "Unbelievable",
+    "tier": "niall"
+   },
+   {
+    "name": "Refrigerator",
+    "tier": "niall"
+   },
+   {
+    "name": "Constitutional",
+    "tier": "niall"
+   },
+   {
+    "name": "Entertainment",
+    "tier": "niall"
+   },
+   {
+    "name": "Approximately",
+    "tier": "ryan"
+   },
+   {
+    "name": "Unfortunately",
+    "tier": "ryan"
+   },
+   {
+    "name": "Accomplishment",
+    "tier": "ryan"
+   },
+   {
+    "name": "Environmental",
+    "tier": "ryan"
+   },
+   {
+    "name": "Experimentation",
+    "tier": "ryan"
+   },
+   {
+    "name": "International",
+    "tier": "ryan"
+   },
+   {
+    "name": "Professional",
+    "tier": "ryan"
+   },
+   {
+    "name": "Characteristic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Neighbourhood",
+    "tier": "ryan",
+    "aliases": [
+     "neighborhood"
+    ]
+   },
+   {
+    "name": "Recommendation",
+    "tier": "ryan"
+   },
+   {
+    "name": "Representative",
+    "tier": "ryan"
+   },
+   {
+    "name": "Transportation",
+    "tier": "ryan"
+   },
+   {
+    "name": "Uncomfortable",
+    "tier": "ryan"
+   },
+   {
+    "name": "Investigation",
+    "tier": "ryan"
+   },
+   {
+    "name": "Disappointment",
+    "tier": "ryan"
+   },
+   {
+    "name": "Determination",
+    "tier": "ryan"
+   },
+   {
+    "name": "Embarrassment",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hippopotamus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Photosynthesis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Misunderstanding",
+    "tier": "ryan"
+   },
+   {
+    "name": "Organization",
+    "tier": "ryan",
+    "aliases": [
+     "organisation"
+    ]
+   },
+   {
+    "name": "Personalities",
+    "tier": "ryan"
+   },
+   {
+    "name": "Questionnaire",
+    "tier": "ryan"
+   },
+   {
+    "name": "Revolutionary",
+    "tier": "ryan"
+   },
+   {
+    "name": "Significance",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sophisticated",
+    "tier": "ryan"
+   },
+   {
+    "name": "Technological",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thunderstorm",
+    "tier": "ryan"
+   },
+   {
+    "name": "Unforgettable",
+    "tier": "ryan"
+   },
+   {
+    "name": "Veterinarian",
+    "tier": "ryan"
+   },
+   {
+    "name": "Strawberries",
+    "tier": "ryan"
+   },
+   {
+    "name": "Encyclopaedia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kindergarten",
+    "tier": "ryan"
+   },
+   {
+    "name": "Championship",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pneumonoultramicroscopicsilicovolcanoconiosis",
+    "tier": "triston"
+   },
+   {
+    "name": "Floccinaucinihilipilification",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hippopotomonstrosesquippedaliophobia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Incomprehensibility",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uncharacteristically",
+    "tier": "gelo"
+   },
+   {
+    "name": "Counterrevolutionary",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deinstitutionalization",
+    "tier": "gelo"
+   },
+   {
+    "name": "Internationalization",
+    "tier": "gelo"
+   },
+   {
+    "name": "Electroencephalogram",
+    "tier": "gelo"
+   },
+   {
+    "name": "Otorhinolaryngology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Psychophysiological",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spectrophotometry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thermodynamics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Immunoglobulin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Acknowledgement",
+    "tier": "gelo"
+   },
+   {
+    "name": "Administration",
+    "tier": "gelo"
+   },
+   {
+    "name": "Archaeological",
+    "tier": "gelo"
+   },
+   {
+    "name": "Autobiography",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bibliography",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carbohydrates",
+    "tier": "gelo"
+   },
+   {
+    "name": "Circumference",
+    "tier": "gelo"
+   },
+   {
+    "name": "Comprehensive",
+    "tier": "gelo"
+   },
+   {
+    "name": "Concentration",
+    "tier": "gelo"
+   },
+   {
+    "name": "Configuration",
+    "tier": "gelo"
+   },
+   {
+    "name": "Consciousness",
+    "tier": "gelo"
+   },
+   {
+    "name": "Consideration",
+    "tier": "gelo"
+   },
+   {
+    "name": "Contemporary",
+    "tier": "gelo"
+   },
+   {
+    "name": "Conversation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Demonstration",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dissatisfaction",
+    "tier": "gelo"
+   },
+   {
+    "name": "Documentation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Effortlessness",
+    "tier": "gelo"
+   },
+   {
+    "name": "Establishment",
+    "tier": "gelo"
+   },
+   {
+    "name": "Exceptionally",
+    "tier": "gelo"
+   },
+   {
+    "name": "Extraterrestrial",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hallucination",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heartbreaking",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hypothetically",
+    "tier": "gelo"
+   },
+   {
+    "name": "Identification",
+    "tier": "gelo"
+   },
+   {
+    "name": "Implementation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Indestructible",
+    "tier": "gelo"
+   },
+   {
+    "name": "Infrastructure",
+    "tier": "gelo"
+   },
+   {
+    "name": "Instantaneous",
+    "tier": "gelo"
+   },
+   {
+    "name": "Instrumental",
+    "tier": "gelo"
+   },
+   {
+    "name": "Intellectual",
+    "tier": "gelo"
+   },
+   {
+    "name": "Interpretation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Interrogation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Irresponsible",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jurisdiction",
+    "tier": "gelo"
+   },
+   {
+    "name": "Knowledgeable",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lackadaisical",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magnificently",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manufacturer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Metamorphosis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mischievously",
+    "tier": "gelo"
+   },
+   {
+    "name": "Multiplication",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nevertheless",
+    "tier": "gelo"
+   },
+   {
+    "name": "Notwithstanding",
+    "tier": "gelo"
+   },
+   {
+    "name": "Overwhelming",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paleontology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Participation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Philanthropist",
+    "tier": "gelo"
+   },
+   {
+    "name": "Philosophical",
+    "tier": "gelo"
+   },
+   {
+    "name": "Photographer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Physiotherapy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pronunciation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Psychological",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quarterfinals",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rehabilitation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reconciliation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Refrigeration",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhododendron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Schizophrenia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Semiconductor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sesquipedalian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Simultaneously",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spontaneously",
+    "tier": "gelo"
+   },
+   {
+    "name": "Straightforward",
+    "tier": "gelo"
+   },
+   {
+    "name": "Subconscious",
+    "tier": "gelo"
+   },
+   {
+    "name": "Superintendent",
+    "tier": "gelo"
+   },
+   {
+    "name": "Surveillance",
+    "tier": "gelo"
+   },
+   {
+    "name": "Telecommunication",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thanksgiving",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uncontrollable",
+    "tier": "gelo"
+   },
+   {
+    "name": "Unprecedented",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vulnerability",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weatherproof",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whistleblower",
+    "tier": "gelo"
+   },
+   {
+    "name": "Worthwhileness",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xenotransplantation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chrysanthemum",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Long"
+  ]
+ }
+]

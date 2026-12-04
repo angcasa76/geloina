@@ -1,0 +1,717 @@
+[
+ {
+  "id": "nfl-team",
+  "text": "Name an NFL team (any name it has had)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Dallas Cowboys",
+    "tier": "alex",
+    "aliases": [
+     "Cowboys"
+    ]
+   },
+   {
+    "name": "New England Patriots",
+    "tier": "alex",
+    "aliases": [
+     "Patriots",
+     "Pats"
+    ]
+   },
+   {
+    "name": "Kansas City Chiefs",
+    "tier": "alex",
+    "aliases": [
+     "Chiefs"
+    ]
+   },
+   {
+    "name": "Green Bay Packers",
+    "tier": "meelad",
+    "aliases": [
+     "Packers"
+    ]
+   },
+   {
+    "name": "Pittsburgh Steelers",
+    "tier": "meelad",
+    "aliases": [
+     "Steelers"
+    ]
+   },
+   {
+    "name": "San Francisco 49ers",
+    "tier": "meelad",
+    "aliases": [
+     "49ers",
+     "Niners"
+    ]
+   },
+   {
+    "name": "Philadelphia Eagles",
+    "tier": "meelad",
+    "aliases": [
+     "Eagles"
+    ]
+   },
+   {
+    "name": "Buffalo Bills",
+    "tier": "meelad",
+    "aliases": [
+     "Bills"
+    ]
+   },
+   {
+    "name": "New York Giants",
+    "tier": "niall",
+    "aliases": [
+     "Giants"
+    ]
+   },
+   {
+    "name": "Chicago Bears",
+    "tier": "niall",
+    "aliases": [
+     "Bears"
+    ]
+   },
+   {
+    "name": "Miami Dolphins",
+    "tier": "niall",
+    "aliases": [
+     "Dolphins"
+    ]
+   },
+   {
+    "name": "Las Vegas Raiders",
+    "tier": "niall",
+    "aliases": [
+     "Raiders",
+     "Oakland Raiders"
+    ]
+   },
+   {
+    "name": "Baltimore Ravens",
+    "tier": "niall",
+    "aliases": [
+     "Ravens"
+    ]
+   },
+   {
+    "name": "Seattle Seahawks",
+    "tier": "niall",
+    "aliases": [
+     "Seahawks"
+    ]
+   },
+   {
+    "name": "Denver Broncos",
+    "tier": "niall",
+    "aliases": [
+     "Broncos"
+    ]
+   },
+   {
+    "name": "Detroit Lions",
+    "tier": "niall",
+    "aliases": [
+     "Lions"
+    ]
+   },
+   {
+    "name": "New York Jets",
+    "tier": "ryan",
+    "aliases": [
+     "Jets"
+    ]
+   },
+   {
+    "name": "Los Angeles Rams",
+    "tier": "ryan",
+    "aliases": [
+     "Rams"
+    ]
+   },
+   {
+    "name": "Cincinnati Bengals",
+    "tier": "ryan",
+    "aliases": [
+     "Bengals"
+    ]
+   },
+   {
+    "name": "Cleveland Browns",
+    "tier": "ryan",
+    "aliases": [
+     "Browns"
+    ]
+   },
+   {
+    "name": "Minnesota Vikings",
+    "tier": "ryan",
+    "aliases": [
+     "Vikings"
+    ]
+   },
+   {
+    "name": "New Orleans Saints",
+    "tier": "ryan",
+    "aliases": [
+     "Saints"
+    ]
+   },
+   {
+    "name": "Tampa Bay Buccaneers",
+    "tier": "ryan",
+    "aliases": [
+     "Buccaneers",
+     "Bucs"
+    ]
+   },
+   {
+    "name": "Washington Commanders",
+    "tier": "ryan",
+    "aliases": [
+     "Commanders",
+     "Washington Redskins"
+    ]
+   },
+   {
+    "name": "Indianapolis Colts",
+    "tier": "ryan",
+    "aliases": [
+     "Colts"
+    ]
+   },
+   {
+    "name": "Los Angeles Chargers",
+    "tier": "ryan",
+    "aliases": [
+     "Chargers",
+     "San Diego Chargers"
+    ]
+   },
+   {
+    "name": "Houston Oilers",
+    "tier": "triston",
+    "aliases": [
+     "Oilers"
+    ]
+   },
+   {
+    "name": "Arizona Cardinals",
+    "tier": "gelo",
+    "aliases": [
+     "Cardinals"
+    ]
+   },
+   {
+    "name": "Atlanta Falcons",
+    "tier": "gelo",
+    "aliases": [
+     "Falcons"
+    ]
+   },
+   {
+    "name": "Carolina Panthers",
+    "tier": "gelo",
+    "aliases": [
+     "Panthers"
+    ]
+   },
+   {
+    "name": "Tennessee Titans",
+    "tier": "gelo",
+    "aliases": [
+     "Titans"
+    ]
+   },
+   {
+    "name": "Jacksonville Jaguars",
+    "tier": "gelo",
+    "aliases": [
+     "Jaguars",
+     "Jags"
+    ]
+   },
+   {
+    "name": "Houston Texans",
+    "tier": "gelo",
+    "aliases": [
+     "Texans"
+    ]
+   },
+   {
+    "name": "St. Louis Rams",
+    "tier": "gelo",
+    "aliases": [
+     "St Louis Rams"
+    ]
+   },
+   {
+    "name": "Baltimore Colts",
+    "tier": "gelo"
+   },
+   {
+    "name": "Los Angeles Raiders",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boston Patriots",
+    "tier": "gelo"
+   },
+   {
+    "name": "Washington Football Team",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phoenix Cardinals",
+    "tier": "gelo"
+   },
+   {
+    "name": "St. Louis Cardinals",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tennessee Oilers",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Toronto Argonauts",
+   "Hamilton Tiger-Cats",
+   "Winnipeg Blue Bombers"
+  ]
+ },
+ {
+  "id": "nfl-coach",
+  "text": "Name an NFL head coach",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Bill Belichick",
+    "tier": "alex",
+    "aliases": [
+     "Belichick"
+    ]
+   },
+   {
+    "name": "Andy Reid",
+    "tier": "alex",
+    "aliases": [
+     "Reid"
+    ]
+   },
+   {
+    "name": "Vince Lombardi",
+    "tier": "meelad",
+    "aliases": [
+     "Lombardi"
+    ]
+   },
+   {
+    "name": "John Madden",
+    "tier": "meelad",
+    "aliases": [
+     "Madden"
+    ]
+   },
+   {
+    "name": "Sean McVay",
+    "tier": "meelad",
+    "aliases": [
+     "McVay"
+    ]
+   },
+   {
+    "name": "Mike Tomlin",
+    "tier": "meelad",
+    "aliases": [
+     "Tomlin"
+    ]
+   },
+   {
+    "name": "Tom Landry",
+    "tier": "niall"
+   },
+   {
+    "name": "Don Shula",
+    "tier": "niall",
+    "aliases": [
+     "Shula"
+    ]
+   },
+   {
+    "name": "Bill Parcells",
+    "tier": "niall",
+    "aliases": [
+     "Parcells"
+    ]
+   },
+   {
+    "name": "Pete Carroll",
+    "tier": "niall",
+    "aliases": [
+     "Carroll"
+    ]
+   },
+   {
+    "name": "Kyle Shanahan",
+    "tier": "niall",
+    "aliases": [
+     "Shanahan"
+    ]
+   },
+   {
+    "name": "Sean Payton",
+    "tier": "niall",
+    "aliases": [
+     "Payton"
+    ]
+   },
+   {
+    "name": "John Harbaugh",
+    "tier": "niall"
+   },
+   {
+    "name": "Jim Harbaugh",
+    "tier": "niall"
+   },
+   {
+    "name": "Mike Ditka",
+    "tier": "niall",
+    "aliases": [
+     "Ditka"
+    ]
+   },
+   {
+    "name": "Bill Walsh",
+    "tier": "niall"
+   },
+   {
+    "name": "Tony Dungy",
+    "tier": "niall",
+    "aliases": [
+     "Dungy"
+    ]
+   },
+   {
+    "name": "Dan Campbell",
+    "tier": "niall"
+   },
+   {
+    "name": "Joe Gibbs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chuck Noll",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mike Shanahan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jon Gruden",
+    "tier": "ryan",
+    "aliases": [
+     "Gruden"
+    ]
+   },
+   {
+    "name": "Bill Cowher",
+    "tier": "ryan",
+    "aliases": [
+     "Cowher"
+    ]
+   },
+   {
+    "name": "Jimmy Johnson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mike McCarthy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tom Coughlin",
+    "tier": "ryan",
+    "aliases": [
+     "Coughlin"
+    ]
+   },
+   {
+    "name": "Sean McDermott",
+    "tier": "ryan",
+    "aliases": [
+     "McDermott"
+    ]
+   },
+   {
+    "name": "Zac Taylor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kevin O'Connell",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nick Sirianni",
+    "tier": "ryan",
+    "aliases": [
+     "Sirianni"
+    ]
+   },
+   {
+    "name": "Mike Vrabel",
+    "tier": "ryan",
+    "aliases": [
+     "Vrabel"
+    ]
+   },
+   {
+    "name": "Ron Rivera",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rex Ryan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mike Holmgren",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dick Vermeil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Marv Levy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brian Billick",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jeff Fisher",
+    "tier": "ryan"
+   },
+   {
+    "name": "Josh McDaniels",
+    "tier": "ryan",
+    "aliases": [
+     "McDaniels"
+    ]
+   },
+   {
+    "name": "Kevin Stefanski",
+    "tier": "ryan"
+   },
+   {
+    "name": "DeMeco Ryans",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ben Johnson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Paul Brown",
+    "tier": "triston"
+   },
+   {
+    "name": "George Halas",
+    "tier": "gelo",
+    "aliases": [
+     "Halas"
+    ]
+   },
+   {
+    "name": "Curly Lambeau",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hank Stram",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tom Flores",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marty Schottenheimer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dan Reeves",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bud Grant",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weeb Ewbank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sid Gillman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Al Davis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mike Martz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steve Mariucci",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dennis Green",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jim Mora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lovie Smith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mike Smith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jason Garrett",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chip Kelly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Doug Pederson",
+    "tier": "gelo",
+    "aliases": [
+     "Pederson"
+    ]
+   },
+   {
+    "name": "Matt Patricia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Adam Gase",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kliff Kingsbury",
+    "tier": "gelo"
+   },
+   {
+    "name": "Matt LaFleur",
+    "tier": "gelo",
+    "aliases": [
+     "LaFleur"
+    ]
+   },
+   {
+    "name": "Brian Daboll",
+    "tier": "gelo"
+   },
+   {
+    "name": "Robert Saleh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arthur Smith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frank Reich",
+    "tier": "gelo"
+   },
+   {
+    "name": "Todd Bowles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raheem Morris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mike Macdonald",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jim Schwartz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jerod Mayo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brian Callahan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dave Canales",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shane Steichen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Antonio Pierce",
+    "tier": "gelo"
+   },
+   {
+    "name": "Doug Marrone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gus Bradley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Urban Meyer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hue Jackson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Freddie Kitchens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marvin Lewis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jack Del Rio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gregg Williams",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Coach",
+   "Phil Jackson",
+   "Pep Guardiola"
+  ],
+  "surnames": true
+ }
+]

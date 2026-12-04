@@ -1,0 +1,4608 @@
+[
+ {
+  "id": "mod-rapper",
+  "text": "Name a rapper",
+  "when": "since 2000",
+  "answers": [
+   {
+    "name": "Drake",
+    "tier": "alex"
+   },
+   {
+    "name": "Kendrick Lamar",
+    "tier": "alex",
+    "aliases": [
+     "Kendrick"
+    ]
+   },
+   {
+    "name": "Eminem",
+    "tier": "alex"
+   },
+   {
+    "name": "Kanye West",
+    "tier": "meelad",
+    "aliases": [
+     "Kanye",
+     "Ye"
+    ]
+   },
+   {
+    "name": "Travis Scott",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lil Wayne",
+    "tier": "meelad",
+    "aliases": [
+     "Weezy"
+    ]
+   },
+   {
+    "name": "J. Cole",
+    "tier": "meelad",
+    "aliases": [
+     "J Cole"
+    ]
+   },
+   {
+    "name": "Nicki Minaj",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jay-Z",
+    "tier": "meelad",
+    "aliases": [
+     "Jay Z"
+    ]
+   },
+   {
+    "name": "50 Cent",
+    "tier": "meelad"
+   },
+   {
+    "name": "Post Malone",
+    "tier": "niall"
+   },
+   {
+    "name": "Future",
+    "tier": "niall"
+   },
+   {
+    "name": "Lil Baby",
+    "tier": "niall"
+   },
+   {
+    "name": "Lil Uzi Vert",
+    "tier": "niall",
+    "aliases": [
+     "Uzi"
+    ]
+   },
+   {
+    "name": "21 Savage",
+    "tier": "niall"
+   },
+   {
+    "name": "Tyler, the Creator",
+    "tier": "niall",
+    "aliases": [
+     "Tyler the Creator"
+    ]
+   },
+   {
+    "name": "Cardi B",
+    "tier": "niall"
+   },
+   {
+    "name": "Megan Thee Stallion",
+    "tier": "niall",
+    "aliases": [
+     "Megan"
+    ]
+   },
+   {
+    "name": "Doja Cat",
+    "tier": "niall"
+   },
+   {
+    "name": "Snoop Dogg",
+    "tier": "niall"
+   },
+   {
+    "name": "Juice WRLD",
+    "tier": "niall",
+    "aliases": [
+     "Juice World"
+    ]
+   },
+   {
+    "name": "XXXTentacion",
+    "tier": "niall",
+    "aliases": [
+     "X"
+    ]
+   },
+   {
+    "name": "Playboi Carti",
+    "tier": "niall",
+    "aliases": [
+     "Carti"
+    ]
+   },
+   {
+    "name": "Young Thug",
+    "tier": "niall",
+    "aliases": [
+     "Thug"
+    ]
+   },
+   {
+    "name": "Gunna",
+    "tier": "niall"
+   },
+   {
+    "name": "A$AP Rocky",
+    "tier": "niall",
+    "aliases": [
+     "ASAP Rocky"
+    ]
+   },
+   {
+    "name": "Mac Miller",
+    "tier": "niall"
+   },
+   {
+    "name": "Childish Gambino",
+    "tier": "niall"
+   },
+   {
+    "name": "Logic",
+    "tier": "niall"
+   },
+   {
+    "name": "Pop Smoke",
+    "tier": "niall"
+   },
+   {
+    "name": "Roddy Ricch",
+    "tier": "niall"
+   },
+   {
+    "name": "DaBaby",
+    "tier": "niall"
+   },
+   {
+    "name": "Lil Nas X",
+    "tier": "niall"
+   },
+   {
+    "name": "Jack Harlow",
+    "tier": "niall"
+   },
+   {
+    "name": "Ice Spice",
+    "tier": "niall"
+   },
+   {
+    "name": "Doechii",
+    "tier": "niall"
+   },
+   {
+    "name": "Chance the Rapper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Big Sean",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wiz Khalifa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kid Cudi",
+    "tier": "ryan",
+    "aliases": [
+     "Cudi"
+    ]
+   },
+   {
+    "name": "Pusha T",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rick Ross",
+    "tier": "ryan"
+   },
+   {
+    "name": "Meek Mill",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Durk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Polo G",
+    "tier": "ryan"
+   },
+   {
+    "name": "NBA YoungBoy",
+    "tier": "ryan",
+    "aliases": [
+     "YoungBoy Never Broke Again",
+     "YoungBoy"
+    ]
+   },
+   {
+    "name": "Rod Wave",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Yachty",
+    "tier": "ryan",
+    "aliases": [
+     "Yachty"
+    ]
+   },
+   {
+    "name": "Metro Boomin",
+    "tier": "ryan",
+    "aliases": [
+     "Metro"
+    ]
+   },
+   {
+    "name": "Don Toliver",
+    "tier": "ryan"
+   },
+   {
+    "name": "Offset",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quavo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Takeoff",
+    "tier": "ryan"
+   },
+   {
+    "name": "Migos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tory Lanez",
+    "tier": "ryan"
+   },
+   {
+    "name": "NAV",
+    "tier": "ryan"
+   },
+   {
+    "name": "Central Cee",
+    "tier": "ryan",
+    "aliases": [
+     "Cench"
+    ]
+   },
+   {
+    "name": "Dave",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stormzy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Skepta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kodak Black",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ski Mask the Slump God",
+    "tier": "ryan"
+   },
+   {
+    "name": "Denzel Curry",
+    "tier": "ryan"
+   },
+   {
+    "name": "JID",
+    "tier": "ryan",
+    "aliases": [
+     "J.I.D"
+    ]
+   },
+   {
+    "name": "Joey Bada$$",
+    "tier": "ryan",
+    "aliases": [
+     "Joey Badass"
+    ]
+   },
+   {
+    "name": "Vince Staples",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lupe Fiasco",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kid Ink",
+    "tier": "ryan"
+   },
+   {
+    "name": "T.I.",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ludacris",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nelly",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Jon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Soulja Boy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gucci Mane",
+    "tier": "ryan"
+   },
+   {
+    "name": "Young Jeezy",
+    "tier": "ryan",
+    "aliases": [
+     "Jeezy"
+    ]
+   },
+   {
+    "name": "Common",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Glorilla",
+    "tier": "ryan"
+   },
+   {
+    "name": "Latto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sexyy Red",
+    "tier": "ryan"
+   },
+   {
+    "name": "Coi Leray",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Tecca",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fivio Foreign",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kevin Gates",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moneybagg Yo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yeat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ken Carson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Destroy Lonely",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Tjay",
+    "tier": "ryan"
+   },
+   {
+    "name": "MF DOOM",
+    "tier": "triston",
+    "aliases": [
+     "MF Doom"
+    ]
+   },
+   {
+    "name": "Earl Sweatshirt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Freddie Gibbs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Danny Brown",
+    "tier": "gelo"
+   },
+   {
+    "name": "Run the Jewels",
+    "tier": "gelo",
+    "aliases": [
+     "Killer Mike",
+     "El-P"
+    ]
+   },
+   {
+    "name": "Little Simz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aminé",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smino",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Noname",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isaiah Rashad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ab-Soul",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jay Rock",
+    "tier": "gelo"
+   },
+   {
+    "name": "ScHoolboy Q",
+    "tier": "gelo",
+    "aliases": [
+     "Schoolboy Q"
+    ]
+   },
+   {
+    "name": "Baby Keem",
+    "tier": "gelo"
+   },
+   {
+    "name": "Westside Gunn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Conway the Machine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Benny the Butcher",
+    "tier": "gelo"
+   },
+   {
+    "name": "Action Bronson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tyga",
+    "tier": "gelo"
+   },
+   {
+    "name": "YG",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ty Dolla Sign",
+    "tier": "gelo",
+    "aliases": [
+     "Ty Dolla $ign"
+    ]
+   },
+   {
+    "name": "French Montana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fat Joe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Remy Ma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fabolous",
+    "tier": "gelo"
+   },
+   {
+    "name": "Busta Rhymes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Missy Elliott",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lil' Kim",
+    "tier": "gelo",
+    "aliases": [
+     "Lil Kim"
+    ]
+   },
+   {
+    "name": "Eve",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saweetie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flo Milli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lizzo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iggy Azalea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Machine Gun Kelly",
+    "tier": "gelo",
+    "aliases": [
+     "MGK"
+    ]
+   },
+   {
+    "name": "G-Eazy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Russ",
+    "tier": "gelo"
+   },
+   {
+    "name": "Macklemore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hopsin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tech N9ne",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bone Thugs",
+    "tier": "gelo"
+   },
+   {
+    "name": "DMX",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ja Rule",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mase",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cam'ron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jim Jones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Juelz Santana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lloyd Banks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Young Buck",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Game",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boosie Badazz",
+    "tier": "gelo",
+    "aliases": [
+     "Lil Boosie"
+    ]
+   },
+   {
+    "name": "Webbie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mike Jones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chamillionaire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paul Wall",
+    "tier": "gelo"
+   },
+   {
+    "name": "Slim Thug",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bun B",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pimp C",
+    "tier": "gelo"
+   },
+   {
+    "name": "UGK",
+    "tier": "gelo"
+   },
+   {
+    "name": "OutKast",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andre 3000",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big Boi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghostface Killah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raekwon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Method Man",
+    "tier": "gelo"
+   },
+   {
+    "name": "Redman",
+    "tier": "gelo"
+   },
+   {
+    "name": "RZA",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mos Def",
+    "tier": "gelo",
+    "aliases": [
+     "Yasiin Bey"
+    ]
+   },
+   {
+    "name": "Talib Kweli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Swae Lee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rae Sremmurd",
+    "tier": "gelo"
+   },
+   {
+    "name": "Desiigner",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lil Pump",
+    "tier": "gelo"
+   },
+   {
+    "name": "6ix9ine",
+    "tier": "gelo",
+    "aliases": [
+     "Tekashi"
+    ]
+   },
+   {
+    "name": "Trippie Redd",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lil Peep",
+    "tier": "gelo"
+   },
+   {
+    "name": "Juicy J",
+    "tier": "gelo"
+   },
+   {
+    "name": "Three 6 Mafia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Project Pat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Key Glock",
+    "tier": "gelo"
+   },
+   {
+    "name": "Young Dolph",
+    "tier": "gelo"
+   },
+   {
+    "name": "BigXthaPlug",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shaboozey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sheck Wes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kaytranada",
+    "tier": "gelo"
+   },
+   {
+    "name": "K'naan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Belly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kardinal Offishall",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pressa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smiley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Killy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Houdini",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Michael Jackson",
+   "Elvis"
+  ]
+ },
+ {
+  "id": "mod-pop-star",
+  "text": "Name a pop singer",
+  "when": "since 2000",
+  "answers": [
+   {
+    "name": "Taylor Swift",
+    "tier": "alex"
+   },
+   {
+    "name": "Ariana Grande",
+    "tier": "alex"
+   },
+   {
+    "name": "Justin Bieber",
+    "tier": "alex",
+    "aliases": [
+     "Bieber"
+    ]
+   },
+   {
+    "name": "Billie Eilish",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dua Lipa",
+    "tier": "meelad"
+   },
+   {
+    "name": "The Weeknd",
+    "tier": "meelad",
+    "aliases": [
+     "Weeknd"
+    ]
+   },
+   {
+    "name": "Ed Sheeran",
+    "tier": "meelad"
+   },
+   {
+    "name": "Harry Styles",
+    "tier": "meelad"
+   },
+   {
+    "name": "Olivia Rodrigo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sabrina Carpenter",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lady Gaga",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rihanna",
+    "tier": "meelad"
+   },
+   {
+    "name": "Beyonce",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bruno Mars",
+    "tier": "meelad"
+   },
+   {
+    "name": "Katy Perry",
+    "tier": "niall"
+   },
+   {
+    "name": "Shawn Mendes",
+    "tier": "niall"
+   },
+   {
+    "name": "Selena Gomez",
+    "tier": "niall"
+   },
+   {
+    "name": "Miley Cyrus",
+    "tier": "niall"
+   },
+   {
+    "name": "Adele",
+    "tier": "niall"
+   },
+   {
+    "name": "Doja Cat",
+    "tier": "niall"
+   },
+   {
+    "name": "SZA",
+    "tier": "niall"
+   },
+   {
+    "name": "Chappell Roan",
+    "tier": "niall"
+   },
+   {
+    "name": "Lizzo",
+    "tier": "niall"
+   },
+   {
+    "name": "Halsey",
+    "tier": "niall"
+   },
+   {
+    "name": "Camila Cabello",
+    "tier": "niall"
+   },
+   {
+    "name": "Charli XCX",
+    "tier": "niall"
+   },
+   {
+    "name": "Tate McRae",
+    "tier": "niall"
+   },
+   {
+    "name": "Gracie Abrams",
+    "tier": "niall"
+   },
+   {
+    "name": "Benson Boone",
+    "tier": "niall"
+   },
+   {
+    "name": "Britney Spears",
+    "tier": "niall"
+   },
+   {
+    "name": "Christina Aguilera",
+    "tier": "niall"
+   },
+   {
+    "name": "Justin Timberlake",
+    "tier": "niall"
+   },
+   {
+    "name": "Kelly Clarkson",
+    "tier": "niall"
+   },
+   {
+    "name": "Pink",
+    "tier": "niall",
+    "aliases": [
+     "P!nk"
+    ]
+   },
+   {
+    "name": "Sia",
+    "tier": "niall"
+   },
+   {
+    "name": "Lorde",
+    "tier": "niall"
+   },
+   {
+    "name": "Demi Lovato",
+    "tier": "niall"
+   },
+   {
+    "name": "Jonas Brothers",
+    "tier": "niall",
+    "aliases": [
+     "Joe Jonas",
+     "Nick Jonas"
+    ]
+   },
+   {
+    "name": "Lana Del Rey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Troye Sivan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Conan Gray",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sam Smith",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lewis Capaldi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ellie Goulding",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jessie J",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carly Rae Jepsen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Meghan Trainor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Avril Lavigne",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nelly Furtado",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fergie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gwen Stefani",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hilary Duff",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jojo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ashlee Simpson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jesse McCartney",
+    "tier": "ryan"
+   },
+   {
+    "name": "Usher",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chris Brown",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jason Derulo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ne-Yo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Akon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sean Paul",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pitbull",
+    "tier": "ryan"
+   },
+   {
+    "name": "Flo Rida",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kesha",
+    "tier": "ryan",
+    "aliases": [
+     "Ke$ha"
+    ]
+   },
+   {
+    "name": "Zara Larsson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anne-Marie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rita Ora",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jess Glynne",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alessia Cara",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tinashe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ava Max",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bebe Rexha",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bazzi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lauv",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jeremy Zucker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Khalid",
+    "tier": "ryan"
+   },
+   {
+    "name": "Daniel Caesar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Frank Ocean",
+    "tier": "ryan"
+   },
+   {
+    "name": "Steve Lacy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rosé",
+    "tier": "ryan",
+    "aliases": [
+     "Rose"
+    ]
+   },
+   {
+    "name": "Lisa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jennie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jungkook",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jimin",
+    "tier": "ryan"
+   },
+   {
+    "name": "V",
+    "tier": "ryan"
+   },
+   {
+    "name": "Raye",
+    "tier": "ryan"
+   },
+   {
+    "name": "Teddy Swims",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tyla",
+    "tier": "ryan"
+   },
+   {
+    "name": "Addison Rae",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alex Warren",
+    "tier": "ryan"
+   },
+   {
+    "name": "Myles Smith",
+    "tier": "ryan"
+   },
+   {
+    "name": "Djo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hozier",
+    "tier": "ryan"
+   },
+   {
+    "name": "Noah Kahan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zach Bryan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Morgan Wallen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rebecca Black",
+    "tier": "triston",
+    "aliases": [
+     "Friday"
+    ]
+   },
+   {
+    "name": "Natasha Bedingfield",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vanessa Carlton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Michelle Branch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Delta Goodrem",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kylie Minogue",
+    "tier": "gelo"
+   },
+   {
+    "name": "Robbie Williams",
+    "tier": "gelo"
+   },
+   {
+    "name": "James Blunt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Daniel Powter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Colbie Caillat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sara Bareilles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ingrid Michaelson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Christina Perri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jason Mraz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gavin DeGraw",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jordin Sparks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leona Lewis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duffy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amy Winehouse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lily Allen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kate Nash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marina and the Diamonds",
+    "tier": "gelo",
+    "aliases": [
+     "Marina"
+    ]
+   },
+   {
+    "name": "Florence Welch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grimes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lights",
+    "tier": "gelo"
+   },
+   {
+    "name": "Robyn",
+    "tier": "gelo"
+   },
+   {
+    "name": "MØ",
+    "tier": "gelo",
+    "aliases": [
+     "MO"
+    ]
+   },
+   {
+    "name": "Tove Lo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sigrid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aurora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dagny",
+    "tier": "gelo"
+   },
+   {
+    "name": "Birdy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rae Morris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mabel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Becky Hill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ella Henderson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Olly Murs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Calum Scott",
+    "tier": "gelo"
+   },
+   {
+    "name": "James Arthur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shayne Ward",
+    "tier": "gelo"
+   },
+   {
+    "name": "JLS",
+    "tier": "gelo"
+   },
+   {
+    "name": "Little Mix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fifth Harmony",
+    "tier": "gelo"
+   },
+   {
+    "name": "Normani",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ally Brooke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dinah Jane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lauren Jauregui",
+    "tier": "gelo"
+   },
+   {
+    "name": "Austin Mahone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cody Simpson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bea Miller",
+    "tier": "gelo"
+   },
+   {
+    "name": "Madison Beer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alec Benjamin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dean Lewis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tom Odell",
+    "tier": "gelo"
+   },
+   {
+    "name": "George Ezra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rag'n'Bone Man",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lukas Graham",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kygo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Avicii",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marshmello",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zedd",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Chainsmokers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Calvin Harris",
+    "tier": "gelo"
+   },
+   {
+    "name": "David Guetta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clean Bandit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Galantis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alan Walker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Martin Garrix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tiesto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kaskade",
+    "tier": "gelo"
+   },
+   {
+    "name": "Illenium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gryffin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lost Frequencies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Felix Jaehn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Robin Schulz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jax Jones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joel Corry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sophie Ellis-Bextor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ashe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Holly Humberstone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maisie Peters",
+    "tier": "gelo"
+   },
+   {
+    "name": "Griff",
+    "tier": "gelo"
+   },
+   {
+    "name": "Laufey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reneé Rapp",
+    "tier": "gelo",
+    "aliases": [
+     "Renee Rapp"
+    ]
+   },
+   {
+    "name": "Mitski",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clairo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beabadoobee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Remi Wolf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Faye Webster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phoebe Bridgers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lucy Dacus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Julien Baker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jensen McRae",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sombr",
+    "tier": "gelo"
+   },
+   {
+    "name": "Katseye",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lola Young",
+    "tier": "gelo"
+   },
+   {
+    "name": "Damiano David",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Elvis",
+   "Frank Sinatra",
+   "Madonna's band"
+  ]
+ },
+ {
+  "id": "mod-song-2010s",
+  "text": "Name a hit song from the 2010s",
+  "when": "2010-2019",
+  "answers": [
+   {
+    "name": "Shape of You",
+    "tier": "alex"
+   },
+   {
+    "name": "Uptown Funk",
+    "tier": "alex"
+   },
+   {
+    "name": "Despacito",
+    "tier": "alex"
+   },
+   {
+    "name": "Old Town Road",
+    "tier": "meelad"
+   },
+   {
+    "name": "Blinding Lights",
+    "tier": "meelad"
+   },
+   {
+    "name": "Happy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rolling in the Deep",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hello",
+    "tier": "meelad"
+   },
+   {
+    "name": "Shake It Off",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bad Guy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Call Me Maybe",
+    "tier": "meelad"
+   },
+   {
+    "name": "Gangnam Style",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sicko Mode",
+    "tier": "meelad"
+   },
+   {
+    "name": "God's Plan",
+    "tier": "meelad",
+    "aliases": [
+     "Gods Plan"
+    ]
+   },
+   {
+    "name": "Hotline Bling",
+    "tier": "meelad"
+   },
+   {
+    "name": "Someone Like You",
+    "tier": "meelad"
+   },
+   {
+    "name": "Closer",
+    "tier": "niall"
+   },
+   {
+    "name": "Thinking Out Loud",
+    "tier": "niall"
+   },
+   {
+    "name": "Royals",
+    "tier": "niall"
+   },
+   {
+    "name": "Somebody That I Used to Know",
+    "tier": "niall"
+   },
+   {
+    "name": "Party Rock Anthem",
+    "tier": "niall"
+   },
+   {
+    "name": "Moves Like Jagger",
+    "tier": "niall"
+   },
+   {
+    "name": "Firework",
+    "tier": "niall"
+   },
+   {
+    "name": "Roar",
+    "tier": "niall"
+   },
+   {
+    "name": "Dark Horse",
+    "tier": "niall"
+   },
+   {
+    "name": "All About That Bass",
+    "tier": "niall"
+   },
+   {
+    "name": "Let It Go",
+    "tier": "niall"
+   },
+   {
+    "name": "Shallow",
+    "tier": "niall"
+   },
+   {
+    "name": "Sunflower",
+    "tier": "niall"
+   },
+   {
+    "name": "Rockstar",
+    "tier": "niall"
+   },
+   {
+    "name": "Starboy",
+    "tier": "niall"
+   },
+   {
+    "name": "The Hills",
+    "tier": "niall"
+   },
+   {
+    "name": "Can't Feel My Face",
+    "tier": "niall",
+    "aliases": [
+     "Cant Feel My Face"
+    ]
+   },
+   {
+    "name": "Love Yourself",
+    "tier": "niall"
+   },
+   {
+    "name": "Sorry",
+    "tier": "niall"
+   },
+   {
+    "name": "What Do You Mean?",
+    "tier": "niall"
+   },
+   {
+    "name": "Baby",
+    "tier": "niall"
+   },
+   {
+    "name": "Thank U, Next",
+    "tier": "niall",
+    "aliases": [
+     "Thank U Next"
+    ]
+   },
+   {
+    "name": "7 Rings",
+    "tier": "niall"
+   },
+   {
+    "name": "Bad Blood",
+    "tier": "niall"
+   },
+   {
+    "name": "Blank Space",
+    "tier": "niall"
+   },
+   {
+    "name": "Love Story",
+    "tier": "niall"
+   },
+   {
+    "name": "We Are Never Ever Getting Back Together",
+    "tier": "niall"
+   },
+   {
+    "name": "Radioactive",
+    "tier": "niall"
+   },
+   {
+    "name": "Believer",
+    "tier": "niall"
+   },
+   {
+    "name": "Thunder",
+    "tier": "niall"
+   },
+   {
+    "name": "Counting Stars",
+    "tier": "niall"
+   },
+   {
+    "name": "Stressed Out",
+    "tier": "niall"
+   },
+   {
+    "name": "Heathens",
+    "tier": "niall"
+   },
+   {
+    "name": "Cheap Thrills",
+    "tier": "niall"
+   },
+   {
+    "name": "Chandelier",
+    "tier": "niall"
+   },
+   {
+    "name": "Titanium",
+    "tier": "niall"
+   },
+   {
+    "name": "Wake Me Up",
+    "tier": "niall"
+   },
+   {
+    "name": "Levels",
+    "tier": "niall"
+   },
+   {
+    "name": "Lean On",
+    "tier": "niall"
+   },
+   {
+    "name": "Can't Stop the Feeling!",
+    "tier": "niall",
+    "aliases": [
+     "Cant Stop the Feeling"
+    ]
+   },
+   {
+    "name": "Perfect",
+    "tier": "niall"
+   },
+   {
+    "name": "Photograph",
+    "tier": "niall"
+   },
+   {
+    "name": "See You Again",
+    "tier": "niall"
+   },
+   {
+    "name": "Stay With Me",
+    "tier": "niall"
+   },
+   {
+    "name": "Riptide",
+    "tier": "niall"
+   },
+   {
+    "name": "Pumped Up Kicks",
+    "tier": "niall"
+   },
+   {
+    "name": "Ho Hey",
+    "tier": "niall"
+   },
+   {
+    "name": "Wrecking Ball",
+    "tier": "niall"
+   },
+   {
+    "name": "We Found Love",
+    "tier": "niall"
+   },
+   {
+    "name": "Diamonds",
+    "tier": "niall"
+   },
+   {
+    "name": "Grenade",
+    "tier": "ryan"
+   },
+   {
+    "name": "Locked Out of Heaven",
+    "tier": "ryan"
+   },
+   {
+    "name": "When I Was Your Man",
+    "tier": "ryan"
+   },
+   {
+    "name": "24K Magic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Treasure",
+    "tier": "ryan"
+   },
+   {
+    "name": "Just the Way You Are",
+    "tier": "ryan"
+   },
+   {
+    "name": "Count on Me",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Lazy Song",
+    "tier": "ryan"
+   },
+   {
+    "name": "Payphone",
+    "tier": "ryan"
+   },
+   {
+    "name": "Animals",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sugar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maps",
+    "tier": "ryan"
+   },
+   {
+    "name": "Girls Like You",
+    "tier": "ryan"
+   },
+   {
+    "name": "Don't Start Now",
+    "tier": "ryan",
+    "aliases": [
+     "Dont Start Now"
+    ]
+   },
+   {
+    "name": "New Rules",
+    "tier": "ryan"
+   },
+   {
+    "name": "IDGAF",
+    "tier": "ryan"
+   },
+   {
+    "name": "One Kiss",
+    "tier": "ryan"
+   },
+   {
+    "name": "Havana",
+    "tier": "ryan"
+   },
+   {
+    "name": "Senorita",
+    "tier": "ryan"
+   },
+   {
+    "name": "In My Blood",
+    "tier": "ryan"
+   },
+   {
+    "name": "There's Nothing Holdin' Me Back",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mercy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stitches",
+    "tier": "ryan"
+   },
+   {
+    "name": "Treat You Better",
+    "tier": "ryan"
+   },
+   {
+    "name": "Attention",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shut Up and Dance",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cake by the Ocean",
+    "tier": "ryan"
+   },
+   {
+    "name": "Watermelon Sugar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sign of the Times",
+    "tier": "ryan"
+   },
+   {
+    "name": "Adore You",
+    "tier": "ryan"
+   },
+   {
+    "name": "No Tears Left to Cry",
+    "tier": "ryan"
+   },
+   {
+    "name": "Into You",
+    "tier": "ryan"
+   },
+   {
+    "name": "Side to Side",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bang Bang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Problem",
+    "tier": "ryan"
+   },
+   {
+    "name": "Break Free",
+    "tier": "ryan"
+   },
+   {
+    "name": "Talking Body",
+    "tier": "ryan"
+   },
+   {
+    "name": "Habits (Stay High)",
+    "tier": "ryan",
+    "aliases": [
+     "Habits"
+    ]
+   },
+   {
+    "name": "Team",
+    "tier": "ryan"
+   },
+   {
+    "name": "Green Light",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wildest Dreams",
+    "tier": "ryan"
+   },
+   {
+    "name": "Style",
+    "tier": "ryan"
+   },
+   {
+    "name": "Delicate",
+    "tier": "ryan"
+   },
+   {
+    "name": "Look What You Made Me Do",
+    "tier": "ryan"
+   },
+   {
+    "name": "ME!",
+    "tier": "ryan"
+   },
+   {
+    "name": "You Need to Calm Down",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lover",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cruel Summer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Teenage Dream",
+    "tier": "ryan"
+   },
+   {
+    "name": "California Gurls",
+    "tier": "ryan"
+   },
+   {
+    "name": "E.T.",
+    "tier": "ryan"
+   },
+   {
+    "name": "Last Friday Night",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wide Awake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Part of Me",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hold On, We're Going Home",
+    "tier": "ryan",
+    "aliases": [
+     "Hold On Were Going Home"
+    ]
+   },
+   {
+    "name": "Started From the Bottom",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nice for What",
+    "tier": "ryan"
+   },
+   {
+    "name": "In My Feelings",
+    "tier": "ryan"
+   },
+   {
+    "name": "Passionfruit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Controlla",
+    "tier": "ryan"
+   },
+   {
+    "name": "Humble",
+    "tier": "ryan",
+    "aliases": [
+     "HUMBLE."
+    ]
+   },
+   {
+    "name": "Alright",
+    "tier": "ryan"
+   },
+   {
+    "name": "Swimming Pools",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bitch Don't Kill My Vibe",
+    "tier": "ryan"
+   },
+   {
+    "name": "DNA",
+    "tier": "ryan"
+   },
+   {
+    "name": "Love Me",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mask Off",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bad and Boujee",
+    "tier": "ryan"
+   },
+   {
+    "name": "Black Beatles",
+    "tier": "ryan"
+   },
+   {
+    "name": "XO Tour Llif3",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lucid Dreams",
+    "tier": "ryan"
+   },
+   {
+    "name": "Goosebumps",
+    "tier": "ryan"
+   },
+   {
+    "name": "Highest in the Room",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mo Bamba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Psycho",
+    "tier": "ryan"
+   },
+   {
+    "name": "Congratulations",
+    "tier": "ryan"
+   },
+   {
+    "name": "White Iverson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Circles",
+    "tier": "ryan"
+   },
+   {
+    "name": "Better Now",
+    "tier": "ryan"
+   },
+   {
+    "name": "Panini",
+    "tier": "ryan"
+   },
+   {
+    "name": "Truth Hurts",
+    "tier": "ryan"
+   },
+   {
+    "name": "Good as Hell",
+    "tier": "ryan"
+   },
+   {
+    "name": "Juice",
+    "tier": "ryan"
+   },
+   {
+    "name": "Talk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sucker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lose You to Love Me",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dancing With a Stranger",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shotgun",
+    "tier": "ryan"
+   },
+   {
+    "name": "Friday",
+    "tier": "triston"
+   },
+   {
+    "name": "Dynamite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Club Can't Handle Me",
+    "tier": "gelo"
+   },
+   {
+    "name": "Turn Down for What",
+    "tier": "gelo"
+   },
+   {
+    "name": "Harlem Shake",
+    "tier": "gelo"
+   },
+   {
+    "name": "What Does the Fox Say?",
+    "tier": "gelo",
+    "aliases": [
+     "The Fox"
+    ]
+   },
+   {
+    "name": "Blurred Lines",
+    "tier": "gelo"
+   },
+   {
+    "name": "Get Lucky",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pompeii",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ride",
+    "tier": "gelo"
+   },
+   {
+    "name": "Car Radio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ophelia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Little Talks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Some Nights",
+    "tier": "gelo"
+   },
+   {
+    "name": "We Are Young",
+    "tier": "gelo"
+   },
+   {
+    "name": "Take Me to Church",
+    "tier": "gelo"
+   },
+   {
+    "name": "Budapest",
+    "tier": "gelo"
+   },
+   {
+    "name": "Let Her Go",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hey Brother",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Nights",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clarity",
+    "tier": "gelo"
+   },
+   {
+    "name": "Don't You Worry Child",
+    "tier": "gelo"
+   },
+   {
+    "name": "Summer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Feel So Close",
+    "tier": "gelo"
+   },
+   {
+    "name": "This Is What You Came For",
+    "tier": "gelo"
+   },
+   {
+    "name": "How Deep Is Your Love",
+    "tier": "gelo"
+   },
+   {
+    "name": "Faded",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Something Just Like This",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roses",
+    "tier": "gelo"
+   },
+   {
+    "name": "Don't Let Me Down",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silence",
+    "tier": "gelo"
+   },
+   {
+    "name": "Happier",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wolves",
+    "tier": "gelo"
+   },
+   {
+    "name": "Friends",
+    "tier": "gelo"
+   },
+   {
+    "name": "Too Good at Goodbyes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Writing's on the Wall",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skyfall",
+    "tier": "gelo"
+   },
+   {
+    "name": "Set Fire to the Rain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rumour Has It",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skinny Love",
+    "tier": "gelo"
+   },
+   {
+    "name": "Holocene",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Less I Know the Better",
+    "tier": "gelo"
+   },
+   {
+    "name": "Do I Wanna Know?",
+    "tier": "gelo"
+   },
+   {
+    "name": "R U Mine?",
+    "tier": "gelo"
+   },
+   {
+    "name": "505",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sweater Weather",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lovely",
+    "tier": "gelo"
+   },
+   {
+    "name": "When the Party's Over",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bury a Friend",
+    "tier": "gelo"
+   },
+   {
+    "name": "Everything I Wanted",
+    "tier": "gelo"
+   },
+   {
+    "name": "Supalonely",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dance Monkey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Someone You Loved",
+    "tier": "gelo"
+   },
+   {
+    "name": "Before You Go",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bad Habits",
+    "tier": "gelo"
+   },
+   {
+    "name": "Let Me Love You",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cold Water",
+    "tier": "gelo"
+   },
+   {
+    "name": "Work",
+    "tier": "gelo"
+   },
+   {
+    "name": "Needed Me",
+    "tier": "gelo"
+   },
+   {
+    "name": "Love on the Brain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kiss It Better",
+    "tier": "gelo"
+   },
+   {
+    "name": "Where Have You Been",
+    "tier": "gelo"
+   },
+   {
+    "name": "Only Girl (In the World)",
+    "tier": "gelo"
+   },
+   {
+    "name": "What's My Name?",
+    "tier": "gelo"
+   },
+   {
+    "name": "S&M",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rude Boy",
+    "tier": "gelo"
+   },
+   {
+    "name": "FourFiveSeconds",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bitch Better Have My Money",
+    "tier": "gelo"
+   },
+   {
+    "name": "Run the World (Girls)",
+    "tier": "gelo"
+   },
+   {
+    "name": "Drunk in Love",
+    "tier": "gelo"
+   },
+   {
+    "name": "Formation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hold Up",
+    "tier": "gelo"
+   },
+   {
+    "name": "7/11",
+    "tier": "gelo"
+   },
+   {
+    "name": "Partition",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sweet but Psycho",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dusk Till Dawn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pillowtalk",
+    "tier": "gelo"
+   },
+   {
+    "name": "No Lie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Swalla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mi Gente",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taki Taki",
+    "tier": "gelo"
+   },
+   {
+    "name": "I Like It",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bodak Yellow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Money",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wipe It Down",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Thriller",
+   "Bohemian Rhapsody",
+   "Hey Jude",
+   "Hips Don't Lie"
+  ]
+ },
+ {
+  "id": "mod-song-2020s",
+  "text": "Name a hit song from the 2020s",
+  "when": "since 2020",
+  "answers": [
+   {
+    "name": "Blinding Lights",
+    "tier": "alex"
+   },
+   {
+    "name": "Espresso",
+    "tier": "alex"
+   },
+   {
+    "name": "As It Was",
+    "tier": "alex"
+   },
+   {
+    "name": "drivers license",
+    "tier": "meelad",
+    "aliases": [
+     "Drivers License"
+    ]
+   },
+   {
+    "name": "Levitating",
+    "tier": "meelad"
+   },
+   {
+    "name": "Flowers",
+    "tier": "meelad"
+   },
+   {
+    "name": "Anti-Hero",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cruel Summer",
+    "tier": "meelad"
+   },
+   {
+    "name": "Not Like Us",
+    "tier": "meelad"
+   },
+   {
+    "name": "Stay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Heat Waves",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bad Habits",
+    "tier": "meelad"
+   },
+   {
+    "name": "Good 4 U",
+    "tier": "meelad",
+    "aliases": [
+     "good 4 u"
+    ]
+   },
+   {
+    "name": "Vampire",
+    "tier": "meelad"
+   },
+   {
+    "name": "APT.",
+    "tier": "meelad",
+    "aliases": [
+     "APT"
+    ]
+   },
+   {
+    "name": "Die With a Smile",
+    "tier": "meelad"
+   },
+   {
+    "name": "Birds of a Feather",
+    "tier": "meelad"
+   },
+   {
+    "name": "Beautiful Things",
+    "tier": "meelad"
+   },
+   {
+    "name": "Peaches",
+    "tier": "niall"
+   },
+   {
+    "name": "Montero (Call Me by Your Name)",
+    "tier": "niall",
+    "aliases": [
+     "Montero"
+    ]
+   },
+   {
+    "name": "Savage Love",
+    "tier": "niall"
+   },
+   {
+    "name": "WAP",
+    "tier": "niall"
+   },
+   {
+    "name": "Rockstar DaBaby",
+    "tier": "niall",
+    "aliases": [
+     "Rockstar"
+    ]
+   },
+   {
+    "name": "Mood",
+    "tier": "niall"
+   },
+   {
+    "name": "Watermelon Sugar",
+    "tier": "niall"
+   },
+   {
+    "name": "Save Your Tears",
+    "tier": "niall"
+   },
+   {
+    "name": "Kill Bill",
+    "tier": "niall"
+   },
+   {
+    "name": "Unholy",
+    "tier": "niall"
+   },
+   {
+    "name": "Calm Down",
+    "tier": "niall"
+   },
+   {
+    "name": "Easy on Me",
+    "tier": "niall"
+   },
+   {
+    "name": "Industry Baby",
+    "tier": "niall"
+   },
+   {
+    "name": "First Class",
+    "tier": "niall"
+   },
+   {
+    "name": "Rich Flex",
+    "tier": "niall"
+   },
+   {
+    "name": "Snooze",
+    "tier": "niall"
+   },
+   {
+    "name": "Paint the Town Red",
+    "tier": "niall"
+   },
+   {
+    "name": "Lovin on Me",
+    "tier": "niall"
+   },
+   {
+    "name": "Greedy",
+    "tier": "niall"
+   },
+   {
+    "name": "Lose Control",
+    "tier": "niall"
+   },
+   {
+    "name": "Too Sweet",
+    "tier": "niall"
+   },
+   {
+    "name": "Please Please Please",
+    "tier": "niall"
+   },
+   {
+    "name": "Good Luck, Babe!",
+    "tier": "niall",
+    "aliases": [
+     "Good Luck Babe"
+    ]
+   },
+   {
+    "name": "Pink Pony Club",
+    "tier": "niall"
+   },
+   {
+    "name": "HOT TO GO!",
+    "tier": "niall",
+    "aliases": [
+     "Hot To Go"
+    ]
+   },
+   {
+    "name": "Million Dollar Baby",
+    "tier": "niall"
+   },
+   {
+    "name": "Taste",
+    "tier": "niall"
+   },
+   {
+    "name": "Fortnight",
+    "tier": "niall"
+   },
+   {
+    "name": "Texas Hold 'Em",
+    "tier": "niall",
+    "aliases": [
+     "Texas Hold Em"
+    ]
+   },
+   {
+    "name": "Like That",
+    "tier": "niall"
+   },
+   {
+    "name": "Carnival",
+    "tier": "niall"
+   },
+   {
+    "name": "Seven",
+    "tier": "niall"
+   },
+   {
+    "name": "Butter",
+    "tier": "niall"
+   },
+   {
+    "name": "Golden",
+    "tier": "niall"
+   },
+   {
+    "name": "Ordinary",
+    "tier": "niall"
+   },
+   {
+    "name": "Messy",
+    "tier": "niall"
+   },
+   {
+    "name": "Lose Somebody",
+    "tier": "niall"
+   },
+   {
+    "name": "Abracadabra",
+    "tier": "niall"
+   },
+   {
+    "name": "Manchild",
+    "tier": "niall"
+   },
+   {
+    "name": "Sapphire",
+    "tier": "niall"
+   },
+   {
+    "name": "Pink + White",
+    "tier": "niall"
+   },
+   {
+    "name": "Luther",
+    "tier": "niall"
+   },
+   {
+    "name": "Squabble Up",
+    "tier": "niall"
+   },
+   {
+    "name": "TV Off",
+    "tier": "niall"
+   },
+   {
+    "name": "A Bar Song (Tipsy)",
+    "tier": "niall",
+    "aliases": [
+     "A Bar Song",
+     "Tipsy"
+    ]
+   },
+   {
+    "name": "Positions",
+    "tier": "ryan"
+   },
+   {
+    "name": "34+35",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dynamite",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rain on Me",
+    "tier": "ryan"
+   },
+   {
+    "name": "Don't Start Now",
+    "tier": "ryan"
+   },
+   {
+    "name": "Physical",
+    "tier": "ryan"
+   },
+   {
+    "name": "Break My Soul",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cuff It",
+    "tier": "ryan"
+   },
+   {
+    "name": "Virgo's Groove",
+    "tier": "ryan"
+   },
+   {
+    "name": "Late Night Talking",
+    "tier": "ryan"
+   },
+   {
+    "name": "Music for a Sushi Restaurant",
+    "tier": "ryan"
+   },
+   {
+    "name": "Golden Hour",
+    "tier": "ryan"
+   },
+   {
+    "name": "Used to Know",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shivers",
+    "tier": "ryan"
+   },
+   {
+    "name": "Eyes Closed",
+    "tier": "ryan"
+   },
+   {
+    "name": "Leave the Door Open",
+    "tier": "ryan"
+   },
+   {
+    "name": "Smokin Out the Window",
+    "tier": "ryan"
+   },
+   {
+    "name": "Die for You",
+    "tier": "ryan"
+   },
+   {
+    "name": "Creepin'",
+    "tier": "ryan"
+   },
+   {
+    "name": "Popular",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snow on the Beach",
+    "tier": "ryan"
+   },
+   {
+    "name": "Karma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lavender Haze",
+    "tier": "ryan"
+   },
+   {
+    "name": "Is It Over Now?",
+    "tier": "ryan"
+   },
+   {
+    "name": "Opalite",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Fate of Ophelia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Father Figure",
+    "tier": "ryan"
+   },
+   {
+    "name": "Get Him Back!",
+    "tier": "ryan"
+   },
+   {
+    "name": "Deja Vu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Traitor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Happier Than Ever",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lunch",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chihiro",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wildflower",
+    "tier": "ryan"
+   },
+   {
+    "name": "What Was I Made For?",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bad Idea Right?",
+    "tier": "ryan"
+   },
+   {
+    "name": "Water",
+    "tier": "ryan"
+   },
+   {
+    "name": "Houdini",
+    "tier": "ryan"
+   },
+   {
+    "name": "Training Season",
+    "tier": "ryan"
+   },
+   {
+    "name": "Illusion",
+    "tier": "ryan"
+   },
+   {
+    "name": "Woman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kiss Me More",
+    "tier": "ryan"
+   },
+   {
+    "name": "Say So",
+    "tier": "ryan"
+   },
+   {
+    "name": "Streets",
+    "tier": "ryan"
+   },
+   {
+    "name": "Super Freaky Girl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Barbie World",
+    "tier": "ryan"
+   },
+   {
+    "name": "Big Energy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tomorrow 2",
+    "tier": "ryan"
+   },
+   {
+    "name": "Just Wanna Rock",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rich Spirit",
+    "tier": "ryan"
+   },
+   {
+    "name": "N95",
+    "tier": "ryan"
+   },
+   {
+    "name": "Family Ties",
+    "tier": "ryan"
+   },
+   {
+    "name": "Meet the Grahams",
+    "tier": "ryan"
+   },
+   {
+    "name": "Euphoria",
+    "tier": "ryan"
+   },
+   {
+    "name": "6:16 in LA",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wait for U",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jimmy Cooks",
+    "tier": "ryan"
+   },
+   {
+    "name": "Search & Rescue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Massive",
+    "tier": "ryan"
+   },
+   {
+    "name": "Falling Back",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sticky",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fukumean",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Boo Thang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Last Night",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fast Car",
+    "tier": "ryan"
+   },
+   {
+    "name": "I Had Some Help",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pink Skies",
+    "tier": "ryan"
+   },
+   {
+    "name": "Austin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ain't No Love in Oklahoma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stick Season",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dial Drunk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Everywhere, Everything",
+    "tier": "ryan"
+   },
+   {
+    "name": "Feather",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nonsense",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bed Chem",
+    "tier": "ryan"
+   },
+   {
+    "name": "Coincidence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Juna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mantra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dreams",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sports Car",
+    "tier": "ryan"
+   },
+   {
+    "name": "Undressed",
+    "tier": "ryan"
+   },
+   {
+    "name": "Running Up That Hill",
+    "tier": "triston"
+   },
+   {
+    "name": "Leave Before You Love Me",
+    "tier": "gelo"
+   },
+   {
+    "name": "Head & Heart",
+    "tier": "gelo"
+   },
+   {
+    "name": "Afraid to Feel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miracle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Escapism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bloody Mary",
+    "tier": "gelo"
+   },
+   {
+    "name": "Murder on the Dancefloor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dance the Night",
+    "tier": "gelo"
+   },
+   {
+    "name": "Speed Drive",
+    "tier": "gelo"
+   },
+   {
+    "name": "About Damn Time",
+    "tier": "gelo"
+   },
+   {
+    "name": "2 Be Loved",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bejeweled",
+    "tier": "gelo"
+   },
+   {
+    "name": "Midnight Rain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mastermind",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cardigan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Willow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Exile",
+    "tier": "gelo"
+   },
+   {
+    "name": "August",
+    "tier": "gelo"
+   },
+   {
+    "name": "Betty",
+    "tier": "gelo"
+   },
+   {
+    "name": "Champagne Problems",
+    "tier": "gelo"
+   },
+   {
+    "name": "Love Story (Taylor's Version)",
+    "tier": "gelo"
+   },
+   {
+    "name": "All Too Well (10 Minute Version)",
+    "tier": "gelo",
+    "aliases": [
+     "All Too Well"
+    ]
+   },
+   {
+    "name": "Daylight",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grandson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Enemy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sunroof",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghost",
+    "tier": "gelo"
+   },
+   {
+    "name": "Holy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anyone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hold On",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beggin'",
+    "tier": "gelo"
+   },
+   {
+    "name": "I Wanna Be Your Slave",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zitti e Buoni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Astronaut in the Ocean",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mood Swings",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dior",
+    "tier": "gelo"
+   },
+   {
+    "name": "Way 2 Sexy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Knife Talk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Girls Want Girls",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toosie Slide",
+    "tier": "gelo"
+   },
+   {
+    "name": "Laugh Now Cry Later",
+    "tier": "gelo"
+   },
+   {
+    "name": "What's Next",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wants and Needs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lemon Pepper Freestyle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Life Is Good",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Box",
+    "tier": "gelo"
+   },
+   {
+    "name": "High Fashion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blueberry Faygo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whats Poppin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gooba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Savage Remix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Body",
+    "tier": "gelo"
+   },
+   {
+    "name": "Super Gremlin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pushin P",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bad Morning",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tití Me Preguntó",
+    "tier": "gelo",
+    "aliases": [
+     "Titi Me Pregunto"
+    ]
+   },
+   {
+    "name": "Me Porto Bonito",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ella Baila Sola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Qué Agonía",
+    "tier": "gelo"
+   },
+   {
+    "name": "LALISA",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pink Venom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shut Down",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ditto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hype Boy",
+    "tier": "gelo"
+   },
+   {
+    "name": "OMG",
+    "tier": "gelo"
+   },
+   {
+    "name": "Super Shy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seven Jungkook",
+    "tier": "gelo"
+   },
+   {
+    "name": "Like Crazy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cupid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magnetic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Supernova",
+    "tier": "gelo"
+   },
+   {
+    "name": "Armageddon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whiplash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gnarly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Soda Pop",
+    "tier": "gelo"
+   },
+   {
+    "name": "Your Idol",
+    "tier": "gelo"
+   },
+   {
+    "name": "How It's Done",
+    "tier": "gelo"
+   },
+   {
+    "name": "Takedown",
+    "tier": "gelo"
+   },
+   {
+    "name": "Free",
+    "tier": "gelo"
+   },
+   {
+    "name": "What It Sounds Like",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Shape of You",
+   "Despacito",
+   "Thriller"
+  ]
+ },
+ {
+  "id": "mod-album",
+  "text": "Name a hit album",
+  "when": "since 2000",
+  "answers": [
+   {
+    "name": "21",
+    "tier": "alex"
+   },
+   {
+    "name": "1989",
+    "tier": "alex"
+   },
+   {
+    "name": "Scorpion",
+    "tier": "alex"
+   },
+   {
+    "name": "Views",
+    "tier": "meelad"
+   },
+   {
+    "name": "DAMN.",
+    "tier": "meelad",
+    "aliases": [
+     "DAMN"
+    ]
+   },
+   {
+    "name": "To Pimp a Butterfly",
+    "tier": "meelad"
+   },
+   {
+    "name": "Folklore",
+    "tier": "meelad"
+   },
+   {
+    "name": "Midnights",
+    "tier": "meelad"
+   },
+   {
+    "name": "Astroworld",
+    "tier": "meelad"
+   },
+   {
+    "name": "After Hours",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sour",
+    "tier": "meelad",
+    "aliases": [
+     "SOUR"
+    ]
+   },
+   {
+    "name": "Happier Than Ever",
+    "tier": "meelad"
+   },
+   {
+    "name": "When We All Fall Asleep, Where Do We Go?",
+    "tier": "meelad",
+    "aliases": [
+     "When We All Fall Asleep Where Do We Go"
+    ]
+   },
+   {
+    "name": "Lemonade",
+    "tier": "meelad"
+   },
+   {
+    "name": "Divide",
+    "tier": "meelad"
+   },
+   {
+    "name": "Purpose",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fine Line",
+    "tier": "meelad"
+   },
+   {
+    "name": "Short n' Sweet",
+    "tier": "meelad",
+    "aliases": [
+     "Short n Sweet"
+    ]
+   },
+   {
+    "name": "Future Nostalgia",
+    "tier": "meelad"
+   },
+   {
+    "name": "The Tortured Poets Department",
+    "tier": "meelad",
+    "aliases": [
+     "TTPD"
+    ]
+   },
+   {
+    "name": "25",
+    "tier": "niall"
+   },
+   {
+    "name": "30",
+    "tier": "niall"
+   },
+   {
+    "name": "Reputation",
+    "tier": "niall"
+   },
+   {
+    "name": "Red",
+    "tier": "niall"
+   },
+   {
+    "name": "Lover",
+    "tier": "niall"
+   },
+   {
+    "name": "Evermore",
+    "tier": "niall"
+   },
+   {
+    "name": "Speak Now",
+    "tier": "niall"
+   },
+   {
+    "name": "Fearless",
+    "tier": "niall"
+   },
+   {
+    "name": "Thank U, Next",
+    "tier": "niall",
+    "aliases": [
+     "thank u next"
+    ]
+   },
+   {
+    "name": "Sweetener",
+    "tier": "niall"
+   },
+   {
+    "name": "Positions",
+    "tier": "niall"
+   },
+   {
+    "name": "Eternal Sunshine",
+    "tier": "niall"
+   },
+   {
+    "name": "Starboy",
+    "tier": "niall"
+   },
+   {
+    "name": "Beauty Behind the Madness",
+    "tier": "niall"
+   },
+   {
+    "name": "Dawn FM",
+    "tier": "niall"
+   },
+   {
+    "name": "Hurry Up Tomorrow",
+    "tier": "niall"
+   },
+   {
+    "name": "Good Kid, M.A.A.D City",
+    "tier": "niall",
+    "aliases": [
+     "good kid maad city",
+     "GKMC"
+    ]
+   },
+   {
+    "name": "Mr. Morale & the Big Steppers",
+    "tier": "niall"
+   },
+   {
+    "name": "GNX",
+    "tier": "niall"
+   },
+   {
+    "name": "Take Care",
+    "tier": "niall"
+   },
+   {
+    "name": "Nothing Was the Same",
+    "tier": "niall"
+   },
+   {
+    "name": "Certified Lover Boy",
+    "tier": "niall",
+    "aliases": [
+     "CLB"
+    ]
+   },
+   {
+    "name": "Her Loss",
+    "tier": "niall"
+   },
+   {
+    "name": "For All the Dogs",
+    "tier": "niall"
+   },
+   {
+    "name": "Graduation",
+    "tier": "niall"
+   },
+   {
+    "name": "My Beautiful Dark Twisted Fantasy",
+    "tier": "niall",
+    "aliases": [
+     "MBDTF"
+    ]
+   },
+   {
+    "name": "The College Dropout",
+    "tier": "niall"
+   },
+   {
+    "name": "Late Registration",
+    "tier": "niall"
+   },
+   {
+    "name": "808s & Heartbreak",
+    "tier": "niall",
+    "aliases": [
+     "808s and Heartbreak"
+    ]
+   },
+   {
+    "name": "Yeezus",
+    "tier": "niall"
+   },
+   {
+    "name": "The Life of Pablo",
+    "tier": "niall",
+    "aliases": [
+     "TLOP"
+    ]
+   },
+   {
+    "name": "Donda",
+    "tier": "niall"
+   },
+   {
+    "name": "The Marshall Mathers LP",
+    "tier": "niall",
+    "aliases": [
+     "MMLP"
+    ]
+   },
+   {
+    "name": "The Eminem Show",
+    "tier": "niall"
+   },
+   {
+    "name": "Recovery",
+    "tier": "niall"
+   },
+   {
+    "name": "Encore",
+    "tier": "niall"
+   },
+   {
+    "name": "Igor",
+    "tier": "niall"
+   },
+   {
+    "name": "Flower Boy",
+    "tier": "niall"
+   },
+   {
+    "name": "Call Me If You Get Lost",
+    "tier": "niall"
+   },
+   {
+    "name": "Chromakopia",
+    "tier": "niall"
+   },
+   {
+    "name": "Utopia",
+    "tier": "niall"
+   },
+   {
+    "name": "Rodeo",
+    "tier": "niall"
+   },
+   {
+    "name": "Blonde",
+    "tier": "niall"
+   },
+   {
+    "name": "Channel Orange",
+    "tier": "niall"
+   },
+   {
+    "name": "Ctrl",
+    "tier": "niall"
+   },
+   {
+    "name": "SOS",
+    "tier": "niall"
+   },
+   {
+    "name": "Guts",
+    "tier": "niall"
+   },
+   {
+    "name": "Hit Me Hard and Soft",
+    "tier": "niall"
+   },
+   {
+    "name": "Renaissance",
+    "tier": "niall"
+   },
+   {
+    "name": "Cowboy Carter",
+    "tier": "niall"
+   },
+   {
+    "name": "Unapologetic",
+    "tier": "niall"
+   },
+   {
+    "name": "Anti",
+    "tier": "niall"
+   },
+   {
+    "name": "Loud",
+    "tier": "niall"
+   },
+   {
+    "name": "Good Girl Gone Bad",
+    "tier": "niall"
+   },
+   {
+    "name": "Teenage Dream",
+    "tier": "niall"
+   },
+   {
+    "name": "Born This Way",
+    "tier": "niall"
+   },
+   {
+    "name": "The Fame",
+    "tier": "niall"
+   },
+   {
+    "name": "Chromatica",
+    "tier": "niall"
+   },
+   {
+    "name": "24K Magic",
+    "tier": "niall"
+   },
+   {
+    "name": "Doo-Wops & Hooligans",
+    "tier": "niall"
+   },
+   {
+    "name": "Unorthodox Jukebox",
+    "tier": "niall"
+   },
+   {
+    "name": "Plus",
+    "tier": "niall",
+    "aliases": [
+     "+"
+    ]
+   },
+   {
+    "name": "Multiply",
+    "tier": "niall",
+    "aliases": [
+     "x"
+    ]
+   },
+   {
+    "name": "Equals",
+    "tier": "niall"
+   },
+   {
+    "name": "Subtract",
+    "tier": "niall"
+   },
+   {
+    "name": "Tha Carter III",
+    "tier": "ryan",
+    "aliases": [
+     "Carter III"
+    ]
+   },
+   {
+    "name": "Get Rich or Die Tryin'",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Blueprint",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Black Album",
+    "tier": "ryan"
+   },
+   {
+    "name": "4:44",
+    "tier": "ryan"
+   },
+   {
+    "name": "Watch the Throne",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kamikaze",
+    "tier": "ryan"
+   },
+   {
+    "name": "Revival",
+    "tier": "ryan"
+   },
+   {
+    "name": "Music to Be Murdered By",
+    "tier": "ryan"
+   },
+   {
+    "name": "Section.80",
+    "tier": "ryan"
+   },
+   {
+    "name": "Culture",
+    "tier": "ryan"
+   },
+   {
+    "name": "Culture II",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hollywood's Bleeding",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stoney",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beerbongs & Bentleys",
+    "tier": "ryan"
+   },
+   {
+    "name": "F-1 Trillion",
+    "tier": "ryan"
+   },
+   {
+    "name": "Austin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Twelve Carat Toothache",
+    "tier": "ryan"
+   },
+   {
+    "name": "Heroes & Villains",
+    "tier": "ryan"
+   },
+   {
+    "name": "Savage Mode II",
+    "tier": "ryan"
+   },
+   {
+    "name": "It's Only Me",
+    "tier": "ryan"
+   },
+   {
+    "name": "My Turn",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pink Tape",
+    "tier": "ryan"
+   },
+   {
+    "name": "Eternal Atake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Whole Lotta Red",
+    "tier": "ryan"
+   },
+   {
+    "name": "Die Lit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Goodbye & Good Riddance",
+    "tier": "ryan"
+   },
+   {
+    "name": "Legends Never Die",
+    "tier": "ryan"
+   },
+   {
+    "name": "17",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hoodie SZN",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shoot for the Stars, Aim for the Moon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Euphoria (soundtrack)",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Emails I Can't Send",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Rise and Fall of a Midwest Princess",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gutter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Teenage Dream: The Complete Confection",
+    "tier": "ryan"
+   },
+   {
+    "name": "Prism",
+    "tier": "ryan"
+   },
+   {
+    "name": "Witness",
+    "tier": "ryan"
+   },
+   {
+    "name": "Smile",
+    "tier": "ryan"
+   },
+   {
+    "name": "Melodrama",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pure Heroine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Solar Power",
+    "tier": "ryan"
+   },
+   {
+    "name": "Born to Die",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ultraviolence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Did You Know That There's a Tunnel Under Ocean Blvd",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lust for Life",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hozier",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wasteland, Baby!",
+    "tier": "ryan"
+   },
+   {
+    "name": "Unreal Unearth",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stick Season",
+    "tier": "ryan"
+   },
+   {
+    "name": "One Thing at a Time",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dangerous: The Double Album",
+    "tier": "ryan"
+   },
+   {
+    "name": "Some Things Never Change",
+    "tier": "ryan"
+   },
+   {
+    "name": "American Heartbreak",
+    "tier": "ryan"
+   },
+   {
+    "name": "I'm Gonna Be OK",
+    "tier": "ryan"
+   },
+   {
+    "name": "Golden Hour",
+    "tier": "ryan"
+   },
+   {
+    "name": "Star-Crossed",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dark Lane Demo Tapes",
+    "tier": "ryan"
+   },
+   {
+    "name": "If You're Reading This It's Too Late",
+    "tier": "ryan"
+   },
+   {
+    "name": "What a Time to Be Alive",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dua Lipa",
+    "tier": "triston"
+   },
+   {
+    "name": "Is This It",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elephant",
+    "tier": "gelo"
+   },
+   {
+    "name": "White Blood Cells",
+    "tier": "gelo"
+   },
+   {
+    "name": "Funeral",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Suburbs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neon Bible",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kid A",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amnesiac",
+    "tier": "gelo"
+   },
+   {
+    "name": "In Rainbows",
+    "tier": "gelo"
+   },
+   {
+    "name": "A Moon Shaped Pool",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hail to the Thief",
+    "tier": "gelo"
+   },
+   {
+    "name": "American Idiot",
+    "tier": "gelo"
+   },
+   {
+    "name": "21st Century Breakdown",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hybrid Theory",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meteora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Minutes to Midnight",
+    "tier": "gelo"
+   },
+   {
+    "name": "A Rush of Blood to the Head",
+    "tier": "gelo"
+   },
+   {
+    "name": "X&Y",
+    "tier": "gelo"
+   },
+   {
+    "name": "Viva la Vida or Death and All His Friends",
+    "tier": "gelo",
+    "aliases": [
+     "Viva la Vida"
+    ]
+   },
+   {
+    "name": "Mylo Xyloto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghost Stories",
+    "tier": "gelo"
+   },
+   {
+    "name": "A Head Full of Dreams",
+    "tier": "gelo"
+   },
+   {
+    "name": "Music of the Spheres",
+    "tier": "gelo"
+   },
+   {
+    "name": "Absolution",
+    "tier": "gelo"
+   },
+   {
+    "name": "Black Holes and Revelations",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Resistance",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whatever People Say I Am, That's What I'm Not",
+    "tier": "gelo"
+   },
+   {
+    "name": "Favourite Worst Nightmare",
+    "tier": "gelo"
+   },
+   {
+    "name": "Humbug",
+    "tier": "gelo"
+   },
+   {
+    "name": "AM",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tranquility Base Hotel & Casino",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Car",
+    "tier": "gelo"
+   },
+   {
+    "name": "Currents",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lonerism",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Slow Rush",
+    "tier": "gelo"
+   },
+   {
+    "name": "Random Access Memories",
+    "tier": "gelo"
+   },
+   {
+    "name": "Discovery",
+    "tier": "gelo"
+   },
+   {
+    "name": "Night Visions",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smoke + Mirrors",
+    "tier": "gelo"
+   },
+   {
+    "name": "Evolve",
+    "tier": "gelo"
+   },
+   {
+    "name": "Origins",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mercury – Acts 1 & 2",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vessel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blurryface",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trench",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scaled and Icy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clancy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sempiternal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hopeless Fountain Kingdom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Badlands",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Endless",
+    "tier": "gelo"
+   },
+   {
+    "name": "Freudian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Case Study 01",
+    "tier": "gelo"
+   },
+   {
+    "name": "Never Enough",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malibu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ventura",
+    "tier": "gelo"
+   },
+   {
+    "name": "Speak Now (Taylor's Version)",
+    "tier": "gelo"
+   },
+   {
+    "name": "Red (Taylor's Version)",
+    "tier": "gelo"
+   },
+   {
+    "name": "1989 (Taylor's Version)",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Life of a Showgirl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mayhem",
+    "tier": "gelo"
+   },
+   {
+    "name": "Debí Tirar Más Fotos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Un Verano Sin Ti",
+    "tier": "gelo"
+   },
+   {
+    "name": "YHLQMDLG",
+    "tier": "gelo"
+   },
+   {
+    "name": "El Último Tour Del Mundo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nadie Sabe Lo Que Va a Pasar Mañana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Map of the Soul: 7",
+    "tier": "gelo"
+   },
+   {
+    "name": "BE",
+    "tier": "gelo"
+   },
+   {
+    "name": "Proof",
+    "tier": "gelo"
+   },
+   {
+    "name": "Born Pink",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Album",
+    "tier": "gelo"
+   },
+   {
+    "name": "Get Up",
+    "tier": "gelo"
+   },
+   {
+    "name": "Golden Jungkook",
+    "tier": "gelo"
+   },
+   {
+    "name": "Muse Jimin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rosie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alter Ego",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ruby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lights Out",
+    "tier": "gelo"
+   },
+   {
+    "name": "Swag",
+    "tier": "gelo"
+   },
+   {
+    "name": "Some Sexy Songs 4 U",
+    "tier": "gelo"
+   },
+   {
+    "name": "I Said I Love You First",
+    "tier": "gelo"
+   },
+   {
+    "name": "So Close to What",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tyla",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Secret of Us",
+    "tier": "gelo"
+   },
+   {
+    "name": "Something to Give Each Other",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blue Rev",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wet Leg",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Thriller",
+   "Abbey Road",
+   "Rumours"
+  ]
+ }
+]

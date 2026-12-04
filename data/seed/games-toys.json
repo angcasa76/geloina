@@ -1,0 +1,6429 @@
+[
+ {
+  "id": "game-board-game",
+  "text": "Name a board game",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Monopoly",
+    "tier": "alex"
+   },
+   {
+    "name": "Chess",
+    "tier": "alex"
+   },
+   {
+    "name": "Scrabble",
+    "tier": "meelad"
+   },
+   {
+    "name": "Checkers",
+    "tier": "meelad",
+    "aliases": [
+     "draughts"
+    ]
+   },
+   {
+    "name": "Clue",
+    "tier": "meelad",
+    "aliases": [
+     "Cluedo"
+    ]
+   },
+   {
+    "name": "Sorry!",
+    "tier": "meelad",
+    "aliases": [
+     "Sorry"
+    ]
+   },
+   {
+    "name": "Snakes and Ladders",
+    "tier": "meelad",
+    "aliases": [
+     "Chutes and Ladders"
+    ]
+   },
+   {
+    "name": "Risk",
+    "tier": "niall"
+   },
+   {
+    "name": "Battleship",
+    "tier": "niall"
+   },
+   {
+    "name": "Connect Four",
+    "tier": "niall",
+    "aliases": [
+     "Connect 4"
+    ]
+   },
+   {
+    "name": "Trouble",
+    "tier": "niall"
+   },
+   {
+    "name": "The Game of Life",
+    "tier": "niall",
+    "aliases": [
+     "Game of Life",
+     "Life"
+    ]
+   },
+   {
+    "name": "Catan",
+    "tier": "niall",
+    "aliases": [
+     "Settlers of Catan"
+    ]
+   },
+   {
+    "name": "Candy Land",
+    "tier": "niall"
+   },
+   {
+    "name": "Operation",
+    "tier": "niall"
+   },
+   {
+    "name": "Guess Who?",
+    "tier": "niall",
+    "aliases": [
+     "Guess Who"
+    ]
+   },
+   {
+    "name": "Trivial Pursuit",
+    "tier": "niall"
+   },
+   {
+    "name": "Backgammon",
+    "tier": "niall"
+   },
+   {
+    "name": "Pictionary",
+    "tier": "niall"
+   },
+   {
+    "name": "Ticket to Ride",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pandemic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carcassonne",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mouse Trap",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hungry Hungry Hippos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jenga",
+    "tier": "ryan"
+   },
+   {
+    "name": "Twister",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stratego",
+    "tier": "ryan"
+   },
+   {
+    "name": "Othello",
+    "tier": "ryan",
+    "aliases": [
+     "Reversi"
+    ]
+   },
+   {
+    "name": "Go",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mancala",
+    "tier": "ryan"
+   },
+   {
+    "name": "Parcheesi",
+    "tier": "ryan",
+    "aliases": [
+     "Ludo"
+    ]
+   },
+   {
+    "name": "Chinese checkers",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yahtzee",
+    "tier": "ryan"
+   },
+   {
+    "name": "Boggle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Taboo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cranium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Codenames",
+    "tier": "ryan"
+   },
+   {
+    "name": "Azul",
+    "tier": "ryan"
+   },
+   {
+    "name": "Splendor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dominion",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wingspan",
+    "tier": "ryan"
+   },
+   {
+    "name": "7 Wonders",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dungeons & Dragons",
+    "tier": "ryan",
+    "aliases": [
+     "Dungeons and Dragons",
+     "D&D"
+    ]
+   },
+   {
+    "name": "Mastermind",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sequence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cribbage",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mahjong",
+    "tier": "ryan",
+    "aliases": [
+     "mahjongg"
+    ]
+   },
+   {
+    "name": "Kerplunk",
+    "tier": "ryan",
+    "aliases": [
+     "Ker-Plunk"
+    ]
+   },
+   {
+    "name": "Perfection",
+    "tier": "ryan"
+   },
+   {
+    "name": "Don't Break the Ice",
+    "tier": "ryan"
+   },
+   {
+    "name": "Headbanz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hedbanz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crokinole",
+    "tier": "triston"
+   },
+   {
+    "name": "Agricola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Terraforming Mars",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gloomhaven",
+    "tier": "gelo"
+   },
+   {
+    "name": "Twilight Imperium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Root",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scythe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Everdell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cascadia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Patchwork",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kingdomino",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dixit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mysterium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Betrayal at House on the Hill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arkham Horror",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eldritch Horror",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spirit Island",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brass",
+    "tier": "gelo",
+    "aliases": [
+     "Brass Birmingham"
+    ]
+   },
+   {
+    "name": "Power Grid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Puerto Rico",
+    "tier": "gelo"
+   },
+   {
+    "name": "El Grande",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tigris and Euphrates",
+    "tier": "gelo"
+   },
+   {
+    "name": "Small World",
+    "tier": "gelo"
+   },
+   {
+    "name": "King of Tokyo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sushi Go",
+    "tier": "gelo"
+   },
+   {
+    "name": "Love Letter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coup",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Resistance",
+    "tier": "gelo",
+    "aliases": [
+     "Resistance"
+    ]
+   },
+   {
+    "name": "Avalon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Secret Hitler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Werewolf",
+    "tier": "gelo",
+    "aliases": [
+     "One Night Ultimate Werewolf"
+    ]
+   },
+   {
+    "name": "Mafia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blokus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rummikub",
+    "tier": "gelo"
+   },
+   {
+    "name": "Qwirkle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bananagrams",
+    "tier": "gelo"
+   },
+   {
+    "name": "Upwords",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scattergories",
+    "tier": "gelo"
+   },
+   {
+    "name": "Balderdash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apples to Apples",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cards Against Humanity",
+    "tier": "gelo"
+   },
+   {
+    "name": "Telestrations",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wits and Wagers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Decrypto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Just One",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wavelength",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hues and Cues",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monopoly Deal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monopoly Junior",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clue Junior",
+    "tier": "gelo"
+   },
+   {
+    "name": "Life Junior",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shogi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xiangqi",
+    "tier": "gelo",
+    "aliases": [
+     "Chinese chess"
+    ]
+   },
+   {
+    "name": "Janggi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nine Men's Morris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tafl",
+    "tier": "gelo",
+    "aliases": [
+     "Hnefatafl"
+    ]
+   },
+   {
+    "name": "Senet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Royal Game of Ur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pachisi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carrom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shut the Box",
+    "tier": "gelo"
+   },
+   {
+    "name": "Axis and Allies",
+    "tier": "gelo",
+    "aliases": [
+     "Axis & Allies"
+    ]
+   },
+   {
+    "name": "Diplomacy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Memoir '44",
+    "tier": "gelo"
+   },
+   {
+    "name": "Twilight Struggle",
+    "tier": "gelo"
+   },
+   {
+    "name": "HeroQuest",
+    "tier": "gelo"
+   },
+   {
+    "name": "Space Hulk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Warhammer",
+    "tier": "gelo",
+    "aliases": [
+     "Warhammer 40k"
+    ]
+   },
+   {
+    "name": "Talisman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fireball Island",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dark Tower",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crossbows and Catapults",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mall Madness",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dream Phone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Girl Talk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Battle Cry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stay Alive",
+    "tier": "gelo"
+   },
+   {
+    "name": "Don't Wake Daddy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pop-Up Pirate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pie Face",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crocodile Dentist",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elefun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barrel of Monkeys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lite-Brite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Simon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bop It",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tumbling Towers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rush Hour",
+    "tier": "gelo"
+   },
+   {
+    "name": "Labyrinth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ticket to Ride Europe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Codenames Duet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Exploding Kittens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Unstable Unicorns",
+    "tier": "gelo"
+   },
+   {
+    "name": "Throw Throw Burrito",
+    "tier": "gelo"
+   },
+   {
+    "name": "Muffin Time",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taco Cat Goat Cheese Pizza",
+    "tier": "gelo"
+   },
+   {
+    "name": "Here to Slay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dutch Blitz",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Board",
+   "Game",
+   "Cards",
+   "Video game"
+  ]
+ },
+ {
+  "id": "game-card-game",
+  "text": "Name a card game (like Go Fish)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Poker",
+    "tier": "alex"
+   },
+   {
+    "name": "Go Fish",
+    "tier": "alex"
+   },
+   {
+    "name": "Uno",
+    "tier": "alex"
+   },
+   {
+    "name": "Blackjack",
+    "tier": "meelad",
+    "aliases": [
+     "twenty-one",
+     "21"
+    ]
+   },
+   {
+    "name": "Solitaire",
+    "tier": "meelad"
+   },
+   {
+    "name": "Crazy Eights",
+    "tier": "meelad",
+    "aliases": [
+     "Crazy 8s"
+    ]
+   },
+   {
+    "name": "War",
+    "tier": "meelad"
+   },
+   {
+    "name": "Old Maid",
+    "tier": "meelad"
+   },
+   {
+    "name": "Euchre",
+    "tier": "niall"
+   },
+   {
+    "name": "Hearts",
+    "tier": "niall"
+   },
+   {
+    "name": "Spades",
+    "tier": "niall"
+   },
+   {
+    "name": "Rummy",
+    "tier": "niall",
+    "aliases": [
+     "gin rummy"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "tier": "niall"
+   },
+   {
+    "name": "Cribbage",
+    "tier": "niall"
+   },
+   {
+    "name": "Spoons",
+    "tier": "niall"
+   },
+   {
+    "name": "Slapjack",
+    "tier": "niall"
+   },
+   {
+    "name": "Speed",
+    "tier": "niall"
+   },
+   {
+    "name": "President",
+    "tier": "niall",
+    "aliases": [
+     "Scum",
+     "Asshole"
+    ]
+   },
+   {
+    "name": "Texas Hold'em",
+    "tier": "ryan",
+    "aliases": [
+     "Texas Holdem"
+    ]
+   },
+   {
+    "name": "Baccarat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Canasta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pinochle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cheat",
+    "tier": "ryan",
+    "aliases": [
+     "I Doubt It",
+     "BS",
+     "Bullshit"
+    ]
+   },
+   {
+    "name": "Egyptian Ratscrew",
+    "tier": "ryan",
+    "aliases": [
+     "Egyptian Rat Screw",
+     "ERS"
+    ]
+   },
+   {
+    "name": "Kings in the Corner",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snap",
+    "tier": "ryan"
+   },
+   {
+    "name": "Concentration",
+    "tier": "ryan",
+    "aliases": [
+     "Memory"
+    ]
+   },
+   {
+    "name": "Pokemon",
+    "tier": "ryan",
+    "aliases": [
+     "Pokemon cards",
+     "Pokemon TCG"
+    ]
+   },
+   {
+    "name": "Magic: The Gathering",
+    "tier": "ryan",
+    "aliases": [
+     "Magic",
+     "MTG"
+    ]
+   },
+   {
+    "name": "Yu-Gi-Oh!",
+    "tier": "ryan",
+    "aliases": [
+     "Yugioh"
+    ]
+   },
+   {
+    "name": "Exploding Kittens",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cards Against Humanity",
+    "tier": "ryan"
+   },
+   {
+    "name": "Skip-Bo",
+    "tier": "ryan",
+    "aliases": [
+     "Skip Bo"
+    ]
+   },
+   {
+    "name": "Phase 10",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dutch Blitz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nertz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kings Cup",
+    "tier": "ryan",
+    "aliases": [
+     "Ring of Fire"
+    ]
+   },
+   {
+    "name": "Ride the Bus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spider Solitaire",
+    "tier": "ryan",
+    "aliases": [
+     "Spider"
+    ]
+   },
+   {
+    "name": "Freecell",
+    "tier": "ryan"
+   },
+   {
+    "name": "Klondike",
+    "tier": "ryan"
+   },
+   {
+    "name": "Whist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mao",
+    "tier": "triston"
+   },
+   {
+    "name": "Oh Hell",
+    "tier": "gelo",
+    "aliases": [
+     "Oh Heck"
+    ]
+   },
+   {
+    "name": "Bid Euchre",
+    "tier": "gelo"
+   },
+   {
+    "name": "500",
+    "tier": "gelo",
+    "aliases": [
+     "Five Hundred"
+    ]
+   },
+   {
+    "name": "Crib",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sheepshead",
+    "tier": "gelo"
+   },
+   {
+    "name": "Schafkopf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jass",
+    "tier": "gelo"
+   },
+   {
+    "name": "Belote",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tarot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Briscola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scopa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tressette",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Truco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Durak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Preferans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tien Len",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big Two",
+    "tier": "gelo",
+    "aliases": [
+     "Big 2",
+     "Choh Dai Di"
+    ]
+   },
+   {
+    "name": "Zheng Shangyou",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dou Dizhu",
+    "tier": "gelo",
+    "aliases": [
+     "Fight the Landlord"
+    ]
+   },
+   {
+    "name": "Hanafuda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Koi-Koi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Karuta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uta-garuta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Daifugo",
+    "tier": "gelo",
+    "aliases": [
+     "Daihinmin"
+    ]
+   },
+   {
+    "name": "Teen Patti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andar Bahar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tonk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bourre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pitch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Palace",
+    "tier": "gelo",
+    "aliases": [
+     "Shithead"
+    ]
+   },
+   {
+    "name": "Up and Down the River",
+    "tier": "gelo"
+   },
+   {
+    "name": "Golf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nines",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thirty-One",
+    "tier": "gelo",
+    "aliases": [
+     "31"
+    ]
+   },
+   {
+    "name": "Blitz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pig",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kemps",
+    "tier": "gelo"
+   },
+   {
+    "name": "Garbage",
+    "tier": "gelo",
+    "aliases": [
+     "Trash"
+    ]
+   },
+   {
+    "name": "Pyramid solitaire",
+    "tier": "gelo",
+    "aliases": [
+     "Pyramid"
+    ]
+   },
+   {
+    "name": "Tripeaks",
+    "tier": "gelo",
+    "aliases": [
+     "TriPeaks"
+    ]
+   },
+   {
+    "name": "Yukon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scorpion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Accordion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clock solitaire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Patience",
+    "tier": "gelo"
+   },
+   {
+    "name": "Napoleon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fan Tan",
+    "tier": "gelo",
+    "aliases": [
+     "Sevens"
+    ]
+   },
+   {
+    "name": "Michigan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Newmarket",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rummy 500",
+    "tier": "gelo"
+   },
+   {
+    "name": "Contract rummy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kalooki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shanghai rummy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hanabi",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Mind",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Crew",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lost Cities",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sushi Go!",
+    "tier": "gelo"
+   },
+   {
+    "name": "Munchkin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fluxx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gloom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sleeping Queens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hearthstone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gwent",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marvel Snap",
+    "tier": "gelo"
+   },
+   {
+    "name": "Legends of Runeterra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lorcana",
+    "tier": "gelo",
+    "aliases": [
+     "Disney Lorcana"
+    ]
+   },
+   {
+    "name": "One Piece TCG",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flesh and Blood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Digimon cards",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baseball cards",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hockey cards",
+    "tier": "gelo"
+   },
+   {
+    "name": "Top Trumps",
+    "tier": "gelo"
+   },
+   {
+    "name": "Happy Families",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beggar My Neighbour",
+    "tier": "gelo"
+   },
+   {
+    "name": "Snip Snap Snorem",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blind Man's Bluff",
+    "tier": "gelo",
+    "aliases": [
+     "Indian Poker"
+    ]
+   },
+   {
+    "name": "Omaha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seven-card stud",
+    "tier": "gelo",
+    "aliases": [
+     "stud"
+    ]
+   },
+   {
+    "name": "Five-card draw",
+    "tier": "gelo",
+    "aliases": [
+     "draw poker"
+    ]
+   },
+   {
+    "name": "Pai gow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Three card poker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Let It Ride",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caribbean Stud",
+    "tier": "gelo"
+   },
+   {
+    "name": "Faro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chemin de fer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pontoon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vingt-et-un",
+    "tier": "gelo"
+   },
+   {
+    "name": "Piquet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bezique",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ecarte",
+    "tier": "gelo"
+   },
+   {
+    "name": "Loo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brag",
+    "tier": "gelo"
+   },
+   {
+    "name": "Primero",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ombre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quadrille",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Cards",
+   "Deck",
+   "Board game"
+  ]
+ },
+ {
+  "id": "game-video-game",
+  "text": "Name a Nintendo game (like Mario Kart)",
+  "answers": [
+   {
+    "name": "Mario Kart",
+    "tier": "alex",
+    "aliases": [
+     "Mario Kart 8",
+     "Mario Kart Wii"
+    ]
+   },
+   {
+    "name": "Super Mario Bros.",
+    "tier": "alex",
+    "aliases": [
+     "Super Mario Bros"
+    ]
+   },
+   {
+    "name": "Super Smash Bros.",
+    "tier": "alex",
+    "aliases": [
+     "Super Smash Bros",
+     "Smash Bros"
+    ]
+   },
+   {
+    "name": "Animal Crossing",
+    "tier": "alex",
+    "aliases": [
+     "Animal Crossing: New Horizons"
+    ]
+   },
+   {
+    "name": "The Legend of Zelda",
+    "tier": "alex",
+    "aliases": [
+     "Zelda"
+    ]
+   },
+   {
+    "name": "Super Mario 64",
+    "tier": "meelad"
+   },
+   {
+    "name": "Super Mario Odyssey",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mario Party",
+    "tier": "meelad"
+   },
+   {
+    "name": "Breath of the Wild",
+    "tier": "meelad",
+    "aliases": [
+     "The Legend of Zelda: Breath of the Wild"
+    ]
+   },
+   {
+    "name": "Tears of the Kingdom",
+    "tier": "meelad",
+    "aliases": [
+     "The Legend of Zelda: Tears of the Kingdom"
+    ]
+   },
+   {
+    "name": "Ocarina of Time",
+    "tier": "meelad",
+    "aliases": [
+     "The Legend of Zelda: Ocarina of Time"
+    ]
+   },
+   {
+    "name": "Wii Sports",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pokémon Red",
+    "tier": "meelad",
+    "aliases": [
+     "Pokémon Red and Blue",
+     "Pokemon Red"
+    ]
+   },
+   {
+    "name": "Splatoon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Kirby",
+    "tier": "meelad",
+    "aliases": [
+     "Kirby's Dream Land"
+    ]
+   },
+   {
+    "name": "Donkey Kong",
+    "tier": "meelad"
+   },
+   {
+    "name": "Donkey Kong Country",
+    "tier": "meelad"
+   },
+   {
+    "name": "Metroid",
+    "tier": "meelad"
+   },
+   {
+    "name": "Super Mario Galaxy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Luigi's Mansion",
+    "tier": "meelad"
+   },
+   {
+    "name": "Duck Hunt",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tetris",
+    "tier": "meelad"
+   },
+   {
+    "name": "Super Mario World",
+    "tier": "meelad"
+   },
+   {
+    "name": "Super Mario Bros. 3",
+    "tier": "meelad"
+   },
+   {
+    "name": "New Super Mario Bros.",
+    "tier": "meelad"
+   },
+   {
+    "name": "Super Smash Bros. Ultimate",
+    "tier": "meelad",
+    "aliases": [
+     "Smash Ultimate"
+    ]
+   },
+   {
+    "name": "Pokémon Scarlet",
+    "tier": "meelad",
+    "aliases": [
+     "Pokémon Scarlet and Violet"
+    ]
+   },
+   {
+    "name": "Mario Kart 64",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wii Fit",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nintendogs",
+    "tier": "meelad"
+   },
+   {
+    "name": "Metroid Prime",
+    "tier": "niall"
+   },
+   {
+    "name": "Super Metroid",
+    "tier": "niall"
+   },
+   {
+    "name": "Star Fox",
+    "tier": "niall"
+   },
+   {
+    "name": "Star Fox 64",
+    "tier": "niall"
+   },
+   {
+    "name": "F-Zero",
+    "tier": "niall"
+   },
+   {
+    "name": "Pikmin",
+    "tier": "niall"
+   },
+   {
+    "name": "Xenoblade Chronicles",
+    "tier": "niall"
+   },
+   {
+    "name": "Fire Emblem",
+    "tier": "niall"
+   },
+   {
+    "name": "Fire Emblem: Three Houses",
+    "tier": "niall"
+   },
+   {
+    "name": "Kid Icarus",
+    "tier": "niall"
+   },
+   {
+    "name": "Punch-Out!!",
+    "tier": "niall",
+    "aliases": [
+     "Punch-Out",
+     "Mike Tyson's Punch-Out!!"
+    ]
+   },
+   {
+    "name": "Paper Mario",
+    "tier": "niall"
+   },
+   {
+    "name": "Mario & Luigi",
+    "tier": "niall",
+    "aliases": [
+     "Mario and Luigi: Superstar Saga"
+    ]
+   },
+   {
+    "name": "Yoshi's Island",
+    "tier": "niall",
+    "aliases": [
+     "Super Mario World 2: Yoshi's Island"
+    ]
+   },
+   {
+    "name": "WarioWare",
+    "tier": "niall"
+   },
+   {
+    "name": "Wario Land",
+    "tier": "niall"
+   },
+   {
+    "name": "Excitebike",
+    "tier": "niall"
+   },
+   {
+    "name": "Ice Climber",
+    "tier": "niall"
+   },
+   {
+    "name": "Balloon Fight",
+    "tier": "niall"
+   },
+   {
+    "name": "Brain Age",
+    "tier": "niall"
+   },
+   {
+    "name": "Kirby and the Forgotten Land",
+    "tier": "niall"
+   },
+   {
+    "name": "Kirby's Epic Yarn",
+    "tier": "niall"
+   },
+   {
+    "name": "Mario Tennis",
+    "tier": "niall"
+   },
+   {
+    "name": "Mario Golf",
+    "tier": "niall"
+   },
+   {
+    "name": "Mario Strikers",
+    "tier": "niall"
+   },
+   {
+    "name": "Mario Party Superstars",
+    "tier": "niall"
+   },
+   {
+    "name": "Super Mario Sunshine",
+    "tier": "niall"
+   },
+   {
+    "name": "Super Mario 3D World",
+    "tier": "niall"
+   },
+   {
+    "name": "Super Mario Maker",
+    "tier": "niall"
+   },
+   {
+    "name": "Majora's Mask",
+    "tier": "niall",
+    "aliases": [
+     "The Legend of Zelda: Majora's Mask"
+    ]
+   },
+   {
+    "name": "Twilight Princess",
+    "tier": "niall"
+   },
+   {
+    "name": "Wind Waker",
+    "tier": "niall",
+    "aliases": [
+     "The Legend of Zelda: The Wind Waker"
+    ]
+   },
+   {
+    "name": "A Link to the Past",
+    "tier": "niall"
+   },
+   {
+    "name": "Link's Awakening",
+    "tier": "niall"
+   },
+   {
+    "name": "Skyward Sword",
+    "tier": "niall"
+   },
+   {
+    "name": "Pokémon Gold",
+    "tier": "niall",
+    "aliases": [
+     "Pokémon Gold and Silver"
+    ]
+   },
+   {
+    "name": "Pokémon Sword",
+    "tier": "niall",
+    "aliases": [
+     "Pokémon Sword and Shield"
+    ]
+   },
+   {
+    "name": "Pokémon Legends: Arceus",
+    "tier": "niall"
+   },
+   {
+    "name": "Pokémon Snap",
+    "tier": "niall"
+   },
+   {
+    "name": "Pokémon Stadium",
+    "tier": "niall"
+   },
+   {
+    "name": "Ring Fit Adventure",
+    "tier": "niall"
+   },
+   {
+    "name": "Arms",
+    "tier": "niall"
+   },
+   {
+    "name": "1-2-Switch",
+    "tier": "niall"
+   },
+   {
+    "name": "Super Mario Bros. Wonder",
+    "tier": "niall"
+   },
+   {
+    "name": "Luigi's Mansion 3",
+    "tier": "niall"
+   },
+   {
+    "name": "Donkey Kong 64",
+    "tier": "niall"
+   },
+   {
+    "name": "GoldenEye 007",
+    "tier": "niall"
+   },
+   {
+    "name": "EarthBound",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mother 3",
+    "tier": "ryan"
+   },
+   {
+    "name": "Golden Sun",
+    "tier": "ryan"
+   },
+   {
+    "name": "Advance Wars",
+    "tier": "ryan"
+   },
+   {
+    "name": "Custom Robo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chibi-Robo!",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pushmo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fossil Fighters",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kururin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Elite Beat Agents",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rhythm Heaven",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tomodachi Life",
+    "tier": "ryan"
+   },
+   {
+    "name": "Miitopia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wave Race 64",
+    "tier": "ryan"
+   },
+   {
+    "name": "1080° Snowboarding",
+    "tier": "ryan",
+    "aliases": [
+     "1080 Snowboarding"
+    ]
+   },
+   {
+    "name": "Pilotwings",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stunt Race FX",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mach Rider",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kid Icarus: Uprising",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Wonderful 101",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bayonetta 2",
+    "tier": "ryan"
+   },
+   {
+    "name": "Astral Chain",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fire Emblem Engage",
+    "tier": "ryan"
+   },
+   {
+    "name": "Captain Toad: Treasure Tracker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Labo",
+    "tier": "ryan",
+    "aliases": [
+     "Nintendo Labo"
+    ]
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Fortnite",
+   "Minecraft",
+   "Call of Duty",
+   "Halo",
+   "Sonic the Hedgehog"
+  ]
+ },
+ {
+  "id": "game-toy",
+  "text": "Name a toy brand (like LEGO)",
+  "answers": [
+   {
+    "name": "LEGO",
+    "tier": "alex",
+    "aliases": [
+     "Lego"
+    ]
+   },
+   {
+    "name": "Barbie",
+    "tier": "alex"
+   },
+   {
+    "name": "Hot Wheels",
+    "tier": "alex"
+   },
+   {
+    "name": "Nerf",
+    "tier": "alex"
+   },
+   {
+    "name": "Play-Doh",
+    "tier": "alex",
+    "aliases": [
+     "Playdoh"
+    ]
+   },
+   {
+    "name": "Fisher-Price",
+    "tier": "meelad",
+    "aliases": [
+     "Fisher Price"
+    ]
+   },
+   {
+    "name": "Matchbox",
+    "tier": "meelad"
+   },
+   {
+    "name": "Beyblade",
+    "tier": "meelad"
+   },
+   {
+    "name": "Funko Pop",
+    "tier": "meelad",
+    "aliases": [
+     "Funko"
+    ]
+   },
+   {
+    "name": "Tamagotchi",
+    "tier": "meelad"
+   },
+   {
+    "name": "Furby",
+    "tier": "meelad"
+   },
+   {
+    "name": "Polly Pocket",
+    "tier": "meelad"
+   },
+   {
+    "name": "My Little Pony",
+    "tier": "meelad"
+   },
+   {
+    "name": "Transformers",
+    "tier": "meelad"
+   },
+   {
+    "name": "G.I. Joe",
+    "tier": "meelad",
+    "aliases": [
+     "GI Joe"
+    ]
+   },
+   {
+    "name": "Tonka",
+    "tier": "meelad"
+   },
+   {
+    "name": "K'Nex",
+    "tier": "meelad",
+    "aliases": [
+     "Knex"
+    ]
+   },
+   {
+    "name": "Mega Bloks",
+    "tier": "meelad",
+    "aliases": [
+     "Mega Blocks"
+    ]
+   },
+   {
+    "name": "Rubik's Cube",
+    "tier": "meelad",
+    "aliases": [
+     "Rubiks Cube"
+    ]
+   },
+   {
+    "name": "Etch A Sketch",
+    "tier": "meelad",
+    "aliases": [
+     "Etch-a-Sketch"
+    ]
+   },
+   {
+    "name": "Slinky",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hatchimals",
+    "tier": "meelad"
+   },
+   {
+    "name": "L.O.L. Surprise",
+    "tier": "meelad",
+    "aliases": [
+     "LOL Surprise"
+    ]
+   },
+   {
+    "name": "Bratz",
+    "tier": "meelad"
+   },
+   {
+    "name": "American Girl",
+    "tier": "meelad"
+   },
+   {
+    "name": "Squishmallows",
+    "tier": "meelad"
+   },
+   {
+    "name": "Power Rangers",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mr. Potato Head",
+    "tier": "meelad",
+    "aliases": [
+     "Mr Potato Head"
+    ]
+   },
+   {
+    "name": "Paw Patrol",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cabbage Patch Kids",
+    "tier": "niall"
+   },
+   {
+    "name": "Care Bears",
+    "tier": "niall"
+   },
+   {
+    "name": "Beanie Babies",
+    "tier": "niall"
+   },
+   {
+    "name": "Shopkins",
+    "tier": "niall"
+   },
+   {
+    "name": "Lite-Brite",
+    "tier": "niall",
+    "aliases": [
+     "Lite Brite"
+    ]
+   },
+   {
+    "name": "Easy-Bake Oven",
+    "tier": "niall",
+    "aliases": [
+     "Easy Bake Oven"
+    ]
+   },
+   {
+    "name": "Spirograph",
+    "tier": "niall"
+   },
+   {
+    "name": "Silly Putty",
+    "tier": "niall"
+   },
+   {
+    "name": "Lincoln Logs",
+    "tier": "niall"
+   },
+   {
+    "name": "Little Tikes",
+    "tier": "niall"
+   },
+   {
+    "name": "VTech",
+    "tier": "niall"
+   },
+   {
+    "name": "LeapFrog",
+    "tier": "niall"
+   },
+   {
+    "name": "Melissa & Doug",
+    "tier": "niall",
+    "aliases": [
+     "Melissa and Doug"
+    ]
+   },
+   {
+    "name": "Playmobil",
+    "tier": "niall"
+   },
+   {
+    "name": "Calico Critters",
+    "tier": "niall",
+    "aliases": [
+     "Sylvanian Families"
+    ]
+   },
+   {
+    "name": "Bakugan",
+    "tier": "niall"
+   },
+   {
+    "name": "Monster High",
+    "tier": "niall"
+   },
+   {
+    "name": "Super Soaker",
+    "tier": "niall"
+   },
+   {
+    "name": "Tech Deck",
+    "tier": "niall"
+   },
+   {
+    "name": "Fingerlings",
+    "tier": "niall"
+   },
+   {
+    "name": "Kinetic Sand",
+    "tier": "niall"
+   },
+   {
+    "name": "Magna-Tiles",
+    "tier": "niall",
+    "aliases": [
+     "Magnatiles"
+    ]
+   },
+   {
+    "name": "Bop It",
+    "tier": "niall"
+   },
+   {
+    "name": "Simon",
+    "tier": "niall"
+   },
+   {
+    "name": "Magic 8 Ball",
+    "tier": "niall",
+    "aliases": [
+     "Magic 8-Ball"
+    ]
+   },
+   {
+    "name": "View-Master",
+    "tier": "niall",
+    "aliases": [
+     "Viewmaster"
+    ]
+   },
+   {
+    "name": "Duplo",
+    "tier": "niall"
+   },
+   {
+    "name": "Teddy Ruxpin",
+    "tier": "niall"
+   },
+   {
+    "name": "Tickle Me Elmo",
+    "tier": "niall"
+   },
+   {
+    "name": "Stretch Armstrong",
+    "tier": "ryan"
+   },
+   {
+    "name": "Weebles",
+    "tier": "ryan"
+   },
+   {
+    "name": "Koosh",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pogs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zhu Zhu Pets",
+    "tier": "ryan"
+   },
+   {
+    "name": "Webkinz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lalaloopsy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moon Sand",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hexbug",
+    "tier": "ryan"
+   },
+   {
+    "name": "Micro Machines",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lego Technic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thomas & Friends",
+    "tier": "ryan",
+    "aliases": [
+     "Thomas the Tank Engine"
+    ]
+   },
+   {
+    "name": "Little People",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bruder",
+    "tier": "ryan"
+   },
+   {
+    "name": "Schleich",
+    "tier": "ryan"
+   },
+   {
+    "name": "Corgi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Meccano",
+    "tier": "ryan"
+   },
+   {
+    "name": "Erector Set",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stikbot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gelli Baff",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Toys R Us",
+   "Walmart",
+   "Amazon",
+   "Disney"
+  ]
+ },
+ {
+  "id": "game-pokemon",
+  "text": "Name a Pokémon",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Pikachu",
+    "tier": "alex"
+   },
+   {
+    "name": "Charizard",
+    "tier": "alex"
+   },
+   {
+    "name": "Bulbasaur",
+    "tier": "meelad"
+   },
+   {
+    "name": "Squirtle",
+    "tier": "meelad"
+   },
+   {
+    "name": "Charmander",
+    "tier": "meelad"
+   },
+   {
+    "name": "Eevee",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mewtwo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jigglypuff",
+    "tier": "meelad"
+   },
+   {
+    "name": "Snorlax",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mew",
+    "tier": "niall"
+   },
+   {
+    "name": "Psyduck",
+    "tier": "niall"
+   },
+   {
+    "name": "Meowth",
+    "tier": "niall"
+   },
+   {
+    "name": "Gengar",
+    "tier": "niall"
+   },
+   {
+    "name": "Lucario",
+    "tier": "niall"
+   },
+   {
+    "name": "Gyarados",
+    "tier": "niall"
+   },
+   {
+    "name": "Magikarp",
+    "tier": "niall"
+   },
+   {
+    "name": "Blastoise",
+    "tier": "niall"
+   },
+   {
+    "name": "Venusaur",
+    "tier": "niall"
+   },
+   {
+    "name": "Charmeleon",
+    "tier": "niall"
+   },
+   {
+    "name": "Ivysaur",
+    "tier": "niall"
+   },
+   {
+    "name": "Wartortle",
+    "tier": "niall"
+   },
+   {
+    "name": "Dragonite",
+    "tier": "niall"
+   },
+   {
+    "name": "Togepi",
+    "tier": "niall"
+   },
+   {
+    "name": "Greninja",
+    "tier": "niall"
+   },
+   {
+    "name": "Ditto",
+    "tier": "niall"
+   },
+   {
+    "name": "Vaporeon",
+    "tier": "niall"
+   },
+   {
+    "name": "Jolteon",
+    "tier": "niall"
+   },
+   {
+    "name": "Flareon",
+    "tier": "niall"
+   },
+   {
+    "name": "Umbreon",
+    "tier": "niall"
+   },
+   {
+    "name": "Espeon",
+    "tier": "niall"
+   },
+   {
+    "name": "Sylveon",
+    "tier": "niall"
+   },
+   {
+    "name": "Leafeon",
+    "tier": "niall"
+   },
+   {
+    "name": "Glaceon",
+    "tier": "niall"
+   },
+   {
+    "name": "Raichu",
+    "tier": "niall"
+   },
+   {
+    "name": "Pichu",
+    "tier": "niall"
+   },
+   {
+    "name": "Onix",
+    "tier": "niall"
+   },
+   {
+    "name": "Geodude",
+    "tier": "niall"
+   },
+   {
+    "name": "Machamp",
+    "tier": "niall"
+   },
+   {
+    "name": "Alakazam",
+    "tier": "niall"
+   },
+   {
+    "name": "Abra",
+    "tier": "niall"
+   },
+   {
+    "name": "Kadabra",
+    "tier": "niall"
+   },
+   {
+    "name": "Gastly",
+    "tier": "niall"
+   },
+   {
+    "name": "Haunter",
+    "tier": "niall"
+   },
+   {
+    "name": "Lugia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ho-Oh",
+    "tier": "ryan",
+    "aliases": [
+     "Ho Oh"
+    ]
+   },
+   {
+    "name": "Rayquaza",
+    "tier": "ryan"
+   },
+   {
+    "name": "Groudon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kyogre",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arceus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dialga",
+    "tier": "ryan"
+   },
+   {
+    "name": "Palkia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Giratina",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zapdos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moltres",
+    "tier": "ryan"
+   },
+   {
+    "name": "Articuno",
+    "tier": "ryan"
+   },
+   {
+    "name": "Celebi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jirachi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Darkrai",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cubone",
+    "tier": "ryan"
+   },
+   {
+    "name": "Marowak",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vulpix",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ninetales",
+    "tier": "ryan"
+   },
+   {
+    "name": "Growlithe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arcanine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ponyta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rapidash",
+    "tier": "ryan"
+   },
+   {
+    "name": "Slowpoke",
+    "tier": "ryan"
+   },
+   {
+    "name": "Slowbro",
+    "tier": "ryan"
+   },
+   {
+    "name": "Farfetch'd",
+    "tier": "ryan",
+    "aliases": [
+     "Farfetchd"
+    ]
+   },
+   {
+    "name": "Lapras",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kangaskhan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scyther",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pinsir",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tauros",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hitmonlee",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hitmonchan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mr. Mime",
+    "tier": "ryan",
+    "aliases": [
+     "Mr Mime"
+    ]
+   },
+   {
+    "name": "Jynx",
+    "tier": "ryan"
+   },
+   {
+    "name": "Electabuzz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Magmar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Porygon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kabuto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Omanyte",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aerodactyl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dratini",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dragonair",
+    "tier": "ryan"
+   },
+   {
+    "name": "Caterpie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Metapod",
+    "tier": "ryan"
+   },
+   {
+    "name": "Butterfree",
+    "tier": "ryan"
+   },
+   {
+    "name": "Weedle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kakuna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beedrill",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pidgey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pidgeotto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pidgeot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rattata",
+    "tier": "ryan"
+   },
+   {
+    "name": "Raticate",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spearow",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fearow",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ekans",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arbok",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sandshrew",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sandslash",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nidoran",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nidoking",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nidoqueen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Clefairy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Clefable",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zubat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Golbat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oddish",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gloom",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vileplume",
+    "tier": "ryan"
+   },
+   {
+    "name": "Paras",
+    "tier": "ryan"
+   },
+   {
+    "name": "Venonat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Diglett",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dugtrio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mankey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Primeape",
+    "tier": "ryan"
+   },
+   {
+    "name": "Poliwag",
+    "tier": "ryan"
+   },
+   {
+    "name": "Poliwhirl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Poliwrath",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tentacool",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tentacruel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Graveler",
+    "tier": "ryan"
+   },
+   {
+    "name": "Golem",
+    "tier": "ryan"
+   },
+   {
+    "name": "Magnemite",
+    "tier": "ryan"
+   },
+   {
+    "name": "Magneton",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doduo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Seel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dewgong",
+    "tier": "ryan"
+   },
+   {
+    "name": "Grimer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Muk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shellder",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cloyster",
+    "tier": "ryan"
+   },
+   {
+    "name": "Drowzee",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hypno",
+    "tier": "ryan"
+   },
+   {
+    "name": "Krabby",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kingler",
+    "tier": "ryan"
+   },
+   {
+    "name": "Voltorb",
+    "tier": "ryan"
+   },
+   {
+    "name": "Electrode",
+    "tier": "ryan"
+   },
+   {
+    "name": "Exeggcute",
+    "tier": "ryan"
+   },
+   {
+    "name": "Exeggutor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lickitung",
+    "tier": "ryan"
+   },
+   {
+    "name": "Koffing",
+    "tier": "ryan"
+   },
+   {
+    "name": "Weezing",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rhyhorn",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rhydon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chansey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tangela",
+    "tier": "ryan"
+   },
+   {
+    "name": "Horsea",
+    "tier": "ryan"
+   },
+   {
+    "name": "Seadra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Goldeen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Seaking",
+    "tier": "ryan"
+   },
+   {
+    "name": "Staryu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Starmie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Totodile",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cyndaquil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chikorita",
+    "tier": "ryan"
+   },
+   {
+    "name": "Torchic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mudkip",
+    "tier": "ryan"
+   },
+   {
+    "name": "Treecko",
+    "tier": "ryan"
+   },
+   {
+    "name": "Piplup",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chimchar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Turtwig",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snivy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tepig",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oshawott",
+    "tier": "ryan"
+   },
+   {
+    "name": "Froakie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fennekin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chespin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rowlet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Litten",
+    "tier": "ryan"
+   },
+   {
+    "name": "Popplio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Incineroar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Decidueye",
+    "tier": "ryan"
+   },
+   {
+    "name": "Primarina",
+    "tier": "ryan"
+   },
+   {
+    "name": "Grookey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scorbunny",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sobble",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sprigatito",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fuecoco",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quaxly",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wooper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quagsire",
+    "tier": "ryan"
+   },
+   {
+    "name": "Marill",
+    "tier": "ryan"
+   },
+   {
+    "name": "Azumarill",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mareep",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ampharos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sudowoodo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wobbuffet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Steelix",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scizor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Heracross",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tyranitar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Larvitar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Blaziken",
+    "tier": "ryan"
+   },
+   {
+    "name": "Swampert",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sceptile",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gardevoir",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ralts",
+    "tier": "ryan"
+   },
+   {
+    "name": "Absol",
+    "tier": "ryan"
+   },
+   {
+    "name": "Salamence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Metagross",
+    "tier": "ryan"
+   },
+   {
+    "name": "Garchomp",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gible",
+    "tier": "ryan"
+   },
+   {
+    "name": "Infernape",
+    "tier": "ryan"
+   },
+   {
+    "name": "Empoleon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Torterra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zoroark",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hydreigon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Volcarona",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mimikyu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Toxapex",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dragapult",
+    "tier": "ryan"
+   },
+   {
+    "name": "Corviknight",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wooloo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yamper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pawmi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Missingno",
+    "tier": "triston",
+    "aliases": [
+     "MissingNo."
+    ]
+   },
+   {
+    "name": "Bidoof",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shuckle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spinda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smeargle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Unown",
+    "tier": "gelo"
+   },
+   {
+    "name": "Delibird",
+    "tier": "gelo"
+   },
+   {
+    "name": "Qwilfish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corsola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Remoraid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Octillery",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mantine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skarmory",
+    "tier": "gelo"
+   },
+   {
+    "name": "Houndour",
+    "tier": "gelo"
+   },
+   {
+    "name": "Houndoom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kingdra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phanpy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Donphan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stantler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miltank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blissey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raikou",
+    "tier": "gelo"
+   },
+   {
+    "name": "Entei",
+    "tier": "gelo"
+   },
+   {
+    "name": "Suicune",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pupitar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wurmple",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silcoon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beautifly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cascoon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dustox",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lotad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lombre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ludicolo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seedot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nuzleaf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shiftry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taillow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Swellow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wingull",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pelipper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kirlia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Surskit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Masquerain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shroomish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Breloom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Slakoth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vigoroth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Slaking",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nincada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ninjask",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shedinja",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whismur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Loudred",
+    "tier": "gelo"
+   },
+   {
+    "name": "Exploud",
+    "tier": "gelo"
+   },
+   {
+    "name": "Makuhita",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hariyama",
+    "tier": "gelo"
+   },
+   {
+    "name": "Azurill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nosepass",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skitty",
+    "tier": "gelo"
+   },
+   {
+    "name": "Delcatty",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sableye",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mawile",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lairon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aggron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meditite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Medicham",
+    "tier": "gelo"
+   },
+   {
+    "name": "Electrike",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manectric",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plusle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Minun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Volbeat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Illumise",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roselia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gulpin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Swalot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carvanha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sharpedo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wailmer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wailord",
+    "tier": "gelo"
+   },
+   {
+    "name": "Numel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Camerupt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Torkoal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spoink",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grumpig",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trapinch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vibrava",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flygon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cacnea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cacturne",
+    "tier": "gelo"
+   },
+   {
+    "name": "Swablu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Altaria",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zangoose",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seviper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lunatone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Solrock",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barboach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whiscash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corphish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crawdaunt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baltoy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Claydol",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lileep",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cradily",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anorith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Armaldo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Feebas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Milotic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Castform",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kecleon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shuppet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Banette",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duskull",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dusclops",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tropius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chimecho",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wynaut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Snorunt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Glalie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spheal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sealeo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Walrein",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clamperl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Huntail",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gorebyss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Relicanth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luvdisc",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bagon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shelgon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beldum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Metang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Regirock",
+    "tier": "gelo"
+   },
+   {
+    "name": "Regice",
+    "tier": "gelo"
+   },
+   {
+    "name": "Registeel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Latias",
+    "tier": "gelo"
+   },
+   {
+    "name": "Latios",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deoxys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shinx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luxray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Buneary",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lopunny",
+    "tier": "gelo"
+   },
+   {
+    "name": "Drifloon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Drifblim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Riolu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hippopotas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skorupi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Croagunk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toxicroak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carnivine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Finneon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lumineon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mantyke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Snover",
+    "tier": "gelo"
+   },
+   {
+    "name": "Abomasnow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weavile",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magnezone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhyperior",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tangrowth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Electivire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magmortar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Togekiss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yanmega",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gliscor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mamoswine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Porygon-Z",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gallade",
+    "tier": "gelo"
+   },
+   {
+    "name": "Probopass",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dusknoir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Froslass",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rotom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uxie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mesprit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Azelf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heatran",
+    "tier": "gelo"
+   },
+   {
+    "name": "Regigigas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cresselia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phione",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manaphy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shaymin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Victini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reshiram",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zekrom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kyurem",
+    "tier": "gelo"
+   },
+   {
+    "name": "Keldeo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meloetta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Genesect",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xerneas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yveltal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zygarde",
+    "tier": "gelo"
+   },
+   {
+    "name": "Diancie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hoopa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Volcanion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Solgaleo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lunala",
+    "tier": "gelo"
+   },
+   {
+    "name": "Necrozma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magearna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marshadow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zeraora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meltan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Melmetal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zacian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zamazenta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eternatus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kubfu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Urshifu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Calyrex",
+    "tier": "gelo"
+   },
+   {
+    "name": "Koraidon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miraidon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gholdengo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tinkaton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skeledirge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meowscarada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quaquaval",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lechonk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fidough",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maushold",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tandemaus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ceruledge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Armarouge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kingambit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Annihilape",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clodsire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Farigiraf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dudunsparce",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bellibolt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wiglett",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toedscool",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cetitan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orthworm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baxcalibur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iron Valiant",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roaring Moon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ogerpon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Terapagos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pecharunt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dunsparce",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Pokemon",
+   "Digimon",
+   "Ash",
+   "Pokeball"
+  ],
+  "broad": true
+ },
+ {
+  "id": "game-character",
+  "text": "Name a video game character (like Mario)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Mario",
+    "tier": "alex"
+   },
+   {
+    "name": "Sonic",
+    "tier": "alex",
+    "aliases": [
+     "Sonic the Hedgehog"
+    ]
+   },
+   {
+    "name": "Luigi",
+    "tier": "meelad"
+   },
+   {
+    "name": "Princess Peach",
+    "tier": "meelad",
+    "aliases": [
+     "Peach"
+    ]
+   },
+   {
+    "name": "Link",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bowser",
+    "tier": "meelad"
+   },
+   {
+    "name": "Yoshi",
+    "tier": "meelad"
+   },
+   {
+    "name": "Steve",
+    "tier": "meelad"
+   },
+   {
+    "name": "Donkey Kong",
+    "tier": "meelad",
+    "aliases": [
+     "DK"
+    ]
+   },
+   {
+    "name": "Zelda",
+    "tier": "niall",
+    "aliases": [
+     "Princess Zelda"
+    ]
+   },
+   {
+    "name": "Kirby",
+    "tier": "niall"
+   },
+   {
+    "name": "Pac-Man",
+    "tier": "niall",
+    "aliases": [
+     "Pacman"
+    ]
+   },
+   {
+    "name": "Master Chief",
+    "tier": "niall"
+   },
+   {
+    "name": "Lara Croft",
+    "tier": "niall"
+   },
+   {
+    "name": "Kratos",
+    "tier": "niall"
+   },
+   {
+    "name": "Toad",
+    "tier": "niall"
+   },
+   {
+    "name": "Wario",
+    "tier": "niall"
+   },
+   {
+    "name": "Waluigi",
+    "tier": "niall"
+   },
+   {
+    "name": "Ganondorf",
+    "tier": "niall",
+    "aliases": [
+     "Ganon"
+    ]
+   },
+   {
+    "name": "Tails",
+    "tier": "niall"
+   },
+   {
+    "name": "Knuckles",
+    "tier": "niall"
+   },
+   {
+    "name": "Samus",
+    "tier": "niall",
+    "aliases": [
+     "Samus Aran"
+    ]
+   },
+   {
+    "name": "Creeper",
+    "tier": "niall"
+   },
+   {
+    "name": "Crash Bandicoot",
+    "tier": "niall",
+    "aliases": [
+     "Crash"
+    ]
+   },
+   {
+    "name": "Spyro",
+    "tier": "niall"
+   },
+   {
+    "name": "Fox McCloud",
+    "tier": "niall",
+    "aliases": [
+     "Fox"
+    ]
+   },
+   {
+    "name": "Ness",
+    "tier": "niall"
+   },
+   {
+    "name": "Isabelle",
+    "tier": "niall"
+   },
+   {
+    "name": "Tom Nook",
+    "tier": "niall"
+   },
+   {
+    "name": "Villager",
+    "tier": "niall"
+   },
+   {
+    "name": "Daisy",
+    "tier": "ryan",
+    "aliases": [
+     "Princess Daisy"
+    ]
+   },
+   {
+    "name": "Rosalina",
+    "tier": "ryan"
+   },
+   {
+    "name": "Diddy Kong",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shy Guy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Boo",
+    "tier": "ryan"
+   },
+   {
+    "name": "King Boo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bowser Jr.",
+    "tier": "ryan"
+   },
+   {
+    "name": "Koopa",
+    "tier": "ryan",
+    "aliases": [
+     "Koopa Troopa"
+    ]
+   },
+   {
+    "name": "Goomba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dr. Eggman",
+    "tier": "ryan",
+    "aliases": [
+     "Eggman",
+     "Robotnik"
+    ]
+   },
+   {
+    "name": "Shadow",
+    "tier": "ryan",
+    "aliases": [
+     "Shadow the Hedgehog"
+    ]
+   },
+   {
+    "name": "Amy Rose",
+    "tier": "ryan",
+    "aliases": [
+     "Amy"
+    ]
+   },
+   {
+    "name": "Cloud",
+    "tier": "ryan",
+    "aliases": [
+     "Cloud Strife"
+    ]
+   },
+   {
+    "name": "Sephiroth",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tifa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aerith",
+    "tier": "ryan"
+   },
+   {
+    "name": "Solid Snake",
+    "tier": "ryan",
+    "aliases": [
+     "Snake"
+    ]
+   },
+   {
+    "name": "Ryu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ken",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chun-Li",
+    "tier": "ryan",
+    "aliases": [
+     "Chun Li"
+    ]
+   },
+   {
+    "name": "Scorpion",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sub-Zero",
+    "tier": "ryan",
+    "aliases": [
+     "Sub Zero"
+    ]
+   },
+   {
+    "name": "Nathan Drake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Joel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ellie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arthur Morgan",
+    "tier": "ryan"
+   },
+   {
+    "name": "John Marston",
+    "tier": "ryan"
+   },
+   {
+    "name": "CJ",
+    "tier": "ryan",
+    "aliases": [
+     "Carl Johnson"
+    ]
+   },
+   {
+    "name": "Niko Bellic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trevor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Franklin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Michael De Santa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ezio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Geralt",
+    "tier": "ryan",
+    "aliases": [
+     "Geralt of Rivia"
+    ]
+   },
+   {
+    "name": "Doomguy",
+    "tier": "ryan",
+    "aliases": [
+     "Doom Slayer"
+    ]
+   },
+   {
+    "name": "Gordon Freeman",
+    "tier": "ryan"
+   },
+   {
+    "name": "GLaDOS",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chell",
+    "tier": "ryan"
+   },
+   {
+    "name": "Marcus Fenix",
+    "tier": "ryan"
+   },
+   {
+    "name": "Agent 47",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sam Fisher",
+    "tier": "ryan"
+   },
+   {
+    "name": "Leon Kennedy",
+    "tier": "ryan",
+    "aliases": [
+     "Leon"
+    ]
+   },
+   {
+    "name": "Jill Valentine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chris Redfield",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pyramid Head",
+    "tier": "ryan"
+   },
+   {
+    "name": "Freddy Fazbear",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sans",
+    "tier": "ryan"
+   },
+   {
+    "name": "Papyrus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Frisk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cuphead",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shovel Knight",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hollow Knight",
+    "tier": "ryan",
+    "aliases": [
+     "the Knight"
+    ]
+   },
+   {
+    "name": "Madeline",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ori",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rayman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ratchet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Clank",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jak",
+    "tier": "ryan"
+   },
+   {
+    "name": "Daxter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sly Cooper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Banjo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kazooie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Captain Falcon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Olimar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Marth",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ike",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lucina",
+    "tier": "ryan"
+   },
+   {
+    "name": "Robin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Inkling",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mega Man",
+    "tier": "ryan"
+   },
+   {
+    "name": "Simon Belmont",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alucard",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dante",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bayonetta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aloy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ghost",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jin Sakai",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kazuya",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jin Kazama",
+    "tier": "ryan"
+   },
+   {
+    "name": "Heihachi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sora",
+    "tier": "ryan"
+   },
+   {
+    "name": "Riku",
+    "tier": "ryan"
+   },
+   {
+    "name": "Noctis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lightning",
+    "tier": "ryan"
+   },
+   {
+    "name": "Squall",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zidane",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tidus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yuna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vivi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chocobo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moogle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Slippy Toad",
+    "tier": "triston"
+   },
+   {
+    "name": "Funky Kong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cranky Kong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dixie Kong",
+    "tier": "gelo"
+   },
+   {
+    "name": "King K. Rool",
+    "tier": "gelo",
+    "aliases": [
+     "K Rool"
+    ]
+   },
+   {
+    "name": "Petey Piranha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lakitu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bullet Bill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chain Chomp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blooper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dry Bones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kamek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toadette",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toadsworth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pauline",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cappy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Metal Sonic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silver",
+    "tier": "gelo",
+    "aliases": [
+     "Silver the Hedgehog"
+    ]
+   },
+   {
+    "name": "Blaze",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rouge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cream",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big the Cat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vector",
+    "tier": "gelo"
+   },
+   {
+    "name": "Espio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charmy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chaos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Infinite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Midna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Navi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Impa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tingle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skull Kid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Majora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Epona",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sheik",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tetra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ravio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghirahim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zant",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vaati",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ridley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kraid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mother Brain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dark Samus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meta Knight",
+    "tier": "gelo"
+   },
+   {
+    "name": "King Dedede",
+    "tier": "gelo"
+   },
+   {
+    "name": "Waddle Dee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magolor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bandana Dee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Falco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wolf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peppy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Krystal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andross",
+    "tier": "gelo"
+   },
+   {
+    "name": "Captain Toad",
+    "tier": "gelo"
+   },
+   {
+    "name": "K.K. Slider",
+    "tier": "gelo",
+    "aliases": [
+     "KK Slider"
+    ]
+   },
+   {
+    "name": "Blathers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Celeste the owl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Timmy and Tommy",
+    "tier": "gelo",
+    "aliases": [
+     "Timmy",
+     "Tommy"
+    ]
+   },
+   {
+    "name": "Resetti",
+    "tier": "gelo",
+    "aliases": [
+     "Mr. Resetti"
+    ]
+   },
+   {
+    "name": "Raymond",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marshal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Audie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Judy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sherb",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ankha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lolly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stitches",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bob",
+    "tier": "gelo"
+   },
+   {
+    "name": "Agent S",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fauna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zucker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rover",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kapp'n",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isaac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cortex",
+    "tier": "gelo",
+    "aliases": [
+     "Neo Cortex"
+    ]
+   },
+   {
+    "name": "Aku Aku",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ripto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hunter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sparx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gnasty Gnorc",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Game & Watch",
+    "tier": "gelo",
+    "aliases": [
+     "Game and Watch"
+    ]
+   },
+   {
+    "name": "R.O.B.",
+    "tier": "gelo",
+    "aliases": [
+     "ROB"
+    ]
+   },
+   {
+    "name": "Little Mac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duck Hunt Dog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ice Climbers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Popo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lucas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Claus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Porky",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Saturn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paula",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jeff",
+    "tier": "gelo"
+   },
+   {
+    "name": "Poo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wii Fit Trainer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mii",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pikmin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Louie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alph",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dr. Mario",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ryu Hayabusa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Liu Kang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raiden",
+    "tier": "gelo"
+   },
+   {
+    "name": "Johnny Cage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sonya Blade",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kitana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mileena",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shao Kahn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baraka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jax",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kano",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kung Lao",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akuma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guile",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blanka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dhalsim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zangief",
+    "tier": "gelo"
+   },
+   {
+    "name": "E. Honda",
+    "tier": "gelo"
+   },
+   {
+    "name": "M. Bison",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vega",
+    "tier": "gelo"
+   },
+   {
+    "name": "Balrog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sagat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cammy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Juri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Terry Bogard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kyo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iori",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mai Shiranui",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yoshimitsu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paul Phoenix",
+    "tier": "gelo"
+   },
+   {
+    "name": "King",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eddy Gordo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nina Williams",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hwoarang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big Boss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Revolver Ocelot",
+    "tier": "gelo",
+    "aliases": [
+     "Ocelot"
+    ]
+   },
+   {
+    "name": "Otacon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Liquid Snake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Psycho Mantis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gray Fox",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quiet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vamp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Albert Wesker",
+    "tier": "gelo",
+    "aliases": [
+     "Wesker"
+    ]
+   },
+   {
+    "name": "Nemesis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. X",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ada Wong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Claire Redfield",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lady Dimitrescu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ethan Winters",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isaac Clarke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Commander Shepard",
+    "tier": "gelo",
+    "aliases": [
+     "Shepard"
+    ]
+   },
+   {
+    "name": "Garrus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tali",
+    "tier": "gelo"
+   },
+   {
+    "name": "Liara",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wrex",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mordin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Handsome Jack",
+    "tier": "gelo"
+   },
+   {
+    "name": "Claptrap",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tiny Tina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lilith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vault Hunter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marcus Kincaid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big Daddy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Little Sister",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andrew Ryan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Booker DeWitt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elizabeth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Songbird",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corvo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Emily Kaldwin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Adam Jensen",
+    "tier": "gelo"
+   },
+   {
+    "name": "JC Denton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Garrett",
+    "tier": "gelo"
+   },
+   {
+    "name": "BJ Blazkowicz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duke Nukem",
+    "tier": "gelo"
+   },
+   {
+    "name": "Serious Sam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alyx Vance",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barney Calhoun",
+    "tier": "gelo"
+   },
+   {
+    "name": "G-Man",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wheatley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cave Johnson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atlas",
+    "tier": "gelo"
+   },
+   {
+    "name": "P-Body",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heavy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scout",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Medic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Engineer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sniper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Demoman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pyro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Soldier",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tracer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mercy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Genji",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hanzo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reinhardt",
+    "tier": "gelo"
+   },
+   {
+    "name": "D.Va",
+    "tier": "gelo"
+   },
+   {
+    "name": "Winston",
+    "tier": "gelo"
+   },
+   {
+    "name": "Widowmaker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reaper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Soldier: 76",
+    "tier": "gelo",
+    "aliases": [
+     "Soldier 76"
+    ]
+   },
+   {
+    "name": "Lucio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mei",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bastion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Torbjorn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zarya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Junkrat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roadhog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sombra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moira",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brigitte",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kiriko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jinx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ekko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caitlyn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ahri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yasuo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Teemo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lux",
+    "tier": "gelo"
+   },
+   {
+    "name": "Garen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thresh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lee Sin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Darius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Draven",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ezreal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ashe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Annie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sett",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jett",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reyna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Omen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sova",
+    "tier": "gelo"
+   },
+   {
+    "name": "Viper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cypher",
+    "tier": "gelo"
+   },
+   {
+    "name": "Killjoy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raze",
+    "tier": "gelo"
+   },
+   {
+    "name": "Breach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brimstone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wraith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bloodhound",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pathfinder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lifeline",
+    "tier": "gelo"
+   },
+   {
+    "name": "Octane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mirage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caustic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gibraltar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bangalore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jonesy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peely",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fishstick",
+    "tier": "gelo"
+   },
+   {
+    "name": "Midas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Drift",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raven",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meowscles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Herobrine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Enderman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zombie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skeleton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wither",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ender Dragon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Piglin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Warden",
+    "tier": "gelo"
+   },
+   {
+    "name": "Allay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sniffer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guest",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bacon Hair",
+    "tier": "gelo"
+   },
+   {
+    "name": "Red Impostor",
+    "tier": "gelo",
+    "aliases": [
+     "Impostor"
+    ]
+   },
+   {
+    "name": "Crewmate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bonnie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chica",
+    "tier": "gelo"
+   },
+   {
+    "name": "Foxy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Golden Freddy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Springtrap",
+    "tier": "gelo"
+   },
+   {
+    "name": "Puppet",
+    "tier": "gelo",
+    "aliases": [
+     "Marionette"
+    ]
+   },
+   {
+    "name": "Circus Baby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Glamrock Freddy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gregory",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vanny",
+    "tier": "gelo"
+   },
+   {
+    "name": "Undyne",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alphys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Asgore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toriel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flowey",
+    "tier": "gelo",
+    "aliases": [
+     "Asriel"
+    ]
+   },
+   {
+    "name": "Mettaton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Napstablook",
+    "tier": "gelo"
+   },
+   {
+    "name": "Temmie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Muffet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Susie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ralsei",
+    "tier": "gelo"
+   },
+   {
+    "name": "Noelle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spamton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Queen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jevil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hornet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grimm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zote",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quirrel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cornifer",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Radiance",
+    "tier": "gelo",
+    "aliases": [
+     "Radiance"
+    ]
+   },
+   {
+    "name": "Badeline",
+    "tier": "gelo"
+   },
+   {
+    "name": "Theo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Granny",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zagreus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Megaera",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dusa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Melinoe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chloe Price",
+    "tier": "gelo"
+   },
+   {
+    "name": "Max Caulfield",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rachel Amber",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nadine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elena Fisher",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sully",
+    "tier": "gelo",
+    "aliases": [
+     "Victor Sullivan"
+    ]
+   },
+   {
+    "name": "Sam Drake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Abby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tess",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marlene",
+    "tier": "gelo"
+   },
+   {
+    "name": "Riley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lev",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dutch van der Linde",
+    "tier": "gelo",
+    "aliases": [
+     "Dutch"
+    ]
+   },
+   {
+    "name": "Micah Bell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sadie Adler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charles Smith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hosea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lenny",
+    "tier": "gelo"
+   },
+   {
+    "name": "Javier",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bill Williamson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kieran",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lamar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lester",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ken Rosenberg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tommy Vercetti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Claude",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luis Lopez",
+    "tier": "gelo"
+   },
+   {
+    "name": "Johnny Klebitz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jason Duval",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lucia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big Smoke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ryder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sweet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kendl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Officer Tenpenny",
+    "tier": "gelo",
+    "aliases": [
+     "Tenpenny"
+    ]
+   },
+   {
+    "name": "Catalina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kent Paul",
+    "tier": "gelo"
+   },
+   {
+    "name": "Johnny Silverhand",
+    "tier": "gelo"
+   },
+   {
+    "name": "V",
+    "tier": "gelo"
+   },
+   {
+    "name": "Judy Alvarez",
+    "tier": "gelo"
+   },
+   {
+    "name": "Panam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jackie Welles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ciri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yennefer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Triss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dandelion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zoltan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vesemir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eredin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gaunter O'Dimm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malenia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Radahn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Melina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ranni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Godrick",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rennala",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mohg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Morgott",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blaidd",
+    "tier": "gelo"
+   },
+   {
+    "name": "Patches",
+    "tier": "gelo"
+   },
+   {
+    "name": "Solaire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Siegmeyer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Artorias",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gwyn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ornstein",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smough",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lady Maria",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gehrman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ludwig",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sekiro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isshin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Genichiro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Owl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atreus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Freya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baldur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Odin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mimir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brok",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sindri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sylens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Varl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Erend",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ezio Auditore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Altair",
+    "tier": "gelo"
+   },
+   {
+    "name": "Connor Kenway",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edward Kenway",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arno",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jacob Frye",
+    "tier": "gelo"
+   },
+   {
+    "name": "Evie Frye",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bayek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kassandra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alexios",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eivor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Basim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Naoe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yasuke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Desmond Miles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Juno",
+    "tier": "gelo"
+   },
+   {
+    "name": "Minerva",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vaas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pagan Min",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joseph Seed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anton Castillo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dani Rojas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jason Brody",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ajay Ghale",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Player",
+   "Pikachu",
+   "Steve Jobs"
+  ]
+ }
+]

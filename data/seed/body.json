@@ -1,0 +1,1912 @@
+[
+ {
+  "id": "body-organ",
+  "text": "Name an organ in the human body",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Heart",
+    "tier": "alex"
+   },
+   {
+    "name": "Brain",
+    "tier": "alex"
+   },
+   {
+    "name": "Lungs",
+    "tier": "meelad",
+    "aliases": [
+     "lung"
+    ]
+   },
+   {
+    "name": "Liver",
+    "tier": "meelad"
+   },
+   {
+    "name": "Stomach",
+    "tier": "meelad"
+   },
+   {
+    "name": "Kidney",
+    "tier": "meelad",
+    "aliases": [
+     "kidneys"
+    ]
+   },
+   {
+    "name": "Skin",
+    "tier": "niall"
+   },
+   {
+    "name": "Intestines",
+    "tier": "niall",
+    "aliases": [
+     "intestine",
+     "gut",
+     "bowel"
+    ]
+   },
+   {
+    "name": "Pancreas",
+    "tier": "niall"
+   },
+   {
+    "name": "Bladder",
+    "tier": "niall"
+   },
+   {
+    "name": "Appendix",
+    "tier": "niall"
+   },
+   {
+    "name": "Spleen",
+    "tier": "niall"
+   },
+   {
+    "name": "Small intestine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Large intestine",
+    "tier": "ryan",
+    "aliases": [
+     "colon"
+    ]
+   },
+   {
+    "name": "Gallbladder",
+    "tier": "ryan",
+    "aliases": [
+     "gall bladder"
+    ]
+   },
+   {
+    "name": "Esophagus",
+    "tier": "ryan",
+    "aliases": [
+     "oesophagus"
+    ]
+   },
+   {
+    "name": "Thyroid",
+    "tier": "ryan"
+   },
+   {
+    "name": "Eyes",
+    "tier": "ryan",
+    "aliases": [
+     "eye"
+    ]
+   },
+   {
+    "name": "Ears",
+    "tier": "ryan",
+    "aliases": [
+     "ear"
+    ]
+   },
+   {
+    "name": "Tongue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Uterus",
+    "tier": "ryan",
+    "aliases": [
+     "womb"
+    ]
+   },
+   {
+    "name": "Ovaries",
+    "tier": "ryan",
+    "aliases": [
+     "ovary"
+    ]
+   },
+   {
+    "name": "Prostate",
+    "tier": "ryan"
+   },
+   {
+    "name": "Larynx",
+    "tier": "ryan",
+    "aliases": [
+     "voice box"
+    ]
+   },
+   {
+    "name": "Trachea",
+    "tier": "ryan",
+    "aliases": [
+     "windpipe"
+    ]
+   },
+   {
+    "name": "Diaphragm",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tonsils",
+    "tier": "ryan"
+   },
+   {
+    "name": "Interstitium",
+    "tier": "triston"
+   },
+   {
+    "name": "Adrenal glands",
+    "tier": "gelo",
+    "aliases": [
+     "adrenal gland"
+    ]
+   },
+   {
+    "name": "Pituitary gland",
+    "tier": "gelo",
+    "aliases": [
+     "pituitary"
+    ]
+   },
+   {
+    "name": "Pineal gland",
+    "tier": "gelo",
+    "aliases": [
+     "pineal"
+    ]
+   },
+   {
+    "name": "Hypothalamus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thymus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Parathyroid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pharynx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Epiglottis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duodenum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jejunum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ileum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cecum",
+    "tier": "gelo",
+    "aliases": [
+     "caecum"
+    ]
+   },
+   {
+    "name": "Rectum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ureter",
+    "tier": "gelo",
+    "aliases": [
+     "ureters"
+    ]
+   },
+   {
+    "name": "Urethra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fallopian tubes",
+    "tier": "gelo",
+    "aliases": [
+     "fallopian tube"
+    ]
+   },
+   {
+    "name": "Cervix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Placenta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mammary glands",
+    "tier": "gelo"
+   },
+   {
+    "name": "Salivary glands",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lymph nodes",
+    "tier": "gelo",
+    "aliases": [
+     "lymph node"
+    ]
+   },
+   {
+    "name": "Bone marrow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mesentery",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cerebellum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brainstem",
+    "tier": "gelo",
+    "aliases": [
+     "brain stem"
+    ]
+   },
+   {
+    "name": "Spinal cord",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nose",
+    "tier": "gelo"
+   },
+   {
+    "name": "Teeth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gums",
+    "tier": "gelo"
+   },
+   {
+    "name": "Muscles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blood vessels",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nerves",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cornea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Retina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cochlea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eardrum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sinuses",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bronchi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alveoli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Omentum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peritoneum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pleura",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pericardium",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Organ pipe",
+   "Blood",
+   "Bone"
+  ]
+ },
+ {
+  "id": "body-bone",
+  "text": "Name a bone in the human body",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Femur",
+    "tier": "alex",
+    "aliases": [
+     "thigh bone"
+    ]
+   },
+   {
+    "name": "Skull",
+    "tier": "alex",
+    "aliases": [
+     "cranium"
+    ]
+   },
+   {
+    "name": "Rib",
+    "tier": "meelad",
+    "aliases": [
+     "ribs"
+    ]
+   },
+   {
+    "name": "Spine",
+    "tier": "meelad",
+    "aliases": [
+     "vertebrae",
+     "vertebra",
+     "backbone",
+     "spinal column"
+    ]
+   },
+   {
+    "name": "Pelvis",
+    "tier": "meelad",
+    "aliases": [
+     "hip bone"
+    ]
+   },
+   {
+    "name": "Tibia",
+    "tier": "niall",
+    "aliases": [
+     "shin bone"
+    ]
+   },
+   {
+    "name": "Humerus",
+    "tier": "niall"
+   },
+   {
+    "name": "Collarbone",
+    "tier": "niall",
+    "aliases": [
+     "clavicle"
+    ]
+   },
+   {
+    "name": "Kneecap",
+    "tier": "niall",
+    "aliases": [
+     "patella"
+    ]
+   },
+   {
+    "name": "Jaw",
+    "tier": "niall",
+    "aliases": [
+     "jawbone",
+     "mandible"
+    ]
+   },
+   {
+    "name": "Fibula",
+    "tier": "ryan"
+   },
+   {
+    "name": "Radius",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ulna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sternum",
+    "tier": "ryan",
+    "aliases": [
+     "breastbone"
+    ]
+   },
+   {
+    "name": "Scapula",
+    "tier": "ryan",
+    "aliases": [
+     "shoulder blade"
+    ]
+   },
+   {
+    "name": "Coccyx",
+    "tier": "ryan",
+    "aliases": [
+     "tailbone"
+    ]
+   },
+   {
+    "name": "Sacrum",
+    "tier": "ryan"
+   },
+   {
+    "name": "Phalanges",
+    "tier": "ryan",
+    "aliases": [
+     "phalanx",
+     "finger bones",
+     "toe bones"
+    ]
+   },
+   {
+    "name": "Metacarpals",
+    "tier": "ryan",
+    "aliases": [
+     "metacarpal"
+    ]
+   },
+   {
+    "name": "Metatarsals",
+    "tier": "ryan",
+    "aliases": [
+     "metatarsal"
+    ]
+   },
+   {
+    "name": "Carpals",
+    "tier": "ryan",
+    "aliases": [
+     "carpal",
+     "wrist bones"
+    ]
+   },
+   {
+    "name": "Tarsals",
+    "tier": "ryan",
+    "aliases": [
+     "tarsal"
+    ]
+   },
+   {
+    "name": "Maxilla",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hyoid",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stapes",
+    "tier": "triston",
+    "aliases": [
+     "stirrup"
+    ]
+   },
+   {
+    "name": "Incus",
+    "tier": "gelo",
+    "aliases": [
+     "anvil"
+    ]
+   },
+   {
+    "name": "Malleus",
+    "tier": "gelo",
+    "aliases": [
+     "hammer"
+    ]
+   },
+   {
+    "name": "Scaphoid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lunate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Triquetrum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pisiform",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trapezium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trapezoid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Capitate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hamate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Talus",
+    "tier": "gelo",
+    "aliases": [
+     "ankle bone"
+    ]
+   },
+   {
+    "name": "Calcaneus",
+    "tier": "gelo",
+    "aliases": [
+     "heel bone"
+    ]
+   },
+   {
+    "name": "Navicular",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cuboid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cuneiform",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ilium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ischium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pubis",
+    "tier": "gelo",
+    "aliases": [
+     "pubic bone"
+    ]
+   },
+   {
+    "name": "Atlas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Axis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cervical vertebrae",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thoracic vertebrae",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lumbar vertebrae",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frontal bone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Parietal bone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Temporal bone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Occipital bone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sphenoid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ethmoid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nasal bone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zygomatic",
+    "tier": "gelo",
+    "aliases": [
+     "cheekbone"
+    ]
+   },
+   {
+    "name": "Lacrimal bone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Palatine bone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vomer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Inferior nasal concha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Floating ribs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xiphoid process",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manubrium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sesamoid bones",
+    "tier": "gelo",
+    "aliases": [
+     "sesamoid"
+    ]
+   },
+   {
+    "name": "Hip socket",
+    "tier": "gelo",
+    "aliases": [
+     "acetabulum"
+    ]
+   }
+  ],
+  "reject": [
+   "Bone",
+   "Cartilage",
+   "Funny bone"
+  ]
+ },
+ {
+  "id": "body-muscle",
+  "text": "Name a muscle in the human body (like the biceps)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Biceps",
+    "tier": "alex",
+    "aliases": [
+     "bicep"
+    ]
+   },
+   {
+    "name": "Abs",
+    "tier": "alex",
+    "aliases": [
+     "abdominals"
+    ]
+   },
+   {
+    "name": "Triceps",
+    "tier": "meelad",
+    "aliases": [
+     "tricep"
+    ]
+   },
+   {
+    "name": "Quads",
+    "tier": "meelad",
+    "aliases": [
+     "quadriceps"
+    ]
+   },
+   {
+    "name": "Hamstrings",
+    "tier": "meelad",
+    "aliases": [
+     "hamstring"
+    ]
+   },
+   {
+    "name": "Glutes",
+    "tier": "meelad",
+    "aliases": [
+     "gluteus maximus",
+     "glute"
+    ]
+   },
+   {
+    "name": "Calves",
+    "tier": "meelad",
+    "aliases": [
+     "calf"
+    ]
+   },
+   {
+    "name": "Pecs",
+    "tier": "meelad",
+    "aliases": [
+     "pectorals",
+     "chest"
+    ]
+   },
+   {
+    "name": "Deltoids",
+    "tier": "niall",
+    "aliases": [
+     "delts",
+     "deltoid"
+    ]
+   },
+   {
+    "name": "Lats",
+    "tier": "niall",
+    "aliases": [
+     "latissimus dorsi"
+    ]
+   },
+   {
+    "name": "Traps",
+    "tier": "niall",
+    "aliases": [
+     "trapezius"
+    ]
+   },
+   {
+    "name": "Heart muscle",
+    "tier": "niall",
+    "aliases": [
+     "cardiac muscle"
+    ]
+   },
+   {
+    "name": "Obliques",
+    "tier": "niall"
+   },
+   {
+    "name": "Forearms",
+    "tier": "niall",
+    "aliases": [
+     "forearm"
+    ]
+   },
+   {
+    "name": "Diaphragm",
+    "tier": "niall"
+   },
+   {
+    "name": "Rhomboids",
+    "tier": "ryan",
+    "aliases": [
+     "rhomboid"
+    ]
+   },
+   {
+    "name": "Rotator cuff",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hip flexors",
+    "tier": "ryan",
+    "aliases": [
+     "hip flexor",
+     "iliopsoas",
+     "psoas"
+    ]
+   },
+   {
+    "name": "Soleus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gastrocnemius",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rectus abdominis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Adductors",
+    "tier": "ryan",
+    "aliases": [
+     "adductor"
+    ]
+   },
+   {
+    "name": "Abductors",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tongue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Masseter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gluteus medius",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gluteus minimus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Erector spinae",
+    "tier": "ryan"
+   },
+   {
+    "name": "Serratus",
+    "tier": "ryan",
+    "aliases": [
+     "serratus anterior"
+    ]
+   },
+   {
+    "name": "Pectoralis major",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stapedius",
+    "tier": "triston"
+   },
+   {
+    "name": "Sartorius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gracilis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vastus lateralis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vastus medialis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rectus femoris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Biceps femoris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Semitendinosus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Semimembranosus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tibialis anterior",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peroneus",
+    "tier": "gelo",
+    "aliases": [
+     "fibularis"
+    ]
+   },
+   {
+    "name": "Piriformis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tensor fasciae latae",
+    "tier": "gelo",
+    "aliases": [
+     "TFL"
+    ]
+   },
+   {
+    "name": "Transverse abdominis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pectoralis minor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Subscapularis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Supraspinatus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Infraspinatus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Teres major",
+    "tier": "gelo"
+   },
+   {
+    "name": "Teres minor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Levator scapulae",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sternocleidomastoid",
+    "tier": "gelo",
+    "aliases": [
+     "SCM"
+    ]
+   },
+   {
+    "name": "Scalenes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Platysma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Temporalis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Buccinator",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orbicularis oris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orbicularis oculi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frontalis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zygomaticus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brachialis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brachioradialis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pronator teres",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flexor carpi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Extensor carpi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coracobrachialis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anconeus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quadratus lumborum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Multifidus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pelvic floor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kegel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Intercostals",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sphincter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Detrusor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Myocardium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arrector pili",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ciliary muscle",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Muscle",
+   "Bone",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "body-disease",
+  "text": "Name an illness caused by a virus (like the flu)",
+  "answers": [
+   {
+    "name": "Flu",
+    "tier": "alex",
+    "aliases": [
+     "Influenza"
+    ]
+   },
+   {
+    "name": "COVID-19",
+    "tier": "alex",
+    "aliases": [
+     "COVID",
+     "Covid"
+    ]
+   },
+   {
+    "name": "Common cold",
+    "tier": "alex",
+    "aliases": [
+     "Cold"
+    ]
+   },
+   {
+    "name": "Chickenpox",
+    "tier": "alex",
+    "aliases": [
+     "Chicken pox"
+    ]
+   },
+   {
+    "name": "Measles",
+    "tier": "alex"
+   },
+   {
+    "name": "Mumps",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rubella",
+    "tier": "meelad",
+    "aliases": [
+     "German measles"
+    ]
+   },
+   {
+    "name": "Shingles",
+    "tier": "meelad"
+   },
+   {
+    "name": "HIV",
+    "tier": "meelad",
+    "aliases": [
+     "AIDS"
+    ]
+   },
+   {
+    "name": "Hepatitis",
+    "tier": "meelad",
+    "aliases": [
+     "Hepatitis B",
+     "Hepatitis C",
+     "Hepatitis A"
+    ]
+   },
+   {
+    "name": "Polio",
+    "tier": "meelad"
+   },
+   {
+    "name": "Smallpox",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rabies",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ebola",
+    "tier": "meelad"
+   },
+   {
+    "name": "Zika",
+    "tier": "meelad"
+   },
+   {
+    "name": "Herpes",
+    "tier": "meelad",
+    "aliases": [
+     "Cold sores"
+    ]
+   },
+   {
+    "name": "Mono",
+    "tier": "meelad",
+    "aliases": [
+     "Mononucleosis",
+     "Glandular fever"
+    ]
+   },
+   {
+    "name": "Norovirus",
+    "tier": "meelad",
+    "aliases": [
+     "Stomach flu"
+    ]
+   },
+   {
+    "name": "Dengue",
+    "tier": "meelad",
+    "aliases": [
+     "Dengue fever"
+    ]
+   },
+   {
+    "name": "Yellow fever",
+    "tier": "meelad"
+   },
+   {
+    "name": "HPV",
+    "tier": "meelad",
+    "aliases": [
+     "Warts"
+    ]
+   },
+   {
+    "name": "West Nile virus",
+    "tier": "niall"
+   },
+   {
+    "name": "SARS",
+    "tier": "niall"
+   },
+   {
+    "name": "MERS",
+    "tier": "niall"
+   },
+   {
+    "name": "Hand, foot and mouth disease",
+    "tier": "niall",
+    "aliases": [
+     "Hand foot and mouth disease"
+    ]
+   },
+   {
+    "name": "RSV",
+    "tier": "niall",
+    "aliases": [
+     "Respiratory syncytial virus"
+    ]
+   },
+   {
+    "name": "Rotavirus",
+    "tier": "niall"
+   },
+   {
+    "name": "Bird flu",
+    "tier": "niall",
+    "aliases": [
+     "Avian flu"
+    ]
+   },
+   {
+    "name": "Swine flu",
+    "tier": "niall",
+    "aliases": [
+     "H1N1"
+    ]
+   },
+   {
+    "name": "Mpox",
+    "tier": "niall",
+    "aliases": [
+     "Monkeypox"
+    ]
+   },
+   {
+    "name": "Chikungunya",
+    "tier": "niall"
+   },
+   {
+    "name": "Hantavirus",
+    "tier": "niall"
+   },
+   {
+    "name": "Marburg",
+    "tier": "niall"
+   },
+   {
+    "name": "Lassa fever",
+    "tier": "niall"
+   },
+   {
+    "name": "Japanese encephalitis",
+    "tier": "niall"
+   },
+   {
+    "name": "Croup",
+    "tier": "niall"
+   },
+   {
+    "name": "Viral meningitis",
+    "tier": "niall"
+   },
+   {
+    "name": "Fifth disease",
+    "tier": "niall"
+   },
+   {
+    "name": "Roseola",
+    "tier": "niall"
+   },
+   {
+    "name": "Pink eye",
+    "tier": "niall",
+    "aliases": [
+     "Viral conjunctivitis"
+    ]
+   },
+   {
+    "name": "Bronchiolitis",
+    "tier": "niall"
+   },
+   {
+    "name": "Rift Valley fever",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nipah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hendra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tick-borne encephalitis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crimean-Congo hemorrhagic fever",
+    "tier": "ryan"
+   },
+   {
+    "name": "Molluscum contagiosum",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kaposi's sarcoma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Adenovirus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Enterovirus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Coxsackie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cytomegalovirus",
+    "tier": "ryan",
+    "aliases": [
+     "CMV"
+    ]
+   },
+   {
+    "name": "Oropouche",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Cancer",
+   "Diabetes",
+   "Strep throat",
+   "Tuberculosis",
+   "Malaria"
+  ]
+ },
+ {
+  "id": "body-part",
+  "text": "Name a part of the hand or arm (like the wrist)",
+  "answers": [
+   {
+    "name": "Wrist",
+    "tier": "alex"
+   },
+   {
+    "name": "Elbow",
+    "tier": "alex"
+   },
+   {
+    "name": "Thumb",
+    "tier": "alex"
+   },
+   {
+    "name": "Finger",
+    "tier": "alex",
+    "aliases": [
+     "Fingers"
+    ]
+   },
+   {
+    "name": "Palm",
+    "tier": "alex"
+   },
+   {
+    "name": "Knuckle",
+    "tier": "meelad",
+    "aliases": [
+     "Knuckles"
+    ]
+   },
+   {
+    "name": "Fingernail",
+    "tier": "meelad",
+    "aliases": [
+     "Nail"
+    ]
+   },
+   {
+    "name": "Forearm",
+    "tier": "meelad"
+   },
+   {
+    "name": "Upper arm",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bicep",
+    "tier": "meelad",
+    "aliases": [
+     "Biceps"
+    ]
+   },
+   {
+    "name": "Tricep",
+    "tier": "meelad",
+    "aliases": [
+     "Triceps"
+    ]
+   },
+   {
+    "name": "Index finger",
+    "tier": "meelad",
+    "aliases": [
+     "Pointer finger"
+    ]
+   },
+   {
+    "name": "Middle finger",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ring finger",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pinky",
+    "tier": "meelad",
+    "aliases": [
+     "Little finger",
+     "Pinkie"
+    ]
+   },
+   {
+    "name": "Fingertip",
+    "tier": "meelad"
+   },
+   {
+    "name": "Armpit",
+    "tier": "meelad",
+    "aliases": [
+     "Underarm"
+    ]
+   },
+   {
+    "name": "Cuticle",
+    "tier": "niall"
+   },
+   {
+    "name": "Fingerprint",
+    "tier": "niall"
+   },
+   {
+    "name": "Lunula",
+    "tier": "niall",
+    "aliases": [
+     "Half-moon"
+    ]
+   },
+   {
+    "name": "Radius",
+    "tier": "niall"
+   },
+   {
+    "name": "Ulna",
+    "tier": "niall"
+   },
+   {
+    "name": "Humerus",
+    "tier": "niall"
+   },
+   {
+    "name": "Carpals",
+    "tier": "niall",
+    "aliases": [
+     "Carpal"
+    ]
+   },
+   {
+    "name": "Metacarpals",
+    "tier": "niall",
+    "aliases": [
+     "Metacarpal"
+    ]
+   },
+   {
+    "name": "Phalanges",
+    "tier": "niall",
+    "aliases": [
+     "Phalanx"
+    ]
+   },
+   {
+    "name": "Funny bone",
+    "tier": "niall"
+   },
+   {
+    "name": "Inner elbow",
+    "tier": "niall",
+    "aliases": [
+     "Elbow pit",
+     "Antecubital fossa"
+    ]
+   },
+   {
+    "name": "Back of the hand",
+    "tier": "niall"
+   },
+   {
+    "name": "Webbing",
+    "tier": "niall"
+   },
+   {
+    "name": "Thenar eminence",
+    "tier": "niall"
+   },
+   {
+    "name": "Hypothenar eminence",
+    "tier": "niall"
+   },
+   {
+    "name": "Tendon",
+    "tier": "niall",
+    "aliases": [
+     "Tendons"
+    ]
+   },
+   {
+    "name": "Forearm muscle",
+    "tier": "niall"
+   },
+   {
+    "name": "Deltoid",
+    "tier": "niall"
+   },
+   {
+    "name": "Scaphoid",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lunate",
+    "tier": "ryan"
+   },
+   {
+    "name": "Triquetrum",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pisiform",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trapezium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trapezoid",
+    "tier": "ryan"
+   },
+   {
+    "name": "Capitate",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hamate",
+    "tier": "ryan"
+   },
+   {
+    "name": "Olecranon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anatomical snuffbox",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carpal tunnel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brachioradialis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Flexor",
+    "tier": "ryan",
+    "aliases": [
+     "Flexors"
+    ]
+   },
+   {
+    "name": "Extensor",
+    "tier": "ryan",
+    "aliases": [
+     "Extensors"
+    ]
+   },
+   {
+    "name": "Pronator",
+    "tier": "ryan"
+   },
+   {
+    "name": "Supinator",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "reject": [
+   "Foot",
+   "Knee",
+   "Shoulder blade",
+   "Toe"
+  ]
+ },
+ {
+  "id": "body-brain-part",
+  "text": "Name a part of the human brain",
+  "answers": [
+   {
+    "name": "Cerebrum",
+    "tier": "alex"
+   },
+   {
+    "name": "Cerebellum",
+    "tier": "alex"
+   },
+   {
+    "name": "Brainstem",
+    "tier": "alex",
+    "aliases": [
+     "Brain stem"
+    ]
+   },
+   {
+    "name": "Frontal lobe",
+    "tier": "alex"
+   },
+   {
+    "name": "Hippocampus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Amygdala",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hypothalamus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Thalamus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Medulla oblongata",
+    "tier": "meelad",
+    "aliases": [
+     "Medulla"
+    ]
+   },
+   {
+    "name": "Pons",
+    "tier": "meelad"
+   },
+   {
+    "name": "Midbrain",
+    "tier": "meelad"
+   },
+   {
+    "name": "Parietal lobe",
+    "tier": "meelad"
+   },
+   {
+    "name": "Temporal lobe",
+    "tier": "meelad"
+   },
+   {
+    "name": "Occipital lobe",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cerebral cortex",
+    "tier": "meelad",
+    "aliases": [
+     "Cortex"
+    ]
+   },
+   {
+    "name": "Prefrontal cortex",
+    "tier": "meelad"
+   },
+   {
+    "name": "Corpus callosum",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pituitary gland",
+    "tier": "meelad",
+    "aliases": [
+     "Pituitary"
+    ]
+   },
+   {
+    "name": "Pineal gland",
+    "tier": "niall"
+   },
+   {
+    "name": "Basal ganglia",
+    "tier": "niall"
+   },
+   {
+    "name": "Motor cortex",
+    "tier": "niall"
+   },
+   {
+    "name": "Somatosensory cortex",
+    "tier": "niall",
+    "aliases": [
+     "Sensory cortex"
+    ]
+   },
+   {
+    "name": "Broca's area",
+    "tier": "niall"
+   },
+   {
+    "name": "Wernicke's area",
+    "tier": "niall"
+   },
+   {
+    "name": "Limbic system",
+    "tier": "niall"
+   },
+   {
+    "name": "Grey matter",
+    "tier": "niall",
+    "aliases": [
+     "Gray matter"
+    ]
+   },
+   {
+    "name": "White matter",
+    "tier": "niall"
+   },
+   {
+    "name": "Ventricles",
+    "tier": "niall",
+    "aliases": [
+     "Ventricle"
+    ]
+   },
+   {
+    "name": "Meninges",
+    "tier": "niall"
+   },
+   {
+    "name": "Visual cortex",
+    "tier": "niall"
+   },
+   {
+    "name": "Auditory cortex",
+    "tier": "niall"
+   },
+   {
+    "name": "Olfactory bulb",
+    "tier": "niall"
+   },
+   {
+    "name": "Insula",
+    "tier": "niall"
+   },
+   {
+    "name": "Cingulate gyrus",
+    "tier": "niall"
+   },
+   {
+    "name": "Caudate nucleus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Putamen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Globus pallidus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Substantia nigra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fornix",
+    "tier": "ryan"
+   },
+   {
+    "name": "Choroid plexus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Reticular formation",
+    "tier": "ryan"
+   },
+   {
+    "name": "Septum pellucidum",
+    "tier": "ryan",
+    "aliases": [
+     "Septum"
+    ]
+   },
+   {
+    "name": "Mammillary bodies",
+    "tier": "ryan"
+   },
+   {
+    "name": "Claustrum",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cerebral aqueduct",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dura mater",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arachnoid mater",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pia mater",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nucleus accumbens",
+    "tier": "ryan"
+   },
+   {
+    "name": "Striatum",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tectum",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tegmentum",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "reject": [
+   "Heart",
+   "Spinal cord",
+   "Skull"
+  ]
+ }
+]

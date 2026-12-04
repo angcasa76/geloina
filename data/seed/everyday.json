@@ -1,0 +1,4196 @@
+[
+ {
+  "id": "day-job",
+  "text": "Name a job you'd find in a hospital (like nurse)",
+  "answers": [
+   {
+    "name": "Nurse",
+    "tier": "alex"
+   },
+   {
+    "name": "Doctor",
+    "tier": "alex",
+    "aliases": [
+     "Physician"
+    ]
+   },
+   {
+    "name": "Surgeon",
+    "tier": "alex"
+   },
+   {
+    "name": "Paramedic",
+    "tier": "alex"
+   },
+   {
+    "name": "Anesthesiologist",
+    "tier": "meelad",
+    "aliases": [
+     "Anaesthetist"
+    ]
+   },
+   {
+    "name": "Radiologist",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pharmacist",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pediatrician",
+    "tier": "meelad",
+    "aliases": [
+     "Paediatrician"
+    ]
+   },
+   {
+    "name": "Cardiologist",
+    "tier": "meelad"
+   },
+   {
+    "name": "Neurologist",
+    "tier": "meelad"
+   },
+   {
+    "name": "Oncologist",
+    "tier": "meelad"
+   },
+   {
+    "name": "Obstetrician",
+    "tier": "meelad"
+   },
+   {
+    "name": "Physiotherapist",
+    "tier": "meelad",
+    "aliases": [
+     "Physical therapist"
+    ]
+   },
+   {
+    "name": "Receptionist",
+    "tier": "meelad"
+   },
+   {
+    "name": "Janitor",
+    "tier": "meelad",
+    "aliases": [
+     "Custodian",
+     "Cleaner"
+    ]
+   },
+   {
+    "name": "Security guard",
+    "tier": "meelad"
+   },
+   {
+    "name": "Porter",
+    "tier": "meelad"
+   },
+   {
+    "name": "Midwife",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dietitian",
+    "tier": "meelad",
+    "aliases": [
+     "Nutritionist"
+    ]
+   },
+   {
+    "name": "Psychiatrist",
+    "tier": "meelad"
+   },
+   {
+    "name": "Emergency physician",
+    "tier": "meelad",
+    "aliases": [
+     "ER doctor"
+    ]
+   },
+   {
+    "name": "Resident",
+    "tier": "meelad"
+   },
+   {
+    "name": "Intern",
+    "tier": "meelad"
+   },
+   {
+    "name": "Radiographer",
+    "tier": "niall",
+    "aliases": [
+     "X-ray technician"
+    ]
+   },
+   {
+    "name": "Sonographer",
+    "tier": "niall",
+    "aliases": [
+     "Ultrasound technician"
+    ]
+   },
+   {
+    "name": "Lab technician",
+    "tier": "niall",
+    "aliases": [
+     "Medical laboratory technologist"
+    ]
+   },
+   {
+    "name": "Phlebotomist",
+    "tier": "niall"
+   },
+   {
+    "name": "Respiratory therapist",
+    "tier": "niall"
+   },
+   {
+    "name": "Occupational therapist",
+    "tier": "niall"
+   },
+   {
+    "name": "Speech therapist",
+    "tier": "niall",
+    "aliases": [
+     "Speech-language pathologist"
+    ]
+   },
+   {
+    "name": "Social worker",
+    "tier": "niall"
+   },
+   {
+    "name": "Chaplain",
+    "tier": "niall"
+   },
+   {
+    "name": "Orderly",
+    "tier": "niall"
+   },
+   {
+    "name": "Personal support worker",
+    "tier": "niall",
+    "aliases": [
+     "PSW"
+    ]
+   },
+   {
+    "name": "Nurse practitioner",
+    "tier": "niall"
+   },
+   {
+    "name": "Registered nurse",
+    "tier": "niall",
+    "aliases": [
+     "RN"
+    ]
+   },
+   {
+    "name": "Dermatologist",
+    "tier": "niall"
+   },
+   {
+    "name": "Orthopedic surgeon",
+    "tier": "niall"
+   },
+   {
+    "name": "Neurosurgeon",
+    "tier": "niall"
+   },
+   {
+    "name": "Pathologist",
+    "tier": "niall"
+   },
+   {
+    "name": "Hospitalist",
+    "tier": "niall"
+   },
+   {
+    "name": "Medical secretary",
+    "tier": "niall"
+   },
+   {
+    "name": "Unit clerk",
+    "tier": "niall"
+   },
+   {
+    "name": "Cook",
+    "tier": "niall",
+    "aliases": [
+     "Chef"
+    ]
+   },
+   {
+    "name": "Volunteer",
+    "tier": "niall"
+   },
+   {
+    "name": "Administrator",
+    "tier": "niall",
+    "aliases": [
+     "Hospital administrator"
+    ]
+   },
+   {
+    "name": "Perfusionist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dialysis technician",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sterile processing technician",
+    "tier": "ryan"
+   },
+   {
+    "name": "Infection control nurse",
+    "tier": "ryan"
+   },
+   {
+    "name": "Patient advocate",
+    "tier": "ryan"
+   },
+   {
+    "name": "Medical interpreter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Biomedical engineer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Clinical pharmacist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Palliative care nurse",
+    "tier": "ryan"
+   },
+   {
+    "name": "Child life specialist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Respiratory technician",
+    "tier": "ryan"
+   },
+   {
+    "name": "Health records technician",
+    "tier": "ryan"
+   },
+   {
+    "name": "Epidemiologist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Geriatrician",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nephrologist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Urologist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Endocrinologist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gastroenterologist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rheumatologist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ophthalmologist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Otolaryngologist",
+    "tier": "ryan",
+    "aliases": [
+     "ENT"
+    ]
+   }
+  ],
+  "when": "current",
+  "generic": [
+   "hospital"
+  ],
+  "reject": [
+   "Patient",
+   "Visitor",
+   "Teacher",
+   "Lawyer"
+  ]
+ },
+ {
+  "id": "day-color",
+  "text": "Name a shade of blue (like navy)",
+  "answers": [
+   {
+    "name": "Navy",
+    "tier": "alex",
+    "aliases": [
+     "Navy blue"
+    ]
+   },
+   {
+    "name": "Sky blue",
+    "tier": "alex"
+   },
+   {
+    "name": "Baby blue",
+    "tier": "alex"
+   },
+   {
+    "name": "Royal blue",
+    "tier": "alex"
+   },
+   {
+    "name": "Turquoise",
+    "tier": "alex"
+   },
+   {
+    "name": "Teal",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cyan",
+    "tier": "meelad"
+   },
+   {
+    "name": "Aqua",
+    "tier": "meelad"
+   },
+   {
+    "name": "Azure",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cobalt",
+    "tier": "meelad",
+    "aliases": [
+     "Cobalt blue"
+    ]
+   },
+   {
+    "name": "Sapphire",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cerulean",
+    "tier": "meelad"
+   },
+   {
+    "name": "Indigo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Light blue",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dark blue",
+    "tier": "meelad"
+   },
+   {
+    "name": "Powder blue",
+    "tier": "meelad"
+   },
+   {
+    "name": "Midnight blue",
+    "tier": "meelad"
+   },
+   {
+    "name": "Electric blue",
+    "tier": "meelad"
+   },
+   {
+    "name": "Denim",
+    "tier": "meelad"
+   },
+   {
+    "name": "Periwinkle",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ultramarine",
+    "tier": "niall"
+   },
+   {
+    "name": "Steel blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Tiffany blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Aquamarine",
+    "tier": "niall"
+   },
+   {
+    "name": "Cornflower blue",
+    "tier": "niall",
+    "aliases": [
+     "Cornflower"
+    ]
+   },
+   {
+    "name": "Prussian blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Ice blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Slate blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Carolina blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Robin's egg blue",
+    "tier": "niall",
+    "aliases": [
+     "Robin egg blue"
+    ]
+   },
+   {
+    "name": "Peacock blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Teal blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Egyptian blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Ocean blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Marine blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Air Force blue",
+    "tier": "niall"
+   },
+   {
+    "name": "Zaffre",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lapis lazuli",
+    "tier": "ryan",
+    "aliases": [
+     "Lapis"
+    ]
+   },
+   {
+    "name": "Yale blue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oxford blue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Delft blue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Persian blue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bondi blue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Celeste",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alice blue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Klein blue",
+    "tier": "ryan",
+    "aliases": [
+     "International Klein Blue"
+    ]
+   },
+   {
+    "name": "Columbia blue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Duck egg blue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Glaucous",
+    "tier": "ryan"
+   },
+   {
+    "name": "Liberty blue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Majorelle blue",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "generic": [
+   "blue"
+  ],
+  "reject": [
+   "Purple",
+   "Green",
+   "Red"
+  ]
+ },
+ {
+  "id": "day-shade-red",
+  "text": "Name a shade of red (like crimson)",
+  "answers": [
+   {
+    "name": "Crimson",
+    "tier": "alex"
+   },
+   {
+    "name": "Scarlet",
+    "tier": "alex"
+   },
+   {
+    "name": "Maroon",
+    "tier": "alex"
+   },
+   {
+    "name": "Burgundy",
+    "tier": "alex"
+   },
+   {
+    "name": "Cherry",
+    "tier": "alex"
+   },
+   {
+    "name": "Ruby",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wine",
+    "tier": "meelad"
+   },
+   {
+    "name": "Brick red",
+    "tier": "meelad",
+    "aliases": [
+     "Brick"
+    ]
+   },
+   {
+    "name": "Blood red",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fire engine red",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cardinal",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rose",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rust",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cranberry",
+    "tier": "meelad"
+   },
+   {
+    "name": "Raspberry",
+    "tier": "meelad"
+   },
+   {
+    "name": "Coral",
+    "tier": "meelad"
+   },
+   {
+    "name": "Salmon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Vermilion",
+    "tier": "meelad",
+    "aliases": [
+     "Vermillion"
+    ]
+   },
+   {
+    "name": "Carmine",
+    "tier": "meelad"
+   },
+   {
+    "name": "Oxblood",
+    "tier": "meelad"
+   },
+   {
+    "name": "Garnet",
+    "tier": "niall"
+   },
+   {
+    "name": "Claret",
+    "tier": "niall"
+   },
+   {
+    "name": "Mahogany",
+    "tier": "niall"
+   },
+   {
+    "name": "Auburn",
+    "tier": "niall"
+   },
+   {
+    "name": "Candy apple red",
+    "tier": "niall",
+    "aliases": [
+     "Candy apple"
+    ]
+   },
+   {
+    "name": "Tomato",
+    "tier": "niall"
+   },
+   {
+    "name": "Strawberry",
+    "tier": "niall"
+   },
+   {
+    "name": "Chili",
+    "tier": "niall",
+    "aliases": [
+     "Chilli"
+    ]
+   },
+   {
+    "name": "Sangria",
+    "tier": "niall"
+   },
+   {
+    "name": "Merlot",
+    "tier": "niall"
+   },
+   {
+    "name": "Cerise",
+    "tier": "niall"
+   },
+   {
+    "name": "Magenta",
+    "tier": "niall"
+   },
+   {
+    "name": "Fuchsia",
+    "tier": "niall"
+   },
+   {
+    "name": "Terracotta",
+    "tier": "niall"
+   },
+   {
+    "name": "Barn red",
+    "tier": "niall"
+   },
+   {
+    "name": "Firebrick",
+    "tier": "niall"
+   },
+   {
+    "name": "Cinnabar",
+    "tier": "niall"
+   },
+   {
+    "name": "Persimmon",
+    "tier": "niall"
+   },
+   {
+    "name": "Ferrari red",
+    "tier": "niall"
+   },
+   {
+    "name": "Alizarin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Madder",
+    "tier": "ryan"
+   },
+   {
+    "name": "Venetian red",
+    "tier": "ryan"
+   },
+   {
+    "name": "Indian red",
+    "tier": "ryan"
+   },
+   {
+    "name": "Turkey red",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cadmium red",
+    "tier": "ryan"
+   },
+   {
+    "name": "Imperial red",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rosewood",
+    "tier": "ryan"
+   },
+   {
+    "name": "Upsdell red",
+    "tier": "ryan"
+   },
+   {
+    "name": "Falu red",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lava",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lust",
+    "tier": "ryan"
+   },
+   {
+    "name": "Redwood",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sienna",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "generic": [
+   "red"
+  ],
+  "reject": [
+   "Pink",
+   "Orange",
+   "Purple"
+  ]
+ },
+ {
+  "id": "day-shade-green",
+  "text": "Name a shade of green (like lime)",
+  "answers": [
+   {
+    "name": "Lime",
+    "tier": "alex",
+    "aliases": [
+     "Lime green"
+    ]
+   },
+   {
+    "name": "Olive",
+    "tier": "alex"
+   },
+   {
+    "name": "Mint",
+    "tier": "alex",
+    "aliases": [
+     "Mint green"
+    ]
+   },
+   {
+    "name": "Emerald",
+    "tier": "alex"
+   },
+   {
+    "name": "Forest green",
+    "tier": "alex"
+   },
+   {
+    "name": "Sage",
+    "tier": "meelad"
+   },
+   {
+    "name": "Neon green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dark green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Light green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Kelly green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hunter green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Army green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jade",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pea green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sea green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chartreuse",
+    "tier": "meelad"
+   },
+   {
+    "name": "Moss",
+    "tier": "meelad",
+    "aliases": [
+     "Moss green"
+    ]
+   },
+   {
+    "name": "Seafoam",
+    "tier": "meelad",
+    "aliases": [
+     "Seafoam green"
+    ]
+   },
+   {
+    "name": "Pine green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Grass green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Apple green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Shamrock",
+    "tier": "niall"
+   },
+   {
+    "name": "Pistachio",
+    "tier": "niall"
+   },
+   {
+    "name": "Avocado",
+    "tier": "niall"
+   },
+   {
+    "name": "Fern",
+    "tier": "niall"
+   },
+   {
+    "name": "Juniper",
+    "tier": "niall"
+   },
+   {
+    "name": "Spring green",
+    "tier": "niall"
+   },
+   {
+    "name": "Bottle green",
+    "tier": "niall"
+   },
+   {
+    "name": "Racing green",
+    "tier": "niall",
+    "aliases": [
+     "British racing green"
+    ]
+   },
+   {
+    "name": "Celadon",
+    "tier": "niall"
+   },
+   {
+    "name": "Viridian",
+    "tier": "niall"
+   },
+   {
+    "name": "Malachite",
+    "tier": "niall"
+   },
+   {
+    "name": "Kiwi",
+    "tier": "niall"
+   },
+   {
+    "name": "Pear",
+    "tier": "niall"
+   },
+   {
+    "name": "Basil",
+    "tier": "niall"
+   },
+   {
+    "name": "Matcha",
+    "tier": "niall"
+   },
+   {
+    "name": "Khaki green",
+    "tier": "niall"
+   },
+   {
+    "name": "Asparagus",
+    "tier": "niall"
+   },
+   {
+    "name": "Jungle green",
+    "tier": "niall"
+   },
+   {
+    "name": "Lincoln green",
+    "tier": "niall"
+   },
+   {
+    "name": "Teal green",
+    "tier": "niall"
+   },
+   {
+    "name": "Verdigris",
+    "tier": "ryan"
+   },
+   {
+    "name": "Myrtle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hooker's green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Paris green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brunswick green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Castleton green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Feldgrau",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mughal green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Persian green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pakistan green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Islamic green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Office green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rifle green",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "generic": [
+   "green"
+  ],
+  "reject": [
+   "Blue",
+   "Yellow",
+   "Teal"
+  ]
+ },
+ {
+  "id": "day-clothing",
+  "text": "Name a type of shoe (like loafers)",
+  "answers": [
+   {
+    "name": "Sneakers",
+    "tier": "alex",
+    "aliases": [
+     "Running shoes",
+     "Trainers"
+    ]
+   },
+   {
+    "name": "Boots",
+    "tier": "alex"
+   },
+   {
+    "name": "Sandals",
+    "tier": "alex"
+   },
+   {
+    "name": "Flip-flops",
+    "tier": "alex",
+    "aliases": [
+     "Flip flops"
+    ]
+   },
+   {
+    "name": "High heels",
+    "tier": "alex",
+    "aliases": [
+     "Heels"
+    ]
+   },
+   {
+    "name": "Loafers",
+    "tier": "meelad"
+   },
+   {
+    "name": "Slippers",
+    "tier": "meelad"
+   },
+   {
+    "name": "Crocs",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cleats",
+    "tier": "meelad"
+   },
+   {
+    "name": "Moccasins",
+    "tier": "meelad"
+   },
+   {
+    "name": "Oxfords",
+    "tier": "meelad"
+   },
+   {
+    "name": "Flats",
+    "tier": "meelad",
+    "aliases": [
+     "Ballet flats"
+    ]
+   },
+   {
+    "name": "Stilettos",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wedges",
+    "tier": "meelad"
+   },
+   {
+    "name": "Clogs",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hiking boots",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cowboy boots",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rain boots",
+    "tier": "meelad",
+    "aliases": [
+     "Rubber boots",
+     "Wellingtons"
+    ]
+   },
+   {
+    "name": "Combat boots",
+    "tier": "meelad"
+   },
+   {
+    "name": "Converse",
+    "tier": "meelad"
+   },
+   {
+    "name": "Slides",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pumps",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mules",
+    "tier": "meelad"
+   },
+   {
+    "name": "Espadrilles",
+    "tier": "meelad"
+   },
+   {
+    "name": "Brogues",
+    "tier": "niall"
+   },
+   {
+    "name": "Derbies",
+    "tier": "niall",
+    "aliases": [
+     "Derby shoes"
+    ]
+   },
+   {
+    "name": "Chelsea boots",
+    "tier": "niall"
+   },
+   {
+    "name": "Ugg boots",
+    "tier": "niall",
+    "aliases": [
+     "Uggs"
+    ]
+   },
+   {
+    "name": "Doc Martens",
+    "tier": "niall",
+    "aliases": [
+     "Dr. Martens"
+    ]
+   },
+   {
+    "name": "Platform shoes",
+    "tier": "niall",
+    "aliases": [
+     "Platforms"
+    ]
+   },
+   {
+    "name": "Kitten heels",
+    "tier": "niall"
+   },
+   {
+    "name": "Boat shoes",
+    "tier": "niall",
+    "aliases": [
+     "Deck shoes"
+    ]
+   },
+   {
+    "name": "Tap shoes",
+    "tier": "niall"
+   },
+   {
+    "name": "Ballet shoes",
+    "tier": "niall",
+    "aliases": [
+     "Pointe shoes"
+    ]
+   },
+   {
+    "name": "Bowling shoes",
+    "tier": "niall"
+   },
+   {
+    "name": "Skate shoes",
+    "tier": "niall"
+   },
+   {
+    "name": "Ski boots",
+    "tier": "niall"
+   },
+   {
+    "name": "Snowshoes",
+    "tier": "niall"
+   },
+   {
+    "name": "Waders",
+    "tier": "niall"
+   },
+   {
+    "name": "Galoshes",
+    "tier": "niall"
+   },
+   {
+    "name": "Huaraches",
+    "tier": "niall"
+   },
+   {
+    "name": "Chukka boots",
+    "tier": "niall"
+   },
+   {
+    "name": "Desert boots",
+    "tier": "niall"
+   },
+   {
+    "name": "Monk straps",
+    "tier": "niall"
+   },
+   {
+    "name": "Mary Janes",
+    "tier": "niall"
+   },
+   {
+    "name": "Jelly shoes",
+    "tier": "niall"
+   },
+   {
+    "name": "Wingtips",
+    "tier": "niall"
+   },
+   {
+    "name": "Geta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zori",
+    "tier": "ryan"
+   },
+   {
+    "name": "Opanci",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jutti",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kolhapuri chappal",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sabots",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spats",
+    "tier": "ryan"
+   },
+   {
+    "name": "Winklepickers",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brothel creepers",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gladiator sandals",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thigh-high boots",
+    "tier": "ryan"
+   },
+   {
+    "name": "Go-go boots",
+    "tier": "ryan"
+   },
+   {
+    "name": "Toe shoes",
+    "tier": "ryan",
+    "aliases": [
+     "Barefoot shoes"
+    ]
+   },
+   {
+    "name": "Steel-toe boots",
+    "tier": "ryan",
+    "aliases": [
+     "Steel toe boots"
+    ]
+   }
+  ],
+  "when": "all-time",
+  "generic": [
+   "shoe",
+   "shoes"
+  ],
+  "reject": [
+   "Socks",
+   "Shoelace",
+   "Nike",
+   "Adidas"
+  ]
+ },
+ {
+  "id": "day-hat",
+  "text": "Name a type of hat (like a fedora)",
+  "answers": [
+   {
+    "name": "Baseball cap",
+    "tier": "alex"
+   },
+   {
+    "name": "Beanie",
+    "tier": "alex",
+    "aliases": [
+     "Toque",
+     "Tuque"
+    ]
+   },
+   {
+    "name": "Cowboy hat",
+    "tier": "alex"
+   },
+   {
+    "name": "Fedora",
+    "tier": "alex"
+   },
+   {
+    "name": "Top hat",
+    "tier": "alex"
+   },
+   {
+    "name": "Bucket hat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sun hat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Beret",
+    "tier": "meelad"
+   },
+   {
+    "name": "Visor",
+    "tier": "meelad"
+   },
+   {
+    "name": "Snapback",
+    "tier": "meelad"
+   },
+   {
+    "name": "Trucker hat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bowler",
+    "tier": "meelad",
+    "aliases": [
+     "Derby"
+    ]
+   },
+   {
+    "name": "Panama hat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sombrero",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fez",
+    "tier": "meelad"
+   },
+   {
+    "name": "Turban",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bandana",
+    "tier": "meelad"
+   },
+   {
+    "name": "Straw hat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Party hat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chef's hat",
+    "tier": "meelad",
+    "aliases": [
+     "Toque blanche"
+    ]
+   },
+   {
+    "name": "Graduation cap",
+    "tier": "meelad",
+    "aliases": [
+     "Mortarboard"
+    ]
+   },
+   {
+    "name": "Hard hat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Witch hat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Trilby",
+    "tier": "niall"
+   },
+   {
+    "name": "Pork pie hat",
+    "tier": "niall"
+   },
+   {
+    "name": "Newsboy cap",
+    "tier": "niall",
+    "aliases": [
+     "Newsie"
+    ]
+   },
+   {
+    "name": "Flat cap",
+    "tier": "niall"
+   },
+   {
+    "name": "Boater",
+    "tier": "niall"
+   },
+   {
+    "name": "Stetson",
+    "tier": "niall"
+   },
+   {
+    "name": "Deerstalker",
+    "tier": "niall"
+   },
+   {
+    "name": "Ushanka",
+    "tier": "niall"
+   },
+   {
+    "name": "Bonnet",
+    "tier": "niall"
+   },
+   {
+    "name": "Cloche",
+    "tier": "niall"
+   },
+   {
+    "name": "Fascinator",
+    "tier": "niall"
+   },
+   {
+    "name": "Pillbox hat",
+    "tier": "niall"
+   },
+   {
+    "name": "Tam o' shanter",
+    "tier": "niall",
+    "aliases": [
+     "Tam"
+    ]
+   },
+   {
+    "name": "Balaclava",
+    "tier": "niall"
+   },
+   {
+    "name": "Headband",
+    "tier": "niall"
+   },
+   {
+    "name": "Kufi",
+    "tier": "niall"
+   },
+   {
+    "name": "Kippah",
+    "tier": "niall",
+    "aliases": [
+     "Yarmulke"
+    ]
+   },
+   {
+    "name": "Bearskin",
+    "tier": "niall"
+   },
+   {
+    "name": "Pith helmet",
+    "tier": "niall"
+   },
+   {
+    "name": "Bobble hat",
+    "tier": "niall",
+    "aliases": [
+     "Pom-pom hat"
+    ]
+   },
+   {
+    "name": "Trapper hat",
+    "tier": "niall"
+   },
+   {
+    "name": "Boonie hat",
+    "tier": "niall"
+   },
+   {
+    "name": "Tricorne",
+    "tier": "ryan",
+    "aliases": [
+     "Tricorn"
+    ]
+   },
+   {
+    "name": "Bicorne",
+    "tier": "ryan",
+    "aliases": [
+     "Bicorn"
+    ]
+   },
+   {
+    "name": "Homburg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Akubra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gatsby",
+    "tier": "ryan"
+   },
+   {
+    "name": "Glengarry",
+    "tier": "ryan"
+   },
+   {
+    "name": "Balmoral",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sou'wester",
+    "tier": "ryan"
+   },
+   {
+    "name": "Conical hat",
+    "tier": "ryan",
+    "aliases": [
+     "Nón lá"
+    ]
+   },
+   {
+    "name": "Busby",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kepi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shako",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zucchetto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mitre",
+    "tier": "ryan",
+    "aliases": [
+     "Miter"
+    ]
+   },
+   {
+    "name": "Coonskin cap",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jester hat",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "generic": [
+   "hat",
+   "hats",
+   "cap"
+  ],
+  "reject": [
+   "Hood",
+   "Helmet",
+   "Wig"
+  ]
+ },
+ {
+  "id": "day-us-state-capital",
+  "text": "Name a US state capital",
+  "answers": [
+   {
+    "name": "Sacramento",
+    "tier": "alex"
+   },
+   {
+    "name": "Austin",
+    "tier": "alex"
+   },
+   {
+    "name": "Albany",
+    "tier": "alex"
+   },
+   {
+    "name": "Boston",
+    "tier": "alex"
+   },
+   {
+    "name": "Atlanta",
+    "tier": "alex"
+   },
+   {
+    "name": "Denver",
+    "tier": "alex"
+   },
+   {
+    "name": "Honolulu",
+    "tier": "alex"
+   },
+   {
+    "name": "Phoenix",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nashville",
+    "tier": "meelad"
+   },
+   {
+    "name": "Columbus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Indianapolis",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tallahassee",
+    "tier": "meelad"
+   },
+   {
+    "name": "Salt Lake City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Springfield",
+    "tier": "meelad"
+   },
+   {
+    "name": "Richmond",
+    "tier": "meelad"
+   },
+   {
+    "name": "Raleigh",
+    "tier": "meelad"
+   },
+   {
+    "name": "Baton Rouge",
+    "tier": "meelad"
+   },
+   {
+    "name": "Carson City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Juneau",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lansing",
+    "tier": "meelad"
+   },
+   {
+    "name": "Harrisburg",
+    "tier": "meelad"
+   },
+   {
+    "name": "Annapolis",
+    "tier": "niall"
+   },
+   {
+    "name": "Hartford",
+    "tier": "niall"
+   },
+   {
+    "name": "Providence",
+    "tier": "niall"
+   },
+   {
+    "name": "Trenton",
+    "tier": "niall"
+   },
+   {
+    "name": "Dover",
+    "tier": "niall"
+   },
+   {
+    "name": "Columbia",
+    "tier": "niall"
+   },
+   {
+    "name": "Montgomery",
+    "tier": "niall"
+   },
+   {
+    "name": "Jackson",
+    "tier": "niall"
+   },
+   {
+    "name": "Oklahoma City",
+    "tier": "niall"
+   },
+   {
+    "name": "Little Rock",
+    "tier": "niall"
+   },
+   {
+    "name": "Saint Paul",
+    "tier": "niall",
+    "aliases": [
+     "St Paul"
+    ]
+   },
+   {
+    "name": "Madison",
+    "tier": "niall"
+   },
+   {
+    "name": "Des Moines",
+    "tier": "niall"
+   },
+   {
+    "name": "Lincoln",
+    "tier": "niall"
+   },
+   {
+    "name": "Topeka",
+    "tier": "niall"
+   },
+   {
+    "name": "Santa Fe",
+    "tier": "niall"
+   },
+   {
+    "name": "Boise",
+    "tier": "niall"
+   },
+   {
+    "name": "Olympia",
+    "tier": "niall"
+   },
+   {
+    "name": "Salem",
+    "tier": "niall"
+   },
+   {
+    "name": "Cheyenne",
+    "tier": "niall"
+   },
+   {
+    "name": "Helena",
+    "tier": "niall"
+   },
+   {
+    "name": "Bismarck",
+    "tier": "niall"
+   },
+   {
+    "name": "Pierre",
+    "tier": "niall"
+   },
+   {
+    "name": "Charleston",
+    "tier": "niall"
+   },
+   {
+    "name": "Frankfort",
+    "tier": "niall"
+   },
+   {
+    "name": "Concord",
+    "tier": "niall"
+   },
+   {
+    "name": "Montpelier",
+    "tier": "niall"
+   },
+   {
+    "name": "Augusta",
+    "tier": "niall"
+   },
+   {
+    "name": "Jefferson City",
+    "tier": "niall"
+   }
+  ],
+  "when": "current",
+  "reject": [
+   "New York City",
+   "Los Angeles",
+   "Chicago",
+   "Houston",
+   "Seattle",
+   "Miami",
+   "Philadelphia"
+  ]
+ },
+ {
+  "id": "day-ttc-station",
+  "text": "Name a Toronto subway station",
+  "answers": [
+   {
+    "name": "Union",
+    "tier": "alex"
+   },
+   {
+    "name": "Bloor-Yonge",
+    "tier": "alex",
+    "aliases": [
+     "Bloor Yonge",
+     "Bloor"
+    ]
+   },
+   {
+    "name": "St George",
+    "tier": "alex",
+    "aliases": [
+     "St. George"
+    ]
+   },
+   {
+    "name": "Finch",
+    "tier": "alex"
+   },
+   {
+    "name": "Kipling",
+    "tier": "alex"
+   },
+   {
+    "name": "Kennedy",
+    "tier": "alex"
+   },
+   {
+    "name": "Dundas",
+    "tier": "alex"
+   },
+   {
+    "name": "King",
+    "tier": "alex"
+   },
+   {
+    "name": "Queen",
+    "tier": "alex"
+   },
+   {
+    "name": "Eglinton",
+    "tier": "meelad"
+   },
+   {
+    "name": "St Clair",
+    "tier": "meelad",
+    "aliases": [
+     "St. Clair"
+    ]
+   },
+   {
+    "name": "College",
+    "tier": "meelad"
+   },
+   {
+    "name": "Spadina",
+    "tier": "meelad"
+   },
+   {
+    "name": "Yorkdale",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sheppard-Yonge",
+    "tier": "meelad",
+    "aliases": [
+     "Sheppard Yonge"
+    ]
+   },
+   {
+    "name": "Osgoode",
+    "tier": "meelad"
+   },
+   {
+    "name": "St Andrew",
+    "tier": "meelad",
+    "aliases": [
+     "St. Andrew"
+    ]
+   },
+   {
+    "name": "Museum",
+    "tier": "meelad"
+   },
+   {
+    "name": "Queen's Park",
+    "tier": "meelad",
+    "aliases": [
+     "Queens Park"
+    ]
+   },
+   {
+    "name": "Bay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Broadview",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pape",
+    "tier": "meelad"
+   },
+   {
+    "name": "Coxwell",
+    "tier": "meelad"
+   },
+   {
+    "name": "Woodbine",
+    "tier": "meelad"
+   },
+   {
+    "name": "Main Street",
+    "tier": "meelad"
+   },
+   {
+    "name": "Islington",
+    "tier": "meelad"
+   },
+   {
+    "name": "Royal York",
+    "tier": "meelad"
+   },
+   {
+    "name": "High Park",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ossington",
+    "tier": "meelad"
+   },
+   {
+    "name": "Christie",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bathurst",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dufferin",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lansdowne",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dundas West",
+    "tier": "meelad"
+   },
+   {
+    "name": "Keele",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jane",
+    "tier": "meelad"
+   },
+   {
+    "name": "Runnymede",
+    "tier": "meelad"
+   },
+   {
+    "name": "York University",
+    "tier": "meelad"
+   },
+   {
+    "name": "Vaughan Metropolitan Centre",
+    "tier": "meelad",
+    "aliases": [
+     "VMC"
+    ]
+   },
+   {
+    "name": "Davisville",
+    "tier": "niall"
+   },
+   {
+    "name": "Summerhill",
+    "tier": "niall"
+   },
+   {
+    "name": "Rosedale",
+    "tier": "niall"
+   },
+   {
+    "name": "Wellesley",
+    "tier": "niall"
+   },
+   {
+    "name": "St Patrick",
+    "tier": "niall",
+    "aliases": [
+     "St. Patrick"
+    ]
+   },
+   {
+    "name": "Dupont",
+    "tier": "niall"
+   },
+   {
+    "name": "St Clair West",
+    "tier": "niall",
+    "aliases": [
+     "St. Clair West"
+    ]
+   },
+   {
+    "name": "Cedarvale",
+    "tier": "niall",
+    "aliases": [
+     "Eglinton West"
+    ]
+   },
+   {
+    "name": "Glencairn",
+    "tier": "niall"
+   },
+   {
+    "name": "Lawrence West",
+    "tier": "niall"
+   },
+   {
+    "name": "Wilson",
+    "tier": "niall"
+   },
+   {
+    "name": "Sheppard West",
+    "tier": "niall",
+    "aliases": [
+     "Downsview"
+    ]
+   },
+   {
+    "name": "Downsview Park",
+    "tier": "niall"
+   },
+   {
+    "name": "Finch West",
+    "tier": "niall"
+   },
+   {
+    "name": "Pioneer Village",
+    "tier": "niall"
+   },
+   {
+    "name": "Highway 407",
+    "tier": "niall"
+   },
+   {
+    "name": "North York Centre",
+    "tier": "niall"
+   },
+   {
+    "name": "York Mills",
+    "tier": "niall"
+   },
+   {
+    "name": "Lawrence",
+    "tier": "niall"
+   },
+   {
+    "name": "Old Mill",
+    "tier": "niall"
+   },
+   {
+    "name": "Sherbourne",
+    "tier": "niall"
+   },
+   {
+    "name": "Castle Frank",
+    "tier": "niall"
+   },
+   {
+    "name": "Chester",
+    "tier": "niall"
+   },
+   {
+    "name": "Donlands",
+    "tier": "niall"
+   },
+   {
+    "name": "Greenwood",
+    "tier": "niall"
+   },
+   {
+    "name": "Victoria Park",
+    "tier": "niall"
+   },
+   {
+    "name": "Warden",
+    "tier": "niall"
+   },
+   {
+    "name": "Bayview",
+    "tier": "niall"
+   },
+   {
+    "name": "Bessarion",
+    "tier": "niall"
+   },
+   {
+    "name": "Leslie",
+    "tier": "niall"
+   },
+   {
+    "name": "Don Mills",
+    "tier": "niall"
+   }
+  ],
+  "when": "current",
+  "generic": [
+   "station",
+   "the"
+  ],
+  "reject": [
+   "Union Station GO",
+   "Pearson",
+   "Scarborough Town Centre",
+   "McCowan"
+  ]
+ },
+ {
+  "id": "day-olympic-host",
+  "text": "Name a city that has hosted the Olympic Games (summer or winter)",
+  "answers": [
+   {
+    "name": "Paris",
+    "tier": "alex"
+   },
+   {
+    "name": "London",
+    "tier": "alex"
+   },
+   {
+    "name": "Los Angeles",
+    "tier": "alex"
+   },
+   {
+    "name": "Tokyo",
+    "tier": "alex"
+   },
+   {
+    "name": "Beijing",
+    "tier": "alex"
+   },
+   {
+    "name": "Vancouver",
+    "tier": "alex"
+   },
+   {
+    "name": "Rio de Janeiro",
+    "tier": "alex"
+   },
+   {
+    "name": "Sydney",
+    "tier": "alex"
+   },
+   {
+    "name": "Montreal",
+    "tier": "alex"
+   },
+   {
+    "name": "Calgary",
+    "tier": "alex"
+   },
+   {
+    "name": "Athens",
+    "tier": "meelad"
+   },
+   {
+    "name": "Barcelona",
+    "tier": "meelad"
+   },
+   {
+    "name": "Atlanta",
+    "tier": "meelad"
+   },
+   {
+    "name": "Seoul",
+    "tier": "meelad"
+   },
+   {
+    "name": "Moscow",
+    "tier": "meelad"
+   },
+   {
+    "name": "Munich",
+    "tier": "meelad"
+   },
+   {
+    "name": "Berlin",
+    "tier": "meelad"
+   },
+   {
+    "name": "Salt Lake City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sochi",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lake Placid",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mexico City",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rome",
+    "tier": "meelad"
+   },
+   {
+    "name": "Turin",
+    "tier": "meelad",
+    "aliases": [
+     "Torino"
+    ]
+   },
+   {
+    "name": "PyeongChang",
+    "tier": "meelad",
+    "aliases": [
+     "Pyeongchang"
+    ]
+   },
+   {
+    "name": "Amsterdam",
+    "tier": "niall"
+   },
+   {
+    "name": "Stockholm",
+    "tier": "niall"
+   },
+   {
+    "name": "Helsinki",
+    "tier": "niall"
+   },
+   {
+    "name": "Melbourne",
+    "tier": "niall"
+   },
+   {
+    "name": "Antwerp",
+    "tier": "niall"
+   },
+   {
+    "name": "St. Moritz",
+    "tier": "niall",
+    "aliases": [
+     "St Moritz",
+     "Saint Moritz"
+    ]
+   },
+   {
+    "name": "Innsbruck",
+    "tier": "niall"
+   },
+   {
+    "name": "Grenoble",
+    "tier": "niall"
+   },
+   {
+    "name": "Sapporo",
+    "tier": "niall"
+   },
+   {
+    "name": "Nagano",
+    "tier": "niall"
+   },
+   {
+    "name": "Lillehammer",
+    "tier": "niall"
+   },
+   {
+    "name": "Sarajevo",
+    "tier": "niall"
+   },
+   {
+    "name": "Albertville",
+    "tier": "niall"
+   },
+   {
+    "name": "Oslo",
+    "tier": "niall"
+   },
+   {
+    "name": "Squaw Valley",
+    "tier": "niall",
+    "aliases": [
+     "Palisades Tahoe"
+    ]
+   },
+   {
+    "name": "Cortina d'Ampezzo",
+    "tier": "niall",
+    "aliases": [
+     "Cortina"
+    ]
+   },
+   {
+    "name": "Milan",
+    "tier": "niall",
+    "aliases": [
+     "Milano"
+    ]
+   },
+   {
+    "name": "Brisbane",
+    "tier": "niall"
+   },
+   {
+    "name": "St. Louis",
+    "tier": "ryan",
+    "aliases": [
+     "St Louis",
+     "Saint Louis"
+    ]
+   },
+   {
+    "name": "Chamonix",
+    "tier": "ryan"
+   },
+   {
+    "name": "Garmisch-Partenkirchen",
+    "tier": "ryan"
+   }
+  ],
+  "when": "1896-2034",
+  "reject": [
+   "Toronto",
+   "Chicago",
+   "New York",
+   "Madrid",
+   "Istanbul"
+  ]
+ },
+ {
+  "id": "day-us-national-park",
+  "text": "Name a US national park",
+  "answers": [
+   {
+    "name": "Yellowstone",
+    "tier": "alex"
+   },
+   {
+    "name": "Yosemite",
+    "tier": "alex"
+   },
+   {
+    "name": "Grand Canyon",
+    "tier": "alex"
+   },
+   {
+    "name": "Zion",
+    "tier": "alex"
+   },
+   {
+    "name": "Glacier",
+    "tier": "meelad"
+   },
+   {
+    "name": "Grand Teton",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rocky Mountain",
+    "tier": "meelad"
+   },
+   {
+    "name": "Great Smoky Mountains",
+    "tier": "meelad",
+    "aliases": [
+     "Smoky Mountains"
+    ]
+   },
+   {
+    "name": "Arches",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bryce Canyon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Acadia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Joshua Tree",
+    "tier": "meelad"
+   },
+   {
+    "name": "Death Valley",
+    "tier": "meelad"
+   },
+   {
+    "name": "Everglades",
+    "tier": "meelad"
+   },
+   {
+    "name": "Olympic",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mount Rainier",
+    "tier": "meelad",
+    "aliases": [
+     "Rainier"
+    ]
+   },
+   {
+    "name": "Sequoia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Denali",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hawaii Volcanoes",
+    "tier": "meelad"
+   },
+   {
+    "name": "Canyonlands",
+    "tier": "niall"
+   },
+   {
+    "name": "Capitol Reef",
+    "tier": "niall"
+   },
+   {
+    "name": "Badlands",
+    "tier": "niall"
+   },
+   {
+    "name": "Shenandoah",
+    "tier": "niall"
+   },
+   {
+    "name": "Big Bend",
+    "tier": "niall"
+   },
+   {
+    "name": "Crater Lake",
+    "tier": "niall"
+   },
+   {
+    "name": "Redwood",
+    "tier": "niall"
+   },
+   {
+    "name": "Kings Canyon",
+    "tier": "niall"
+   },
+   {
+    "name": "Carlsbad Caverns",
+    "tier": "niall"
+   },
+   {
+    "name": "Mesa Verde",
+    "tier": "niall"
+   },
+   {
+    "name": "Petrified Forest",
+    "tier": "niall"
+   },
+   {
+    "name": "Saguaro",
+    "tier": "niall"
+   },
+   {
+    "name": "Mammoth Cave",
+    "tier": "niall"
+   },
+   {
+    "name": "Haleakala",
+    "tier": "niall"
+   },
+   {
+    "name": "Glacier Bay",
+    "tier": "niall"
+   },
+   {
+    "name": "Kenai Fjords",
+    "tier": "niall"
+   },
+   {
+    "name": "Hot Springs",
+    "tier": "niall"
+   },
+   {
+    "name": "Wind Cave",
+    "tier": "niall"
+   },
+   {
+    "name": "Theodore Roosevelt",
+    "tier": "niall"
+   },
+   {
+    "name": "Voyageurs",
+    "tier": "niall"
+   },
+   {
+    "name": "Isle Royale",
+    "tier": "niall"
+   },
+   {
+    "name": "Indiana Dunes",
+    "tier": "niall"
+   },
+   {
+    "name": "Cuyahoga Valley",
+    "tier": "niall"
+   },
+   {
+    "name": "New River Gorge",
+    "tier": "niall"
+   },
+   {
+    "name": "Gateway Arch",
+    "tier": "niall"
+   },
+   {
+    "name": "White Sands",
+    "tier": "niall"
+   },
+   {
+    "name": "Great Sand Dunes",
+    "tier": "niall"
+   },
+   {
+    "name": "Black Canyon of the Gunnison",
+    "tier": "niall"
+   },
+   {
+    "name": "Lassen Volcanic",
+    "tier": "niall"
+   },
+   {
+    "name": "Channel Islands",
+    "tier": "niall"
+   },
+   {
+    "name": "Pinnacles",
+    "tier": "niall"
+   },
+   {
+    "name": "North Cascades",
+    "tier": "niall"
+   },
+   {
+    "name": "Great Basin",
+    "tier": "niall"
+   },
+   {
+    "name": "Guadalupe Mountains",
+    "tier": "niall"
+   },
+   {
+    "name": "Biscayne",
+    "tier": "niall"
+   },
+   {
+    "name": "Dry Tortugas",
+    "tier": "niall"
+   },
+   {
+    "name": "Congaree",
+    "tier": "niall"
+   },
+   {
+    "name": "Virgin Islands",
+    "tier": "niall"
+   },
+   {
+    "name": "Katmai",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wrangell-St. Elias",
+    "tier": "ryan",
+    "aliases": [
+     "Wrangell St Elias"
+    ]
+   },
+   {
+    "name": "Lake Clark",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gates of the Arctic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kobuk Valley",
+    "tier": "ryan"
+   },
+   {
+    "name": "American Samoa",
+    "tier": "ryan"
+   }
+  ],
+  "when": "current",
+  "generic": [
+   "national park",
+   "national",
+   "park",
+   "the"
+  ],
+  "reject": [
+   "Central Park",
+   "Banff",
+   "Jasper",
+   "Niagara Falls",
+   "Mount Rushmore",
+   "Statue of Liberty"
+  ]
+ },
+ {
+  "id": "day-egg-style",
+  "text": "Name a way to prepare eggs (like scrambled)",
+  "answers": [
+   {
+    "name": "Scrambled",
+    "tier": "alex"
+   },
+   {
+    "name": "Fried",
+    "tier": "alex"
+   },
+   {
+    "name": "Boiled",
+    "tier": "alex"
+   },
+   {
+    "name": "Poached",
+    "tier": "alex"
+   },
+   {
+    "name": "Omelette",
+    "tier": "alex",
+    "aliases": [
+     "Omelet"
+    ]
+   },
+   {
+    "name": "Hard-boiled",
+    "tier": "meelad",
+    "aliases": [
+     "Hard boiled"
+    ]
+   },
+   {
+    "name": "Soft-boiled",
+    "tier": "meelad",
+    "aliases": [
+     "Soft boiled"
+    ]
+   },
+   {
+    "name": "Sunny side up",
+    "tier": "meelad"
+   },
+   {
+    "name": "Over easy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Over medium",
+    "tier": "meelad"
+   },
+   {
+    "name": "Over hard",
+    "tier": "meelad"
+   },
+   {
+    "name": "Deviled",
+    "tier": "meelad",
+    "aliases": [
+     "Devilled"
+    ]
+   },
+   {
+    "name": "Eggs Benedict",
+    "tier": "meelad",
+    "aliases": [
+     "Benedict"
+    ]
+   },
+   {
+    "name": "Frittata",
+    "tier": "meelad"
+   },
+   {
+    "name": "Quiche",
+    "tier": "meelad"
+   },
+   {
+    "name": "Baked",
+    "tier": "niall",
+    "aliases": [
+     "Shirred"
+    ]
+   },
+   {
+    "name": "Basted",
+    "tier": "niall"
+   },
+   {
+    "name": "Coddled",
+    "tier": "niall"
+   },
+   {
+    "name": "Pickled",
+    "tier": "niall"
+   },
+   {
+    "name": "Scotch egg",
+    "tier": "niall",
+    "aliases": [
+     "Scotch eggs"
+    ]
+   },
+   {
+    "name": "Huevos rancheros",
+    "tier": "niall"
+   },
+   {
+    "name": "Shakshuka",
+    "tier": "niall"
+   },
+   {
+    "name": "Egg salad",
+    "tier": "niall"
+   },
+   {
+    "name": "Egg drop soup",
+    "tier": "niall"
+   },
+   {
+    "name": "Egg fried rice",
+    "tier": "niall"
+   },
+   {
+    "name": "French toast",
+    "tier": "niall"
+   },
+   {
+    "name": "Soufflé",
+    "tier": "niall",
+    "aliases": [
+     "Souffle"
+    ]
+   },
+   {
+    "name": "Steamed",
+    "tier": "niall"
+   },
+   {
+    "name": "Egg in a basket",
+    "tier": "niall",
+    "aliases": [
+     "Toad in the hole",
+     "Egg in a hole"
+    ]
+   },
+   {
+    "name": "Tamagoyaki",
+    "tier": "ryan"
+   },
+   {
+    "name": "Century egg",
+    "tier": "ryan",
+    "aliases": [
+     "Thousand-year egg"
+    ]
+   },
+   {
+    "name": "Tea egg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Onsen tamago",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ramen egg",
+    "tier": "ryan",
+    "aliases": [
+     "Ajitama"
+    ]
+   },
+   {
+    "name": "Menemen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Egg foo young",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sous vide",
+    "tier": "ryan"
+   },
+   {
+    "name": "Curried eggs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chawanmushi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cloud eggs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Air-fried",
+    "tier": "ryan",
+    "aliases": [
+     "Air fried"
+    ]
+   },
+   {
+    "name": "Microwaved",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "generic": [
+   "eggs",
+   "egg",
+   "style"
+  ],
+  "reject": [
+   "Raw"
+  ]
+ },
+ {
+  "id": "day-salon",
+  "text": "Name a service you can get at a hair salon",
+  "answers": [
+   {
+    "name": "Haircut",
+    "tier": "alex",
+    "aliases": [
+     "Cut"
+    ]
+   },
+   {
+    "name": "Trim",
+    "tier": "alex"
+   },
+   {
+    "name": "Hair colour",
+    "tier": "alex",
+    "aliases": [
+     "Hair color",
+     "Dye",
+     "Colour",
+     "Color"
+    ]
+   },
+   {
+    "name": "Highlights",
+    "tier": "alex"
+   },
+   {
+    "name": "Blowout",
+    "tier": "alex",
+    "aliases": [
+     "Blow-dry",
+     "Blow dry"
+    ]
+   },
+   {
+    "name": "Fade",
+    "tier": "meelad"
+   },
+   {
+    "name": "Perm",
+    "tier": "meelad"
+   },
+   {
+    "name": "Balayage",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lowlights",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ombre",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bleach",
+    "tier": "meelad",
+    "aliases": [
+     "Bleaching"
+    ]
+   },
+   {
+    "name": "Toner",
+    "tier": "meelad"
+   },
+   {
+    "name": "Root touch-up",
+    "tier": "meelad",
+    "aliases": [
+     "Roots"
+    ]
+   },
+   {
+    "name": "Keratin treatment",
+    "tier": "meelad",
+    "aliases": [
+     "Keratin"
+    ]
+   },
+   {
+    "name": "Relaxer",
+    "tier": "meelad"
+   },
+   {
+    "name": "Straightening",
+    "tier": "meelad"
+   },
+   {
+    "name": "Extensions",
+    "tier": "meelad",
+    "aliases": [
+     "Hair extensions"
+    ]
+   },
+   {
+    "name": "Braids",
+    "tier": "meelad",
+    "aliases": [
+     "Braiding"
+    ]
+   },
+   {
+    "name": "Updo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Shampoo",
+    "tier": "meelad",
+    "aliases": [
+     "Wash"
+    ]
+   },
+   {
+    "name": "Deep conditioning",
+    "tier": "niall",
+    "aliases": [
+     "Conditioning"
+    ]
+   },
+   {
+    "name": "Scalp treatment",
+    "tier": "niall"
+   },
+   {
+    "name": "Beard trim",
+    "tier": "niall"
+   },
+   {
+    "name": "Shave",
+    "tier": "niall",
+    "aliases": [
+     "Hot towel shave"
+    ]
+   },
+   {
+    "name": "Eyebrow wax",
+    "tier": "niall",
+    "aliases": [
+     "Eyebrow threading",
+     "Eyebrows"
+    ]
+   },
+   {
+    "name": "Layers",
+    "tier": "niall"
+   },
+   {
+    "name": "Bangs",
+    "tier": "niall",
+    "aliases": [
+     "Fringe"
+    ]
+   },
+   {
+    "name": "Buzz cut",
+    "tier": "niall"
+   },
+   {
+    "name": "Undercut",
+    "tier": "niall"
+   },
+   {
+    "name": "Cornrows",
+    "tier": "niall"
+   },
+   {
+    "name": "Curls",
+    "tier": "niall",
+    "aliases": [
+     "Curling"
+    ]
+   },
+   {
+    "name": "Locs",
+    "tier": "niall",
+    "aliases": [
+     "Dreadlocks"
+    ]
+   },
+   {
+    "name": "Weave",
+    "tier": "niall"
+   },
+   {
+    "name": "Hair gloss",
+    "tier": "niall",
+    "aliases": [
+     "Gloss"
+    ]
+   },
+   {
+    "name": "Brazilian blowout",
+    "tier": "niall"
+   },
+   {
+    "name": "Lineup",
+    "tier": "niall",
+    "aliases": [
+     "Edge up"
+    ]
+   },
+   {
+    "name": "Taper",
+    "tier": "niall"
+   },
+   {
+    "name": "Bob",
+    "tier": "niall"
+   },
+   {
+    "name": "Pixie cut",
+    "tier": "niall"
+   },
+   {
+    "name": "Wig fitting",
+    "tier": "ryan",
+    "aliases": [
+     "Wig"
+    ]
+   },
+   {
+    "name": "Wash and set",
+    "tier": "ryan"
+   },
+   {
+    "name": "Silk press",
+    "tier": "ryan"
+   },
+   {
+    "name": "Japanese straightening",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hair botox",
+    "tier": "ryan"
+   },
+   {
+    "name": "Head massage",
+    "tier": "ryan"
+   },
+   {
+    "name": "Olaplex treatment",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gray blending",
+    "tier": "ryan",
+    "aliases": [
+     "Grey blending"
+    ]
+   }
+  ],
+  "when": "current",
+  "generic": [
+   "hair"
+  ],
+  "reject": [
+   "Manicure"
+  ]
+ },
+ {
+  "id": "day-license",
+  "text": "Name a kind of licence or permit a person can get",
+  "answers": [
+   {
+    "name": "Driver's licence",
+    "tier": "alex",
+    "aliases": [
+     "Driver's license",
+     "Drivers licence",
+     "Driving licence"
+    ]
+   },
+   {
+    "name": "Learner's permit",
+    "tier": "alex",
+    "aliases": [
+     "G1",
+     "Learners permit"
+    ]
+   },
+   {
+    "name": "Fishing licence",
+    "tier": "alex",
+    "aliases": [
+     "Fishing license"
+    ]
+   },
+   {
+    "name": "Marriage licence",
+    "tier": "alex",
+    "aliases": [
+     "Marriage license"
+    ]
+   },
+   {
+    "name": "Hunting licence",
+    "tier": "meelad",
+    "aliases": [
+     "Hunting license"
+    ]
+   },
+   {
+    "name": "Liquor licence",
+    "tier": "meelad",
+    "aliases": [
+     "Liquor license"
+    ]
+   },
+   {
+    "name": "Business licence",
+    "tier": "meelad",
+    "aliases": [
+     "Business license"
+    ]
+   },
+   {
+    "name": "Building permit",
+    "tier": "meelad"
+   },
+   {
+    "name": "Work permit",
+    "tier": "meelad"
+   },
+   {
+    "name": "Study permit",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pilot's licence",
+    "tier": "meelad",
+    "aliases": [
+     "Pilot license",
+     "Pilot's license"
+    ]
+   },
+   {
+    "name": "Boating licence",
+    "tier": "meelad",
+    "aliases": [
+     "Boat licence",
+     "Pleasure craft operator card"
+    ]
+   },
+   {
+    "name": "Firearms licence",
+    "tier": "meelad",
+    "aliases": [
+     "Gun licence",
+     "PAL",
+     "Gun permit"
+    ]
+   },
+   {
+    "name": "Motorcycle licence",
+    "tier": "meelad",
+    "aliases": [
+     "Motorcycle license"
+    ]
+   },
+   {
+    "name": "Real estate licence",
+    "tier": "meelad",
+    "aliases": [
+     "Real estate license"
+    ]
+   },
+   {
+    "name": "Teaching licence",
+    "tier": "niall",
+    "aliases": [
+     "Teaching certificate"
+    ]
+   },
+   {
+    "name": "Medical licence",
+    "tier": "niall",
+    "aliases": [
+     "Medical license"
+    ]
+   },
+   {
+    "name": "Law licence",
+    "tier": "niall",
+    "aliases": [
+     "Bar admission"
+    ]
+   },
+   {
+    "name": "Nursing licence",
+    "tier": "niall"
+   },
+   {
+    "name": "Pharmacist licence",
+    "tier": "niall"
+   },
+   {
+    "name": "Contractor licence",
+    "tier": "niall"
+   },
+   {
+    "name": "Electrician licence",
+    "tier": "niall",
+    "aliases": [
+     "Electrical licence"
+    ]
+   },
+   {
+    "name": "Plumbing licence",
+    "tier": "niall",
+    "aliases": [
+     "Plumber licence"
+    ]
+   },
+   {
+    "name": "Food handler certificate",
+    "tier": "niall",
+    "aliases": [
+     "Food handler's licence"
+    ]
+   },
+   {
+    "name": "Food truck permit",
+    "tier": "niall"
+   },
+   {
+    "name": "Parking permit",
+    "tier": "niall"
+   },
+   {
+    "name": "Commercial driver's licence",
+    "tier": "niall",
+    "aliases": [
+     "CDL",
+     "AZ licence"
+    ]
+   },
+   {
+    "name": "Taxi licence",
+    "tier": "niall"
+   },
+   {
+    "name": "Dog licence",
+    "tier": "niall",
+    "aliases": [
+     "Pet licence"
+    ]
+   },
+   {
+    "name": "Concealed carry permit",
+    "tier": "niall"
+   },
+   {
+    "name": "Event permit",
+    "tier": "niall"
+   },
+   {
+    "name": "Special occasion permit",
+    "tier": "niall"
+   },
+   {
+    "name": "Demolition permit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Renovation permit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Amateur radio licence",
+    "tier": "ryan",
+    "aliases": [
+     "Ham radio licence"
+    ]
+   },
+   {
+    "name": "Broadcasting licence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Music licence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Import permit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Export permit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Residence permit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Drone licence",
+    "tier": "ryan",
+    "aliases": [
+     "Drone pilot certificate"
+    ]
+   },
+   {
+    "name": "Tattoo licence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Massage therapy licence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Security guard licence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trucking licence",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sign permit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pool permit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Burn permit",
+    "tier": "ryan"
+   }
+  ],
+  "when": "current",
+  "generic": [
+   "licence",
+   "license",
+   "permit",
+   "certificate"
+  ],
+  "reject": [
+   "Passport",
+   "Birth certificate"
+  ]
+ },
+ {
+  "id": "day-superpower",
+  "text": "Name a superpower (like flight)",
+  "answers": [
+   {
+    "name": "Flight",
+    "tier": "alex",
+    "aliases": [
+     "Flying"
+    ]
+   },
+   {
+    "name": "Super strength",
+    "tier": "alex",
+    "aliases": [
+     "Strength"
+    ]
+   },
+   {
+    "name": "Invisibility",
+    "tier": "alex"
+   },
+   {
+    "name": "Telepathy",
+    "tier": "alex",
+    "aliases": [
+     "Mind reading"
+    ]
+   },
+   {
+    "name": "Super speed",
+    "tier": "alex",
+    "aliases": [
+     "Speed"
+    ]
+   },
+   {
+    "name": "Teleportation",
+    "tier": "alex"
+   },
+   {
+    "name": "Telekinesis",
+    "tier": "meelad"
+   },
+   {
+    "name": "X-ray vision",
+    "tier": "meelad"
+   },
+   {
+    "name": "Heat vision",
+    "tier": "meelad",
+    "aliases": [
+     "Laser eyes",
+     "Laser vision"
+    ]
+   },
+   {
+    "name": "Healing factor",
+    "tier": "meelad",
+    "aliases": [
+     "Healing",
+     "Regeneration"
+    ]
+   },
+   {
+    "name": "Shapeshifting",
+    "tier": "meelad",
+    "aliases": [
+     "Shape-shifting"
+    ]
+   },
+   {
+    "name": "Time travel",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mind control",
+    "tier": "meelad"
+   },
+   {
+    "name": "Immortality",
+    "tier": "meelad"
+   },
+   {
+    "name": "Invulnerability",
+    "tier": "meelad",
+    "aliases": [
+     "Invincibility"
+    ]
+   },
+   {
+    "name": "Elasticity",
+    "tier": "meelad",
+    "aliases": [
+     "Stretching"
+    ]
+   },
+   {
+    "name": "Intangibility",
+    "tier": "meelad",
+    "aliases": [
+     "Phasing"
+    ]
+   },
+   {
+    "name": "Pyrokinesis",
+    "tier": "meelad",
+    "aliases": [
+     "Fire control"
+    ]
+   },
+   {
+    "name": "Cryokinesis",
+    "tier": "meelad",
+    "aliases": [
+     "Ice powers"
+    ]
+   },
+   {
+    "name": "Electrokinesis",
+    "tier": "meelad",
+    "aliases": [
+     "Electricity"
+    ]
+   },
+   {
+    "name": "Weather control",
+    "tier": "meelad"
+   },
+   {
+    "name": "Force fields",
+    "tier": "meelad",
+    "aliases": [
+     "Force field"
+    ]
+   },
+   {
+    "name": "Shrinking",
+    "tier": "meelad"
+   },
+   {
+    "name": "Growing",
+    "tier": "meelad",
+    "aliases": [
+     "Size changing"
+    ]
+   },
+   {
+    "name": "Precognition",
+    "tier": "niall",
+    "aliases": [
+     "Seeing the future"
+    ]
+   },
+   {
+    "name": "Night vision",
+    "tier": "niall"
+   },
+   {
+    "name": "Super hearing",
+    "tier": "niall"
+   },
+   {
+    "name": "Wall crawling",
+    "tier": "niall",
+    "aliases": [
+     "Wall-crawling"
+    ]
+   },
+   {
+    "name": "Spider-sense",
+    "tier": "niall",
+    "aliases": [
+     "Spider sense"
+    ]
+   },
+   {
+    "name": "Water breathing",
+    "tier": "niall",
+    "aliases": [
+     "Underwater breathing"
+    ]
+   },
+   {
+    "name": "Talking to animals",
+    "tier": "niall",
+    "aliases": [
+     "Animal communication"
+    ]
+   },
+   {
+    "name": "Magnetism",
+    "tier": "niall"
+   },
+   {
+    "name": "Duplication",
+    "tier": "niall",
+    "aliases": [
+     "Cloning"
+    ]
+   },
+   {
+    "name": "Power absorption",
+    "tier": "niall",
+    "aliases": [
+     "Power mimicry"
+    ]
+   },
+   {
+    "name": "Sonic scream",
+    "tier": "niall"
+   },
+   {
+    "name": "Gravity control",
+    "tier": "niall"
+   },
+   {
+    "name": "Portals",
+    "tier": "niall",
+    "aliases": [
+     "Portal creation"
+    ]
+   },
+   {
+    "name": "Illusions",
+    "tier": "niall"
+   },
+   {
+    "name": "Technopathy",
+    "tier": "niall"
+   },
+   {
+    "name": "Super intelligence",
+    "tier": "niall"
+   },
+   {
+    "name": "Enhanced senses",
+    "tier": "niall"
+   },
+   {
+    "name": "Darkness manipulation",
+    "tier": "niall",
+    "aliases": [
+     "Shadow control"
+    ]
+   },
+   {
+    "name": "Light manipulation",
+    "tier": "niall"
+   },
+   {
+    "name": "Plant control",
+    "tier": "niall"
+   },
+   {
+    "name": "Earth control",
+    "tier": "niall",
+    "aliases": [
+     "Geokinesis"
+    ]
+   },
+   {
+    "name": "Astral projection",
+    "tier": "niall"
+   },
+   {
+    "name": "Energy blasts",
+    "tier": "niall"
+   },
+   {
+    "name": "Time manipulation",
+    "tier": "niall",
+    "aliases": [
+     "Time stopping"
+    ]
+   },
+   {
+    "name": "Age manipulation",
+    "tier": "ryan"
+   },
+   {
+    "name": "Luck manipulation",
+    "tier": "ryan"
+   },
+   {
+    "name": "Density control",
+    "tier": "ryan"
+   },
+   {
+    "name": "Probability manipulation",
+    "tier": "ryan"
+   },
+   {
+    "name": "Matter manipulation",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hydrokinesis",
+    "tier": "ryan",
+    "aliases": [
+     "Water control"
+    ]
+   },
+   {
+    "name": "Aerokinesis",
+    "tier": "ryan",
+    "aliases": [
+     "Wind control"
+    ]
+   },
+   {
+    "name": "Empathy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Healing others",
+    "tier": "ryan"
+   },
+   {
+    "name": "Reality warping",
+    "tier": "ryan"
+   },
+   {
+    "name": "Necromancy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Invisibility to cameras",
+    "tier": "ryan"
+   },
+   {
+    "name": "Echolocation",
+    "tier": "ryan"
+   },
+   {
+    "name": "Camouflage",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hypnosis",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "generic": [
+   "super",
+   "power"
+  ],
+  "reject": [
+   "Money",
+   "Being rich"
+  ]
+ },
+ {
+  "id": "day-melee-weapon",
+  "text": "Name a real-life melee weapon",
+  "answers": [
+   {
+    "name": "Sword",
+    "tier": "alex"
+   },
+   {
+    "name": "Axe",
+    "tier": "alex"
+   },
+   {
+    "name": "Knife",
+    "tier": "alex"
+   },
+   {
+    "name": "Spear",
+    "tier": "alex"
+   },
+   {
+    "name": "Dagger",
+    "tier": "alex"
+   },
+   {
+    "name": "Katana",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mace",
+    "tier": "meelad"
+   },
+   {
+    "name": "Flail",
+    "tier": "meelad"
+   },
+   {
+    "name": "Machete",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nunchaku",
+    "tier": "meelad",
+    "aliases": [
+     "Nunchucks"
+    ]
+   },
+   {
+    "name": "Club",
+    "tier": "meelad"
+   },
+   {
+    "name": "Baton",
+    "tier": "meelad"
+   },
+   {
+    "name": "Battle axe",
+    "tier": "meelad"
+   },
+   {
+    "name": "War hammer",
+    "tier": "meelad",
+    "aliases": [
+     "Warhammer"
+    ]
+   },
+   {
+    "name": "Rapier",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sabre",
+    "tier": "meelad",
+    "aliases": [
+     "Saber"
+    ]
+   },
+   {
+    "name": "Scimitar",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cutlass",
+    "tier": "meelad"
+   },
+   {
+    "name": "Longsword",
+    "tier": "meelad"
+   },
+   {
+    "name": "Broadsword",
+    "tier": "meelad"
+   },
+   {
+    "name": "Claymore",
+    "tier": "meelad"
+   },
+   {
+    "name": "Halberd",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pike",
+    "tier": "meelad"
+   },
+   {
+    "name": "Trident",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lance",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bayonet",
+    "tier": "meelad"
+   },
+   {
+    "name": "Brass knuckles",
+    "tier": "meelad",
+    "aliases": [
+     "Knuckle duster"
+    ]
+   },
+   {
+    "name": "Bo staff",
+    "tier": "meelad",
+    "aliases": [
+     "Staff",
+     "Quarterstaff"
+    ]
+   },
+   {
+    "name": "Sai",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tomahawk",
+    "tier": "meelad"
+   },
+   {
+    "name": "Morning star",
+    "tier": "meelad"
+   },
+   {
+    "name": "Baseball bat",
+    "tier": "meelad",
+    "aliases": [
+     "Bat"
+    ]
+   },
+   {
+    "name": "Tonfa",
+    "tier": "niall"
+   },
+   {
+    "name": "Kama",
+    "tier": "niall"
+   },
+   {
+    "name": "Naginata",
+    "tier": "niall"
+   },
+   {
+    "name": "Wakizashi",
+    "tier": "niall"
+   },
+   {
+    "name": "Tanto",
+    "tier": "niall"
+   },
+   {
+    "name": "Kukri",
+    "tier": "niall"
+   },
+   {
+    "name": "Khopesh",
+    "tier": "niall"
+   },
+   {
+    "name": "Gladius",
+    "tier": "niall"
+   },
+   {
+    "name": "Falchion",
+    "tier": "niall"
+   },
+   {
+    "name": "Estoc",
+    "tier": "niall"
+   },
+   {
+    "name": "Zweihänder",
+    "tier": "niall",
+    "aliases": [
+     "Zweihander"
+    ]
+   },
+   {
+    "name": "Glaive",
+    "tier": "niall"
+   },
+   {
+    "name": "Scythe",
+    "tier": "niall"
+   },
+   {
+    "name": "Sickle",
+    "tier": "niall"
+   },
+   {
+    "name": "Kris",
+    "tier": "niall",
+    "aliases": [
+     "Keris"
+    ]
+   },
+   {
+    "name": "Whip",
+    "tier": "niall"
+   },
+   {
+    "name": "Blackjack",
+    "tier": "niall",
+    "aliases": [
+     "Cosh"
+    ]
+   },
+   {
+    "name": "Cudgel",
+    "tier": "niall"
+   },
+   {
+    "name": "Shillelagh",
+    "tier": "niall"
+   },
+   {
+    "name": "Katar",
+    "tier": "niall"
+   },
+   {
+    "name": "Billhook",
+    "tier": "niall"
+   },
+   {
+    "name": "Partisan",
+    "tier": "niall"
+   },
+   {
+    "name": "Poleaxe",
+    "tier": "niall",
+    "aliases": [
+     "Pollaxe"
+    ]
+   },
+   {
+    "name": "Hatchet",
+    "tier": "niall"
+   },
+   {
+    "name": "Stiletto",
+    "tier": "niall"
+   },
+   {
+    "name": "Bowie knife",
+    "tier": "niall"
+   },
+   {
+    "name": "Switchblade",
+    "tier": "niall"
+   },
+   {
+    "name": "Karambit",
+    "tier": "niall"
+   },
+   {
+    "name": "Sjambok",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kanabō",
+    "tier": "ryan",
+    "aliases": [
+     "Kanabo"
+    ]
+   },
+   {
+    "name": "Tessen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Urumi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Macuahuitl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kpinga",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shotel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dao",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jian",
+    "tier": "ryan"
+   },
+   {
+    "name": "Guan dao",
+    "tier": "ryan"
+   },
+   {
+    "name": "Talwar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Flamberge",
+    "tier": "ryan"
+   },
+   {
+    "name": "Messer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bardiche",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lucerne hammer",
+    "tier": "ryan"
+   },
+   {
+    "name": "War scythe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Misericorde",
+    "tier": "ryan"
+   },
+   {
+    "name": "Push dagger",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tekko",
+    "tier": "ryan"
+   },
+   {
+    "name": "Escrima sticks",
+    "tier": "ryan",
+    "aliases": [
+     "Eskrima sticks"
+    ]
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Gun",
+   "Bow",
+   "Lightsaber",
+   "Mjolnir",
+   "Crossbow"
+  ]
+ }
+]

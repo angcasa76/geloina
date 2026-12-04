@@ -1,0 +1,694 @@
+[
+ {
+  "id": "soc-national",
+  "text": "Name a country that has played in a men's World Cup",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Brazil",
+    "tier": "alex"
+   },
+   {
+    "name": "Argentina",
+    "tier": "alex"
+   },
+   {
+    "name": "France",
+    "tier": "alex"
+   },
+   {
+    "name": "Germany",
+    "tier": "alex"
+   },
+   {
+    "name": "England",
+    "tier": "meelad"
+   },
+   {
+    "name": "Spain",
+    "tier": "meelad"
+   },
+   {
+    "name": "Italy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Portugal",
+    "tier": "meelad"
+   },
+   {
+    "name": "Netherlands",
+    "tier": "meelad",
+    "aliases": [
+     "Holland"
+    ]
+   },
+   {
+    "name": "Mexico",
+    "tier": "meelad"
+   },
+   {
+    "name": "USA",
+    "tier": "meelad",
+    "aliases": [
+     "United States",
+     "USMNT"
+    ]
+   },
+   {
+    "name": "Canada",
+    "tier": "niall"
+   },
+   {
+    "name": "Belgium",
+    "tier": "niall"
+   },
+   {
+    "name": "Croatia",
+    "tier": "niall"
+   },
+   {
+    "name": "Uruguay",
+    "tier": "niall"
+   },
+   {
+    "name": "Japan",
+    "tier": "niall"
+   },
+   {
+    "name": "South Korea",
+    "tier": "niall",
+    "aliases": [
+     "Korea Republic"
+    ]
+   },
+   {
+    "name": "Morocco",
+    "tier": "niall"
+   },
+   {
+    "name": "Senegal",
+    "tier": "niall"
+   },
+   {
+    "name": "Colombia",
+    "tier": "niall"
+   },
+   {
+    "name": "Chile",
+    "tier": "niall"
+   },
+   {
+    "name": "Switzerland",
+    "tier": "niall"
+   },
+   {
+    "name": "Denmark",
+    "tier": "niall"
+   },
+   {
+    "name": "Sweden",
+    "tier": "niall"
+   },
+   {
+    "name": "Poland",
+    "tier": "niall"
+   },
+   {
+    "name": "Nigeria",
+    "tier": "niall"
+   },
+   {
+    "name": "Cameroon",
+    "tier": "niall"
+   },
+   {
+    "name": "Ghana",
+    "tier": "niall"
+   },
+   {
+    "name": "Australia",
+    "tier": "niall"
+   },
+   {
+    "name": "Saudi Arabia",
+    "tier": "niall"
+   },
+   {
+    "name": "Iran",
+    "tier": "niall"
+   },
+   {
+    "name": "Serbia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Russia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ecuador",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peru",
+    "tier": "ryan"
+   },
+   {
+    "name": "Paraguay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Costa Rica",
+    "tier": "ryan"
+   },
+   {
+    "name": "Egypt",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tunisia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Algeria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ivory Coast",
+    "tier": "ryan",
+    "aliases": [
+     "Cote d'Ivoire"
+    ]
+   },
+   {
+    "name": "Qatar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wales",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scotland",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ireland",
+    "tier": "ryan",
+    "aliases": [
+     "Republic of Ireland"
+    ]
+   },
+   {
+    "name": "Northern Ireland",
+    "tier": "ryan"
+   },
+   {
+    "name": "Austria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Czech Republic",
+    "tier": "ryan",
+    "aliases": [
+     "Czechia"
+    ]
+   },
+   {
+    "name": "Turkey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Greece",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ukraine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Norway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Romania",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bulgaria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hungary",
+    "tier": "ryan"
+   },
+   {
+    "name": "Slovakia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Slovenia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bosnia and Herzegovina",
+    "tier": "ryan",
+    "aliases": [
+     "Bosnia"
+    ]
+   },
+   {
+    "name": "Dutch East Indies",
+    "tier": "triston",
+    "aliases": [
+     "Indonesia"
+    ]
+   },
+   {
+    "name": "South Africa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jamaica",
+    "tier": "gelo"
+   },
+   {
+    "name": "Honduras",
+    "tier": "gelo"
+   },
+   {
+    "name": "Panama",
+    "tier": "gelo"
+   },
+   {
+    "name": "El Salvador",
+    "tier": "gelo"
+   },
+   {
+    "name": "Haiti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cuba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trinidad and Tobago",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bolivia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iceland",
+    "tier": "gelo"
+   },
+   {
+    "name": "Israel",
+    "tier": "gelo"
+   },
+   {
+    "name": "New Zealand",
+    "tier": "gelo"
+   },
+   {
+    "name": "North Korea",
+    "tier": "gelo"
+   },
+   {
+    "name": "China",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kuwait",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iraq",
+    "tier": "gelo"
+   },
+   {
+    "name": "United Arab Emirates",
+    "tier": "gelo",
+    "aliases": [
+     "UAE"
+    ]
+   },
+   {
+    "name": "Angola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Togo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zaire",
+    "tier": "gelo",
+    "aliases": [
+     "DR Congo"
+    ]
+   },
+   {
+    "name": "Yugoslavia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Soviet Union",
+    "tier": "gelo",
+    "aliases": [
+     "USSR"
+    ]
+   },
+   {
+    "name": "Czechoslovakia",
+    "tier": "gelo"
+   },
+   {
+    "name": "East Germany",
+    "tier": "gelo"
+   },
+   {
+    "name": "West Germany",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jordan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uzbekistan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cape Verde",
+    "tier": "gelo"
+   },
+   {
+    "name": "Curacao",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Great Britain"
+  ]
+ },
+ {
+  "id": "soc-ballon",
+  "text": "Name a Ballon d'Or winner",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Lionel Messi",
+    "tier": "alex",
+    "aliases": [
+     "Messi"
+    ]
+   },
+   {
+    "name": "Cristiano Ronaldo",
+    "tier": "alex",
+    "aliases": [
+     "Ronaldo",
+     "CR7"
+    ]
+   },
+   {
+    "name": "Luka Modric",
+    "tier": "meelad",
+    "aliases": [
+     "Modric"
+    ]
+   },
+   {
+    "name": "Karim Benzema",
+    "tier": "meelad",
+    "aliases": [
+     "Benzema"
+    ]
+   },
+   {
+    "name": "Zinedine Zidane",
+    "tier": "meelad",
+    "aliases": [
+     "Zidane"
+    ]
+   },
+   {
+    "name": "Kaka",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ronaldinho",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rodri",
+    "tier": "niall"
+   },
+   {
+    "name": "Ronaldo Nazario",
+    "tier": "niall",
+    "aliases": [
+     "R9",
+     "Ronaldo Brazil"
+    ]
+   },
+   {
+    "name": "Ousmane Dembele",
+    "tier": "niall",
+    "aliases": [
+     "Dembele"
+    ]
+   },
+   {
+    "name": "Michael Owen",
+    "tier": "niall",
+    "aliases": [
+     "Owen"
+    ]
+   },
+   {
+    "name": "Fabio Cannavaro",
+    "tier": "niall",
+    "aliases": [
+     "Cannavaro"
+    ]
+   },
+   {
+    "name": "Pavel Nedved",
+    "tier": "niall",
+    "aliases": [
+     "Nedved"
+    ]
+   },
+   {
+    "name": "Rivaldo",
+    "tier": "niall"
+   },
+   {
+    "name": "Luis Figo",
+    "tier": "niall",
+    "aliases": [
+     "Figo"
+    ]
+   },
+   {
+    "name": "Marco van Basten",
+    "tier": "ryan",
+    "aliases": [
+     "Van Basten"
+    ]
+   },
+   {
+    "name": "Johan Cruyff",
+    "tier": "ryan",
+    "aliases": [
+     "Cruyff"
+    ]
+   },
+   {
+    "name": "Michel Platini",
+    "tier": "ryan",
+    "aliases": [
+     "Platini"
+    ]
+   },
+   {
+    "name": "George Weah",
+    "tier": "ryan",
+    "aliases": [
+     "Weah"
+    ]
+   },
+   {
+    "name": "Roberto Baggio",
+    "tier": "ryan",
+    "aliases": [
+     "Baggio"
+    ]
+   },
+   {
+    "name": "Andriy Shevchenko",
+    "tier": "ryan",
+    "aliases": [
+     "Shevchenko"
+    ]
+   },
+   {
+    "name": "Hristo Stoichkov",
+    "tier": "ryan",
+    "aliases": [
+     "Stoichkov"
+    ]
+   },
+   {
+    "name": "Lothar Matthaus",
+    "tier": "ryan",
+    "aliases": [
+     "Matthaus"
+    ]
+   },
+   {
+    "name": "Ruud Gullit",
+    "tier": "ryan",
+    "aliases": [
+     "Gullit"
+    ]
+   },
+   {
+    "name": "Franz Beckenbauer",
+    "tier": "ryan",
+    "aliases": [
+     "Beckenbauer"
+    ]
+   },
+   {
+    "name": "Aitana Bonmati",
+    "tier": "triston",
+    "aliases": [
+     "Aitana"
+    ]
+   },
+   {
+    "name": "Gerd Muller",
+    "tier": "gelo",
+    "aliases": [
+     "Gerd Mueller"
+    ]
+   },
+   {
+    "name": "Eusebio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bobby Charlton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Denis Law",
+    "tier": "gelo"
+   },
+   {
+    "name": "George Best",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alfredo Di Stefano",
+    "tier": "gelo",
+    "aliases": [
+     "Di Stefano"
+    ]
+   },
+   {
+    "name": "Stanley Matthews",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lev Yashin",
+    "tier": "gelo",
+    "aliases": [
+     "Yashin"
+    ]
+   },
+   {
+    "name": "Kevin Keegan",
+    "tier": "gelo",
+    "aliases": [
+     "Keegan"
+    ]
+   },
+   {
+    "name": "Karl-Heinz Rummenigge",
+    "tier": "gelo",
+    "aliases": [
+     "Rummenigge"
+    ]
+   },
+   {
+    "name": "Paolo Rossi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Igor Belanov",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jean-Pierre Papin",
+    "tier": "gelo",
+    "aliases": [
+     "Papin"
+    ]
+   },
+   {
+    "name": "Matthias Sammer",
+    "tier": "gelo",
+    "aliases": [
+     "Sammer"
+    ]
+   },
+   {
+    "name": "Oleg Blokhin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Allan Simonsen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Florian Albert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Omar Sivori",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raymond Kopa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Josef Masopust",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luis Suarez Miramontes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alexia Putellas",
+    "tier": "gelo",
+    "aliases": [
+     "Putellas"
+    ]
+   }
+  ],
+  "reject": [
+   "Golden Boot",
+   "Harry Kane"
+  ],
+  "surnames": true
+ }
+]

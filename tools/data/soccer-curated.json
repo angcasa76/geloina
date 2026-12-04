@@ -1,0 +1,1331 @@
+{
+ "tiers": {
+  "manchester united": "alex",
+  "liverpool": "alex",
+  "arsenal": "alex",
+  "chelsea": "meelad",
+  "manchester city": "meelad",
+  "tottenham hotspur": "meelad",
+  "newcastle united": "niall",
+  "everton": "niall",
+  "aston villa": "niall",
+  "west ham united": "niall",
+  "leicester city": "niall",
+  "brighton and hove albion": "ryan",
+  "wolverhampton wanderers": "ryan",
+  "crystal palace": "ryan",
+  "fulham": "ryan",
+  "brentford": "ryan",
+  "nottingham forest": "ryan",
+  "southampton": "ryan",
+  "leeds united": "ryan",
+  "burnley": "ryan",
+  "bournemouth": "ryan",
+  "sunderland": "ryan",
+  "ipswich town": "ryan",
+  "watford": "ryan",
+  "norwich city": "ryan",
+  "sheffield united": "ryan",
+  "luton town": "ryan",
+  "blackburn rovers": "ryan",
+  "swansea city": "triston",
+  "west bromwich albion": "gelo",
+  "stoke city": "gelo",
+  "middlesbrough": "gelo",
+  "bolton wanderers": "gelo",
+  "wigan athletic": "gelo",
+  "birmingham city": "gelo",
+  "hull city": "gelo",
+  "cardiff city": "gelo",
+  "huddersfield town": "gelo",
+  "queens park rangers": "gelo",
+  "reading": "gelo",
+  "portsmouth": "gelo",
+  "derby county": "gelo",
+  "charlton athletic": "gelo",
+  "blackpool": "gelo",
+  "coventry city": "gelo",
+  "sheffield wednesday": "gelo",
+  "bradford city": "gelo",
+  "wimbledon": "gelo",
+  "oldham athletic": "gelo",
+  "swindon town": "gelo",
+  "barnsley": "gelo",
+  "real madrid": "alex",
+  "barcelona": "alex",
+  "bayern munich": "meelad",
+  "paris saint germain": "meelad",
+  "juventus": "meelad",
+  "ac milan": "niall",
+  "inter milan": "niall",
+  "borussia dortmund": "niall",
+  "atletico madrid": "niall",
+  "ajax": "niall",
+  "celtic": "niall",
+  "rangers": "niall",
+  "napoli": "ryan",
+  "as roma": "ryan",
+  "lazio": "ryan",
+  "benfica": "ryan",
+  "porto": "ryan",
+  "sporting lisbon": "ryan",
+  "sevilla": "ryan",
+  "valencia": "ryan",
+  "villarreal": "ryan",
+  "real sociedad": "ryan",
+  "athletic bilbao": "ryan",
+  "bayer leverkusen": "ryan",
+  "rb leipzig": "ryan",
+  "marseille": "ryan",
+  "lyon": "ryan",
+  "monaco": "ryan",
+  "galatasaray": "ryan",
+  "fenerbahce": "ryan",
+  "psv eindhoven": "ryan",
+  "feyenoord": "ryan",
+  "atalanta": "ryan",
+  "fiorentina": "ryan",
+  "shakhtar donetsk": "ryan",
+  "red star belgrade": "triston",
+  "real betis": "gelo",
+  "celta vigo": "gelo",
+  "deportivo la coruna": "gelo",
+  "girona": "gelo",
+  "osasuna": "gelo",
+  "espanyol": "gelo",
+  "getafe": "gelo",
+  "mallorca": "gelo",
+  "las palmas": "gelo",
+  "rayo vallecano": "gelo",
+  "schalke 04": "gelo",
+  "borussia monchengladbach": "gelo",
+  "eintracht frankfurt": "gelo",
+  "vfb stuttgart": "gelo",
+  "werder bremen": "gelo",
+  "hamburg": "gelo",
+  "wolfsburg": "gelo",
+  "union berlin": "gelo",
+  "hertha berlin": "gelo",
+  "freiburg": "gelo",
+  "hoffenheim": "gelo",
+  "torino": "gelo",
+  "bologna": "gelo",
+  "sampdoria": "gelo",
+  "genoa": "gelo",
+  "udinese": "gelo",
+  "parma": "gelo",
+  "sassuolo": "gelo",
+  "lille": "gelo",
+  "nice": "gelo",
+  "lens": "gelo",
+  "rennes": "gelo",
+  "bordeaux": "gelo",
+  "saint etienne": "gelo",
+  "nantes": "gelo",
+  "club brugge": "gelo",
+  "anderlecht": "gelo",
+  "standard liege": "gelo",
+  "genk": "gelo",
+  "az alkmaar": "gelo",
+  "twente": "gelo",
+  "braga": "gelo",
+  "besiktas": "gelo",
+  "trabzonspor": "gelo",
+  "olympiacos": "gelo",
+  "panathinaikos": "gelo",
+  "aek athens": "gelo",
+  "dynamo kyiv": "gelo",
+  "zenit saint petersburg": "gelo",
+  "spartak moscow": "gelo",
+  "cska moscow": "gelo",
+  "salzburg": "gelo",
+  "rapid vienna": "gelo",
+  "young boys": "gelo",
+  "basel": "gelo",
+  "copenhagen": "gelo",
+  "malmo": "gelo",
+  "rosenborg": "gelo",
+  "dinamo zagreb": "gelo",
+  "hajduk split": "gelo",
+  "partizan": "gelo",
+  "steaua bucharest": "gelo",
+  "legia warsaw": "gelo",
+  "sparta prague": "gelo",
+  "slavia prague": "gelo",
+  "ferencvaros": "gelo",
+  "hearts": "gelo",
+  "aberdeen": "gelo",
+  "hibernian": "gelo",
+  "cristiano ronaldo": "alex",
+  "lionel messi": "alex",
+  "kylian mbappe": "meelad",
+  "erling haaland": "meelad",
+  "neymar": "meelad",
+  "pele": "meelad",
+  "harry kane": "meelad",
+  "robert lewandowski": "niall",
+  "mohamed salah": "niall",
+  "karim benzema": "meelad",
+  "luis suarez": "niall",
+  "zlatan ibrahimovic": "niall",
+  "thierry henry": "niall",
+  "wayne rooney": "niall",
+  "ronaldo nazario": "niall",
+  "diego maradona": "niall",
+  "sergio aguero": "niall",
+  "vinicius junior": "niall",
+  "ronaldinho": "meelad",
+  "didier drogba": "ryan",
+  "alan shearer": "ryan",
+  "romario": "ryan",
+  "gabriel batistuta": "ryan",
+  "raul": "ryan",
+  "eusebio": "ryan",
+  "johan cruyff": "ryan",
+  "marco van basten": "ryan",
+  "ruud van nistelrooy": "ryan",
+  "andriy shevchenko": "ryan",
+  "fernando torres": "ryan",
+  "david villa": "ryan",
+  "samuel etoo": "ryan",
+  "antoine griezmann": "ryan",
+  "lautaro martinez": "ryan",
+  "victor osimhen": "ryan",
+  "son heung min": "ryan",
+  "sadio mane": "ryan",
+  "raheem sterling": "ryan",
+  "marcus rashford": "ryan",
+  "jamie vardy": "ryan",
+  "bukayo saka": "ryan",
+  "julian alvarez": "ryan",
+  "lamine yamal": "ryan",
+  "robin van persie": "ryan",
+  "edinson cavani": "ryan",
+  "gareth bale": "ryan",
+  "arjen robben": "ryan",
+  "franck ribery": "ryan",
+  "romelu lukaku": "ryan",
+  "darwin nunez": "ryan",
+  "ousmane dembele": "niall",
+  "rafael leao": "ryan",
+  "jonathan david": "ryan",
+  "cyle larin": "ryan",
+  "alphonso davies": "ryan",
+  "gerd muller": "triston",
+  "ferenc puskas": "gelo",
+  "alfredo di stefano": "gelo",
+  "just fontaine": "gelo",
+  "paolo rossi": "gelo",
+  "roberto baggio": "ryan",
+  "hristo stoichkov": "ryan",
+  "george weah": "ryan",
+  "jurgen klinsmann": "gelo",
+  "gary lineker": "gelo",
+  "ian rush": "gelo",
+  "kenny dalglish": "gelo",
+  "andy cole": "gelo",
+  "dwight yorke": "gelo",
+  "robbie fowler": "gelo",
+  "michael owen": "niall",
+  "hernan crespo": "gelo",
+  "filippo inzaghi": "gelo",
+  "christian vieri": "gelo",
+  "alessandro del piero": "gelo",
+  "francesco totti": "gelo",
+  "miroslav klose": "gelo",
+  "thomas muller": "gelo",
+  "mario gomez": "gelo",
+  "diego forlan": "gelo",
+  "diego costa": "gelo",
+  "alvaro morata": "gelo",
+  "olivier giroud": "gelo",
+  "alexandre lacazette": "gelo",
+  "pierre emerick aubameyang": "gelo",
+  "ciro immobile": "gelo",
+  "mauro icardi": "gelo",
+  "dusan vlahovic": "gelo",
+  "paulo dybala": "gelo",
+  "angel di maria": "gelo",
+  "gonzalo higuain": "gelo",
+  "carlos tevez": "gelo",
+  "radamel falcao": "gelo",
+  "jackson martinez": "gelo",
+  "roberto firmino": "gelo",
+  "gabriel jesus": "gelo",
+  "richarlison": "gelo",
+  "rodrygo": "gelo",
+  "endrick": "gelo",
+  "cole palmer": "gelo",
+  "ollie watkins": "gelo",
+  "alexander isak": "gelo",
+  "dominic solanke": "gelo",
+  "ivan toney": "gelo",
+  "callum wilson": "gelo",
+  "danny welbeck": "gelo",
+  "jermain defoe": "gelo",
+  "peter crouch": "gelo",
+  "emile heskey": "gelo",
+  "teddy sheringham": "gelo",
+  "les ferdinand": "gelo",
+  "viktor gyokeres": "gelo",
+  "benjamin sesko": "gelo",
+  "rasmus hojlund": "gelo",
+  "khvicha kvaratskhelia": "gelo",
+  "bryan mbeumo": "gelo",
+  "antoine semenyo": "gelo",
+  "hugo ekitike": "gelo",
+  "patrik schick": "gelo",
+  "jhon duran": "gelo",
+  "nicolas jackson": "gelo",
+  "christian pulisic": "gelo",
+  "manuel neuer": "alex",
+  "gianluigi buffon": "alex",
+  "iker casillas": "meelad",
+  "thibaut courtois": "meelad",
+  "alisson becker": "meelad",
+  "peter schmeichel": "meelad",
+  "petr cech": "niall",
+  "edwin van der sar": "niall",
+  "david de gea": "niall",
+  "ederson": "niall",
+  "emiliano martinez": "niall",
+  "jan oblak": "niall",
+  "marc andre ter stegen": "niall",
+  "hugo lloris": "niall",
+  "oliver kahn": "niall",
+  "lev yashin": "niall",
+  "gianluigi donnarumma": "ryan",
+  "mike maignan": "ryan",
+  "andre onana": "ryan",
+  "keylor navas": "ryan",
+  "wojciech szczesny": "ryan",
+  "kasper schmeichel": "ryan",
+  "jordan pickford": "ryan",
+  "aaron ramsdale": "ryan",
+  "david raya": "ryan",
+  "nick pope": "ryan",
+  "joe hart": "ryan",
+  "david seaman": "ryan",
+  "tim howard": "ryan",
+  "brad friedel": "ryan",
+  "shay given": "ryan",
+  "victor valdes": "ryan",
+  "pepe reina": "ryan",
+  "jens lehmann": "ryan",
+  "fabien barthez": "ryan",
+  "dino zoff": "ryan",
+  "gordon banks": "ryan",
+  "milan borjan": "ryan",
+  "maxime crepeau": "ryan",
+  "yassine bounou": "ryan",
+  "guillermo ochoa": "ryan",
+  "rene higuita": "triston",
+  "peter shilton": "gelo",
+  "pat jennings": "gelo",
+  "neville southall": "gelo",
+  "ray clemence": "gelo",
+  "bruce grobbelaar": "gelo",
+  "jorge campos": "gelo",
+  "jose luis chilavert": "gelo",
+  "claudio taffarel": "gelo",
+  "andoni zubizarreta": "gelo",
+  "santiago canizares": "gelo",
+  "walter zenga": "gelo",
+  "angelo peruzzi": "gelo",
+  "francesco toldo": "gelo",
+  "sebastian frey": "gelo",
+  "julio cesar": "gelo",
+  "dida": "gelo",
+  "rui patricio": "gelo",
+  "diego lopez": "gelo",
+  "sergio romero": "gelo",
+  "willy caballero": "gelo",
+  "bernd leno": "gelo",
+  "robert sanchez": "gelo",
+  "guglielmo vicario": "gelo",
+  "bart verbruggen": "gelo",
+  "diogo costa": "gelo",
+  "gregor kobel": "gelo",
+  "yann sommer": "gelo",
+  "kevin trapp": "gelo",
+  "alphonse areola": "gelo",
+  "brice samba": "gelo",
+  "lucas chevalier": "gelo",
+  "matt turner": "gelo",
+  "zack steffen": "gelo",
+  "kasey keller": "gelo",
+  "craig forrest": "gelo",
+  "lars hirschfeld": "gelo",
+  "dayne st clair": "gelo",
+  "unai simon": "gelo",
+  "kepa arrizabalaga": "gelo",
+  "andriy lunin": "gelo",
+  "rui silva": "gelo",
+  "mark flekken": "gelo",
+  "joan garcia": "gelo",
+  "kevin de bruyne": "alex",
+  "luka modric": "alex",
+  "zinedine zidane": "meelad",
+  "andres iniesta": "meelad",
+  "xavi": "meelad",
+  "steven gerrard": "meelad",
+  "jude bellingham": "meelad",
+  "david beckham": "meelad",
+  "frank lampard": "niall",
+  "paul scholes": "niall",
+  "toni kroos": "niall",
+  "andrea pirlo": "niall",
+  "sergio busquets": "niall",
+  "paul pogba": "niall",
+  "ngolo kante": "niall",
+  "bruno fernandes": "niall",
+  "rodri": "niall",
+  "pedri": "niall",
+  "kaka": "meelad",
+  "martin odegaard": "niall",
+  "declan rice": "niall",
+  "casemiro": "niall",
+  "roy keane": "ryan",
+  "patrick vieira": "ryan",
+  "claude makelele": "ryan",
+  "clarence seedorf": "ryan",
+  "michael ballack": "ryan",
+  "bastian schweinsteiger": "ryan",
+  "mesut ozil": "ryan",
+  "cesc fabregas": "ryan",
+  "david silva": "ryan",
+  "yaya toure": "ryan",
+  "ivan rakitic": "ryan",
+  "thiago alcantara": "ryan",
+  "frenkie de jong": "ryan",
+  "federico valverde": "ryan",
+  "eduardo camavinga": "ryan",
+  "aurelien tchouameni": "ryan",
+  "gavi": "ryan",
+  "jamal musiala": "ryan",
+  "florian wirtz": "ryan",
+  "phil foden": "ryan",
+  "bernardo silva": "ryan",
+  "mason mount": "ryan",
+  "alexis mac allister": "ryan",
+  "dominik szoboszlai": "ryan",
+  "enzo fernandez": "ryan",
+  "moises caicedo": "ryan",
+  "bruno guimaraes": "ryan",
+  "joshua kimmich": "ryan",
+  "leon goretzka": "ryan",
+  "ilkay gundogan": "ryan",
+  "jordan henderson": "ryan",
+  "james milner": "ryan",
+  "stephen eustaquio": "ryan",
+  "atiba hutchinson": "ryan",
+  "ismael kone": "ryan",
+  "juan roman riquelme": "triston",
+  "lothar matthaus": "ryan",
+  "michel platini": "ryan",
+  "ruud gullit": "ryan",
+  "frank rijkaard": "gelo",
+  "michael laudrup": "gelo",
+  "gheorghe hagi": "gelo",
+  "enzo scifo": "gelo",
+  "pavel nedved": "niall",
+  "juan sebastian veron": "gelo",
+  "gaizka mendieta": "gelo",
+  "rui costa": "gelo",
+  "luis figo": "niall",
+  "deco": "gelo",
+  "edgar davids": "gelo",
+  "wesley sneijder": "gelo",
+  "rafael van der vaart": "gelo",
+  "xabi alonso": "gelo",
+  "javier mascherano": "gelo",
+  "gennaro gattuso": "gelo",
+  "daniele de rossi": "gelo",
+  "claudio marchisio": "gelo",
+  "arturo vidal": "gelo",
+  "marco verratti": "gelo",
+  "jorginho": "gelo",
+  "marcelo brozovic": "gelo",
+  "nicolo barella": "gelo",
+  "hakan calhanoglu": "gelo",
+  "sandro tonali": "gelo",
+  "granit xhaka": "gelo",
+  "thomas partey": "gelo",
+  "fabinho": "gelo",
+  "georginio wijnaldum": "gelo",
+  "christian eriksen": "gelo",
+  "dele alli": "gelo",
+  "ross barkley": "gelo",
+  "jack wilshere": "gelo",
+  "aaron ramsey": "gelo",
+  "michael carrick": "gelo",
+  "darren fletcher": "gelo",
+  "owen hargreaves": "gelo",
+  "ryan giggs": "gelo",
+  "paul gascoigne": "gelo",
+  "glenn hoddle": "gelo",
+  "bryan robson": "gelo",
+  "mateo kovacic": "gelo",
+  "marcel sabitzer": "gelo",
+  "youri tielemans": "gelo",
+  "joao palhinha": "gelo",
+  "vitinha": "gelo",
+  "joao neves": "gelo",
+  "warren zaire emery": "gelo",
+  "kobbie mainoo": "gelo",
+  "adam wharton": "gelo",
+  "morgan gibbs white": "gelo",
+  "james maddison": "gelo",
+  "eberechi eze": "gelo",
+  "fabio cannavaro": "niall",
+  "rivaldo": "niall",
+  "franz beckenbauer": "ryan",
+  "aitana bonmati": "triston",
+  "bobby charlton": "gelo",
+  "denis law": "gelo",
+  "george best": "gelo",
+  "stanley matthews": "gelo",
+  "kevin keegan": "gelo",
+  "karl heinz rummenigge": "gelo",
+  "igor belanov": "gelo",
+  "jean pierre papin": "gelo",
+  "matthias sammer": "gelo",
+  "oleg blokhin": "gelo",
+  "allan simonsen": "gelo",
+  "florian albert": "gelo",
+  "omar sivori": "gelo",
+  "raymond kopa": "gelo",
+  "josef masopust": "gelo",
+  "luis suarez miramontes": "gelo",
+  "alexia putellas": "gelo"
+ },
+ "aliases": {
+  "manchester united": [
+   "Man United",
+   "Man Utd"
+  ],
+  "manchester city": [
+   "Man City"
+  ],
+  "tottenham hotspur": [
+   "Tottenham",
+   "Spurs"
+  ],
+  "newcastle united": [
+   "Newcastle"
+  ],
+  "aston villa": [
+   "Villa"
+  ],
+  "west ham united": [
+   "West Ham"
+  ],
+  "leicester city": [
+   "Leicester"
+  ],
+  "brighton and hove albion": [
+   "Brighton"
+  ],
+  "wolverhampton wanderers": [
+   "Wolves"
+  ],
+  "crystal palace": [
+   "Palace"
+  ],
+  "nottingham forest": [
+   "Forest"
+  ],
+  "leeds united": [
+   "Leeds"
+  ],
+  "bournemouth": [
+   "AFC Bournemouth"
+  ],
+  "ipswich town": [
+   "Ipswich"
+  ],
+  "norwich city": [
+   "Norwich"
+  ],
+  "luton town": [
+   "Luton"
+  ],
+  "blackburn rovers": [
+   "Blackburn"
+  ],
+  "swansea city": [
+   "Swansea"
+  ],
+  "west bromwich albion": [
+   "West Brom"
+  ],
+  "stoke city": [
+   "Stoke"
+  ],
+  "middlesbrough": [
+   "Boro"
+  ],
+  "bolton wanderers": [
+   "Bolton"
+  ],
+  "wigan athletic": [
+   "Wigan"
+  ],
+  "hull city": [
+   "Hull"
+  ],
+  "cardiff city": [
+   "Cardiff"
+  ],
+  "huddersfield town": [
+   "Huddersfield"
+  ],
+  "queens park rangers": [
+   "QPR"
+  ],
+  "portsmouth": [
+   "Pompey"
+  ],
+  "derby county": [
+   "Derby"
+  ],
+  "charlton athletic": [
+   "Charlton"
+  ],
+  "coventry city": [
+   "Coventry"
+  ],
+  "barcelona": [
+   "Barca",
+   "FC Barcelona"
+  ],
+  "bayern munich": [
+   "Bayern"
+  ],
+  "paris saint germain": [
+   "PSG"
+  ],
+  "juventus": [
+   "Juve"
+  ],
+  "ac milan": [
+   "Milan"
+  ],
+  "inter milan": [
+   "Inter",
+   "Internazionale"
+  ],
+  "borussia dortmund": [
+   "Dortmund",
+   "BVB"
+  ],
+  "atletico madrid": [
+   "Atletico"
+  ],
+  "as roma": [
+   "Roma"
+  ],
+  "porto": [
+   "FC Porto"
+  ],
+  "sporting lisbon": [
+   "Sporting CP"
+  ],
+  "athletic bilbao": [
+   "Athletic Club"
+  ],
+  "bayer leverkusen": [
+   "Leverkusen"
+  ],
+  "rb leipzig": [
+   "Leipzig"
+  ],
+  "marseille": [
+   "Olympique de Marseille",
+   "OM"
+  ],
+  "lyon": [
+   "Olympique Lyonnais"
+  ],
+  "monaco": [
+   "AS Monaco"
+  ],
+  "psv eindhoven": [
+   "PSV"
+  ],
+  "shakhtar donetsk": [
+   "Shakhtar"
+  ],
+  "red star belgrade": [
+   "Crvena Zvezda"
+  ],
+  "real betis": [
+   "Betis"
+  ],
+  "deportivo la coruna": [
+   "Deportivo"
+  ],
+  "schalke 04": [
+   "Schalke"
+  ],
+  "borussia monchengladbach": [
+   "Gladbach"
+  ],
+  "eintracht frankfurt": [
+   "Frankfurt"
+  ],
+  "vfb stuttgart": [
+   "Stuttgart"
+  ],
+  "werder bremen": [
+   "Bremen"
+  ],
+  "hamburg": [
+   "Hamburger SV"
+  ],
+  "hertha berlin": [
+   "Hertha"
+  ],
+  "nice": [
+   "OGC Nice"
+  ],
+  "az alkmaar": [
+   "AZ"
+  ],
+  "zenit saint petersburg": [
+   "Zenit"
+  ],
+  "salzburg": [
+   "Red Bull Salzburg"
+  ],
+  "copenhagen": [
+   "FC Copenhagen"
+  ],
+  "steaua bucharest": [
+   "FCSB"
+  ],
+  "cristiano ronaldo": [
+   "Ronaldo",
+   "CR7"
+  ],
+  "lionel messi": [
+   "Messi"
+  ],
+  "kylian mbappe": [
+   "Mbappe"
+  ],
+  "erling haaland": [
+   "Haaland"
+  ],
+  "harry kane": [
+   "Kane"
+  ],
+  "robert lewandowski": [
+   "Lewandowski"
+  ],
+  "mohamed salah": [
+   "Salah",
+   "Mo Salah"
+  ],
+  "karim benzema": [
+   "Benzema"
+  ],
+  "luis suarez": [
+   "Suarez"
+  ],
+  "zlatan ibrahimovic": [
+   "Zlatan"
+  ],
+  "thierry henry": [
+   "Henry"
+  ],
+  "wayne rooney": [
+   "Rooney"
+  ],
+  "ronaldo nazario": [
+   "R9",
+   "Ronaldo Brazil"
+  ],
+  "diego maradona": [
+   "Maradona"
+  ],
+  "sergio aguero": [
+   "Aguero",
+   "Kun"
+  ],
+  "vinicius junior": [
+   "Vinicius",
+   "Vini Jr"
+  ],
+  "didier drogba": [
+   "Drogba"
+  ],
+  "alan shearer": [
+   "Shearer"
+  ],
+  "gabriel batistuta": [
+   "Batistuta"
+  ],
+  "johan cruyff": [
+   "Cruyff"
+  ],
+  "marco van basten": [
+   "Van Basten"
+  ],
+  "ruud van nistelrooy": [
+   "Van Nistelrooy"
+  ],
+  "andriy shevchenko": [
+   "Shevchenko"
+  ],
+  "fernando torres": [
+   "Torres"
+  ],
+  "samuel etoo": [
+   "Etoo"
+  ],
+  "antoine griezmann": [
+   "Griezmann"
+  ],
+  "lautaro martinez": [
+   "Lautaro"
+  ],
+  "victor osimhen": [
+   "Osimhen"
+  ],
+  "son heung min": [
+   "Son"
+  ],
+  "sadio mane": [
+   "Mane"
+  ],
+  "raheem sterling": [
+   "Sterling"
+  ],
+  "marcus rashford": [
+   "Rashford"
+  ],
+  "jamie vardy": [
+   "Vardy"
+  ],
+  "bukayo saka": [
+   "Saka"
+  ],
+  "lamine yamal": [
+   "Yamal"
+  ],
+  "robin van persie": [
+   "RVP"
+  ],
+  "edinson cavani": [
+   "Cavani"
+  ],
+  "gareth bale": [
+   "Bale"
+  ],
+  "arjen robben": [
+   "Robben"
+  ],
+  "franck ribery": [
+   "Ribery"
+  ],
+  "romelu lukaku": [
+   "Lukaku"
+  ],
+  "ousmane dembele": [
+   "Dembele"
+  ],
+  "jonathan david": [
+   "Jonny David"
+  ],
+  "gerd muller": [
+   "Gerd Mueller"
+  ],
+  "ferenc puskas": [
+   "Puskas"
+  ],
+  "alfredo di stefano": [
+   "Di Stefano"
+  ],
+  "roberto baggio": [
+   "Baggio"
+  ],
+  "hristo stoichkov": [
+   "Stoichkov"
+  ],
+  "george weah": [
+   "Weah"
+  ],
+  "jurgen klinsmann": [
+   "Klinsmann"
+  ],
+  "gary lineker": [
+   "Lineker"
+  ],
+  "kenny dalglish": [
+   "Dalglish"
+  ],
+  "michael owen": [
+   "Owen"
+  ],
+  "hernan crespo": [
+   "Crespo"
+  ],
+  "filippo inzaghi": [
+   "Pippo Inzaghi"
+  ],
+  "christian vieri": [
+   "Vieri"
+  ],
+  "alessandro del piero": [
+   "Del Piero"
+  ],
+  "francesco totti": [
+   "Totti"
+  ],
+  "miroslav klose": [
+   "Klose"
+  ],
+  "thomas muller": [
+   "Thomas Mueller"
+  ],
+  "diego forlan": [
+   "Forlan"
+  ],
+  "alvaro morata": [
+   "Morata"
+  ],
+  "olivier giroud": [
+   "Giroud"
+  ],
+  "pierre emerick aubameyang": [
+   "Aubameyang"
+  ],
+  "paulo dybala": [
+   "Dybala"
+  ],
+  "angel di maria": [
+   "Di Maria"
+  ],
+  "gonzalo higuain": [
+   "Higuain"
+  ],
+  "carlos tevez": [
+   "Tevez"
+  ],
+  "radamel falcao": [
+   "Falcao"
+  ],
+  "roberto firmino": [
+   "Firmino"
+  ],
+  "cole palmer": [
+   "Palmer"
+  ],
+  "alexander isak": [
+   "Isak"
+  ],
+  "peter crouch": [
+   "Crouch"
+  ],
+  "viktor gyokeres": [
+   "Gyokeres"
+  ],
+  "khvicha kvaratskhelia": [
+   "Kvara"
+  ],
+  "christian pulisic": [
+   "Pulisic"
+  ],
+  "manuel neuer": [
+   "Neuer"
+  ],
+  "gianluigi buffon": [
+   "Buffon"
+  ],
+  "iker casillas": [
+   "Casillas"
+  ],
+  "thibaut courtois": [
+   "Courtois"
+  ],
+  "alisson becker": [
+   "Alisson"
+  ],
+  "peter schmeichel": [
+   "Schmeichel"
+  ],
+  "petr cech": [
+   "Cech"
+  ],
+  "edwin van der sar": [
+   "Van der Sar"
+  ],
+  "david de gea": [
+   "De Gea"
+  ],
+  "emiliano martinez": [
+   "Dibu Martinez",
+   "Emi Martinez"
+  ],
+  "jan oblak": [
+   "Oblak"
+  ],
+  "marc andre ter stegen": [
+   "Ter Stegen"
+  ],
+  "hugo lloris": [
+   "Lloris"
+  ],
+  "oliver kahn": [
+   "Kahn"
+  ],
+  "lev yashin": [
+   "Yashin"
+  ],
+  "gianluigi donnarumma": [
+   "Donnarumma"
+  ],
+  "mike maignan": [
+   "Maignan"
+  ],
+  "andre onana": [
+   "Onana"
+  ],
+  "keylor navas": [
+   "Navas"
+  ],
+  "wojciech szczesny": [
+   "Szczesny"
+  ],
+  "jordan pickford": [
+   "Pickford"
+  ],
+  "aaron ramsdale": [
+   "Ramsdale"
+  ],
+  "david raya": [
+   "Raya"
+  ],
+  "david seaman": [
+   "Seaman"
+  ],
+  "tim howard": [
+   "Howard"
+  ],
+  "victor valdes": [
+   "Valdes"
+  ],
+  "pepe reina": [
+   "Reina"
+  ],
+  "jens lehmann": [
+   "Lehmann"
+  ],
+  "fabien barthez": [
+   "Barthez"
+  ],
+  "dino zoff": [
+   "Zoff"
+  ],
+  "gordon banks": [
+   "Banks"
+  ],
+  "milan borjan": [
+   "Borjan"
+  ],
+  "yassine bounou": [
+   "Bono"
+  ],
+  "guillermo ochoa": [
+   "Memo Ochoa"
+  ],
+  "rene higuita": [
+   "Higuita"
+  ],
+  "peter shilton": [
+   "Shilton"
+  ],
+  "neville southall": [
+   "Southall"
+  ],
+  "bruce grobbelaar": [
+   "Grobbelaar"
+  ],
+  "jorge campos": [
+   "Campos"
+  ],
+  "jose luis chilavert": [
+   "Chilavert"
+  ],
+  "claudio taffarel": [
+   "Taffarel"
+  ],
+  "andoni zubizarreta": [
+   "Zubizarreta"
+  ],
+  "bernd leno": [
+   "Leno"
+  ],
+  "guglielmo vicario": [
+   "Vicario"
+  ],
+  "gregor kobel": [
+   "Kobel"
+  ],
+  "yann sommer": [
+   "Sommer"
+  ],
+  "kepa arrizabalaga": [
+   "Kepa"
+  ],
+  "kevin de bruyne": [
+   "De Bruyne",
+   "KDB"
+  ],
+  "luka modric": [
+   "Modric"
+  ],
+  "zinedine zidane": [
+   "Zidane",
+   "Zizou"
+  ],
+  "andres iniesta": [
+   "Iniesta"
+  ],
+  "xavi": [
+   "Xavi Hernandez"
+  ],
+  "steven gerrard": [
+   "Gerrard"
+  ],
+  "jude bellingham": [
+   "Bellingham"
+  ],
+  "david beckham": [
+   "Beckham"
+  ],
+  "frank lampard": [
+   "Lampard"
+  ],
+  "paul scholes": [
+   "Scholes"
+  ],
+  "toni kroos": [
+   "Kroos"
+  ],
+  "andrea pirlo": [
+   "Pirlo"
+  ],
+  "sergio busquets": [
+   "Busquets"
+  ],
+  "paul pogba": [
+   "Pogba"
+  ],
+  "ngolo kante": [
+   "Kante"
+  ],
+  "bruno fernandes": [
+   "Bruno"
+  ],
+  "martin odegaard": [
+   "Odegaard"
+  ],
+  "declan rice": [
+   "Rice"
+  ],
+  "roy keane": [
+   "Keane"
+  ],
+  "patrick vieira": [
+   "Vieira"
+  ],
+  "claude makelele": [
+   "Makelele"
+  ],
+  "clarence seedorf": [
+   "Seedorf"
+  ],
+  "michael ballack": [
+   "Ballack"
+  ],
+  "bastian schweinsteiger": [
+   "Schweinsteiger"
+  ],
+  "mesut ozil": [
+   "Ozil"
+  ],
+  "cesc fabregas": [
+   "Fabregas"
+  ],
+  "yaya toure": [
+   "Toure"
+  ],
+  "ivan rakitic": [
+   "Rakitic"
+  ],
+  "thiago alcantara": [
+   "Thiago"
+  ],
+  "frenkie de jong": [
+   "De Jong"
+  ],
+  "federico valverde": [
+   "Valverde"
+  ],
+  "eduardo camavinga": [
+   "Camavinga"
+  ],
+  "aurelien tchouameni": [
+   "Tchouameni"
+  ],
+  "jamal musiala": [
+   "Musiala"
+  ],
+  "florian wirtz": [
+   "Wirtz"
+  ],
+  "phil foden": [
+   "Foden"
+  ],
+  "mason mount": [
+   "Mount"
+  ],
+  "alexis mac allister": [
+   "Mac Allister"
+  ],
+  "dominik szoboszlai": [
+   "Szoboszlai"
+  ],
+  "enzo fernandez": [
+   "Enzo"
+  ],
+  "moises caicedo": [
+   "Caicedo"
+  ],
+  "joshua kimmich": [
+   "Kimmich"
+  ],
+  "ilkay gundogan": [
+   "Gundogan"
+  ],
+  "jordan henderson": [
+   "Henderson"
+  ],
+  "james milner": [
+   "Milner"
+  ],
+  "juan roman riquelme": [
+   "Riquelme"
+  ],
+  "lothar matthaus": [
+   "Matthaus"
+  ],
+  "michel platini": [
+   "Platini"
+  ],
+  "ruud gullit": [
+   "Gullit"
+  ],
+  "frank rijkaard": [
+   "Rijkaard"
+  ],
+  "michael laudrup": [
+   "Laudrup"
+  ],
+  "gheorghe hagi": [
+   "Hagi"
+  ],
+  "pavel nedved": [
+   "Nedved"
+  ],
+  "juan sebastian veron": [
+   "Veron"
+  ],
+  "luis figo": [
+   "Figo"
+  ],
+  "edgar davids": [
+   "Davids"
+  ],
+  "wesley sneijder": [
+   "Sneijder"
+  ],
+  "xabi alonso": [
+   "Alonso"
+  ],
+  "javier mascherano": [
+   "Mascherano"
+  ],
+  "gennaro gattuso": [
+   "Gattuso"
+  ],
+  "daniele de rossi": [
+   "De Rossi"
+  ],
+  "arturo vidal": [
+   "Vidal"
+  ],
+  "marco verratti": [
+   "Verratti"
+  ],
+  "nicolo barella": [
+   "Barella"
+  ],
+  "granit xhaka": [
+   "Xhaka"
+  ],
+  "christian eriksen": [
+   "Eriksen"
+  ],
+  "dele alli": [
+   "Dele"
+  ],
+  "jack wilshere": [
+   "Wilshere"
+  ],
+  "michael carrick": [
+   "Carrick"
+  ],
+  "ryan giggs": [
+   "Giggs"
+  ],
+  "paul gascoigne": [
+   "Gazza"
+  ],
+  "mateo kovacic": [
+   "Kovacic"
+  ],
+  "james maddison": [
+   "Maddison"
+  ],
+  "eberechi eze": [
+   "Eze"
+  ],
+  "fabio cannavaro": [
+   "Cannavaro"
+  ],
+  "franz beckenbauer": [
+   "Beckenbauer"
+  ],
+  "aitana bonmati": [
+   "Aitana"
+  ],
+  "kevin keegan": [
+   "Keegan"
+  ],
+  "karl heinz rummenigge": [
+   "Rummenigge"
+  ],
+  "jean pierre papin": [
+   "Papin"
+  ],
+  "matthias sammer": [
+   "Sammer"
+  ],
+  "alexia putellas": [
+   "Putellas"
+  ]
+ }
+}

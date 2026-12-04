@@ -1,0 +1,2401 @@
+[
+ {
+  "id": "space-planet-body",
+  "text": "Name a planet, dwarf planet or moon in our solar system",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Earth",
+    "tier": "alex"
+   },
+   {
+    "name": "Mars",
+    "tier": "alex"
+   },
+   {
+    "name": "Jupiter",
+    "tier": "alex"
+   },
+   {
+    "name": "Saturn",
+    "tier": "meelad"
+   },
+   {
+    "name": "Venus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mercury",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pluto",
+    "tier": "meelad"
+   },
+   {
+    "name": "The Moon",
+    "tier": "meelad",
+    "aliases": [
+     "Moon",
+     "Luna"
+    ]
+   },
+   {
+    "name": "Neptune",
+    "tier": "niall"
+   },
+   {
+    "name": "Uranus",
+    "tier": "niall"
+   },
+   {
+    "name": "Titan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Europa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Io",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ganymede",
+    "tier": "ryan"
+   },
+   {
+    "name": "Callisto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Phobos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Deimos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Charon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ceres",
+    "tier": "ryan"
+   },
+   {
+    "name": "Eris",
+    "tier": "ryan"
+   },
+   {
+    "name": "Triton",
+    "tier": "ryan"
+   },
+   {
+    "name": "Enceladus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Planet Nine",
+    "tier": "triston",
+    "aliases": [
+     "Planet X"
+    ]
+   },
+   {
+    "name": "Haumea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Makemake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sedna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quaoar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orcus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gonggong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mimas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tethys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dione",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iapetus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hyperion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phoebe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Janus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Epimetheus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atlas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prometheus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pandora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miranda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ariel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Umbriel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Titania",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oberon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Puck",
+    "tier": "gelo"
+   },
+   {
+    "name": "Proteus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nereid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Larissa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Galatea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Despina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thalassa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Naiad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hydra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kerberos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Styx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dysnomia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amalthea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Himalia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thebe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Metis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Adrastea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elara",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kepler-22b",
+    "tier": "gelo"
+   },
+   {
+    "name": "Proxima Centauri b",
+    "tier": "gelo",
+    "aliases": [
+     "Proxima b"
+    ]
+   },
+   {
+    "name": "TRAPPIST-1e",
+    "tier": "gelo"
+   },
+   {
+    "name": "51 Pegasi b",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gliese 581g",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vesta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pallas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hygiea",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Sun",
+   "Star",
+   "Galaxy",
+   "Milky Way",
+   "Asteroid"
+  ]
+ },
+ {
+  "id": "space-constellation",
+  "text": "Name a constellation (like Orion)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Big Dipper",
+    "tier": "alex",
+    "aliases": [
+     "Ursa Major",
+     "Great Bear"
+    ]
+   },
+   {
+    "name": "Orion",
+    "tier": "alex"
+   },
+   {
+    "name": "Little Dipper",
+    "tier": "meelad",
+    "aliases": [
+     "Ursa Minor",
+     "Little Bear"
+    ]
+   },
+   {
+    "name": "Cassiopeia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Leo",
+    "tier": "niall"
+   },
+   {
+    "name": "Scorpius",
+    "tier": "niall",
+    "aliases": [
+     "Scorpio",
+     "Scorpion"
+    ]
+   },
+   {
+    "name": "Gemini",
+    "tier": "niall"
+   },
+   {
+    "name": "Taurus",
+    "tier": "niall"
+   },
+   {
+    "name": "Aries",
+    "tier": "niall"
+   },
+   {
+    "name": "Pisces",
+    "tier": "niall"
+   },
+   {
+    "name": "Cancer",
+    "tier": "niall"
+   },
+   {
+    "name": "Virgo",
+    "tier": "niall"
+   },
+   {
+    "name": "Libra",
+    "tier": "niall"
+   },
+   {
+    "name": "Sagittarius",
+    "tier": "niall"
+   },
+   {
+    "name": "Capricornus",
+    "tier": "niall",
+    "aliases": [
+     "Capricorn"
+    ]
+   },
+   {
+    "name": "Aquarius",
+    "tier": "niall"
+   },
+   {
+    "name": "Draco",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pegasus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Andromeda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Perseus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cygnus",
+    "tier": "ryan",
+    "aliases": [
+     "Swan",
+     "Northern Cross"
+    ]
+   },
+   {
+    "name": "Lyra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hercules",
+    "tier": "ryan"
+   },
+   {
+    "name": "Canis Major",
+    "tier": "ryan",
+    "aliases": [
+     "Great Dog"
+    ]
+   },
+   {
+    "name": "Southern Cross",
+    "tier": "ryan",
+    "aliases": [
+     "Crux"
+    ]
+   },
+   {
+    "name": "Centaurus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aquila",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ophiuchus",
+    "tier": "triston"
+   },
+   {
+    "name": "Auriga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bootes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canis Minor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cepheus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cetus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Columba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corona Borealis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corona Australis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corvus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crater",
+    "tier": "gelo"
+   },
+   {
+    "name": "Delphinus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dorado",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eridanus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fornax",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hydra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hydrus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Indus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lacerta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leo Minor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lepus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lupus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lynx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mensa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Microscopium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monoceros",
+    "tier": "gelo"
+   },
+   {
+    "name": "Musca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Norma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Octans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pavo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phoenix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pictor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Piscis Austrinus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Puppis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pyxis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reticulum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sagitta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sculptor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scutum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Serpens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sextans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Telescopium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Triangulum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Triangulum Australe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tucana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vela",
+    "tier": "gelo"
+   },
+   {
+    "name": "Volans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vulpecula",
+    "tier": "gelo"
+   },
+   {
+    "name": "Antlia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ara",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caelum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Camelopardalis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chamaeleon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Circinus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coma Berenices",
+    "tier": "gelo"
+   },
+   {
+    "name": "Equuleus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horologium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canes Venatici",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pleiades",
+    "tier": "gelo",
+    "aliases": [
+     "Seven Sisters"
+    ]
+   },
+   {
+    "name": "Orion's Belt",
+    "tier": "gelo",
+    "aliases": [
+     "Orions Belt"
+    ]
+   }
+  ],
+  "reject": [
+   "Galaxy",
+   "Planet",
+   "Milky Way",
+   "Star sign"
+  ]
+ },
+ {
+  "id": "space-astronaut",
+  "text": "Name an astronaut (like Chris Hadfield)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Neil Armstrong",
+    "tier": "alex",
+    "aliases": [
+     "Armstrong"
+    ]
+   },
+   {
+    "name": "Buzz Aldrin",
+    "tier": "meelad",
+    "aliases": [
+     "Aldrin"
+    ]
+   },
+   {
+    "name": "Chris Hadfield",
+    "tier": "meelad",
+    "aliases": [
+     "Hadfield"
+    ]
+   },
+   {
+    "name": "Yuri Gagarin",
+    "tier": "niall",
+    "aliases": [
+     "Gagarin"
+    ]
+   },
+   {
+    "name": "Sally Ride",
+    "tier": "niall"
+   },
+   {
+    "name": "John Glenn",
+    "tier": "niall"
+   },
+   {
+    "name": "Michael Collins",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alan Shepard",
+    "tier": "ryan",
+    "aliases": [
+     "Shepard"
+    ]
+   },
+   {
+    "name": "Valentina Tereshkova",
+    "tier": "ryan",
+    "aliases": [
+     "Tereshkova"
+    ]
+   },
+   {
+    "name": "Jeremy Hansen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Roberta Bondar",
+    "tier": "ryan",
+    "aliases": [
+     "Bondar"
+    ]
+   },
+   {
+    "name": "Marc Garneau",
+    "tier": "ryan",
+    "aliases": [
+     "Garneau"
+    ]
+   },
+   {
+    "name": "Scott Kelly",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mark Kelly",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peggy Whitson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Christina Koch",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mae Jemison",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jim Lovell",
+    "tier": "ryan",
+    "aliases": [
+     "Lovell"
+    ]
+   },
+   {
+    "name": "Laika",
+    "tier": "triston"
+   },
+   {
+    "name": "Gus Grissom",
+    "tier": "gelo",
+    "aliases": [
+     "Grissom"
+    ]
+   },
+   {
+    "name": "Ed White",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roger Chaffee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gene Cernan",
+    "tier": "gelo",
+    "aliases": [
+     "Cernan"
+    ]
+   },
+   {
+    "name": "Harrison Schmitt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pete Conrad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alan Bean",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edgar Mitchell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dave Scott",
+    "tier": "gelo"
+   },
+   {
+    "name": "James Irwin",
+    "tier": "gelo"
+   },
+   {
+    "name": "John Young",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charlie Duke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frank Borman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bill Anders",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jack Swigert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fred Haise",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wally Schirra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scott Carpenter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gordon Cooper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deke Slayton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alexei Leonov",
+    "tier": "gelo",
+    "aliases": [
+     "Leonov"
+    ]
+   },
+   {
+    "name": "Sergei Krikalev",
+    "tier": "gelo"
+   },
+   {
+    "name": "Valeri Polyakov",
+    "tier": "gelo"
+   },
+   {
+    "name": "Judith Resnik",
+    "tier": "gelo"
+   },
+   {
+    "name": "Christa McAuliffe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ellison Onizuka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ronald McNair",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kalpana Chawla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ilan Ramon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eileen Collins",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guion Bluford",
+    "tier": "gelo"
+   },
+   {
+    "name": "Franklin Chang-Diaz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Story Musgrave",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chris Cassidy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Victor Glover",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reid Wiseman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Suni Williams",
+    "tier": "gelo",
+    "aliases": [
+     "Sunita Williams"
+    ]
+   },
+   {
+    "name": "Butch Wilmore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jessica Meir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tim Peake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samantha Cristoforetti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thomas Pesquet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alexander Gerst",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yang Liwei",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wang Yaping",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rakesh Sharma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Julie Payette",
+    "tier": "gelo"
+   },
+   {
+    "name": "David Saint-Jacques",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steve MacLean",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bob Thirsk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dave Williams",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jenni Sidey-Gibbons",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joshua Kutryk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jonny Kim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anousheh Ansari",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dennis Tito",
+    "tier": "gelo"
+   },
+   {
+    "name": "William Shatner",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wally Funk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ham the chimp",
+    "tier": "gelo",
+    "aliases": [
+     "Ham"
+    ]
+   },
+   {
+    "name": "Belka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Strelka",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Astronaut",
+   "Buzz Lightyear",
+   "Elon Musk",
+   "Jeff Bezos"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "space-mission",
+  "text": "Name a space mission, spacecraft or space station (like Apollo 11)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Apollo 11",
+    "tier": "alex",
+    "aliases": [
+     "Apollo"
+    ]
+   },
+   {
+    "name": "International Space Station",
+    "tier": "alex",
+    "aliases": [
+     "ISS"
+    ]
+   },
+   {
+    "name": "Hubble",
+    "tier": "meelad",
+    "aliases": [
+     "Hubble Space Telescope"
+    ]
+   },
+   {
+    "name": "Space Shuttle",
+    "tier": "meelad"
+   },
+   {
+    "name": "Artemis",
+    "tier": "meelad",
+    "aliases": [
+     "Artemis II"
+    ]
+   },
+   {
+    "name": "Voyager",
+    "tier": "niall",
+    "aliases": [
+     "Voyager 1",
+     "Voyager 2"
+    ]
+   },
+   {
+    "name": "Sputnik",
+    "tier": "niall"
+   },
+   {
+    "name": "James Webb",
+    "tier": "niall",
+    "aliases": [
+     "James Webb Space Telescope",
+     "JWST"
+    ]
+   },
+   {
+    "name": "Curiosity",
+    "tier": "niall"
+   },
+   {
+    "name": "Perseverance",
+    "tier": "niall"
+   },
+   {
+    "name": "Challenger",
+    "tier": "niall"
+   },
+   {
+    "name": "Apollo 13",
+    "tier": "niall"
+   },
+   {
+    "name": "Columbia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Discovery",
+    "tier": "ryan"
+   },
+   {
+    "name": "Atlantis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Endeavour",
+    "tier": "ryan",
+    "aliases": [
+     "Endeavor"
+    ]
+   },
+   {
+    "name": "Mir",
+    "tier": "ryan"
+   },
+   {
+    "name": "Skylab",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gemini",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mercury",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vostok",
+    "tier": "ryan"
+   },
+   {
+    "name": "Falcon 9",
+    "tier": "ryan"
+   },
+   {
+    "name": "Starship",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dragon",
+    "tier": "ryan",
+    "aliases": [
+     "Crew Dragon"
+    ]
+   },
+   {
+    "name": "Saturn V",
+    "tier": "ryan"
+   },
+   {
+    "name": "New Horizons",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cassini",
+    "tier": "ryan",
+    "aliases": [
+     "Cassini-Huygens"
+    ]
+   },
+   {
+    "name": "Juno",
+    "tier": "ryan"
+   },
+   {
+    "name": "Opportunity",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spirit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pathfinder",
+    "tier": "ryan",
+    "aliases": [
+     "Sojourner"
+    ]
+   },
+   {
+    "name": "Ingenuity",
+    "tier": "ryan"
+   },
+   {
+    "name": "Viking",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pioneer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Canadarm",
+    "tier": "triston"
+   },
+   {
+    "name": "Galileo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magellan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Messenger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dawn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rosetta",
+    "tier": "gelo",
+    "aliases": [
+     "Philae"
+    ]
+   },
+   {
+    "name": "Kepler",
+    "tier": "gelo"
+   },
+   {
+    "name": "TESS",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spitzer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chandra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Planck",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gaia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Euclid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Parker Solar Probe",
+    "tier": "gelo",
+    "aliases": [
+     "Parker"
+    ]
+   },
+   {
+    "name": "SOHO",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ulysses",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stardust",
+    "tier": "gelo"
+   },
+   {
+    "name": "Genesis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deep Impact",
+    "tier": "gelo"
+   },
+   {
+    "name": "OSIRIS-REx",
+    "tier": "gelo",
+    "aliases": [
+     "Osiris Rex"
+    ]
+   },
+   {
+    "name": "Hayabusa",
+    "tier": "gelo",
+    "aliases": [
+     "Hayabusa2"
+    ]
+   },
+   {
+    "name": "Lucy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Psyche",
+    "tier": "gelo"
+   },
+   {
+    "name": "DART",
+    "tier": "gelo"
+   },
+   {
+    "name": "Europa Clipper",
+    "tier": "gelo"
+   },
+   {
+    "name": "JUICE",
+    "tier": "gelo"
+   },
+   {
+    "name": "BepiColombo",
+    "tier": "gelo"
+   },
+   {
+    "name": "InSight",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phoenix",
+    "tier": "gelo"
+   },
+   {
+    "name": "MAVEN",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mars Reconnaissance Orbiter",
+    "tier": "gelo",
+    "aliases": [
+     "MRO"
+    ]
+   },
+   {
+    "name": "Mars Express",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mangalyaan",
+    "tier": "gelo",
+    "aliases": [
+     "Mars Orbiter Mission"
+    ]
+   },
+   {
+    "name": "Chandrayaan",
+    "tier": "gelo",
+    "aliases": [
+     "Chandrayaan-3"
+    ]
+   },
+   {
+    "name": "Chang'e",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yutu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tianwen-1",
+    "tier": "gelo",
+    "aliases": [
+     "Tianwen"
+    ]
+   },
+   {
+    "name": "Zhurong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tiangong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Salyut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Soyuz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vostok 1",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luna 9",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lunokhod",
+    "tier": "gelo"
+   },
+   {
+    "name": "Venera",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mariner",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ranger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Surveyor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lunar Orbiter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apollo 8",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apollo 1",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apollo 12",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apollo 17",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gemini 4",
+    "tier": "gelo"
+   },
+   {
+    "name": "Freedom 7",
+    "tier": "gelo"
+   },
+   {
+    "name": "Friendship 7",
+    "tier": "gelo"
+   },
+   {
+    "name": "Buran",
+    "tier": "gelo"
+   },
+   {
+    "name": "Energia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Starliner",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orion",
+    "tier": "gelo"
+   },
+   {
+    "name": "SLS",
+    "tier": "gelo",
+    "aliases": [
+     "Space Launch System"
+    ]
+   },
+   {
+    "name": "New Shepard",
+    "tier": "gelo"
+   },
+   {
+    "name": "New Glenn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Electron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ariane 5",
+    "tier": "gelo",
+    "aliases": [
+     "Ariane"
+    ]
+   },
+   {
+    "name": "Vega",
+    "tier": "gelo"
+   },
+   {
+    "name": "Proton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Long March",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atlas V",
+    "tier": "gelo"
+   },
+   {
+    "name": "Delta IV",
+    "tier": "gelo"
+   },
+   {
+    "name": "Titan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Redstone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jupiter-C",
+    "tier": "gelo"
+   },
+   {
+    "name": "Explorer 1",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vanguard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Telstar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Echo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Landsat",
+    "tier": "gelo"
+   },
+   {
+    "name": "GPS satellite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Starlink",
+    "tier": "gelo"
+   },
+   {
+    "name": "RADARSAT",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alouette",
+    "tier": "gelo",
+    "aliases": [
+     "Alouette 1"
+    ]
+   },
+   {
+    "name": "MOST",
+    "tier": "gelo"
+   },
+   {
+    "name": "NEOSSat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canadarm2",
+    "tier": "gelo",
+    "aliases": [
+     "Canadarm 2"
+    ]
+   },
+   {
+    "name": "Dextre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lunar Gateway",
+    "tier": "gelo",
+    "aliases": [
+     "Gateway"
+    ]
+   },
+   {
+    "name": "Axiom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Inspiration4",
+    "tier": "gelo"
+   },
+   {
+    "name": "Polaris Dawn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beresheet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Odysseus",
+    "tier": "gelo",
+    "aliases": [
+     "IM-1"
+    ]
+   },
+   {
+    "name": "Blue Ghost",
+    "tier": "gelo"
+   },
+   {
+    "name": "SLIM",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peregrine",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Star Trek",
+   "Millennium Falcon",
+   "Enterprise starship"
+  ]
+ },
+ {
+  "id": "space-zodiac",
+  "text": "Name a zodiac sign (Western or Chinese)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Leo",
+    "tier": "alex"
+   },
+   {
+    "name": "Scorpio",
+    "tier": "alex"
+   },
+   {
+    "name": "Aries",
+    "tier": "meelad"
+   },
+   {
+    "name": "Gemini",
+    "tier": "meelad"
+   },
+   {
+    "name": "Virgo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Libra",
+    "tier": "meelad"
+   },
+   {
+    "name": "Taurus",
+    "tier": "niall"
+   },
+   {
+    "name": "Cancer",
+    "tier": "niall"
+   },
+   {
+    "name": "Sagittarius",
+    "tier": "niall"
+   },
+   {
+    "name": "Capricorn",
+    "tier": "niall"
+   },
+   {
+    "name": "Aquarius",
+    "tier": "niall"
+   },
+   {
+    "name": "Pisces",
+    "tier": "niall"
+   },
+   {
+    "name": "Rat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ox",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tiger",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rabbit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dragon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Horse",
+    "tier": "ryan"
+   },
+   {
+    "name": "Goat",
+    "tier": "ryan",
+    "aliases": [
+     "Sheep",
+     "Ram"
+    ]
+   },
+   {
+    "name": "Monkey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rooster",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dog",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pig",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ophiuchus",
+    "tier": "triston"
+   },
+   {
+    "name": "Water Rabbit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fire Horse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wood Snake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Metal Dog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Earth Pig",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Horoscope",
+   "Zodiac"
+  ]
+ },
+ {
+  "id": "space-astronomer",
+  "text": "Name an astronomer or physicist (like Galileo)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Albert Einstein",
+    "tier": "alex",
+    "aliases": [
+     "Einstein"
+    ]
+   },
+   {
+    "name": "Isaac Newton",
+    "tier": "alex",
+    "aliases": [
+     "Newton"
+    ]
+   },
+   {
+    "name": "Galileo",
+    "tier": "meelad",
+    "aliases": [
+     "Galileo Galilei"
+    ]
+   },
+   {
+    "name": "Stephen Hawking",
+    "tier": "meelad",
+    "aliases": [
+     "Hawking"
+    ]
+   },
+   {
+    "name": "Carl Sagan",
+    "tier": "meelad",
+    "aliases": [
+     "Sagan"
+    ]
+   },
+   {
+    "name": "Nicolaus Copernicus",
+    "tier": "niall",
+    "aliases": [
+     "Copernicus"
+    ]
+   },
+   {
+    "name": "Johannes Kepler",
+    "tier": "niall",
+    "aliases": [
+     "Kepler"
+    ]
+   },
+   {
+    "name": "Edwin Hubble",
+    "tier": "niall",
+    "aliases": [
+     "Hubble"
+    ]
+   },
+   {
+    "name": "Neil deGrasse Tyson",
+    "tier": "niall",
+    "aliases": [
+     "Tyson"
+    ]
+   },
+   {
+    "name": "Marie Curie",
+    "tier": "niall",
+    "aliases": [
+     "Curie"
+    ]
+   },
+   {
+    "name": "Tycho Brahe",
+    "tier": "ryan",
+    "aliases": [
+     "Brahe"
+    ]
+   },
+   {
+    "name": "Ptolemy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aristarchus",
+    "tier": "ryan"
+   },
+   {
+    "name": "William Herschel",
+    "tier": "ryan",
+    "aliases": [
+     "Herschel"
+    ]
+   },
+   {
+    "name": "Caroline Herschel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Edmond Halley",
+    "tier": "ryan",
+    "aliases": [
+     "Halley"
+    ]
+   },
+   {
+    "name": "Richard Feynman",
+    "tier": "ryan",
+    "aliases": [
+     "Feynman"
+    ]
+   },
+   {
+    "name": "Niels Bohr",
+    "tier": "ryan",
+    "aliases": [
+     "Bohr"
+    ]
+   },
+   {
+    "name": "Max Planck",
+    "tier": "ryan",
+    "aliases": [
+     "Planck"
+    ]
+   },
+   {
+    "name": "Erwin Schrodinger",
+    "tier": "ryan",
+    "aliases": [
+     "Schrodinger"
+    ]
+   },
+   {
+    "name": "Werner Heisenberg",
+    "tier": "ryan",
+    "aliases": [
+     "Heisenberg"
+    ]
+   },
+   {
+    "name": "Enrico Fermi",
+    "tier": "ryan",
+    "aliases": [
+     "Fermi"
+    ]
+   },
+   {
+    "name": "Robert Oppenheimer",
+    "tier": "ryan",
+    "aliases": [
+     "Oppenheimer"
+    ]
+   },
+   {
+    "name": "Michio Kaku",
+    "tier": "ryan",
+    "aliases": [
+     "Kaku"
+    ]
+   },
+   {
+    "name": "Brian Cox",
+    "tier": "ryan"
+   },
+   {
+    "name": "Henrietta Swan Leavitt",
+    "tier": "triston",
+    "aliases": [
+     "Henrietta Leavitt"
+    ]
+   },
+   {
+    "name": "Hipparchus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eratosthenes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aryabhata",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ulugh Beg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Al-Battani",
+    "tier": "gelo"
+   },
+   {
+    "name": "Al-Sufi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Christiaan Huygens",
+    "tier": "gelo",
+    "aliases": [
+     "Huygens"
+    ]
+   },
+   {
+    "name": "Giovanni Cassini",
+    "tier": "gelo",
+    "aliases": [
+     "Cassini"
+    ]
+   },
+   {
+    "name": "Ole Romer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charles Messier",
+    "tier": "gelo",
+    "aliases": [
+     "Messier"
+    ]
+   },
+   {
+    "name": "Pierre-Simon Laplace",
+    "tier": "gelo",
+    "aliases": [
+     "Laplace"
+    ]
+   },
+   {
+    "name": "Urbain Le Verrier",
+    "tier": "gelo",
+    "aliases": [
+     "Le Verrier"
+    ]
+   },
+   {
+    "name": "John Couch Adams",
+    "tier": "gelo"
+   },
+   {
+    "name": "Annie Jump Cannon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cecilia Payne",
+    "tier": "gelo",
+    "aliases": [
+     "Cecilia Payne-Gaposchkin"
+    ]
+   },
+   {
+    "name": "Harlow Shapley",
+    "tier": "gelo",
+    "aliases": [
+     "Shapley"
+    ]
+   },
+   {
+    "name": "Fritz Zwicky",
+    "tier": "gelo",
+    "aliases": [
+     "Zwicky"
+    ]
+   },
+   {
+    "name": "Vera Rubin",
+    "tier": "gelo",
+    "aliases": [
+     "Rubin"
+    ]
+   },
+   {
+    "name": "Jocelyn Bell Burnell",
+    "tier": "gelo",
+    "aliases": [
+     "Bell Burnell"
+    ]
+   },
+   {
+    "name": "Subrahmanyan Chandrasekhar",
+    "tier": "gelo",
+    "aliases": [
+     "Chandrasekhar"
+    ]
+   },
+   {
+    "name": "Arthur Eddington",
+    "tier": "gelo",
+    "aliases": [
+     "Eddington"
+    ]
+   },
+   {
+    "name": "Georges Lemaitre",
+    "tier": "gelo",
+    "aliases": [
+     "Lemaitre"
+    ]
+   },
+   {
+    "name": "Fred Hoyle",
+    "tier": "gelo",
+    "aliases": [
+     "Hoyle"
+    ]
+   },
+   {
+    "name": "George Gamow",
+    "tier": "gelo",
+    "aliases": [
+     "Gamow"
+    ]
+   },
+   {
+    "name": "Clyde Tombaugh",
+    "tier": "gelo",
+    "aliases": [
+     "Tombaugh"
+    ]
+   },
+   {
+    "name": "Gerard Kuiper",
+    "tier": "gelo",
+    "aliases": [
+     "Kuiper"
+    ]
+   },
+   {
+    "name": "Jan Oort",
+    "tier": "gelo",
+    "aliases": [
+     "Oort"
+    ]
+   },
+   {
+    "name": "Frank Drake",
+    "tier": "gelo",
+    "aliases": [
+     "Drake"
+    ]
+   },
+   {
+    "name": "Kip Thorne",
+    "tier": "gelo",
+    "aliases": [
+     "Thorne"
+    ]
+   },
+   {
+    "name": "Roger Penrose",
+    "tier": "gelo",
+    "aliases": [
+     "Penrose"
+    ]
+   },
+   {
+    "name": "Andrea Ghez",
+    "tier": "gelo",
+    "aliases": [
+     "Ghez"
+    ]
+   },
+   {
+    "name": "Reinhard Genzel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saul Perlmutter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Adam Riess",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brian Schmidt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Michel Mayor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Didier Queloz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jim Peebles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paul Dirac",
+    "tier": "gelo",
+    "aliases": [
+     "Dirac"
+    ]
+   },
+   {
+    "name": "James Clerk Maxwell",
+    "tier": "gelo",
+    "aliases": [
+     "Maxwell"
+    ]
+   },
+   {
+    "name": "Michael Faraday",
+    "tier": "gelo",
+    "aliases": [
+     "Faraday"
+    ]
+   },
+   {
+    "name": "Ernest Rutherford",
+    "tier": "gelo",
+    "aliases": [
+     "Rutherford"
+    ]
+   },
+   {
+    "name": "J.J. Thomson",
+    "tier": "gelo",
+    "aliases": [
+     "JJ Thomson"
+    ]
+   },
+   {
+    "name": "Lise Meitner",
+    "tier": "gelo",
+    "aliases": [
+     "Meitner"
+    ]
+   },
+   {
+    "name": "Chien-Shiung Wu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Emmy Noether",
+    "tier": "gelo",
+    "aliases": [
+     "Noether"
+    ]
+   },
+   {
+    "name": "Peter Higgs",
+    "tier": "gelo",
+    "aliases": [
+     "Higgs"
+    ]
+   },
+   {
+    "name": "Murray Gell-Mann",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steven Weinberg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Abdus Salam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sheldon Glashow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hans Bethe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wolfgang Pauli",
+    "tier": "gelo",
+    "aliases": [
+     "Pauli"
+    ]
+   },
+   {
+    "name": "Louis de Broglie",
+    "tier": "gelo",
+    "aliases": [
+     "de Broglie"
+    ]
+   },
+   {
+    "name": "Max Born",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arthur Compton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lord Kelvin",
+    "tier": "gelo",
+    "aliases": [
+     "Kelvin"
+    ]
+   },
+   {
+    "name": "Ludwig Boltzmann",
+    "tier": "gelo",
+    "aliases": [
+     "Boltzmann"
+    ]
+   },
+   {
+    "name": "Hendrik Lorentz",
+    "tier": "gelo",
+    "aliases": [
+     "Lorentz"
+    ]
+   },
+   {
+    "name": "Henri Poincare",
+    "tier": "gelo",
+    "aliases": [
+     "Poincare"
+    ]
+   },
+   {
+    "name": "Donna Strickland",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arthur McDonald",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sara Seager",
+    "tier": "gelo"
+   },
+   {
+    "name": "Katie Bouman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jill Tarter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Patrick Moore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bill Nye",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hank Green",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Astrologer",
+   "Elon Musk"
+  ],
+  "surnames": true
+ }
+]

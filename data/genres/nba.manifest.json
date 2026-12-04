@@ -1,0 +1,1 @@
+{"prompts":[{"id":"nba-team","text":"Name an NBA team (any name it has had)","when":"all-time","chunk":"genres/nba/0.json","variants":[]},{"id":"nba-mvp","text":"Name an NBA MVP (regular season)","when":"all-time","chunk":"genres/nba/0.json","variants":[]}]}

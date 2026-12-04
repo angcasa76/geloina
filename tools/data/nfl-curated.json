@@ -1,0 +1,849 @@
+{
+ "tiers": {
+  "tom brady": "alex",
+  "patrick mahomes": "alex",
+  "peyton manning": "meelad",
+  "aaron rodgers": "meelad",
+  "josh allen": "meelad",
+  "joe burrow": "meelad",
+  "lamar jackson": "meelad",
+  "drew brees": "meelad",
+  "joe montana": "meelad",
+  "brett favre": "niall",
+  "dan marino": "niall",
+  "jalen hurts": "meelad",
+  "russell wilson": "meelad",
+  "eli manning": "meelad",
+  "ben roethlisberger": "niall",
+  "john elway": "meelad",
+  "c j stroud": "niall",
+  "jayden daniels": "niall",
+  "justin herbert": "niall",
+  "troy aikman": "niall",
+  "steve young": "niall",
+  "terry bradshaw": "niall",
+  "johnny unitas": "ryan",
+  "joe namath": "ryan",
+  "kurt warner": "niall",
+  "matt ryan": "ryan",
+  "philip rivers": "ryan",
+  "cam newton": "ryan",
+  "michael vick": "ryan",
+  "tony romo": "ryan",
+  "dak prescott": "ryan",
+  "kirk cousins": "ryan",
+  "jared goff": "ryan",
+  "matthew stafford": "niall",
+  "tua tagovailoa": "ryan",
+  "trevor lawrence": "ryan",
+  "kyler murray": "ryan",
+  "baker mayfield": "ryan",
+  "deshaun watson": "ryan",
+  "tim tebow": "ryan",
+  "joe flacco": "niall",
+  "drake maye": "ryan",
+  "caleb williams": "ryan",
+  "bo nix": "ryan",
+  "brock purdy": "ryan",
+  "jordan love": "ryan",
+  "doug flutie": "triston",
+  "bart starr": "ryan",
+  "fran tarkenton": "gelo",
+  "roger staubach": "ryan",
+  "ken stabler": "gelo",
+  "jim kelly": "gelo",
+  "warren moon": "gelo",
+  "randall cunningham": "gelo",
+  "boomer esiason": "gelo",
+  "steve mcnair": "gelo",
+  "donovan mcnabb": "gelo",
+  "daunte culpepper": "gelo",
+  "mark brunell": "gelo",
+  "rich gannon": "gelo",
+  "kerry collins": "gelo",
+  "matt hasselbeck": "gelo",
+  "carson palmer": "gelo",
+  "jay cutler": "gelo",
+  "andrew luck": "gelo",
+  "ryan fitzpatrick": "gelo",
+  "colin kaepernick": "gelo",
+  "robert griffin iii": "gelo",
+  "mac jones": "gelo",
+  "zach wilson": "gelo",
+  "daniel jones": "gelo",
+  "sam darnold": "ryan",
+  "geno smith": "gelo",
+  "justin fields": "gelo",
+  "anthony richardson": "gelo",
+  "bryce young": "gelo",
+  "mark sanchez": "gelo",
+  "nick foles": "niall",
+  "jameis winston": "gelo",
+  "marcus mariota": "gelo",
+  "derek carr": "gelo",
+  "teddy bridgewater": "gelo",
+  "sid luckman": "gelo",
+  "otto graham": "gelo",
+  "bob griese": "gelo",
+  "jim plunkett": "ryan",
+  "len dawson": "gelo",
+  "y a tittle": "gelo",
+  "sonny jurgensen": "gelo",
+  "dan fouts": "gelo",
+  "ken anderson": "gelo",
+  "phil simms": "ryan",
+  "joe theismann": "gelo",
+  "mark rypien": "gelo",
+  "doug williams": "triston",
+  "trent dilfer": "ryan",
+  "brad johnson": "ryan",
+  "jim mcmahon": "gelo",
+  "bernie kosar": "gelo",
+  "vinny testaverde": "gelo",
+  "drew bledsoe": "gelo",
+  "michael penix jr": "gelo",
+  "j j mccarthy": "gelo",
+  "shedeur sanders": "gelo",
+  "jerry rice": "alex",
+  "justin jefferson": "alex",
+  "tyreek hill": "meelad",
+  "randy moss": "meelad",
+  "jamarr chase": "meelad",
+  "calvin johnson": "meelad",
+  "odell beckham jr": "meelad",
+  "terrell owens": "niall",
+  "larry fitzgerald": "niall",
+  "julio jones": "niall",
+  "davante adams": "niall",
+  "ceedee lamb": "niall",
+  "j brown": "niall",
+  "stefon diggs": "niall",
+  "cooper kupp": "niall",
+  "dk metcalf": "niall",
+  "amon ra st brown": "niall",
+  "antonio brown": "niall",
+  "chad johnson": "niall",
+  "puka nacua": "niall",
+  "marvin harrison": "ryan",
+  "reggie wayne": "ryan",
+  "andre johnson": "ryan",
+  "deandre hopkins": "ryan",
+  "mike evans": "ryan",
+  "michael thomas": "ryan",
+  "keenan allen": "ryan",
+  "deebo samuel": "ryan",
+  "jaylen waddle": "ryan",
+  "garrett wilson": "ryan",
+  "wes welker": "ryan",
+  "julian edelman": "ryan",
+  "hines ward": "ryan",
+  "steve smith": "ryan",
+  "torry holt": "ryan",
+  "isaac bruce": "ryan",
+  "michael irvin": "ryan",
+  "cris carter": "ryan",
+  "tim brown": "ryan",
+  "victor cruz": "ryan",
+  "brandon marshall": "ryan",
+  "dez bryant": "ryan",
+  "josh gordon": "ryan",
+  "mike williams": "ryan",
+  "brandin cooks": "ryan",
+  "tee higgins": "ryan",
+  "nico collins": "ryan",
+  "malik nabers": "ryan",
+  "marvin harrison jr": "ryan",
+  "brian thomas jr": "ryan",
+  "drake london": "ryan",
+  "chris olave": "ryan",
+  "dj moore": "ryan",
+  "terry mclaurin": "ryan",
+  "amari cooper": "ryan",
+  "jarvis landry": "ryan",
+  "tyler lockett": "ryan",
+  "lance alworth": "triston",
+  "don hutson": "gelo",
+  "raymond berry": "gelo",
+  "steve largent": "gelo",
+  "paul warfield": "gelo",
+  "fred biletnikoff": "gelo",
+  "lynn swann": "gelo",
+  "john stallworth": "gelo",
+  "art monk": "gelo",
+  "andre reed": "gelo",
+  "sterling sharpe": "gelo",
+  "irving fryar": "gelo",
+  "jimmy smith": "gelo",
+  "rod smith": "gelo",
+  "keyshawn johnson": "gelo",
+  "joey galloway": "gelo",
+  "derrick mason": "gelo",
+  "plaxico burress": "gelo",
+  "santonio holmes": "gelo",
+  "anquan boldin": "gelo",
+  "roddy white": "gelo",
+  "greg jennings": "gelo",
+  "vincent jackson": "gelo",
+  "percy harvin": "gelo",
+  "golden tate": "gelo",
+  "emmanuel sanders": "gelo",
+  "demaryius thomas": "gelo",
+  "eric decker": "gelo",
+  "alshon jeffery": "gelo",
+  "t y hilton": "gelo",
+  "sammy watkins": "gelo",
+  "kenny golladay": "gelo",
+  "allen robinson": "gelo",
+  "juju smith schuster": "gelo",
+  "calvin ridley": "gelo",
+  "diontae johnson": "gelo",
+  "courtland sutton": "gelo",
+  "christian kirk": "gelo",
+  "rashee rice": "gelo",
+  "jordan addison": "gelo",
+  "zay flowers": "gelo",
+  "jayden reed": "gelo",
+  "ladd mcconkey": "gelo",
+  "rome odunze": "gelo",
+  "xavier worthy": "gelo",
+  "jaxon smith njigba": "gelo",
+  "george pickens": "gelo",
+  "travis hunter": "gelo",
+  "desean jackson": "gelo",
+  "barry sanders": "alex",
+  "emmitt smith": "alex",
+  "saquon barkley": "meelad",
+  "christian mccaffrey": "meelad",
+  "derrick henry": "meelad",
+  "adrian peterson": "meelad",
+  "walter payton": "meelad",
+  "ladainian tomlinson": "niall",
+  "marshawn lynch": "niall",
+  "jim brown": "niall",
+  "eric dickerson": "niall",
+  "marshall faulk": "niall",
+  "bo jackson": "niall",
+  "leveon bell": "niall",
+  "alvin kamara": "niall",
+  "jonathan taylor": "niall",
+  "ezekiel elliott": "niall",
+  "todd gurley": "niall",
+  "bijan robinson": "niall",
+  "jahmyr gibbs": "niall",
+  "o j simpson": "ryan",
+  "tony dorsett": "ryan",
+  "earl campbell": "ryan",
+  "thurman thomas": "ryan",
+  "terrell davis": "ryan",
+  "curtis martin": "ryan",
+  "edgerrin james": "ryan",
+  "shaun alexander": "ryan",
+  "priest holmes": "ryan",
+  "jamal lewis": "ryan",
+  "frank gore": "ryan",
+  "steven jackson": "ryan",
+  "chris johnson": "ryan",
+  "maurice jones drew": "ryan",
+  "ray rice": "ryan",
+  "arian foster": "ryan",
+  "demarco murray": "ryan",
+  "lesean mccoy": "ryan",
+  "matt forte": "ryan",
+  "reggie bush": "ryan",
+  "nick chubb": "ryan",
+  "josh jacobs": "ryan",
+  "joe mixon": "ryan",
+  "aaron jones": "ryan",
+  "kenneth walker iii": "ryan",
+  "breece hall": "ryan",
+  "devon achane": "ryan",
+  "james cook": "ryan",
+  "kyren williams": "ryan",
+  "austin ekeler": "ryan",
+  "dalvin cook": "ryan",
+  "ashton jeanty": "ryan",
+  "najee harris": "ryan",
+  "gale sayers": "triston",
+  "franco harris": "gelo",
+  "john riggins": "gelo",
+  "marcus allen": "gelo",
+  "larry csonka": "gelo",
+  "roger craig": "gelo",
+  "ricky williams": "gelo",
+  "jerome bettis": "gelo",
+  "fred taylor": "gelo",
+  "corey dillon": "gelo",
+  "tiki barber": "gelo",
+  "clinton portis": "gelo",
+  "brian westbrook": "gelo",
+  "willis mcgahee": "gelo",
+  "michael turner": "gelo",
+  "ronnie brown": "gelo",
+  "ricky watters": "gelo",
+  "jamaal charles": "gelo",
+  "ryan mathews": "gelo",
+  "darren mcfadden": "gelo",
+  "felix jones": "gelo",
+  "doug martin": "gelo",
+  "alfred morris": "gelo",
+  "c j anderson": "gelo",
+  "mark ingram": "gelo",
+  "devonta freeman": "gelo",
+  "lamar miller": "gelo",
+  "carlos hyde": "gelo",
+  "leonard fournette": "gelo",
+  "kareem hunt": "gelo",
+  "miles sanders": "gelo",
+  "david johnson": "gelo",
+  "melvin gordon": "gelo",
+  "chris carson": "gelo",
+  "travis etienne": "gelo",
+  "javonte williams": "gelo",
+  "rhamondre stevenson": "gelo",
+  "tony pollard": "gelo",
+  "dandre swift": "gelo",
+  "rachaad white": "gelo",
+  "chuba hubbard": "gelo",
+  "bucky irving": "gelo",
+  "chase brown": "gelo",
+  "hugh mcelhenny": "gelo",
+  "lenny moore": "gelo",
+  "paul hornung": "gelo",
+  "floyd little": "gelo",
+  "tony canadeo": "gelo",
+  "steve van buren": "gelo",
+  "herschel walker": "gelo",
+  "natrone means": "gelo",
+  "garrison hearst": "gelo",
+  "warrick dunn": "gelo",
+  "aaron donald": "alex",
+  "j j watt": "alex",
+  "lawrence taylor": "meelad",
+  "ray lewis": "meelad",
+  "t j watt": "meelad",
+  "micah parsons": "meelad",
+  "deion sanders": "meelad",
+  "reggie white": "niall",
+  "myles garrett": "niall",
+  "troy polamalu": "niall",
+  "ed reed": "niall",
+  "von miller": "niall",
+  "nick bosa": "niall",
+  "richard sherman": "niall",
+  "darrelle revis": "niall",
+  "sauce gardner": "niall",
+  "jalen ramsey": "niall",
+  "khalil mack": "niall",
+  "bruce smith": "niall",
+  "charles woodson": "niall",
+  "michael strahan": "ryan",
+  "brian urlacher": "ryan",
+  "patrick willis": "ryan",
+  "luke kuechly": "ryan",
+  "bobby wagner": "ryan",
+  "sean taylor": "ryan",
+  "brian dawkins": "ryan",
+  "champ bailey": "ryan",
+  "ronnie lott": "ryan",
+  "rod woodson": "ryan",
+  "junior seau": "ryan",
+  "derrick thomas": "ryan",
+  "julius peppers": "ryan",
+  "demarcus ware": "ryan",
+  "jared allen": "ryan",
+  "dwight freeney": "ryan",
+  "earl thomas": "ryan",
+  "kam chancellor": "ryan",
+  "tyrann mathieu": "ryan",
+  "jalen carter": "ryan",
+  "maxx crosby": "ryan",
+  "fred warner": "ryan",
+  "roquan smith": "ryan",
+  "jevon holland": "ryan",
+  "derwin james": "ryan",
+  "minkah fitzpatrick": "ryan",
+  "patrick surtain": "ryan",
+  "aidan hutchinson": "ryan",
+  "chase young": "ryan",
+  "haason reddick": "ryan",
+  "cameron jordan": "ryan",
+  "dick night train lane": "triston",
+  "dick butkus": "gelo",
+  "mike singletary": "gelo",
+  "deacon jones": "gelo",
+  "joe greene": "gelo",
+  "jack lambert": "gelo",
+  "jack ham": "gelo",
+  "mel blount": "gelo",
+  "alan page": "gelo",
+  "merlin olsen": "gelo",
+  "bob lilly": "gelo",
+  "jack youngblood": "gelo",
+  "howie long": "gelo",
+  "randy white": "gelo",
+  "mike haynes": "gelo",
+  "darrell green": "gelo",
+  "aeneas williams": "gelo",
+  "derrick brooks": "gelo",
+  "warren sapp": "gelo",
+  "john randle": "gelo",
+  "cortez kennedy": "gelo",
+  "jason taylor": "gelo",
+  "simeon rice": "gelo",
+  "zach thomas": "gelo",
+  "london fletcher": "gelo",
+  "ty law": "gelo",
+  "asante samuel": "gelo",
+  "troy vincent": "gelo",
+  "vince wilfork": "gelo",
+  "haloti ngata": "gelo",
+  "ndamukong suh": "gelo",
+  "geno atkins": "gelo",
+  "fletcher cox": "gelo",
+  "calais campbell": "gelo",
+  "chandler jones": "gelo",
+  "cameron heyward": "gelo",
+  "jamal adams": "gelo",
+  "budda baker": "gelo",
+  "marshon lattimore": "gelo",
+  "stephon gilmore": "gelo",
+  "jaire alexander": "gelo",
+  "xavien howard": "gelo",
+  "darius leonard": "gelo",
+  "will anderson jr": "gelo",
+  "brian burns": "gelo",
+  "danielle hunter": "gelo",
+  "josh hines allen": "gelo",
+  "kyle hamilton": "gelo",
+  "devon witherspoon": "gelo",
+  "christian gonzalez": "gelo",
+  "jeff hostetler": "gelo"
+ },
+ "aliases": {
+  "tom brady": [
+   "Brady"
+  ],
+  "patrick mahomes": [
+   "Mahomes"
+  ],
+  "aaron rodgers": [
+   "Rodgers"
+  ],
+  "joe burrow": [
+   "Burrow"
+  ],
+  "drew brees": [
+   "Brees"
+  ],
+  "joe montana": [
+   "Montana"
+  ],
+  "brett favre": [
+   "Favre"
+  ],
+  "dan marino": [
+   "Marino"
+  ],
+  "jalen hurts": [
+   "Hurts"
+  ],
+  "ben roethlisberger": [
+   "Big Ben",
+   "Roethlisberger"
+  ],
+  "john elway": [
+   "Elway"
+  ],
+  "c j stroud": [
+   "CJ Stroud"
+  ],
+  "justin herbert": [
+   "Herbert"
+  ],
+  "troy aikman": [
+   "Aikman"
+  ],
+  "terry bradshaw": [
+   "Bradshaw"
+  ],
+  "johnny unitas": [
+   "Unitas"
+  ],
+  "joe namath": [
+   "Namath"
+  ],
+  "kurt warner": [
+   "Warner"
+  ],
+  "philip rivers": [
+   "Rivers"
+  ],
+  "cam newton": [
+   "Newton"
+  ],
+  "michael vick": [
+   "Vick"
+  ],
+  "tony romo": [
+   "Romo"
+  ],
+  "dak prescott": [
+   "Dak"
+  ],
+  "kirk cousins": [
+   "Cousins"
+  ],
+  "jared goff": [
+   "Goff"
+  ],
+  "matthew stafford": [
+   "Stafford"
+  ],
+  "tua tagovailoa": [
+   "Tua"
+  ],
+  "baker mayfield": [
+   "Baker"
+  ],
+  "tim tebow": [
+   "Tebow"
+  ],
+  "joe flacco": [
+   "Flacco"
+  ],
+  "brock purdy": [
+   "Purdy"
+  ],
+  "doug flutie": [
+   "Flutie"
+  ],
+  "ken stabler": [
+   "Kenny Stabler"
+  ],
+  "donovan mcnabb": [
+   "McNabb"
+  ],
+  "jay cutler": [
+   "Cutler"
+  ],
+  "andrew luck": [
+   "Luck"
+  ],
+  "ryan fitzpatrick": [
+   "Fitzpatrick",
+   "Fitzmagic"
+  ],
+  "colin kaepernick": [
+   "Kaepernick"
+  ],
+  "robert griffin iii": [
+   "RG3"
+  ],
+  "sam darnold": [
+   "Darnold"
+  ],
+  "mark sanchez": [
+   "Sanchez"
+  ],
+  "nick foles": [
+   "Foles"
+  ],
+  "jameis winston": [
+   "Winston"
+  ],
+  "marcus mariota": [
+   "Mariota"
+  ],
+  "derek carr": [
+   "Carr"
+  ],
+  "drew bledsoe": [
+   "Bledsoe"
+  ],
+  "jerry rice": [
+   "Rice"
+  ],
+  "justin jefferson": [
+   "Jefferson"
+  ],
+  "tyreek hill": [
+   "Tyreek"
+  ],
+  "randy moss": [
+   "Moss"
+  ],
+  "jamarr chase": [
+   "Jamarr Chase"
+  ],
+  "calvin johnson": [
+   "Megatron"
+  ],
+  "odell beckham jr": [
+   "Odell Beckham",
+   "OBJ"
+  ],
+  "terrell owens": [
+   "T.O."
+  ],
+  "larry fitzgerald": [
+   "Fitzgerald"
+  ],
+  "davante adams": [
+   "Adams"
+  ],
+  "ceedee lamb": [
+   "Lamb"
+  ],
+  "j brown": [
+   "AJ Brown"
+  ],
+  "stefon diggs": [
+   "Diggs"
+  ],
+  "cooper kupp": [
+   "Kupp"
+  ],
+  "dk metcalf": [
+   "Metcalf"
+  ],
+  "amon ra st brown": [
+   "Amon Ra St Brown"
+  ],
+  "chad johnson": [
+   "Ochocinco"
+  ],
+  "puka nacua": [
+   "Puka"
+  ],
+  "deandre hopkins": [
+   "Nuk"
+  ],
+  "deebo samuel": [
+   "Deebo"
+  ],
+  "wes welker": [
+   "Welker"
+  ],
+  "julian edelman": [
+   "Edelman"
+  ],
+  "dez bryant": [
+   "Dez"
+  ],
+  "terry mclaurin": [
+   "Scary Terry"
+  ],
+  "t y hilton": [
+   "TY Hilton"
+  ],
+  "juju smith schuster": [
+   "JuJu"
+  ],
+  "jaxon smith njigba": [
+   "JSN"
+  ],
+  "barry sanders": [
+   "Sanders"
+  ],
+  "saquon barkley": [
+   "Saquon"
+  ],
+  "christian mccaffrey": [
+   "CMC",
+   "McCaffrey"
+  ],
+  "derrick henry": [
+   "King Henry"
+  ],
+  "adrian peterson": [
+   "AP"
+  ],
+  "walter payton": [
+   "Payton"
+  ],
+  "ladainian tomlinson": [
+   "LT"
+  ],
+  "marshawn lynch": [
+   "Beast Mode"
+  ],
+  "eric dickerson": [
+   "Dickerson"
+  ],
+  "marshall faulk": [
+   "Faulk"
+  ],
+  "leveon bell": [
+   "Leveon Bell"
+  ],
+  "alvin kamara": [
+   "Kamara"
+  ],
+  "ezekiel elliott": [
+   "Zeke"
+  ],
+  "todd gurley": [
+   "Gurley"
+  ],
+  "bijan robinson": [
+   "Bijan"
+  ],
+  "jahmyr gibbs": [
+   "Gibbs"
+  ],
+  "o j simpson": [
+   "OJ Simpson"
+  ],
+  "tony dorsett": [
+   "Dorsett"
+  ],
+  "frank gore": [
+   "Gore"
+  ],
+  "chris johnson": [
+   "CJ2K"
+  ],
+  "maurice jones drew": [
+   "MJD"
+  ],
+  "lesean mccoy": [
+   "Shady McCoy"
+  ],
+  "nick chubb": [
+   "Chubb"
+  ],
+  "kenneth walker iii": [
+   "Kenneth Walker"
+  ],
+  "devon achane": [
+   "Devon Achane"
+  ],
+  "austin ekeler": [
+   "Ekeler"
+  ],
+  "ashton jeanty": [
+   "Jeanty"
+  ],
+  "gale sayers": [
+   "Sayers"
+  ],
+  "jerome bettis": [
+   "The Bus"
+  ],
+  "mark ingram": [
+   "Ingram"
+  ],
+  "leonard fournette": [
+   "Fournette"
+  ],
+  "travis etienne": [
+   "Etienne"
+  ],
+  "dandre swift": [
+   "DAndre Swift"
+  ],
+  "aaron donald": [
+   "Donald"
+  ],
+  "j j watt": [
+   "JJ Watt"
+  ],
+  "lawrence taylor": [
+   "LT"
+  ],
+  "t j watt": [
+   "TJ Watt"
+  ],
+  "micah parsons": [
+   "Parsons"
+  ],
+  "deion sanders": [
+   "Prime Time",
+   "Deion"
+  ],
+  "myles garrett": [
+   "Garrett"
+  ],
+  "troy polamalu": [
+   "Polamalu"
+  ],
+  "nick bosa": [
+   "Bosa"
+  ],
+  "richard sherman": [
+   "Sherman"
+  ],
+  "darrelle revis": [
+   "Revis"
+  ],
+  "sauce gardner": [
+   "Sauce"
+  ],
+  "jalen ramsey": [
+   "Ramsey"
+  ],
+  "khalil mack": [
+   "Mack"
+  ],
+  "charles woodson": [
+   "Woodson"
+  ],
+  "michael strahan": [
+   "Strahan"
+  ],
+  "brian urlacher": [
+   "Urlacher"
+  ],
+  "luke kuechly": [
+   "Kuechly"
+  ],
+  "brian dawkins": [
+   "Dawkins"
+  ],
+  "junior seau": [
+   "Seau"
+  ],
+  "julius peppers": [
+   "Peppers"
+  ],
+  "tyrann mathieu": [
+   "Honey Badger"
+  ],
+  "maxx crosby": [
+   "Crosby"
+  ],
+  "patrick surtain": [
+   "Patrick Surtain II"
+  ],
+  "dick night train lane": [
+   "Night Train Lane"
+  ],
+  "dick butkus": [
+   "Butkus"
+  ],
+  "mike singletary": [
+   "Singletary"
+  ],
+  "joe greene": [
+   "Mean Joe Greene"
+  ],
+  "warren sapp": [
+   "Sapp"
+  ],
+  "ndamukong suh": [
+   "Suh"
+  ],
+  "darius leonard": [
+   "Shaquille Leonard"
+  ],
+  "roger staubach": [
+   "Staubach"
+  ],
+  "trent dilfer": [
+   "Dilfer"
+  ],
+  "joe theismann": [
+   "Theismann"
+  ]
+ }
+}

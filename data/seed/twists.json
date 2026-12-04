@@ -1,0 +1,1301 @@
+[
+ {
+  "id": "twist-flag-red",
+  "text": "Name a country with red on its flag",
+  "when": "current",
+  "answers": [
+   {
+    "name": "Canada",
+    "tier": "alex"
+   },
+   {
+    "name": "USA",
+    "tier": "alex",
+    "aliases": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Japan",
+    "tier": "alex"
+   },
+   {
+    "name": "China",
+    "tier": "alex"
+   },
+   {
+    "name": "United Kingdom",
+    "tier": "meelad",
+    "aliases": [
+     "UK",
+     "Britain"
+    ]
+   },
+   {
+    "name": "France",
+    "tier": "meelad"
+   },
+   {
+    "name": "Spain",
+    "tier": "meelad"
+   },
+   {
+    "name": "Italy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mexico",
+    "tier": "meelad"
+   },
+   {
+    "name": "Germany",
+    "tier": "meelad"
+   },
+   {
+    "name": "Switzerland",
+    "tier": "meelad"
+   },
+   {
+    "name": "Turkey",
+    "tier": "meelad"
+   },
+   {
+    "name": "Russia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Portugal",
+    "tier": "meelad"
+   },
+   {
+    "name": "Denmark",
+    "tier": "meelad"
+   },
+   {
+    "name": "Norway",
+    "tier": "meelad"
+   },
+   {
+    "name": "South Korea",
+    "tier": "meelad",
+    "aliases": [
+     "Korea"
+    ]
+   },
+   {
+    "name": "Netherlands",
+    "tier": "niall",
+    "aliases": [
+     "Holland"
+    ]
+   },
+   {
+    "name": "Belgium",
+    "tier": "niall"
+   },
+   {
+    "name": "Austria",
+    "tier": "niall"
+   },
+   {
+    "name": "Poland",
+    "tier": "niall"
+   },
+   {
+    "name": "Vietnam",
+    "tier": "niall"
+   },
+   {
+    "name": "Indonesia",
+    "tier": "niall"
+   },
+   {
+    "name": "Singapore",
+    "tier": "niall"
+   },
+   {
+    "name": "Philippines",
+    "tier": "niall"
+   },
+   {
+    "name": "Thailand",
+    "tier": "niall"
+   },
+   {
+    "name": "Australia",
+    "tier": "niall"
+   },
+   {
+    "name": "New Zealand",
+    "tier": "niall"
+   },
+   {
+    "name": "Chile",
+    "tier": "niall"
+   },
+   {
+    "name": "Peru",
+    "tier": "niall"
+   },
+   {
+    "name": "Colombia",
+    "tier": "niall"
+   },
+   {
+    "name": "Venezuela",
+    "tier": "niall"
+   },
+   {
+    "name": "Egypt",
+    "tier": "niall"
+   },
+   {
+    "name": "Morocco",
+    "tier": "niall"
+   },
+   {
+    "name": "Kenya",
+    "tier": "niall"
+   },
+   {
+    "name": "Croatia",
+    "tier": "niall"
+   },
+   {
+    "name": "Serbia",
+    "tier": "niall"
+   },
+   {
+    "name": "Iceland",
+    "tier": "niall"
+   },
+   {
+    "name": "Malaysia",
+    "tier": "niall"
+   },
+   {
+    "name": "Cuba",
+    "tier": "niall"
+   },
+   {
+    "name": "Puerto Rico",
+    "tier": "niall"
+   },
+   {
+    "name": "Czech Republic",
+    "tier": "ryan",
+    "aliases": [
+     "Czechia"
+    ]
+   },
+   {
+    "name": "Slovakia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Slovenia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hungary",
+    "tier": "ryan"
+   },
+   {
+    "name": "Romania",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bulgaria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Montenegro",
+    "tier": "ryan"
+   },
+   {
+    "name": "Albania",
+    "tier": "ryan"
+   },
+   {
+    "name": "North Macedonia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Belarus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Latvia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lithuania",
+    "tier": "ryan"
+   },
+   {
+    "name": "Georgia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Armenia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Azerbaijan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Iran",
+    "tier": "ryan"
+   },
+   {
+    "name": "Iraq",
+    "tier": "ryan"
+   },
+   {
+    "name": "Syria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jordan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lebanon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kuwait",
+    "tier": "ryan"
+   },
+   {
+    "name": "Qatar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bahrain",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yemen",
+    "tier": "ryan"
+   },
+   {
+    "name": "United Arab Emirates",
+    "tier": "ryan",
+    "aliases": [
+     "UAE"
+    ]
+   },
+   {
+    "name": "Kyrgyzstan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mongolia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sri Lanka",
+    "tier": "ryan"
+   },
+   {
+    "name": "Myanmar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Laos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cambodia",
+    "tier": "ryan"
+   },
+   {
+    "name": "North Korea",
+    "tier": "ryan"
+   },
+   {
+    "name": "Taiwan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tunisia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Algeria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Libya",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sudan",
+    "tier": "ryan"
+   },
+   {
+    "name": "South Sudan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ethiopia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Eritrea",
+    "tier": "ryan"
+   },
+   {
+    "name": "Uganda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ghana",
+    "tier": "ryan"
+   },
+   {
+    "name": "Senegal",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mali",
+    "tier": "ryan"
+   },
+   {
+    "name": "Guinea",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cameroon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Benin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Togo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zimbabwe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zambia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Angola",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mozambique",
+    "tier": "ryan"
+   },
+   {
+    "name": "Namibia",
+    "tier": "ryan"
+   },
+   {
+    "name": "South Africa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Madagascar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Seychelles",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mauritius",
+    "tier": "ryan"
+   },
+   {
+    "name": "Burundi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Malawi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Paraguay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bolivia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ecuador",
+    "tier": "ryan"
+   },
+   {
+    "name": "Costa Rica",
+    "tier": "ryan"
+   },
+   {
+    "name": "Panama",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dominican Republic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Haiti",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trinidad and Tobago",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tonga",
+    "tier": "ryan"
+   },
+   {
+    "name": "Samoa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Papua New Guinea",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kiribati",
+    "tier": "ryan"
+   },
+   {
+    "name": "Liechtenstein",
+    "tier": "ryan"
+   },
+   {
+    "name": "Monaco",
+    "tier": "ryan"
+   },
+   {
+    "name": "Luxembourg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Malta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Andorra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moldova",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nepal",
+    "tier": "triston"
+   },
+   {
+    "name": "Uzbekistan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tajikistan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Turkmenistan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bangladesh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maldives",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brunei",
+    "tier": "gelo"
+   },
+   {
+    "name": "East Timor",
+    "tier": "gelo",
+    "aliases": [
+     "Timor-Leste"
+    ]
+   },
+   {
+    "name": "Equatorial Guinea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gambia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guinea-Bissau",
+    "tier": "gelo"
+   },
+   {
+    "name": "Burkina Faso",
+    "tier": "gelo"
+   },
+   {
+    "name": "Central African Republic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Congo",
+    "tier": "gelo",
+    "aliases": [
+     "Republic of the Congo"
+    ]
+   },
+   {
+    "name": "DR Congo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eswatini",
+    "tier": "gelo",
+    "aliases": [
+     "Swaziland"
+    ]
+   },
+   {
+    "name": "Comoros",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sao Tome and Principe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cape Verde",
+    "tier": "gelo"
+   },
+   {
+    "name": "Liberia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Djibouti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grenada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saint Kitts and Nevis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Antigua and Barbuda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Belize",
+    "tier": "gelo"
+   },
+   {
+    "name": "Suriname",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guyana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fiji",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tuvalu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vanuatu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hong Kong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Greenland",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wales",
+    "tier": "gelo"
+   },
+   {
+    "name": "England",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Ireland",
+   "Sweden",
+   "Argentina",
+   "Greece",
+   "Israel"
+  ]
+ },
+ {
+  "id": "twist-rhyme-day",
+  "text": "Name a word that rhymes with DAY",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Play",
+    "tier": "alex"
+   },
+   {
+    "name": "Say",
+    "tier": "alex"
+   },
+   {
+    "name": "Way",
+    "tier": "alex"
+   },
+   {
+    "name": "May",
+    "tier": "alex"
+   },
+   {
+    "name": "Hay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ray",
+    "tier": "meelad"
+   },
+   {
+    "name": "Stay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Gray",
+    "tier": "meelad",
+    "aliases": [
+     "grey"
+    ]
+   },
+   {
+    "name": "Clay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Okay",
+    "tier": "niall",
+    "aliases": [
+     "OK"
+    ]
+   },
+   {
+    "name": "Today",
+    "tier": "niall"
+   },
+   {
+    "name": "Away",
+    "tier": "niall"
+   },
+   {
+    "name": "Spray",
+    "tier": "niall"
+   },
+   {
+    "name": "Tray",
+    "tier": "niall"
+   },
+   {
+    "name": "Pray",
+    "tier": "niall"
+   },
+   {
+    "name": "Sway",
+    "tier": "niall"
+   },
+   {
+    "name": "Stray",
+    "tier": "niall"
+   },
+   {
+    "name": "Slay",
+    "tier": "niall"
+   },
+   {
+    "name": "Weigh",
+    "tier": "niall"
+   },
+   {
+    "name": "They",
+    "tier": "niall"
+   },
+   {
+    "name": "Prey",
+    "tier": "niall"
+   },
+   {
+    "name": "Hooray",
+    "tier": "niall"
+   },
+   {
+    "name": "Display",
+    "tier": "niall"
+   },
+   {
+    "name": "Delay",
+    "tier": "niall"
+   },
+   {
+    "name": "Relay",
+    "tier": "niall"
+   },
+   {
+    "name": "Decay",
+    "tier": "niall"
+   },
+   {
+    "name": "Dismay",
+    "tier": "niall"
+   },
+   {
+    "name": "Hey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Neigh",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sleigh",
+    "tier": "ryan"
+   },
+   {
+    "name": "Obey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Convey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Survey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Betray",
+    "tier": "ryan"
+   },
+   {
+    "name": "Portray",
+    "tier": "ryan"
+   },
+   {
+    "name": "Array",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ballet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bouquet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Buffet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cafe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fiance",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fiancee",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gourmet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Valet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beret",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cliche",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crochet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Essay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Repay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Replay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mislay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Inlay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Outweigh",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doomsday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Birthday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Holiday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Friday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Monday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sunday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tuesday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wednesday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thursday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Saturday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Midday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Payday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Heyday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mayday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Halfway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Highway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hallway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Runway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Subway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doorway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Railway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Freeway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gateway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Driveway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stingray",
+    "tier": "ryan"
+   },
+   {
+    "name": "X-ray",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ashtray",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hearsay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Screenplay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Underway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anyway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Someway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Faraway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Leeway",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cabernet",
+    "tier": "triston"
+   },
+   {
+    "name": "Croquet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Soiree",
+    "tier": "gelo"
+   },
+   {
+    "name": "Melee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Puree",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saute",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toupee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Matinee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Entree",
+    "tier": "gelo"
+   },
+   {
+    "name": "Negligee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Protege",
+    "tier": "gelo"
+   },
+   {
+    "name": "Expose",
+    "tier": "gelo"
+   },
+   {
+    "name": "Resume",
+    "tier": "gelo"
+   },
+   {
+    "name": "Communique",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lingerie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Passe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Risque",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ole",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chalet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Parfait",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sorbet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Splay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hurray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Waylay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gainsay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Allay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Assay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Belay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Inveigh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Purvey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Disobey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roundelay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Popinjay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Disarray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cabaret",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chevrolet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beaujolais",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chardonnay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ricochet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lycee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rene",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Calais",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cathay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bombay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Norway",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uruguay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paraguay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Santa Fe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hemingway",
+    "tier": "gelo"
+   },
+   {
+    "name": "Broadway",
+    "tier": "gelo"
+   },
+   {
+    "name": "Galway",
+    "tier": "gelo"
+   },
+   {
+    "name": "Botany Bay",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Day",
+   "Days"
+  ]
+ }
+]

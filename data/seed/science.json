@@ -1,0 +1,2768 @@
+[
+ {
+  "id": "sci-element",
+  "text": "Name a chemical element (like oxygen)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Lithium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beryllium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fluorine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sodium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magnesium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aluminium",
+    "tier": "gelo",
+    "aliases": [
+     "Aluminum"
+    ]
+   },
+   {
+    "name": "Silicon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phosphorus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sulfur",
+    "tier": "gelo",
+    "aliases": [
+     "Sulphur"
+    ]
+   },
+   {
+    "name": "Chlorine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Argon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Potassium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Calcium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scandium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Titanium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vanadium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chromium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manganese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cobalt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nickel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zinc",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gallium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Germanium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arsenic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Selenium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bromine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Krypton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rubidium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Strontium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yttrium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zirconium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Niobium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Molybdenum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Technetium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ruthenium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhodium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Palladium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cadmium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Indium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Antimony",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tellurium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iodine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xenon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cesium",
+    "tier": "gelo",
+    "aliases": [
+     "Caesium"
+    ]
+   },
+   {
+    "name": "Barium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lanthanum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cerium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neodymium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Europium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gadolinium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Osmium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iridium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Platinum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mercury",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thallium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lead",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bismuth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Polonium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Astatine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Radon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Francium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Radium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Actinium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thorium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plutonium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Americium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Curium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Einsteinium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fermium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nobelium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lawrencium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oganesson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tennessine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Promethium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hafnium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tantalum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhenium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Erbium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Holmium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Terbium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dysprosium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thulium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ytterbium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lutetium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samarium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Praseodymium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Protactinium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neptunium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Berkelium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Californium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mendelevium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rutherfordium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dubnium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seaborgium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bohrium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hassium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meitnerium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Darmstadtium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roentgenium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Copernicium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nihonium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flerovium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moscovium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Livermorium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Helium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Copper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Silver",
+    "tier": "ryan"
+   },
+   {
+    "name": "Iron",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carbon",
+    "tier": "niall"
+   },
+   {
+    "name": "Nitrogen",
+    "tier": "niall"
+   },
+   {
+    "name": "Uranium",
+    "tier": "niall"
+   },
+   {
+    "name": "Hydrogen",
+    "tier": "meelad"
+   },
+   {
+    "name": "Gold",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tungsten",
+    "tier": "triston",
+    "aliases": [
+     "Wolfram"
+    ]
+   },
+   {
+    "name": "Oxygen",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Water",
+   "Air",
+   "Fire",
+   "Earth",
+   "Steel",
+   "Bronze",
+   "Brass",
+   "Kryptonite",
+   "Vibranium"
+  ]
+ },
+ {
+  "id": "sci-scientist",
+  "text": "Name a scientist (like Marie Curie)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Michael Faraday",
+    "tier": "gelo",
+    "aliases": [
+     "Faraday"
+    ]
+   },
+   {
+    "name": "James Clerk Maxwell",
+    "tier": "gelo",
+    "aliases": [
+     "Maxwell"
+    ]
+   },
+   {
+    "name": "Niels Bohr",
+    "tier": "gelo",
+    "aliases": [
+     "Bohr"
+    ]
+   },
+   {
+    "name": "Werner Heisenberg",
+    "tier": "gelo",
+    "aliases": [
+     "Heisenberg"
+    ]
+   },
+   {
+    "name": "Erwin Schrodinger",
+    "tier": "gelo",
+    "aliases": [
+     "Schrodinger"
+    ]
+   },
+   {
+    "name": "Max Planck",
+    "tier": "gelo",
+    "aliases": [
+     "Planck"
+    ]
+   },
+   {
+    "name": "Enrico Fermi",
+    "tier": "gelo",
+    "aliases": [
+     "Fermi"
+    ]
+   },
+   {
+    "name": "Richard Feynman",
+    "tier": "gelo",
+    "aliases": [
+     "Feynman"
+    ]
+   },
+   {
+    "name": "Paul Dirac",
+    "tier": "gelo",
+    "aliases": [
+     "Dirac"
+    ]
+   },
+   {
+    "name": "Robert Oppenheimer",
+    "tier": "gelo",
+    "aliases": [
+     "Oppenheimer",
+     "J. Robert Oppenheimer"
+    ]
+   },
+   {
+    "name": "Ernest Rutherford",
+    "tier": "gelo",
+    "aliases": [
+     "Rutherford"
+    ]
+   },
+   {
+    "name": "Dmitri Mendeleev",
+    "tier": "gelo",
+    "aliases": [
+     "Mendeleev"
+    ]
+   },
+   {
+    "name": "Antoine Lavoisier",
+    "tier": "gelo",
+    "aliases": [
+     "Lavoisier"
+    ]
+   },
+   {
+    "name": "Robert Boyle",
+    "tier": "gelo",
+    "aliases": [
+     "Boyle"
+    ]
+   },
+   {
+    "name": "Louis Pasteur",
+    "tier": "gelo",
+    "aliases": [
+     "Pasteur"
+    ]
+   },
+   {
+    "name": "Alexander Fleming",
+    "tier": "gelo",
+    "aliases": [
+     "Fleming"
+    ]
+   },
+   {
+    "name": "Gregor Mendel",
+    "tier": "gelo",
+    "aliases": [
+     "Mendel"
+    ]
+   },
+   {
+    "name": "Rosalind Franklin",
+    "tier": "gelo",
+    "aliases": [
+     "Franklin"
+    ]
+   },
+   {
+    "name": "James Watson",
+    "tier": "gelo",
+    "aliases": [
+     "Watson"
+    ]
+   },
+   {
+    "name": "Francis Crick",
+    "tier": "gelo",
+    "aliases": [
+     "Crick"
+    ]
+   },
+   {
+    "name": "Carl Linnaeus",
+    "tier": "gelo",
+    "aliases": [
+     "Linnaeus"
+    ]
+   },
+   {
+    "name": "Alfred Wallace",
+    "tier": "gelo",
+    "aliases": [
+     "Wallace"
+    ]
+   },
+   {
+    "name": "Johannes Kepler",
+    "tier": "gelo",
+    "aliases": [
+     "Kepler"
+    ]
+   },
+   {
+    "name": "Tycho Brahe",
+    "tier": "gelo",
+    "aliases": [
+     "Brahe"
+    ]
+   },
+   {
+    "name": "Edwin Hubble",
+    "tier": "gelo",
+    "aliases": [
+     "Hubble"
+    ]
+   },
+   {
+    "name": "Carl Sagan",
+    "tier": "gelo",
+    "aliases": [
+     "Sagan"
+    ]
+   },
+   {
+    "name": "Ada Lovelace",
+    "tier": "gelo",
+    "aliases": [
+     "Lovelace"
+    ]
+   },
+   {
+    "name": "Alan Turing",
+    "tier": "gelo",
+    "aliases": [
+     "Turing"
+    ]
+   },
+   {
+    "name": "Archimedes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Euclid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pythagoras",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aristotle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alessandro Volta",
+    "tier": "gelo",
+    "aliases": [
+     "Volta"
+    ]
+   },
+   {
+    "name": "Andre-Marie Ampere",
+    "tier": "gelo",
+    "aliases": [
+     "Ampere"
+    ]
+   },
+   {
+    "name": "Georg Ohm",
+    "tier": "gelo",
+    "aliases": [
+     "Ohm"
+    ]
+   },
+   {
+    "name": "James Watt",
+    "tier": "gelo",
+    "aliases": [
+     "Watt"
+    ]
+   },
+   {
+    "name": "Lise Meitner",
+    "tier": "gelo",
+    "aliases": [
+     "Meitner"
+    ]
+   },
+   {
+    "name": "Jane Goodall",
+    "tier": "gelo",
+    "aliases": [
+     "Goodall"
+    ]
+   },
+   {
+    "name": "Rachel Carson",
+    "tier": "gelo",
+    "aliases": [
+     "Carson"
+    ]
+   },
+   {
+    "name": "Frederick Banting",
+    "tier": "gelo",
+    "aliases": [
+     "Banting"
+    ]
+   },
+   {
+    "name": "Edward Jenner",
+    "tier": "gelo",
+    "aliases": [
+     "Jenner"
+    ]
+   },
+   {
+    "name": "Robert Hooke",
+    "tier": "gelo",
+    "aliases": [
+     "Hooke"
+    ]
+   },
+   {
+    "name": "Antonie van Leeuwenhoek",
+    "tier": "gelo",
+    "aliases": [
+     "Leeuwenhoek"
+    ]
+   },
+   {
+    "name": "Christiaan Huygens",
+    "tier": "gelo",
+    "aliases": [
+     "Huygens"
+    ]
+   },
+   {
+    "name": "Blaise Pascal",
+    "tier": "gelo",
+    "aliases": [
+     "Pascal"
+    ]
+   },
+   {
+    "name": "Leonhard Euler",
+    "tier": "gelo",
+    "aliases": [
+     "Euler"
+    ]
+   },
+   {
+    "name": "Carl Friedrich Gauss",
+    "tier": "gelo",
+    "aliases": [
+     "Gauss"
+    ]
+   },
+   {
+    "name": "Rene Descartes",
+    "tier": "gelo",
+    "aliases": [
+     "Descartes"
+    ]
+   },
+   {
+    "name": "Gottfried Leibniz",
+    "tier": "gelo",
+    "aliases": [
+     "Leibniz"
+    ]
+   },
+   {
+    "name": "Benjamin Franklin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alexander Graham Bell",
+    "tier": "gelo",
+    "aliases": [
+     "Graham Bell"
+    ]
+   },
+   {
+    "name": "Guglielmo Marconi",
+    "tier": "gelo",
+    "aliases": [
+     "Marconi"
+    ]
+   },
+   {
+    "name": "Robert Koch",
+    "tier": "gelo",
+    "aliases": [
+     "Koch"
+    ]
+   },
+   {
+    "name": "Barbara McClintock",
+    "tier": "gelo",
+    "aliases": [
+     "McClintock"
+    ]
+   },
+   {
+    "name": "Katherine Johnson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grace Hopper",
+    "tier": "gelo",
+    "aliases": [
+     "Hopper"
+    ]
+   },
+   {
+    "name": "Marie Curie",
+    "tier": "ryan",
+    "aliases": [
+     "Curie"
+    ]
+   },
+   {
+    "name": "Nikola Tesla",
+    "tier": "ryan",
+    "aliases": [
+     "Tesla"
+    ]
+   },
+   {
+    "name": "Stephen Hawking",
+    "tier": "ryan",
+    "aliases": [
+     "Hawking"
+    ]
+   },
+   {
+    "name": "Charles Darwin",
+    "tier": "ryan",
+    "aliases": [
+     "Darwin"
+    ]
+   },
+   {
+    "name": "Galileo",
+    "tier": "ryan",
+    "aliases": [
+     "Galileo Galilei"
+    ]
+   },
+   {
+    "name": "Thomas Edison",
+    "tier": "niall",
+    "aliases": [
+     "Edison"
+    ]
+   },
+   {
+    "name": "Nicolaus Copernicus",
+    "tier": "niall",
+    "aliases": [
+     "Copernicus"
+    ]
+   },
+   {
+    "name": "Isaac Newton",
+    "tier": "meelad",
+    "aliases": [
+     "Newton"
+    ]
+   },
+   {
+    "name": "Leonardo da Vinci",
+    "tier": "triston",
+    "aliases": [
+     "da Vinci"
+    ]
+   },
+   {
+    "name": "Albert Einstein",
+    "tier": "alex",
+    "aliases": [
+     "Einstein"
+    ]
+   }
+  ],
+  "reject": [
+   "Bill Nye",
+   "Neil deGrasse Tyson"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "sci-unit",
+  "text": "Name a unit of measurement (like the metre)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Ampere",
+    "tier": "gelo",
+    "aliases": [
+     "amp"
+    ]
+   },
+   {
+    "name": "Volt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ohm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Watt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joule",
+    "tier": "gelo"
+   },
+   {
+    "name": "Newton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pascal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hertz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coulomb",
+    "tier": "gelo"
+   },
+   {
+    "name": "Farad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Henry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tesla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weber",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kelvin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mole",
+    "tier": "gelo"
+   },
+   {
+    "name": "Candela",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lumen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lux",
+    "tier": "gelo"
+   },
+   {
+    "name": "Becquerel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sievert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Decibel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Calorie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horsepower",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fathom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Furlong",
+    "tier": "gelo"
+   },
+   {
+    "name": "League",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nautical mile",
+    "tier": "gelo"
+   },
+   {
+    "name": "Knot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Parsec",
+    "tier": "gelo"
+   },
+   {
+    "name": "Astronomical unit",
+    "tier": "gelo",
+    "aliases": [
+     "AU"
+    ]
+   },
+   {
+    "name": "Angstrom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Micron",
+    "tier": "gelo",
+    "aliases": [
+     "micrometre",
+     "micrometer"
+    ]
+   },
+   {
+    "name": "Nanometre",
+    "tier": "gelo",
+    "aliases": [
+     "nanometer"
+    ]
+   },
+   {
+    "name": "Hectare",
+    "tier": "gelo"
+   },
+   {
+    "name": "Acre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ounce",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pint",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quart",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gallon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bushel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cup",
+    "tier": "gelo"
+   },
+   {
+    "name": "Teaspoon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tablespoon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Byte",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barrel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cubit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rod",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tonne",
+    "tier": "gelo",
+    "aliases": [
+     "metric ton"
+    ]
+   },
+   {
+    "name": "Ton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Millimetre",
+    "tier": "gelo",
+    "aliases": [
+     "millimeter"
+    ]
+   },
+   {
+    "name": "Decade",
+    "tier": "gelo"
+   },
+   {
+    "name": "Century",
+    "tier": "gelo"
+   },
+   {
+    "name": "Millennium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fahrenheit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Celsius",
+    "tier": "gelo",
+    "aliases": [
+     "centigrade"
+    ]
+   },
+   {
+    "name": "Radian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Degree",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kilogram",
+    "tier": "ryan",
+    "aliases": [
+     "kg"
+    ]
+   },
+   {
+    "name": "Kilometre",
+    "tier": "ryan",
+    "aliases": [
+     "kilometer",
+     "km"
+    ]
+   },
+   {
+    "name": "Litre",
+    "tier": "ryan",
+    "aliases": [
+     "liter"
+    ]
+   },
+   {
+    "name": "Mile",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gram",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pound",
+    "tier": "ryan",
+    "aliases": [
+     "lb"
+    ]
+   },
+   {
+    "name": "Centimetre",
+    "tier": "ryan",
+    "aliases": [
+     "centimeter",
+     "cm"
+    ]
+   },
+   {
+    "name": "Foot",
+    "tier": "niall",
+    "aliases": [
+     "feet"
+    ]
+   },
+   {
+    "name": "Second",
+    "tier": "niall"
+   },
+   {
+    "name": "Minute",
+    "tier": "niall"
+   },
+   {
+    "name": "Hour",
+    "tier": "niall"
+   },
+   {
+    "name": "Inch",
+    "tier": "meelad"
+   },
+   {
+    "name": "Light-year",
+    "tier": "triston",
+    "aliases": [
+     "light year"
+    ]
+   },
+   {
+    "name": "Metre",
+    "tier": "alex",
+    "aliases": [
+     "meter",
+     "m"
+    ]
+   }
+  ],
+  "reject": [
+   "Measurement",
+   "Unit",
+   "Ruler"
+  ]
+ },
+ {
+  "id": "sci-branch",
+  "text": "Name a branch of science (like biology)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Entomology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ornithology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Herpetology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ichthyology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mycology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Virology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bacteriology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Immunology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Epidemiology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pharmacology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toxicology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paleontology",
+    "tier": "gelo",
+    "aliases": [
+     "palaeontology"
+    ]
+   },
+   {
+    "name": "Archaeology",
+    "tier": "gelo",
+    "aliases": [
+     "archeology"
+    ]
+   },
+   {
+    "name": "Anthropology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seismology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Volcanology",
+    "tier": "gelo",
+    "aliases": [
+     "vulcanology"
+    ]
+   },
+   {
+    "name": "Meteorology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Climatology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oceanography",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hydrology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Glaciology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Botany",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zoology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ecology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Genetics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Microbiology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Biochemistry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neuroscience",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cosmology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Astrophysics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thermodynamics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Optics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Acoustics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crystallography",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mineralogy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Petrology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taxonomy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Histology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pathology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cardiology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dermatology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Endocrinology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Linguistics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Forensics",
+    "tier": "gelo",
+    "aliases": [
+     "forensic science"
+    ]
+   },
+   {
+    "name": "Materials science",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nuclear physics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Organic chemistry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Particle physics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cryptography",
+    "tier": "gelo"
+   },
+   {
+    "name": "Statistics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Computer science",
+    "tier": "gelo"
+   },
+   {
+    "name": "Agronomy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horticulture",
+    "tier": "gelo"
+   },
+   {
+    "name": "Forestry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Limnology",
+    "tier": "gelo"
+   },
+   {
+    "name": "Psychology",
+    "tier": "ryan"
+   },
+   {
+    "name": "Astronomy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Geology",
+    "tier": "ryan"
+   },
+   {
+    "name": "Geography",
+    "tier": "ryan"
+   },
+   {
+    "name": "Medicine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mathematics",
+    "tier": "ryan",
+    "aliases": [
+     "math",
+     "maths"
+    ]
+   },
+   {
+    "name": "Biology",
+    "tier": "niall"
+   },
+   {
+    "name": "Chemistry",
+    "tier": "meelad"
+   },
+   {
+    "name": "Quantum mechanics",
+    "tier": "triston",
+    "aliases": [
+     "quantum physics"
+    ]
+   },
+   {
+    "name": "Physics",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Science",
+   "Magic",
+   "Astrology"
+  ]
+ },
+ {
+  "id": "sci-dinosaur",
+  "text": "Name a dinosaur or prehistoric reptile (like T. rex)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Allosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iguanodon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Parasaurolophus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pachycephalosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ankylosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Diplodocus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apatosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Archaeopteryx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Compsognathus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dilophosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gallimimus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carnotaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baryonyx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Giganotosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Therizinosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Microraptor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deinonychus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oviraptor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Protoceratops",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maiasaura",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corythosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edmontosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Albertosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coelophysis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Herrerasaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plateosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Argentinosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dreadnoughtus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mamenchisaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kentrosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Styracosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Centrosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Psittacosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Troodon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Utahraptor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mosasaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plesiosaurus",
+    "tier": "gelo",
+    "aliases": [
+     "plesiosaur"
+    ]
+   },
+   {
+    "name": "Ichthyosaurus",
+    "tier": "gelo",
+    "aliases": [
+     "ichthyosaur"
+    ]
+   },
+   {
+    "name": "Dimetrodon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quetzalcoatlus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elasmosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Euoplocephalus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Megalosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Suchomimus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nodosaurus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spinosaurus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brontosaurus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brachiosaurus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pteranodon",
+    "tier": "ryan",
+    "aliases": [
+     "pterosaur"
+    ]
+   },
+   {
+    "name": "Stegosaurus",
+    "tier": "niall"
+   },
+   {
+    "name": "Velociraptor",
+    "tier": "niall",
+    "aliases": [
+     "raptor"
+    ]
+   },
+   {
+    "name": "Triceratops",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pterodactyl",
+    "tier": "triston"
+   },
+   {
+    "name": "Tyrannosaurus Rex",
+    "tier": "alex",
+    "aliases": [
+     "T. rex",
+     "T rex",
+     "Tyrannosaurus"
+    ]
+   }
+  ],
+  "reject": [
+   "Dinosaur",
+   "Godzilla",
+   "Dragon",
+   "Crocodile",
+   "Alligator"
+  ]
+ },
+ {
+  "id": "sci-gas",
+  "text": "Name a gas (like helium)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Argon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Krypton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xenon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Radon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fluorine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chlorine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ammonia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ozone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sulfur dioxide",
+    "tier": "gelo",
+    "aliases": [
+     "sulphur dioxide"
+    ]
+   },
+   {
+    "name": "Hydrogen sulfide",
+    "tier": "gelo",
+    "aliases": [
+     "hydrogen sulphide"
+    ]
+   },
+   {
+    "name": "Nitrogen dioxide",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nitric oxide",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ethylene",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ethane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Acetylene",
+    "tier": "gelo"
+   },
+   {
+    "name": "Butane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Propane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mustard gas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phosgene",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sarin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hydrogen cyanide",
+    "tier": "gelo"
+   },
+   {
+    "name": "Freon",
+    "tier": "gelo",
+    "aliases": [
+     "CFC",
+     "chlorofluorocarbon"
+    ]
+   },
+   {
+    "name": "Water vapour",
+    "tier": "gelo",
+    "aliases": [
+     "water vapor",
+     "steam"
+    ]
+   },
+   {
+    "name": "Tear gas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Natural gas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arsine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Methane",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carbon monoxide",
+    "tier": "ryan",
+    "aliases": [
+     "CO"
+    ]
+   },
+   {
+    "name": "Helium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hydrogen",
+    "tier": "niall"
+   },
+   {
+    "name": "Nitrogen",
+    "tier": "niall"
+   },
+   {
+    "name": "Carbon dioxide",
+    "tier": "meelad",
+    "aliases": [
+     "CO2"
+    ]
+   },
+   {
+    "name": "Laughing gas",
+    "tier": "triston",
+    "aliases": [
+     "nitrous oxide"
+    ]
+   },
+   {
+    "name": "Oxygen",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Gasoline",
+   "Petrol",
+   "Steam engine"
+  ]
+ },
+ {
+  "id": "sci-math-shape",
+  "text": "Name a geometric shape (like a hexagon)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Rhombus",
+    "tier": "gelo",
+    "aliases": [
+     "rhomb",
+     "diamond"
+    ]
+   },
+   {
+    "name": "Trapezoid",
+    "tier": "gelo",
+    "aliases": [
+     "trapezium"
+    ]
+   },
+   {
+    "name": "Parallelogram",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pentagon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heptagon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Octagon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nonagon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Decagon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dodecagon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ellipse",
+    "tier": "gelo",
+    "aliases": [
+     "oval"
+    ]
+   },
+   {
+    "name": "Parabola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hyperbola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crescent",
+    "tier": "gelo"
+   },
+   {
+    "name": "Annulus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tetrahedron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Octahedron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Icosahedron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cuboid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prism",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cylinder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Torus",
+    "tier": "gelo",
+    "aliases": [
+     "donut"
+    ]
+   },
+   {
+    "name": "Hemisphere",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ellipsoid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frustum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Polygon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quadrilateral",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sector",
+    "tier": "gelo"
+   },
+   {
+    "name": "Semicircle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scalene triangle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isosceles triangle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Equilateral triangle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Right triangle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mobius strip",
+    "tier": "gelo"
+   },
+   {
+    "name": "Helix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spiral",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heart",
+    "tier": "gelo"
+   },
+   {
+    "name": "Star",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arrow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trefoil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhombicuboctahedron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deltoid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cube",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sphere",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pyramid",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rectangle",
+    "tier": "niall"
+   },
+   {
+    "name": "Hexagon",
+    "tier": "niall"
+   },
+   {
+    "name": "Square",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dodecahedron",
+    "tier": "triston"
+   },
+   {
+    "name": "Circle",
+    "tier": "alex"
+   },
+   {
+    "name": "Triangle",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Shape",
+   "Line",
+   "Point"
+  ],
+  "generic": [
+   "shape"
+  ]
+ },
+ {
+  "id": "sci-invention",
+  "text": "Name something invented in Canada (like basketball)",
+  "answers": [
+   {
+    "name": "Basketball",
+    "tier": "alex"
+   },
+   {
+    "name": "Insulin",
+    "tier": "alex"
+   },
+   {
+    "name": "Telephone",
+    "tier": "alex"
+   },
+   {
+    "name": "Peanut butter",
+    "tier": "alex"
+   },
+   {
+    "name": "Hawaiian pizza",
+    "tier": "meelad"
+   },
+   {
+    "name": "Caesar",
+    "tier": "meelad",
+    "aliases": [
+     "Bloody Caesar"
+    ]
+   },
+   {
+    "name": "Walkie-talkie",
+    "tier": "meelad",
+    "aliases": [
+     "Walkie talkie"
+    ]
+   },
+   {
+    "name": "IMAX",
+    "tier": "meelad"
+   },
+   {
+    "name": "Trivial Pursuit",
+    "tier": "meelad"
+   },
+   {
+    "name": "Snowmobile",
+    "tier": "meelad",
+    "aliases": [
+     "Ski-Doo"
+    ]
+   },
+   {
+    "name": "Paint roller",
+    "tier": "meelad"
+   },
+   {
+    "name": "Goalie mask",
+    "tier": "meelad"
+   },
+   {
+    "name": "Canadarm",
+    "tier": "meelad"
+   },
+   {
+    "name": "BlackBerry",
+    "tier": "meelad"
+   },
+   {
+    "name": "Java",
+    "tier": "meelad",
+    "aliases": [
+     "Java programming language"
+    ]
+   },
+   {
+    "name": "Pacemaker",
+    "tier": "meelad",
+    "aliases": [
+     "Cardiac pacemaker"
+    ]
+   },
+   {
+    "name": "Butter tart",
+    "tier": "meelad",
+    "aliases": [
+     "Butter tarts"
+    ]
+   },
+   {
+    "name": "Nanaimo bar",
+    "tier": "meelad",
+    "aliases": [
+     "Nanaimo bars"
+    ]
+   },
+   {
+    "name": "Green garbage bag",
+    "tier": "meelad",
+    "aliases": [
+     "Garbage bag"
+    ]
+   },
+   {
+    "name": "Wonderbra",
+    "tier": "meelad"
+   },
+   {
+    "name": "Instant replay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Snowblower",
+    "tier": "niall"
+   },
+   {
+    "name": "Robertson screwdriver",
+    "tier": "niall",
+    "aliases": [
+     "Robertson screw"
+    ]
+   },
+   {
+    "name": "Five-pin bowling",
+    "tier": "niall"
+   },
+   {
+    "name": "Electron microscope",
+    "tier": "niall"
+   },
+   {
+    "name": "Alkaline battery",
+    "tier": "niall"
+   },
+   {
+    "name": "Egg carton",
+    "tier": "niall"
+   },
+   {
+    "name": "Pablum",
+    "tier": "niall"
+   },
+   {
+    "name": "Canola",
+    "tier": "niall"
+   },
+   {
+    "name": "Marquis wheat",
+    "tier": "niall"
+   },
+   {
+    "name": "McIntosh apple",
+    "tier": "niall"
+   },
+   {
+    "name": "Ginger ale",
+    "tier": "niall",
+    "aliases": [
+     "Canada Dry"
+    ]
+   },
+   {
+    "name": "Lacrosse",
+    "tier": "niall"
+   },
+   {
+    "name": "Ice hockey",
+    "tier": "niall",
+    "aliases": [
+     "Hockey"
+    ]
+   },
+   {
+    "name": "Wireless voice transmission",
+    "tier": "niall",
+    "aliases": [
+     "AM radio"
+    ]
+   },
+   {
+    "name": "Jolly Jumper",
+    "tier": "niall"
+   },
+   {
+    "name": "Electric wheelchair",
+    "tier": "niall"
+   },
+   {
+    "name": "Cobalt-60 therapy",
+    "tier": "niall",
+    "aliases": [
+     "Cobalt therapy"
+    ]
+   },
+   {
+    "name": "Standard time",
+    "tier": "niall",
+    "aliases": [
+     "Time zones"
+    ]
+   },
+   {
+    "name": "Kerosene",
+    "tier": "niall"
+   },
+   {
+    "name": "Electric oven",
+    "tier": "niall"
+   },
+   {
+    "name": "Foghorn",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crash position indicator",
+    "tier": "ryan",
+    "aliases": [
+     "Black box"
+    ]
+   },
+   {
+    "name": "Synthesizer",
+    "tier": "ryan",
+    "aliases": [
+     "Sackbut synthesizer"
+    ]
+   },
+   {
+    "name": "Rotary snowplow",
+    "tier": "ryan"
+   },
+   {
+    "name": "Odometer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Explosives vapour detector",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Hockey sticks",
+   "Maple syrup",
+   "Poutine"
+  ]
+ },
+ {
+  "id": "sci-weather",
+  "text": "Name a type of cloud (like cumulus)",
+  "answers": [
+   {
+    "name": "Cumulus",
+    "tier": "alex"
+   },
+   {
+    "name": "Cirrus",
+    "tier": "alex"
+   },
+   {
+    "name": "Stratus",
+    "tier": "alex"
+   },
+   {
+    "name": "Nimbus",
+    "tier": "alex"
+   },
+   {
+    "name": "Cumulonimbus",
+    "tier": "alex"
+   },
+   {
+    "name": "Cirrostratus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cirrocumulus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Altostratus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Altocumulus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nimbostratus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Stratocumulus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mammatus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lenticular",
+    "tier": "meelad",
+    "aliases": [
+     "Lenticularis"
+    ]
+   },
+   {
+    "name": "Thunderhead",
+    "tier": "meelad"
+   },
+   {
+    "name": "Shelf cloud",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wall cloud",
+    "tier": "meelad"
+   },
+   {
+    "name": "Funnel cloud",
+    "tier": "meelad"
+   },
+   {
+    "name": "Contrail",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fog bank",
+    "tier": "niall"
+   },
+   {
+    "name": "Roll cloud",
+    "tier": "niall"
+   },
+   {
+    "name": "Noctilucent",
+    "tier": "niall"
+   },
+   {
+    "name": "Nacreous",
+    "tier": "niall",
+    "aliases": [
+     "Mother of pearl cloud"
+    ]
+   },
+   {
+    "name": "Pileus",
+    "tier": "niall",
+    "aliases": [
+     "Cap cloud"
+    ]
+   },
+   {
+    "name": "Asperitas",
+    "tier": "niall"
+   },
+   {
+    "name": "Kelvin-Helmholtz",
+    "tier": "niall",
+    "aliases": [
+     "Fluctus"
+    ]
+   },
+   {
+    "name": "Fractus",
+    "tier": "niall",
+    "aliases": [
+     "Scud"
+    ]
+   },
+   {
+    "name": "Castellanus",
+    "tier": "niall"
+   },
+   {
+    "name": "Floccus",
+    "tier": "niall"
+   },
+   {
+    "name": "Arcus",
+    "tier": "niall"
+   },
+   {
+    "name": "Pyrocumulus",
+    "tier": "niall",
+    "aliases": [
+     "Flammagenitus"
+    ]
+   },
+   {
+    "name": "Virga",
+    "tier": "niall"
+   },
+   {
+    "name": "Mackerel sky",
+    "tier": "niall"
+   },
+   {
+    "name": "Anvil cloud",
+    "tier": "niall",
+    "aliases": [
+     "Incus"
+    ]
+   },
+   {
+    "name": "Congestus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Humilis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mediocris",
+    "tier": "ryan"
+   },
+   {
+    "name": "Calvus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Capillatus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fibratus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Uncinus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spissatus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Undulatus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Radiatus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lacunosus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Velum",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tuba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pannus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Homogenitus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cataractagenitus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Silvagenitus",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "generic": [
+   "cloud",
+   "clouds"
+  ],
+  "reject": [
+   "Fog",
+   "Rain",
+   "Smoke"
+  ]
+ }
+]

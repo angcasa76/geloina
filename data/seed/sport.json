@@ -1,0 +1,2284 @@
+[
+ {
+  "id": "sport-olympic",
+  "text": "Name a sport in the Olympics (summer or winter)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Swimming",
+    "tier": "alex"
+   },
+   {
+    "name": "Track and field",
+    "tier": "alex",
+    "aliases": [
+     "athletics",
+     "track"
+    ]
+   },
+   {
+    "name": "Gymnastics",
+    "tier": "meelad"
+   },
+   {
+    "name": "Basketball",
+    "tier": "meelad"
+   },
+   {
+    "name": "Soccer",
+    "tier": "meelad",
+    "aliases": [
+     "football"
+    ]
+   },
+   {
+    "name": "Hockey",
+    "tier": "niall",
+    "aliases": [
+     "ice hockey"
+    ]
+   },
+   {
+    "name": "Figure skating",
+    "tier": "niall"
+   },
+   {
+    "name": "Volleyball",
+    "tier": "niall"
+   },
+   {
+    "name": "Tennis",
+    "tier": "niall"
+   },
+   {
+    "name": "Boxing",
+    "tier": "niall"
+   },
+   {
+    "name": "Diving",
+    "tier": "niall"
+   },
+   {
+    "name": "Skiing",
+    "tier": "ryan",
+    "aliases": [
+     "alpine skiing"
+    ]
+   },
+   {
+    "name": "Snowboarding",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cycling",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rowing",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wrestling",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fencing",
+    "tier": "ryan"
+   },
+   {
+    "name": "Archery",
+    "tier": "ryan"
+   },
+   {
+    "name": "Speed skating",
+    "tier": "ryan"
+   },
+   {
+    "name": "Curling",
+    "tier": "ryan"
+   },
+   {
+    "name": "Skeleton",
+    "tier": "triston"
+   },
+   {
+    "name": "Luge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bobsleigh",
+    "tier": "gelo",
+    "aliases": [
+     "bobsled"
+    ]
+   },
+   {
+    "name": "Biathlon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nordic combined",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ski jumping",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cross-country skiing",
+    "tier": "gelo",
+    "aliases": [
+     "cross country skiing"
+    ]
+   },
+   {
+    "name": "Freestyle skiing",
+    "tier": "gelo",
+    "aliases": [
+     "moguls"
+    ]
+   },
+   {
+    "name": "Short track speed skating",
+    "tier": "gelo",
+    "aliases": [
+     "short track"
+    ]
+   },
+   {
+    "name": "Equestrian",
+    "tier": "gelo",
+    "aliases": [
+     "dressage",
+     "show jumping"
+    ]
+   },
+   {
+    "name": "Modern pentathlon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Triathlon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canoeing",
+    "tier": "gelo",
+    "aliases": [
+     "canoe"
+    ]
+   },
+   {
+    "name": "Kayaking",
+    "tier": "gelo",
+    "aliases": [
+     "kayak"
+    ]
+   },
+   {
+    "name": "Sailing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shooting",
+    "tier": "gelo"
+   },
+   {
+    "name": "Judo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taekwondo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Karate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weightlifting",
+    "tier": "gelo"
+   },
+   {
+    "name": "Handball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Water polo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Field hockey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Badminton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Table tennis",
+    "tier": "gelo",
+    "aliases": [
+     "ping pong"
+    ]
+   },
+   {
+    "name": "Golf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rugby sevens",
+    "tier": "gelo",
+    "aliases": [
+     "rugby"
+    ]
+   },
+   {
+    "name": "Beach volleyball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Synchronized swimming",
+    "tier": "gelo",
+    "aliases": [
+     "artistic swimming"
+    ]
+   },
+   {
+    "name": "Trampoline",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhythmic gymnastics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skateboarding",
+    "tier": "gelo"
+   },
+   {
+    "name": "Surfing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sport climbing",
+    "tier": "gelo",
+    "aliases": [
+     "climbing"
+    ]
+   },
+   {
+    "name": "Breaking",
+    "tier": "gelo",
+    "aliases": [
+     "breakdancing"
+    ]
+   },
+   {
+    "name": "BMX",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mountain biking",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marathon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Decathlon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heptathlon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pole vault",
+    "tier": "gelo"
+   },
+   {
+    "name": "High jump",
+    "tier": "gelo"
+   },
+   {
+    "name": "Long jump",
+    "tier": "gelo"
+   },
+   {
+    "name": "Triple jump",
+    "tier": "gelo"
+   },
+   {
+    "name": "Javelin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Discus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shot put",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hammer throw",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steeplechase",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hurdles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Racewalking",
+    "tier": "gelo",
+    "aliases": [
+     "race walking"
+    ]
+   },
+   {
+    "name": "Baseball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Softball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lacrosse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marathon swimming",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Chess",
+   "Esports",
+   "Darts",
+   "Football American",
+   "Cricket"
+  ]
+ },
+ {
+  "id": "sport-nhl-team",
+  "text": "Name an NHL team",
+  "when": "current",
+  "answers": [
+   {
+    "name": "Toronto Maple Leafs",
+    "tier": "alex",
+    "aliases": [
+     "Maple Leafs",
+     "Leafs"
+    ]
+   },
+   {
+    "name": "Montreal Canadiens",
+    "tier": "meelad",
+    "aliases": [
+     "Canadiens",
+     "Habs"
+    ]
+   },
+   {
+    "name": "Edmonton Oilers",
+    "tier": "meelad",
+    "aliases": [
+     "Oilers"
+    ]
+   },
+   {
+    "name": "Boston Bruins",
+    "tier": "niall",
+    "aliases": [
+     "Bruins"
+    ]
+   },
+   {
+    "name": "Ottawa Senators",
+    "tier": "niall",
+    "aliases": [
+     "Senators",
+     "Sens"
+    ]
+   },
+   {
+    "name": "Calgary Flames",
+    "tier": "niall",
+    "aliases": [
+     "Flames"
+    ]
+   },
+   {
+    "name": "Vancouver Canucks",
+    "tier": "niall",
+    "aliases": [
+     "Canucks"
+    ]
+   },
+   {
+    "name": "Detroit Red Wings",
+    "tier": "niall",
+    "aliases": [
+     "Red Wings"
+    ]
+   },
+   {
+    "name": "Chicago Blackhawks",
+    "tier": "ryan",
+    "aliases": [
+     "Blackhawks"
+    ]
+   },
+   {
+    "name": "New York Rangers",
+    "tier": "ryan",
+    "aliases": [
+     "Rangers"
+    ]
+   },
+   {
+    "name": "Pittsburgh Penguins",
+    "tier": "ryan",
+    "aliases": [
+     "Penguins"
+    ]
+   },
+   {
+    "name": "Winnipeg Jets",
+    "tier": "ryan",
+    "aliases": [
+     "Jets"
+    ]
+   },
+   {
+    "name": "Tampa Bay Lightning",
+    "tier": "ryan",
+    "aliases": [
+     "Lightning"
+    ]
+   },
+   {
+    "name": "Florida Panthers",
+    "tier": "ryan",
+    "aliases": [
+     "Panthers"
+    ]
+   },
+   {
+    "name": "Philadelphia Flyers",
+    "tier": "ryan",
+    "aliases": [
+     "Flyers"
+    ]
+   },
+   {
+    "name": "Seattle Kraken",
+    "tier": "triston",
+    "aliases": [
+     "Kraken"
+    ]
+   },
+   {
+    "name": "Buffalo Sabres",
+    "tier": "gelo",
+    "aliases": [
+     "Sabres"
+    ]
+   },
+   {
+    "name": "New York Islanders",
+    "tier": "gelo",
+    "aliases": [
+     "Islanders"
+    ]
+   },
+   {
+    "name": "New Jersey Devils",
+    "tier": "gelo",
+    "aliases": [
+     "Devils"
+    ]
+   },
+   {
+    "name": "Washington Capitals",
+    "tier": "gelo",
+    "aliases": [
+     "Capitals",
+     "Caps"
+    ]
+   },
+   {
+    "name": "Carolina Hurricanes",
+    "tier": "gelo",
+    "aliases": [
+     "Hurricanes",
+     "Canes"
+    ]
+   },
+   {
+    "name": "Columbus Blue Jackets",
+    "tier": "gelo",
+    "aliases": [
+     "Blue Jackets"
+    ]
+   },
+   {
+    "name": "Nashville Predators",
+    "tier": "gelo",
+    "aliases": [
+     "Predators",
+     "Preds"
+    ]
+   },
+   {
+    "name": "St. Louis Blues",
+    "tier": "gelo",
+    "aliases": [
+     "St Louis Blues",
+     "Blues"
+    ]
+   },
+   {
+    "name": "Minnesota Wild",
+    "tier": "gelo",
+    "aliases": [
+     "Wild"
+    ]
+   },
+   {
+    "name": "Dallas Stars",
+    "tier": "gelo",
+    "aliases": [
+     "Stars"
+    ]
+   },
+   {
+    "name": "Colorado Avalanche",
+    "tier": "gelo",
+    "aliases": [
+     "Avalanche",
+     "Avs"
+    ]
+   },
+   {
+    "name": "Utah Mammoth",
+    "tier": "gelo",
+    "aliases": [
+     "Utah Hockey Club",
+     "Mammoth"
+    ]
+   },
+   {
+    "name": "Vegas Golden Knights",
+    "tier": "gelo",
+    "aliases": [
+     "Golden Knights"
+    ]
+   },
+   {
+    "name": "Los Angeles Kings",
+    "tier": "gelo",
+    "aliases": [
+     "LA Kings",
+     "Kings"
+    ]
+   },
+   {
+    "name": "Anaheim Ducks",
+    "tier": "gelo",
+    "aliases": [
+     "Ducks"
+    ]
+   },
+   {
+    "name": "San Jose Sharks",
+    "tier": "gelo",
+    "aliases": [
+     "Sharks"
+    ]
+   },
+   {
+    "name": "Arizona Coyotes",
+    "tier": "gelo",
+    "aliases": [
+     "Coyotes"
+    ]
+   }
+  ],
+  "reject": [
+   "Toronto Raptors",
+   "Toronto Blue Jays",
+   "London Knights",
+   "Quebec Nordiques",
+   "Hartford Whalers"
+  ]
+ },
+ {
+  "id": "sport-athlete",
+  "text": "Name a Canadian athlete (like Wayne Gretzky)",
+  "answers": [
+   {
+    "name": "Wayne Gretzky",
+    "tier": "alex",
+    "aliases": [
+     "Gretzky"
+    ]
+   },
+   {
+    "name": "Sidney Crosby",
+    "tier": "alex",
+    "aliases": [
+     "Crosby"
+    ]
+   },
+   {
+    "name": "Connor McDavid",
+    "tier": "alex",
+    "aliases": [
+     "McDavid"
+    ]
+   },
+   {
+    "name": "Steve Nash",
+    "tier": "alex",
+    "aliases": [
+     "Nash"
+    ]
+   },
+   {
+    "name": "Mario Lemieux",
+    "tier": "meelad",
+    "aliases": [
+     "Lemieux"
+    ]
+   },
+   {
+    "name": "Bobby Orr",
+    "tier": "meelad",
+    "aliases": [
+     "Orr"
+    ]
+   },
+   {
+    "name": "Gordie Howe",
+    "tier": "meelad",
+    "aliases": [
+     "Howe"
+    ]
+   },
+   {
+    "name": "Shai Gilgeous-Alexander",
+    "tier": "meelad",
+    "aliases": [
+     "SGA"
+    ]
+   },
+   {
+    "name": "Jamal Murray",
+    "tier": "meelad"
+   },
+   {
+    "name": "Andrew Wiggins",
+    "tier": "meelad"
+   },
+   {
+    "name": "Alphonso Davies",
+    "tier": "meelad"
+   },
+   {
+    "name": "Donovan Bailey",
+    "tier": "meelad"
+   },
+   {
+    "name": "Andre De Grasse",
+    "tier": "meelad",
+    "aliases": [
+     "De Grasse"
+    ]
+   },
+   {
+    "name": "Penny Oleksiak",
+    "tier": "meelad"
+   },
+   {
+    "name": "Summer McIntosh",
+    "tier": "meelad"
+   },
+   {
+    "name": "Christine Sinclair",
+    "tier": "meelad",
+    "aliases": [
+     "Sinclair"
+    ]
+   },
+   {
+    "name": "Joey Votto",
+    "tier": "meelad",
+    "aliases": [
+     "Votto"
+    ]
+   },
+   {
+    "name": "Vladimir Guerrero Jr.",
+    "tier": "meelad",
+    "aliases": [
+     "Vlad Jr."
+    ]
+   },
+   {
+    "name": "Larry Walker",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fergie Jenkins",
+    "tier": "meelad",
+    "aliases": [
+     "Ferguson Jenkins"
+    ]
+   },
+   {
+    "name": "Patrick Roy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mark Messier",
+    "tier": "meelad",
+    "aliases": [
+     "Messier"
+    ]
+   },
+   {
+    "name": "Carey Price",
+    "tier": "meelad",
+    "aliases": [
+     "Price"
+    ]
+   },
+   {
+    "name": "Hayley Wickenheiser",
+    "tier": "meelad",
+    "aliases": [
+     "Wickenheiser"
+    ]
+   },
+   {
+    "name": "Marie-Philip Poulin",
+    "tier": "meelad",
+    "aliases": [
+     "Poulin"
+    ]
+   },
+   {
+    "name": "Bianca Andreescu",
+    "tier": "meelad",
+    "aliases": [
+     "Andreescu"
+    ]
+   },
+   {
+    "name": "Milos Raonic",
+    "tier": "meelad",
+    "aliases": [
+     "Raonic"
+    ]
+   },
+   {
+    "name": "Denis Shapovalov",
+    "tier": "meelad"
+   },
+   {
+    "name": "Felix Auger-Aliassime",
+    "tier": "meelad",
+    "aliases": [
+     "FAA"
+    ]
+   },
+   {
+    "name": "Leylah Fernandez",
+    "tier": "meelad"
+   },
+   {
+    "name": "Brooke Henderson",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mike Weir",
+    "tier": "meelad"
+   },
+   {
+    "name": "Georges St-Pierre",
+    "tier": "meelad",
+    "aliases": [
+     "GSP"
+    ]
+   },
+   {
+    "name": "Lennox Lewis",
+    "tier": "meelad"
+   },
+   {
+    "name": "Clara Hughes",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cindy Klassen",
+    "tier": "meelad"
+   },
+   {
+    "name": "Kurt Browning",
+    "tier": "meelad"
+   },
+   {
+    "name": "Elvis Stojko",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tessa Virtue",
+    "tier": "meelad",
+    "aliases": [
+     "Virtue"
+    ]
+   },
+   {
+    "name": "Scott Moir",
+    "tier": "meelad",
+    "aliases": [
+     "Moir"
+    ]
+   },
+   {
+    "name": "Terry Fox",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rick Hansen",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jarome Iginla",
+    "tier": "niall",
+    "aliases": [
+     "Iginla"
+    ]
+   },
+   {
+    "name": "Joe Sakic",
+    "tier": "niall",
+    "aliases": [
+     "Sakic"
+    ]
+   },
+   {
+    "name": "Steve Yzerman",
+    "tier": "niall",
+    "aliases": [
+     "Yzerman"
+    ]
+   },
+   {
+    "name": "Maurice Richard",
+    "tier": "niall",
+    "aliases": [
+     "Rocket Richard"
+    ]
+   },
+   {
+    "name": "Jean Béliveau",
+    "tier": "niall",
+    "aliases": [
+     "Jean Beliveau",
+     "Beliveau"
+    ]
+   },
+   {
+    "name": "Guy Lafleur",
+    "tier": "niall",
+    "aliases": [
+     "Lafleur"
+    ]
+   },
+   {
+    "name": "Mike Bossy",
+    "tier": "niall"
+   },
+   {
+    "name": "Marcel Dionne",
+    "tier": "niall"
+   },
+   {
+    "name": "Phil Esposito",
+    "tier": "niall"
+   },
+   {
+    "name": "Ray Bourque",
+    "tier": "niall"
+   },
+   {
+    "name": "Paul Kariya",
+    "tier": "niall"
+   },
+   {
+    "name": "Joe Thornton",
+    "tier": "niall"
+   },
+   {
+    "name": "Jonathan Toews",
+    "tier": "niall",
+    "aliases": [
+     "Toews"
+    ]
+   },
+   {
+    "name": "Drew Doughty",
+    "tier": "niall"
+   },
+   {
+    "name": "Shea Weber",
+    "tier": "niall"
+   },
+   {
+    "name": "Nathan MacKinnon",
+    "tier": "niall",
+    "aliases": [
+     "MacKinnon"
+    ]
+   },
+   {
+    "name": "Mitch Marner",
+    "tier": "niall",
+    "aliases": [
+     "Marner"
+    ]
+   },
+   {
+    "name": "Cale Makar",
+    "tier": "niall",
+    "aliases": [
+     "Makar"
+    ]
+   },
+   {
+    "name": "Connor Bedard",
+    "tier": "niall",
+    "aliases": [
+     "Bedard"
+    ]
+   },
+   {
+    "name": "Martin Brodeur",
+    "tier": "niall",
+    "aliases": [
+     "Brodeur"
+    ]
+   },
+   {
+    "name": "Roberto Luongo",
+    "tier": "niall",
+    "aliases": [
+     "Luongo"
+    ]
+   },
+   {
+    "name": "Justin Morneau",
+    "tier": "niall"
+   },
+   {
+    "name": "Russell Martin",
+    "tier": "niall"
+   },
+   {
+    "name": "Jason Bay",
+    "tier": "niall"
+   },
+   {
+    "name": "Éric Gagné",
+    "tier": "niall",
+    "aliases": [
+     "Eric Gagne"
+    ]
+   },
+   {
+    "name": "Kelly Olynyk",
+    "tier": "niall"
+   },
+   {
+    "name": "Tristan Thompson",
+    "tier": "niall"
+   },
+   {
+    "name": "Dillon Brooks",
+    "tier": "niall"
+   },
+   {
+    "name": "RJ Barrett",
+    "tier": "niall"
+   },
+   {
+    "name": "Cory Joseph",
+    "tier": "niall"
+   },
+   {
+    "name": "Jonathan David",
+    "tier": "niall"
+   },
+   {
+    "name": "Cyle Larin",
+    "tier": "niall"
+   },
+   {
+    "name": "Atiba Hutchinson",
+    "tier": "niall"
+   },
+   {
+    "name": "Kadeisha Buchanan",
+    "tier": "niall"
+   },
+   {
+    "name": "Ashley Lawrence",
+    "tier": "niall"
+   },
+   {
+    "name": "Damian Warner",
+    "tier": "niall"
+   },
+   {
+    "name": "Ben Johnson",
+    "tier": "niall"
+   },
+   {
+    "name": "Perdita Felicien",
+    "tier": "niall"
+   },
+   {
+    "name": "Mark McMorris",
+    "tier": "niall"
+   },
+   {
+    "name": "Alex Harvey",
+    "tier": "niall"
+   },
+   {
+    "name": "Mikaël Kingsbury",
+    "tier": "niall",
+    "aliases": [
+     "Mikael Kingsbury"
+    ]
+   },
+   {
+    "name": "Alexandre Bilodeau",
+    "tier": "niall"
+   },
+   {
+    "name": "Jennifer Jones",
+    "tier": "niall"
+   },
+   {
+    "name": "Kevin Martin",
+    "tier": "niall"
+   },
+   {
+    "name": "Brad Gushue",
+    "tier": "niall"
+   },
+   {
+    "name": "Catriona Le May Doan",
+    "tier": "niall"
+   },
+   {
+    "name": "Gaétan Boucher",
+    "tier": "niall"
+   },
+   {
+    "name": "Marnie McBean",
+    "tier": "niall"
+   },
+   {
+    "name": "Silken Laumann",
+    "tier": "niall"
+   },
+   {
+    "name": "Eugenie Bouchard",
+    "tier": "niall",
+    "aliases": [
+     "Genie Bouchard"
+    ]
+   },
+   {
+    "name": "Daniel Nestor",
+    "tier": "niall"
+   },
+   {
+    "name": "Vasek Pospisil",
+    "tier": "niall"
+   },
+   {
+    "name": "Lance Stroll",
+    "tier": "niall"
+   },
+   {
+    "name": "Gilles Villeneuve",
+    "tier": "niall"
+   },
+   {
+    "name": "Jacques Villeneuve",
+    "tier": "niall"
+   },
+   {
+    "name": "Nicholas Latifi",
+    "tier": "niall"
+   },
+   {
+    "name": "Paul Tracy",
+    "tier": "niall"
+   },
+   {
+    "name": "James Hinchcliffe",
+    "tier": "niall"
+   },
+   {
+    "name": "Ryder Hesjedal",
+    "tier": "niall"
+   },
+   {
+    "name": "Kaillie Humphries",
+    "tier": "niall"
+   },
+   {
+    "name": "Kim St-Pierre",
+    "tier": "niall"
+   },
+   {
+    "name": "Shannon Szabados",
+    "tier": "niall"
+   },
+   {
+    "name": "Jayna Hefford",
+    "tier": "niall"
+   },
+   {
+    "name": "Sarah Nurse",
+    "tier": "niall"
+   },
+   {
+    "name": "Brianne Jenner",
+    "tier": "niall"
+   },
+   {
+    "name": "Russ Jackson",
+    "tier": "niall"
+   },
+   {
+    "name": "Mike Pringle",
+    "tier": "niall"
+   },
+   {
+    "name": "Lionel Conacher",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tom Longboat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Percy Williams",
+    "tier": "ryan"
+   },
+   {
+    "name": "Barbara Ann Scott",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nancy Greene",
+    "tier": "ryan"
+   },
+   {
+    "name": "Steve Podborski",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ken Read",
+    "tier": "ryan"
+   },
+   {
+    "name": "Karen Magnussen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Toller Cranston",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brian Orser",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jamie Salé",
+    "tier": "ryan"
+   },
+   {
+    "name": "David Pelletier",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sylvie Fréchette",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mark Tewksbury",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alex Baumann",
+    "tier": "ryan"
+   },
+   {
+    "name": "Victor Davis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Curt Harnett",
+    "tier": "ryan"
+   },
+   {
+    "name": "Simon Whitfield",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kyle Shewfelt",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rosie MacLennan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Erica Wiebe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carol Huynh",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ethan Katzberg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Camryn Rogers",
+    "tier": "ryan"
+   },
+   {
+    "name": "Marco Arop",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mohammed Ahmed",
+    "tier": "ryan"
+   },
+   {
+    "name": "Evan Dunfee",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maude Charron",
+    "tier": "ryan"
+   },
+   {
+    "name": "Christa Deguchi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kylie Masse",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maggie Mac Neil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Josh Liendo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Max Parrot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sébastien Toutant",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kevin Koe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rachel Homan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Colleen Jones",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sandra Schmirler",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "surnames": true,
+  "reject": [
+   "Michael Jordan",
+   "Tom Brady",
+   "Lionel Messi",
+   "Usain Bolt"
+  ]
+ },
+ {
+  "id": "sport-ball",
+  "text": "Name a sport played with a ball",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Soccer",
+    "tier": "alex",
+    "aliases": [
+     "association football"
+    ]
+   },
+   {
+    "name": "Basketball",
+    "tier": "alex"
+   },
+   {
+    "name": "Baseball",
+    "tier": "meelad"
+   },
+   {
+    "name": "Football",
+    "tier": "meelad",
+    "aliases": [
+     "American football"
+    ]
+   },
+   {
+    "name": "Tennis",
+    "tier": "meelad"
+   },
+   {
+    "name": "Volleyball",
+    "tier": "meelad"
+   },
+   {
+    "name": "Golf",
+    "tier": "niall"
+   },
+   {
+    "name": "Rugby",
+    "tier": "niall"
+   },
+   {
+    "name": "Cricket",
+    "tier": "niall"
+   },
+   {
+    "name": "Bowling",
+    "tier": "ryan",
+    "aliases": [
+     "ten-pin bowling"
+    ]
+   },
+   {
+    "name": "Dodgeball",
+    "tier": "ryan"
+   },
+   {
+    "name": "Table tennis",
+    "tier": "ryan",
+    "aliases": [
+     "ping pong"
+    ]
+   },
+   {
+    "name": "Handball",
+    "tier": "ryan"
+   },
+   {
+    "name": "Softball",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lacrosse",
+    "tier": "ryan"
+   },
+   {
+    "name": "Field hockey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Water polo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pool",
+    "tier": "ryan",
+    "aliases": [
+     "billiards",
+     "snooker"
+    ]
+   },
+   {
+    "name": "Kickball",
+    "tier": "ryan"
+   },
+   {
+    "name": "Badminton",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quidditch",
+    "tier": "triston",
+    "aliases": [
+     "quadball"
+    ]
+   },
+   {
+    "name": "Squash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Racquetball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pickleball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Padel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Polo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Croquet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bocce",
+    "tier": "gelo",
+    "aliases": [
+     "boules",
+     "petanque"
+    ]
+   },
+   {
+    "name": "Lawn bowls",
+    "tier": "gelo",
+    "aliases": [
+     "bowls"
+    ]
+   },
+   {
+    "name": "Netball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Australian rules football",
+    "tier": "gelo",
+    "aliases": [
+     "Aussie rules",
+     "AFL"
+    ]
+   },
+   {
+    "name": "Gaelic football",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hurling",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sepak takraw",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jai alai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pelota",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wallyball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Four square",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tetherball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spikeball",
+    "tier": "gelo",
+    "aliases": [
+     "roundnet"
+    ]
+   },
+   {
+    "name": "Rounders",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cornhole",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skee-ball",
+    "tier": "gelo",
+    "aliases": [
+     "skee ball"
+    ]
+   },
+   {
+    "name": "Teqball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Footvolley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Futsal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beach volleyball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goalball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Korfball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ultimate frisbee",
+    "tier": "gelo",
+    "aliases": [
+     "ultimate"
+    ]
+   },
+   {
+    "name": "Paddleball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stickball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bandy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kabaddi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fistball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Underwater rugby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wiffle ball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mini golf",
+    "tier": "gelo",
+    "aliases": [
+     "minigolf"
+    ]
+   }
+  ],
+  "reject": [
+   "Hockey",
+   "Curling",
+   "Ball",
+   "Boxing"
+  ]
+ },
+ {
+  "id": "sport-team-us",
+  "text": "Name an NBA, NFL or MLB team (any name it has had)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Toronto Raptors",
+    "tier": "alex",
+    "aliases": [
+     "Raptors"
+    ]
+   },
+   {
+    "name": "Toronto Blue Jays",
+    "tier": "alex",
+    "aliases": [
+     "Blue Jays",
+     "Jays"
+    ]
+   },
+   {
+    "name": "Los Angeles Lakers",
+    "tier": "meelad",
+    "aliases": [
+     "Lakers"
+    ]
+   },
+   {
+    "name": "New York Yankees",
+    "tier": "meelad",
+    "aliases": [
+     "Yankees"
+    ]
+   },
+   {
+    "name": "Golden State Warriors",
+    "tier": "niall",
+    "aliases": [
+     "Warriors"
+    ]
+   },
+   {
+    "name": "Boston Celtics",
+    "tier": "niall",
+    "aliases": [
+     "Celtics"
+    ]
+   },
+   {
+    "name": "Chicago Bulls",
+    "tier": "niall",
+    "aliases": [
+     "Bulls"
+    ]
+   },
+   {
+    "name": "Dallas Cowboys",
+    "tier": "niall",
+    "aliases": [
+     "Cowboys"
+    ]
+   },
+   {
+    "name": "New England Patriots",
+    "tier": "niall",
+    "aliases": [
+     "Patriots",
+     "Pats"
+    ]
+   },
+   {
+    "name": "Kansas City Chiefs",
+    "tier": "niall",
+    "aliases": [
+     "Chiefs"
+    ]
+   },
+   {
+    "name": "Los Angeles Dodgers",
+    "tier": "niall",
+    "aliases": [
+     "Dodgers"
+    ]
+   },
+   {
+    "name": "Boston Red Sox",
+    "tier": "niall",
+    "aliases": [
+     "Red Sox"
+    ]
+   },
+   {
+    "name": "Miami Heat",
+    "tier": "ryan",
+    "aliases": [
+     "Heat"
+    ]
+   },
+   {
+    "name": "Green Bay Packers",
+    "tier": "ryan",
+    "aliases": [
+     "Packers"
+    ]
+   },
+   {
+    "name": "Pittsburgh Steelers",
+    "tier": "ryan",
+    "aliases": [
+     "Steelers"
+    ]
+   },
+   {
+    "name": "San Francisco 49ers",
+    "tier": "ryan",
+    "aliases": [
+     "49ers",
+     "Niners"
+    ]
+   },
+   {
+    "name": "Chicago Cubs",
+    "tier": "ryan",
+    "aliases": [
+     "Cubs"
+    ]
+   },
+   {
+    "name": "New York Knicks",
+    "tier": "ryan",
+    "aliases": [
+     "Knicks"
+    ]
+   },
+   {
+    "name": "Buffalo Bills",
+    "tier": "ryan",
+    "aliases": [
+     "Bills"
+    ]
+   },
+   {
+    "name": "Philadelphia Eagles",
+    "tier": "ryan",
+    "aliases": [
+     "Eagles"
+    ]
+   },
+   {
+    "name": "Detroit Lions",
+    "tier": "ryan",
+    "aliases": [
+     "Lions"
+    ]
+   },
+   {
+    "name": "Brooklyn Nets",
+    "tier": "ryan",
+    "aliases": [
+     "Nets"
+    ]
+   },
+   {
+    "name": "Cleveland Cavaliers",
+    "tier": "ryan",
+    "aliases": [
+     "Cavaliers",
+     "Cavs"
+    ]
+   },
+   {
+    "name": "Atlanta Braves",
+    "tier": "ryan",
+    "aliases": [
+     "Braves"
+    ]
+   },
+   {
+    "name": "Detroit Tigers",
+    "tier": "ryan",
+    "aliases": [
+     "Tigers"
+    ]
+   },
+   {
+    "name": "Oklahoma City Thunder",
+    "tier": "ryan",
+    "aliases": [
+     "Thunder",
+     "OKC"
+    ]
+   },
+   {
+    "name": "Montreal Expos",
+    "tier": "triston",
+    "aliases": [
+     "Expos"
+    ]
+   },
+   {
+    "name": "Milwaukee Bucks",
+    "tier": "gelo",
+    "aliases": [
+     "Bucks"
+    ]
+   },
+   {
+    "name": "Denver Nuggets",
+    "tier": "gelo",
+    "aliases": [
+     "Nuggets"
+    ]
+   },
+   {
+    "name": "Phoenix Suns",
+    "tier": "gelo",
+    "aliases": [
+     "Suns"
+    ]
+   },
+   {
+    "name": "Houston Rockets",
+    "tier": "gelo",
+    "aliases": [
+     "Rockets"
+    ]
+   },
+   {
+    "name": "San Antonio Spurs",
+    "tier": "gelo",
+    "aliases": [
+     "Spurs"
+    ]
+   },
+   {
+    "name": "Memphis Grizzlies",
+    "tier": "gelo",
+    "aliases": [
+     "Grizzlies"
+    ]
+   },
+   {
+    "name": "New Orleans Pelicans",
+    "tier": "gelo",
+    "aliases": [
+     "Pelicans"
+    ]
+   },
+   {
+    "name": "Utah Jazz",
+    "tier": "gelo",
+    "aliases": [
+     "Jazz"
+    ]
+   },
+   {
+    "name": "Portland Trail Blazers",
+    "tier": "gelo",
+    "aliases": [
+     "Trail Blazers",
+     "Blazers"
+    ]
+   },
+   {
+    "name": "Sacramento Kings",
+    "tier": "gelo"
+   },
+   {
+    "name": "Minnesota Timberwolves",
+    "tier": "gelo",
+    "aliases": [
+     "Timberwolves",
+     "Wolves"
+    ]
+   },
+   {
+    "name": "Indiana Pacers",
+    "tier": "gelo",
+    "aliases": [
+     "Pacers"
+    ]
+   },
+   {
+    "name": "Orlando Magic",
+    "tier": "gelo",
+    "aliases": [
+     "Magic"
+    ]
+   },
+   {
+    "name": "Charlotte Hornets",
+    "tier": "gelo",
+    "aliases": [
+     "Hornets"
+    ]
+   },
+   {
+    "name": "Washington Wizards",
+    "tier": "gelo",
+    "aliases": [
+     "Wizards"
+    ]
+   },
+   {
+    "name": "Atlanta Hawks",
+    "tier": "gelo",
+    "aliases": [
+     "Hawks"
+    ]
+   },
+   {
+    "name": "Detroit Pistons",
+    "tier": "gelo",
+    "aliases": [
+     "Pistons"
+    ]
+   },
+   {
+    "name": "Philadelphia 76ers",
+    "tier": "gelo",
+    "aliases": [
+     "76ers",
+     "Sixers"
+    ]
+   },
+   {
+    "name": "Los Angeles Clippers",
+    "tier": "gelo",
+    "aliases": [
+     "Clippers"
+    ]
+   },
+   {
+    "name": "Seattle Seahawks",
+    "tier": "gelo",
+    "aliases": [
+     "Seahawks"
+    ]
+   },
+   {
+    "name": "Baltimore Ravens",
+    "tier": "gelo",
+    "aliases": [
+     "Ravens"
+    ]
+   },
+   {
+    "name": "Cincinnati Bengals",
+    "tier": "gelo",
+    "aliases": [
+     "Bengals"
+    ]
+   },
+   {
+    "name": "Cleveland Browns",
+    "tier": "gelo",
+    "aliases": [
+     "Browns"
+    ]
+   },
+   {
+    "name": "Denver Broncos",
+    "tier": "gelo",
+    "aliases": [
+     "Broncos"
+    ]
+   },
+   {
+    "name": "Las Vegas Raiders",
+    "tier": "gelo",
+    "aliases": [
+     "Raiders"
+    ]
+   },
+   {
+    "name": "Los Angeles Chargers",
+    "tier": "gelo",
+    "aliases": [
+     "Chargers"
+    ]
+   },
+   {
+    "name": "Los Angeles Rams",
+    "tier": "gelo",
+    "aliases": [
+     "Rams"
+    ]
+   },
+   {
+    "name": "Miami Dolphins",
+    "tier": "gelo",
+    "aliases": [
+     "Dolphins"
+    ]
+   },
+   {
+    "name": "New York Giants",
+    "tier": "gelo",
+    "aliases": [
+     "Giants"
+    ]
+   },
+   {
+    "name": "New York Jets",
+    "tier": "gelo"
+   },
+   {
+    "name": "Minnesota Vikings",
+    "tier": "gelo",
+    "aliases": [
+     "Vikings"
+    ]
+   },
+   {
+    "name": "New Orleans Saints",
+    "tier": "gelo",
+    "aliases": [
+     "Saints"
+    ]
+   },
+   {
+    "name": "Tampa Bay Buccaneers",
+    "tier": "gelo",
+    "aliases": [
+     "Buccaneers",
+     "Bucs"
+    ]
+   },
+   {
+    "name": "Carolina Panthers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atlanta Falcons",
+    "tier": "gelo",
+    "aliases": [
+     "Falcons"
+    ]
+   },
+   {
+    "name": "Arizona Cardinals",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tennessee Titans",
+    "tier": "gelo",
+    "aliases": [
+     "Titans"
+    ]
+   },
+   {
+    "name": "Indianapolis Colts",
+    "tier": "gelo",
+    "aliases": [
+     "Colts"
+    ]
+   },
+   {
+    "name": "Jacksonville Jaguars",
+    "tier": "gelo",
+    "aliases": [
+     "Jaguars",
+     "Jags"
+    ]
+   },
+   {
+    "name": "Houston Texans",
+    "tier": "gelo",
+    "aliases": [
+     "Texans"
+    ]
+   },
+   {
+    "name": "Washington Commanders",
+    "tier": "gelo",
+    "aliases": [
+     "Commanders"
+    ]
+   },
+   {
+    "name": "Chicago Bears",
+    "tier": "gelo",
+    "aliases": [
+     "Bears"
+    ]
+   },
+   {
+    "name": "New York Mets",
+    "tier": "gelo",
+    "aliases": [
+     "Mets"
+    ]
+   },
+   {
+    "name": "Philadelphia Phillies",
+    "tier": "gelo",
+    "aliases": [
+     "Phillies"
+    ]
+   },
+   {
+    "name": "San Francisco Giants",
+    "tier": "gelo"
+   },
+   {
+    "name": "St. Louis Cardinals",
+    "tier": "gelo",
+    "aliases": [
+     "St Louis Cardinals",
+     "Cardinals"
+    ]
+   },
+   {
+    "name": "Houston Astros",
+    "tier": "gelo",
+    "aliases": [
+     "Astros"
+    ]
+   },
+   {
+    "name": "Seattle Mariners",
+    "tier": "gelo",
+    "aliases": [
+     "Mariners"
+    ]
+   },
+   {
+    "name": "Texas Rangers",
+    "tier": "gelo"
+   },
+   {
+    "name": "San Diego Padres",
+    "tier": "gelo",
+    "aliases": [
+     "Padres"
+    ]
+   },
+   {
+    "name": "Milwaukee Brewers",
+    "tier": "gelo",
+    "aliases": [
+     "Brewers"
+    ]
+   },
+   {
+    "name": "Cincinnati Reds",
+    "tier": "gelo",
+    "aliases": [
+     "Reds"
+    ]
+   },
+   {
+    "name": "Pittsburgh Pirates",
+    "tier": "gelo",
+    "aliases": [
+     "Pirates"
+    ]
+   },
+   {
+    "name": "Baltimore Orioles",
+    "tier": "gelo",
+    "aliases": [
+     "Orioles"
+    ]
+   },
+   {
+    "name": "Tampa Bay Rays",
+    "tier": "gelo",
+    "aliases": [
+     "Rays"
+    ]
+   },
+   {
+    "name": "Kansas City Royals",
+    "tier": "gelo",
+    "aliases": [
+     "Royals"
+    ]
+   },
+   {
+    "name": "Minnesota Twins",
+    "tier": "gelo",
+    "aliases": [
+     "Twins"
+    ]
+   },
+   {
+    "name": "Cleveland Guardians",
+    "tier": "gelo",
+    "aliases": [
+     "Guardians"
+    ]
+   },
+   {
+    "name": "Chicago White Sox",
+    "tier": "gelo",
+    "aliases": [
+     "White Sox"
+    ]
+   },
+   {
+    "name": "Colorado Rockies",
+    "tier": "gelo",
+    "aliases": [
+     "Rockies"
+    ]
+   },
+   {
+    "name": "Arizona Diamondbacks",
+    "tier": "gelo",
+    "aliases": [
+     "Diamondbacks",
+     "D-backs"
+    ]
+   },
+   {
+    "name": "Miami Marlins",
+    "tier": "gelo",
+    "aliases": [
+     "Marlins"
+    ]
+   },
+   {
+    "name": "Athletics",
+    "tier": "gelo",
+    "aliases": [
+     "Oakland Athletics",
+     "A's"
+    ]
+   },
+   {
+    "name": "Los Angeles Angels",
+    "tier": "gelo",
+    "aliases": [
+     "Angels"
+    ]
+   },
+   {
+    "name": "Washington Nationals",
+    "tier": "gelo",
+    "aliases": [
+     "Nationals",
+     "Nats"
+    ]
+   }
+  ],
+  "reject": [
+   "Toronto Maple Leafs",
+   "Montreal Canadiens",
+   "Edmonton Oilers",
+   "Harlem Globetrotters"
+  ]
+ }
+]

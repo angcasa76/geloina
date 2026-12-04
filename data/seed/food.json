@@ -1,0 +1,4047 @@
+[
+ {
+  "id": "food-pasta",
+  "text": "Name a pasta shape (like penne)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Orecchiette",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pappardelle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tagliatelle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bucatini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rigatoni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ziti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gnocchi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tortellini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cannelloni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manicotti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Conchiglie",
+    "tier": "gelo",
+    "aliases": [
+     "shells"
+    ]
+   },
+   {
+    "name": "Cavatappi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Campanelle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Radiatori",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ditalini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fusilli",
+    "tier": "gelo",
+    "aliases": [
+     "rotini"
+    ]
+   },
+   {
+    "name": "Gemelli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Strozzapreti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trofie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paccheri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mafalde",
+    "tier": "gelo"
+   },
+   {
+    "name": "Capellini",
+    "tier": "gelo",
+    "aliases": [
+     "angel hair"
+    ]
+   },
+   {
+    "name": "Vermicelli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Linguine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fettuccine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tortelloni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Agnolotti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mezzi rigatoni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Penne rigate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stelline",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alphabet pasta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cavatelli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anelli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lumache",
+    "tier": "gelo"
+   },
+   {
+    "name": "Casarecce",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spaghettini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Farfalle",
+    "tier": "gelo",
+    "aliases": [
+     "bow tie",
+     "bowtie"
+    ]
+   },
+   {
+    "name": "Penne",
+    "tier": "ryan"
+   },
+   {
+    "name": "Macaroni",
+    "tier": "ryan",
+    "aliases": [
+     "elbow macaroni"
+    ]
+   },
+   {
+    "name": "Lasagna",
+    "tier": "niall",
+    "aliases": [
+     "lasagne"
+    ]
+   },
+   {
+    "name": "Ravioli",
+    "tier": "meelad"
+   },
+   {
+    "name": "Orzo",
+    "tier": "triston"
+   },
+   {
+    "name": "Spaghetti",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Noodles",
+   "Ramen",
+   "Pasta",
+   "Sauce",
+   "Pesto"
+  ]
+ },
+ {
+  "id": "food-cheese",
+  "text": "Name a cheese (like brie)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Gruyere",
+    "tier": "gelo"
+   },
+   {
+    "name": "Emmental",
+    "tier": "gelo",
+    "aliases": [
+     "emmentaler"
+    ]
+   },
+   {
+    "name": "Comte",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raclette",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fontina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taleggio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gorgonzola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roquefort",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stilton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wensleydale",
+    "tier": "gelo"
+   },
+   {
+    "name": "Red Leicester",
+    "tier": "gelo"
+   },
+   {
+    "name": "Double Gloucester",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manchego",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paneer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cotija",
+    "tier": "gelo"
+   },
+   {
+    "name": "Queso fresco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oaxaca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Burrata",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mascarpone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pecorino",
+    "tier": "gelo",
+    "aliases": [
+     "pecorino romano"
+    ]
+   },
+   {
+    "name": "Asiago",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grana Padano",
+    "tier": "gelo"
+   },
+   {
+    "name": "Havarti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jarlsberg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Muenster",
+    "tier": "gelo",
+    "aliases": [
+     "munster"
+    ]
+   },
+   {
+    "name": "Monterey Jack",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pepper Jack",
+    "tier": "gelo"
+   },
+   {
+    "name": "Colby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Limburger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Camembert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boursin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gjetost",
+    "tier": "gelo",
+    "aliases": [
+     "brunost"
+    ]
+   },
+   {
+    "name": "Cheese curds",
+    "tier": "gelo",
+    "aliases": [
+     "curds"
+    ]
+   },
+   {
+    "name": "String cheese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Velveeta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cottage cheese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brick cheese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bocconcini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chevre",
+    "tier": "gelo",
+    "aliases": [
+     "goat cheese"
+    ]
+   },
+   {
+    "name": "Blue cheese",
+    "tier": "gelo",
+    "aliases": [
+     "bleu cheese"
+    ]
+   },
+   {
+    "name": "Provolone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gouda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ricotta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Feta",
+    "tier": "niall"
+   },
+   {
+    "name": "Parmesan",
+    "tier": "niall",
+    "aliases": [
+     "parmigiano reggiano",
+     "parmigiano"
+    ]
+   },
+   {
+    "name": "Swiss",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mozzarella",
+    "tier": "meelad"
+   },
+   {
+    "name": "Halloumi",
+    "tier": "triston"
+   },
+   {
+    "name": "Cheddar",
+    "tier": "alex"
+   },
+   {
+    "name": "American",
+    "tier": "alex",
+    "aliases": [
+     "American cheese"
+    ]
+   },
+   {
+    "name": "Cream cheese",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Cheese",
+   "Butter",
+   "Yogurt",
+   "Tofu"
+  ]
+ },
+ {
+  "id": "food-fruit",
+  "text": "Name a fruit",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Lychee",
+    "tier": "gelo",
+    "aliases": [
+     "litchi"
+    ]
+   },
+   {
+    "name": "Rambutan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mangosteen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Durian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jackfruit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dragon fruit",
+    "tier": "gelo",
+    "aliases": [
+     "pitaya"
+    ]
+   },
+   {
+    "name": "Passion fruit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guava",
+    "tier": "gelo"
+   },
+   {
+    "name": "Papaya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Persimmon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pomegranate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quince",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kumquat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Loquat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Star fruit",
+    "tier": "gelo",
+    "aliases": [
+     "carambola"
+    ]
+   },
+   {
+    "name": "Tamarind",
+    "tier": "gelo"
+   },
+   {
+    "name": "Breadfruit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ackee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Soursop",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cherimoya",
+    "tier": "gelo",
+    "aliases": [
+     "custard apple"
+    ]
+   },
+   {
+    "name": "Kiwano",
+    "tier": "gelo",
+    "aliases": [
+     "horned melon"
+    ]
+   },
+   {
+    "name": "Feijoa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gooseberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elderberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cranberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Currant",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blackcurrant",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boysenberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mulberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Huckleberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lingonberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cloudberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Salmonberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Date",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fig",
+    "tier": "gelo"
+   },
+   {
+    "name": "Olive",
+    "tier": "gelo"
+   },
+   {
+    "name": "Avocado",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plantain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nectarine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apricot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prune",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raisin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clementine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tangerine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mandarin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grapefruit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lime",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lemon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Honeydew",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cantaloupe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coconut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yuzu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pomelo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ugli fruit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Medlar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sapodilla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cucumber",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pumpkin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhubarb",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mango",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pineapple",
+    "tier": "ryan"
+   },
+   {
+    "name": "Watermelon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peach",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pear",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cherry",
+    "tier": "ryan"
+   },
+   {
+    "name": "Raspberry",
+    "tier": "ryan"
+   },
+   {
+    "name": "Blueberry",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kiwi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Grape",
+    "tier": "niall"
+   },
+   {
+    "name": "Strawberry",
+    "tier": "niall"
+   },
+   {
+    "name": "Orange",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tomato",
+    "tier": "triston"
+   },
+   {
+    "name": "Apple",
+    "tier": "alex"
+   },
+   {
+    "name": "Banana",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Tomato sauce",
+   "Vegetable",
+   "Potato",
+   "Carrot"
+  ],
+  "broad": true
+ },
+ {
+  "id": "food-veg",
+  "text": "Name a vegetable",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Kohlrabi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rutabaga",
+    "tier": "gelo",
+    "aliases": [
+     "swede"
+    ]
+   },
+   {
+    "name": "Turnip",
+    "tier": "gelo"
+   },
+   {
+    "name": "Parsnip",
+    "tier": "gelo"
+   },
+   {
+    "name": "Celeriac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jicama",
+    "tier": "gelo"
+   },
+   {
+    "name": "Daikon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Radish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beet",
+    "tier": "gelo",
+    "aliases": [
+     "beetroot"
+    ]
+   },
+   {
+    "name": "Fennel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shallot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scallion",
+    "tier": "gelo",
+    "aliases": [
+     "green onion",
+     "spring onion"
+    ]
+   },
+   {
+    "name": "Chives",
+    "tier": "gelo"
+   },
+   {
+    "name": "Okra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Artichoke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Asparagus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bok choy",
+    "tier": "gelo",
+    "aliases": [
+     "pak choi"
+    ]
+   },
+   {
+    "name": "Napa cabbage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kale",
+    "tier": "gelo"
+   },
+   {
+    "name": "Swiss chard",
+    "tier": "gelo",
+    "aliases": [
+     "chard"
+    ]
+   },
+   {
+    "name": "Collard greens",
+    "tier": "gelo",
+    "aliases": [
+     "collards"
+    ]
+   },
+   {
+    "name": "Arugula",
+    "tier": "gelo",
+    "aliases": [
+     "rocket"
+    ]
+   },
+   {
+    "name": "Watercress",
+    "tier": "gelo"
+   },
+   {
+    "name": "Endive",
+    "tier": "gelo"
+   },
+   {
+    "name": "Radicchio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brussels sprouts",
+    "tier": "gelo",
+    "aliases": [
+     "brussel sprouts"
+    ]
+   },
+   {
+    "name": "Cauliflower",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zucchini",
+    "tier": "gelo",
+    "aliases": [
+     "courgette"
+    ]
+   },
+   {
+    "name": "Eggplant",
+    "tier": "gelo",
+    "aliases": [
+     "aubergine"
+    ]
+   },
+   {
+    "name": "Squash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Butternut squash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pumpkin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sweet potato",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cassava",
+    "tier": "gelo",
+    "aliases": [
+     "yuca"
+    ]
+   },
+   {
+    "name": "Edamame",
+    "tier": "gelo"
+   },
+   {
+    "name": "Green bean",
+    "tier": "gelo",
+    "aliases": [
+     "string bean"
+    ]
+   },
+   {
+    "name": "Snap pea",
+    "tier": "gelo",
+    "aliases": [
+     "snow pea"
+    ]
+   },
+   {
+    "name": "Chickpea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lentil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bean sprout",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bamboo shoot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Water chestnut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mushroom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Celery",
+    "tier": "gelo"
+   },
+   {
+    "name": "Garlic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ginger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horseradish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wasabi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tomatillo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bell pepper",
+    "tier": "gelo",
+    "aliases": [
+     "pepper",
+     "capsicum"
+    ]
+   },
+   {
+    "name": "Jalapeno",
+    "tier": "gelo"
+   },
+   {
+    "name": "Avocado",
+    "tier": "gelo"
+   },
+   {
+    "name": "Olive",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corn",
+    "tier": "gelo",
+    "aliases": [
+     "maize"
+    ]
+   },
+   {
+    "name": "Spinach",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cabbage",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cucumber",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lettuce",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pea",
+    "tier": "ryan",
+    "aliases": [
+     "peas"
+    ]
+   },
+   {
+    "name": "Onion",
+    "tier": "ryan"
+   },
+   {
+    "name": "Potato",
+    "tier": "niall"
+   },
+   {
+    "name": "Tomato",
+    "tier": "niall"
+   },
+   {
+    "name": "Broccoli",
+    "tier": "meelad"
+   },
+   {
+    "name": "Romanesco",
+    "tier": "triston"
+   },
+   {
+    "name": "Carrot",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Fruit",
+   "Apple",
+   "Banana",
+   "Meat"
+  ],
+  "broad": true
+ },
+ {
+  "id": "food-dish",
+  "text": "Name an Italian dish (like lasagna)",
+  "answers": [
+   {
+    "name": "Pizza",
+    "tier": "alex"
+   },
+   {
+    "name": "Lasagna",
+    "tier": "alex",
+    "aliases": [
+     "Lasagne"
+    ]
+   },
+   {
+    "name": "Spaghetti",
+    "tier": "alex",
+    "aliases": [
+     "Spaghetti and meatballs"
+    ]
+   },
+   {
+    "name": "Fettuccine Alfredo",
+    "tier": "alex",
+    "aliases": [
+     "Alfredo"
+    ]
+   },
+   {
+    "name": "Risotto",
+    "tier": "meelad"
+   },
+   {
+    "name": "Carbonara",
+    "tier": "meelad",
+    "aliases": [
+     "Spaghetti carbonara"
+    ]
+   },
+   {
+    "name": "Ravioli",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tiramisu",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bruschetta",
+    "tier": "meelad"
+   },
+   {
+    "name": "Gnocchi",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chicken parmesan",
+    "tier": "meelad",
+    "aliases": [
+     "Chicken parm",
+     "Chicken parmigiana"
+    ]
+   },
+   {
+    "name": "Eggplant parmesan",
+    "tier": "meelad",
+    "aliases": [
+     "Eggplant parm",
+     "Melanzane alla parmigiana"
+    ]
+   },
+   {
+    "name": "Minestrone",
+    "tier": "meelad"
+   },
+   {
+    "name": "Calzone",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cannoli",
+    "tier": "meelad"
+   },
+   {
+    "name": "Gelato",
+    "tier": "meelad"
+   },
+   {
+    "name": "Caprese",
+    "tier": "meelad",
+    "aliases": [
+     "Caprese salad"
+    ]
+   },
+   {
+    "name": "Panini",
+    "tier": "meelad",
+    "aliases": [
+     "Panino"
+    ]
+   },
+   {
+    "name": "Focaccia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Penne alla vodka",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tortellini",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pizza Margherita",
+    "tier": "meelad",
+    "aliases": [
+     "Margherita"
+    ]
+   },
+   {
+    "name": "Osso buco",
+    "tier": "niall",
+    "aliases": [
+     "Ossobuco"
+    ]
+   },
+   {
+    "name": "Cacio e pepe",
+    "tier": "niall"
+   },
+   {
+    "name": "Amatriciana",
+    "tier": "niall",
+    "aliases": [
+     "Bucatini all'amatriciana"
+    ]
+   },
+   {
+    "name": "Arancini",
+    "tier": "niall"
+   },
+   {
+    "name": "Polenta",
+    "tier": "niall"
+   },
+   {
+    "name": "Panna cotta",
+    "tier": "niall"
+   },
+   {
+    "name": "Saltimbocca",
+    "tier": "niall"
+   },
+   {
+    "name": "Carpaccio",
+    "tier": "niall"
+   },
+   {
+    "name": "Pesto",
+    "tier": "niall",
+    "aliases": [
+     "Pasta al pesto"
+    ]
+   },
+   {
+    "name": "Bolognese",
+    "tier": "niall",
+    "aliases": [
+     "Spaghetti bolognese",
+     "Ragù"
+    ]
+   },
+   {
+    "name": "Aglio e olio",
+    "tier": "niall"
+   },
+   {
+    "name": "Vitello tonnato",
+    "tier": "niall"
+   },
+   {
+    "name": "Pasta e fagioli",
+    "tier": "niall",
+    "aliases": [
+     "Pasta fagioli"
+    ]
+   },
+   {
+    "name": "Stromboli",
+    "tier": "niall"
+   },
+   {
+    "name": "Piccata",
+    "tier": "niall",
+    "aliases": [
+     "Chicken piccata"
+    ]
+   },
+   {
+    "name": "Marsala",
+    "tier": "niall",
+    "aliases": [
+     "Chicken marsala"
+    ]
+   },
+   {
+    "name": "Manicotti",
+    "tier": "niall"
+   },
+   {
+    "name": "Cannelloni",
+    "tier": "niall"
+   },
+   {
+    "name": "Ziti",
+    "tier": "niall",
+    "aliases": [
+     "Baked ziti"
+    ]
+   },
+   {
+    "name": "Puttanesca",
+    "tier": "niall"
+   },
+   {
+    "name": "Vongole",
+    "tier": "niall",
+    "aliases": [
+     "Spaghetti alle vongole"
+    ]
+   },
+   {
+    "name": "Prosciutto e melone",
+    "tier": "niall"
+   },
+   {
+    "name": "Antipasto",
+    "tier": "niall"
+   },
+   {
+    "name": "Biscotti",
+    "tier": "niall"
+   },
+   {
+    "name": "Zabaglione",
+    "tier": "niall"
+   },
+   {
+    "name": "Affogato",
+    "tier": "niall"
+   },
+   {
+    "name": "Panettone",
+    "tier": "niall"
+   },
+   {
+    "name": "Frittata",
+    "tier": "niall"
+   },
+   {
+    "name": "Cioppino",
+    "tier": "niall"
+   },
+   {
+    "name": "Ribollita",
+    "tier": "niall"
+   },
+   {
+    "name": "Supplì",
+    "tier": "niall"
+   },
+   {
+    "name": "Pici",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trofie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Orecchiette",
+    "tier": "ryan"
+   },
+   {
+    "name": "Agnolotti",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pappardelle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Porchetta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bistecca alla fiorentina",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fritto misto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sfogliatella",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zeppole",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pastiera",
+    "tier": "ryan"
+   },
+   {
+    "name": "Struffoli",
+    "tier": "ryan"
+   },
+   {
+    "name": "Caponata",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pizzoccheri",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cotoletta alla milanese",
+    "tier": "ryan"
+   },
+   {
+    "name": "Panzanella",
+    "tier": "ryan"
+   },
+   {
+    "name": "Torta caprese",
+    "tier": "ryan"
+   },
+   {
+    "name": "Frico",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gricia",
+    "tier": "ryan",
+    "aliases": [
+     "Pasta alla gricia"
+    ]
+   },
+   {
+    "name": "Panzerotti",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "reject": [
+   "Pizza Hut",
+   "Spaghetti-O's"
+  ]
+ },
+ {
+  "id": "food-dish-mexican",
+  "text": "Name a Mexican dish (like tacos)",
+  "answers": [
+   {
+    "name": "Tacos",
+    "tier": "alex",
+    "aliases": [
+     "Taco"
+    ]
+   },
+   {
+    "name": "Burrito",
+    "tier": "alex"
+   },
+   {
+    "name": "Quesadilla",
+    "tier": "alex"
+   },
+   {
+    "name": "Nachos",
+    "tier": "alex"
+   },
+   {
+    "name": "Enchiladas",
+    "tier": "alex",
+    "aliases": [
+     "Enchilada"
+    ]
+   },
+   {
+    "name": "Guacamole",
+    "tier": "meelad"
+   },
+   {
+    "name": "Salsa",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fajitas",
+    "tier": "meelad",
+    "aliases": [
+     "Fajita"
+    ]
+   },
+   {
+    "name": "Tamales",
+    "tier": "meelad",
+    "aliases": [
+     "Tamale"
+    ]
+   },
+   {
+    "name": "Churros",
+    "tier": "meelad",
+    "aliases": [
+     "Churro"
+    ]
+   },
+   {
+    "name": "Tostadas",
+    "tier": "meelad",
+    "aliases": [
+     "Tostada"
+    ]
+   },
+   {
+    "name": "Chimichanga",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chilaquiles",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pozole",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mole",
+    "tier": "meelad"
+   },
+   {
+    "name": "Elote",
+    "tier": "meelad",
+    "aliases": [
+     "Mexican street corn"
+    ]
+   },
+   {
+    "name": "Refried beans",
+    "tier": "meelad"
+   },
+   {
+    "name": "Taquitos",
+    "tier": "meelad",
+    "aliases": [
+     "Taquito"
+    ]
+   },
+   {
+    "name": "Tortilla soup",
+    "tier": "meelad",
+    "aliases": [
+     "Sopa de tortilla"
+    ]
+   },
+   {
+    "name": "Carnitas",
+    "tier": "meelad"
+   },
+   {
+    "name": "Al pastor",
+    "tier": "meelad",
+    "aliases": [
+     "Tacos al pastor"
+    ]
+   },
+   {
+    "name": "Birria",
+    "tier": "meelad",
+    "aliases": [
+     "Quesabirria"
+    ]
+   },
+   {
+    "name": "Huevos rancheros",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pico de gallo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Queso",
+    "tier": "meelad",
+    "aliases": [
+     "Queso dip",
+     "Chile con queso"
+    ]
+   },
+   {
+    "name": "Chiles rellenos",
+    "tier": "niall",
+    "aliases": [
+     "Chile relleno"
+    ]
+   },
+   {
+    "name": "Sopes",
+    "tier": "niall",
+    "aliases": [
+     "Sope"
+    ]
+   },
+   {
+    "name": "Gorditas",
+    "tier": "niall",
+    "aliases": [
+     "Gordita"
+    ]
+   },
+   {
+    "name": "Flautas",
+    "tier": "niall",
+    "aliases": [
+     "Flauta"
+    ]
+   },
+   {
+    "name": "Menudo",
+    "tier": "niall"
+   },
+   {
+    "name": "Barbacoa",
+    "tier": "niall"
+   },
+   {
+    "name": "Cochinita pibil",
+    "tier": "niall"
+   },
+   {
+    "name": "Carne asada",
+    "tier": "niall"
+   },
+   {
+    "name": "Tres leches",
+    "tier": "niall",
+    "aliases": [
+     "Tres leches cake"
+    ]
+   },
+   {
+    "name": "Flan",
+    "tier": "niall"
+   },
+   {
+    "name": "Horchata",
+    "tier": "niall"
+   },
+   {
+    "name": "Esquites",
+    "tier": "niall"
+   },
+   {
+    "name": "Ceviche",
+    "tier": "niall"
+   },
+   {
+    "name": "Chalupa",
+    "tier": "niall"
+   },
+   {
+    "name": "Torta",
+    "tier": "niall",
+    "aliases": [
+     "Tortas"
+    ]
+   },
+   {
+    "name": "Huaraches",
+    "tier": "niall",
+    "aliases": [
+     "Huarache"
+    ]
+   },
+   {
+    "name": "Tlayudas",
+    "tier": "niall",
+    "aliases": [
+     "Tlayuda"
+    ]
+   },
+   {
+    "name": "Pambazo",
+    "tier": "niall"
+   },
+   {
+    "name": "Chiles en nogada",
+    "tier": "niall"
+   },
+   {
+    "name": "Sopa de lima",
+    "tier": "niall"
+   },
+   {
+    "name": "Molletes",
+    "tier": "niall"
+   },
+   {
+    "name": "Migas",
+    "tier": "niall"
+   },
+   {
+    "name": "Arroz con leche",
+    "tier": "niall"
+   },
+   {
+    "name": "Champurrado",
+    "tier": "niall"
+   },
+   {
+    "name": "Atole",
+    "tier": "niall"
+   },
+   {
+    "name": "Conchas",
+    "tier": "niall",
+    "aliases": [
+     "Pan dulce"
+    ]
+   },
+   {
+    "name": "Mexican rice",
+    "tier": "niall",
+    "aliases": [
+     "Arroz rojo"
+    ]
+   },
+   {
+    "name": "Machaca",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cabrito",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tacos de canasta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tacos de lengua",
+    "tier": "ryan"
+   },
+   {
+    "name": "Escamoles",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chapulines",
+    "tier": "ryan"
+   },
+   {
+    "name": "Huitlacoche",
+    "tier": "ryan"
+   },
+   {
+    "name": "Memelas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Panuchos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Salbutes",
+    "tier": "ryan"
+   },
+   {
+    "name": "Papadzules",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aguachile",
+    "tier": "ryan"
+   },
+   {
+    "name": "Caldo de res",
+    "tier": "ryan"
+   },
+   {
+    "name": "Caldo de pollo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Entomatadas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Enfrijoladas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pipián",
+    "tier": "ryan"
+   },
+   {
+    "name": "Capirotada",
+    "tier": "ryan"
+   },
+   {
+    "name": "Marquesitas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gringas",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "reject": [
+   "Taco Bell",
+   "Chipotle",
+   "Doritos"
+  ]
+ },
+ {
+  "id": "food-dish-japanese",
+  "text": "Name a Japanese dish (like ramen)",
+  "answers": [
+   {
+    "name": "Sushi",
+    "tier": "alex"
+   },
+   {
+    "name": "Ramen",
+    "tier": "alex"
+   },
+   {
+    "name": "Tempura",
+    "tier": "alex"
+   },
+   {
+    "name": "Teriyaki",
+    "tier": "alex",
+    "aliases": [
+     "Teriyaki chicken"
+    ]
+   },
+   {
+    "name": "Sashimi",
+    "tier": "meelad"
+   },
+   {
+    "name": "Miso soup",
+    "tier": "meelad"
+   },
+   {
+    "name": "Udon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Soba",
+    "tier": "meelad"
+   },
+   {
+    "name": "Edamame",
+    "tier": "meelad"
+   },
+   {
+    "name": "Gyoza",
+    "tier": "meelad"
+   },
+   {
+    "name": "Katsu",
+    "tier": "meelad",
+    "aliases": [
+     "Tonkatsu",
+     "Chicken katsu"
+    ]
+   },
+   {
+    "name": "Mochi",
+    "tier": "meelad"
+   },
+   {
+    "name": "Onigiri",
+    "tier": "meelad",
+    "aliases": [
+     "Rice ball"
+    ]
+   },
+   {
+    "name": "Yakitori",
+    "tier": "meelad"
+   },
+   {
+    "name": "Takoyaki",
+    "tier": "meelad"
+   },
+   {
+    "name": "Okonomiyaki",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bento",
+    "tier": "meelad",
+    "aliases": [
+     "Bento box"
+    ]
+   },
+   {
+    "name": "California roll",
+    "tier": "meelad"
+   },
+   {
+    "name": "Donburi",
+    "tier": "meelad"
+   },
+   {
+    "name": "Katsu curry",
+    "tier": "meelad",
+    "aliases": [
+     "Japanese curry",
+     "Curry rice"
+    ]
+   },
+   {
+    "name": "Matcha",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wagyu",
+    "tier": "meelad",
+    "aliases": [
+     "Kobe beef"
+    ]
+   },
+   {
+    "name": "Sukiyaki",
+    "tier": "niall"
+   },
+   {
+    "name": "Shabu-shabu",
+    "tier": "niall",
+    "aliases": [
+     "Shabu shabu"
+    ]
+   },
+   {
+    "name": "Gyudon",
+    "tier": "niall",
+    "aliases": [
+     "Beef bowl"
+    ]
+   },
+   {
+    "name": "Katsudon",
+    "tier": "niall"
+   },
+   {
+    "name": "Oyakodon",
+    "tier": "niall"
+   },
+   {
+    "name": "Unagi",
+    "tier": "niall",
+    "aliases": [
+     "Unadon"
+    ]
+   },
+   {
+    "name": "Nigiri",
+    "tier": "niall"
+   },
+   {
+    "name": "Maki",
+    "tier": "niall"
+   },
+   {
+    "name": "Temaki",
+    "tier": "niall",
+    "aliases": [
+     "Hand roll"
+    ]
+   },
+   {
+    "name": "Chirashi",
+    "tier": "niall"
+   },
+   {
+    "name": "Karaage",
+    "tier": "niall"
+   },
+   {
+    "name": "Yakisoba",
+    "tier": "niall"
+   },
+   {
+    "name": "Natto",
+    "tier": "niall"
+   },
+   {
+    "name": "Tamagoyaki",
+    "tier": "niall"
+   },
+   {
+    "name": "Dorayaki",
+    "tier": "niall"
+   },
+   {
+    "name": "Taiyaki",
+    "tier": "niall"
+   },
+   {
+    "name": "Dango",
+    "tier": "niall"
+   },
+   {
+    "name": "Daifuku",
+    "tier": "niall"
+   },
+   {
+    "name": "Chawanmushi",
+    "tier": "niall"
+   },
+   {
+    "name": "Nikujaga",
+    "tier": "niall"
+   },
+   {
+    "name": "Oden",
+    "tier": "niall"
+   },
+   {
+    "name": "Tsukemen",
+    "tier": "niall"
+   },
+   {
+    "name": "Hot pot",
+    "tier": "niall",
+    "aliases": [
+     "Nabe"
+    ]
+   },
+   {
+    "name": "Agedashi tofu",
+    "tier": "niall"
+   },
+   {
+    "name": "Furikake",
+    "tier": "niall"
+   },
+   {
+    "name": "Omurice",
+    "tier": "niall"
+   },
+   {
+    "name": "Hayashi rice",
+    "tier": "niall"
+   },
+   {
+    "name": "Korokke",
+    "tier": "niall"
+   },
+   {
+    "name": "Monjayaki",
+    "tier": "niall"
+   },
+   {
+    "name": "Yakiniku",
+    "tier": "niall"
+   },
+   {
+    "name": "Kaiseki",
+    "tier": "ryan"
+   },
+   {
+    "name": "Osechi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ochazuke",
+    "tier": "ryan"
+   },
+   {
+    "name": "Inari",
+    "tier": "ryan",
+    "aliases": [
+     "Inarizushi"
+    ]
+   },
+   {
+    "name": "Chikuwa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kamaboko",
+    "tier": "ryan"
+   },
+   {
+    "name": "Umeboshi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tsukemono",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wagashi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Warabimochi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anmitsu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kakigori",
+    "tier": "ryan",
+    "aliases": [
+     "Kakigōri"
+    ]
+   },
+   {
+    "name": "Hiyashi chuka",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zaru soba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kitsune udon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Champon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gyutan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Motsunabe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Basashi",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "reject": [
+   "Pad thai",
+   "Kimchi",
+   "Dim sum"
+  ]
+ },
+ {
+  "id": "food-spice",
+  "text": "Name a herb or spice (like basil)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Cardamom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clove",
+    "tier": "gelo",
+    "aliases": [
+     "cloves"
+    ]
+   },
+   {
+    "name": "Nutmeg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mace",
+    "tier": "gelo"
+   },
+   {
+    "name": "Allspice",
+    "tier": "gelo"
+   },
+   {
+    "name": "Star anise",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anise",
+    "tier": "gelo",
+    "aliases": [
+     "aniseed"
+    ]
+   },
+   {
+    "name": "Fennel seed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cumin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coriander",
+    "tier": "gelo"
+   },
+   {
+    "name": "Turmeric",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sumac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Za'atar",
+    "tier": "gelo",
+    "aliases": [
+     "zaatar"
+    ]
+   },
+   {
+    "name": "Fenugreek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Asafoetida",
+    "tier": "gelo",
+    "aliases": [
+     "hing"
+    ]
+   },
+   {
+    "name": "Mustard seed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caraway",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nigella",
+    "tier": "gelo"
+   },
+   {
+    "name": "Juniper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paprika",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smoked paprika",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cayenne",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chili powder",
+    "tier": "gelo",
+    "aliases": [
+     "chilli powder"
+    ]
+   },
+   {
+    "name": "Chipotle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Garam masala",
+    "tier": "gelo"
+   },
+   {
+    "name": "Five spice",
+    "tier": "gelo"
+   },
+   {
+    "name": "Curry powder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vanilla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ginger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Galangal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lemongrass",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bay leaf",
+    "tier": "gelo",
+    "aliases": [
+     "bay leaves"
+    ]
+   },
+   {
+    "name": "Tarragon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marjoram",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chives",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chervil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lovage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sorrel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Savory",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fenugreek leaves",
+    "tier": "gelo"
+   },
+   {
+    "name": "Curry leaves",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kaffir lime leaves",
+    "tier": "gelo",
+    "aliases": [
+     "makrut lime leaves"
+    ]
+   },
+   {
+    "name": "Garlic powder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Onion powder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Celery salt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Poppy seed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sesame seed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horseradish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cinnamon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rosemary",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thyme",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mint",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cilantro",
+    "tier": "ryan"
+   },
+   {
+    "name": "Parsley",
+    "tier": "niall"
+   },
+   {
+    "name": "Oregano",
+    "tier": "niall"
+   },
+   {
+    "name": "Basil",
+    "tier": "meelad"
+   },
+   {
+    "name": "Saffron",
+    "tier": "triston"
+   },
+   {
+    "name": "Pepper",
+    "tier": "alex",
+    "aliases": [
+     "black pepper"
+    ]
+   }
+  ],
+  "reject": [
+   "Salt",
+   "Sugar",
+   "Ketchup",
+   "Sauce"
+  ]
+ },
+ {
+  "id": "food-drink",
+  "text": "Name a cocktail (like a mojito)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Boulevardier",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sazerac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mint julep",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whiskey sour",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amaretto sour",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pisco sour",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caipirinha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cuba libre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dark and stormy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paloma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tequila sunrise",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tom Collins",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gin fizz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gimlet",
+    "tier": "gelo"
+   },
+   {
+    "name": "French 75",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aperol spritz",
+    "tier": "gelo",
+    "aliases": [
+     "spritz"
+    ]
+   },
+   {
+    "name": "Bellini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mimosa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kir royale",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sidecar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sex on the beach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Black Russian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Espresso martini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zombie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hurricane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Irish coffee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hot toddy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eggnog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gin and tonic",
+    "tier": "gelo",
+    "aliases": [
+     "G&T"
+    ]
+   },
+   {
+    "name": "Rum and coke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Screwdriver",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vodka soda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shirley Temple",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arnold Palmer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grasshopper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Singapore sling",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aviation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Last Word",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corpse reviver",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bloody Mary",
+    "tier": "ryan"
+   },
+   {
+    "name": "Daiquiri",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moscow mule",
+    "tier": "ryan"
+   },
+   {
+    "name": "Manhattan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Negroni",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mai tai",
+    "tier": "ryan"
+   },
+   {
+    "name": "White Russian",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sangria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cosmopolitan",
+    "tier": "niall",
+    "aliases": [
+     "cosmo"
+    ]
+   },
+   {
+    "name": "Long Island iced tea",
+    "tier": "niall"
+   },
+   {
+    "name": "Old fashioned",
+    "tier": "niall"
+   },
+   {
+    "name": "Mojito",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pina colada",
+    "tier": "meelad"
+   },
+   {
+    "name": "Caesar",
+    "tier": "triston",
+    "aliases": [
+     "bloody caesar"
+    ]
+   },
+   {
+    "name": "Margarita",
+    "tier": "alex"
+   },
+   {
+    "name": "Martini",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Beer",
+   "Wine",
+   "Water",
+   "Coke",
+   "Milk"
+  ]
+ },
+ {
+  "id": "food-breakfast",
+  "text": "Name a pizza topping (like pepperoni)",
+  "answers": [
+   {
+    "name": "Pepperoni",
+    "tier": "alex"
+   },
+   {
+    "name": "Cheese",
+    "tier": "alex",
+    "aliases": [
+     "Mozzarella"
+    ]
+   },
+   {
+    "name": "Mushrooms",
+    "tier": "alex",
+    "aliases": [
+     "Mushroom"
+    ]
+   },
+   {
+    "name": "Pineapple",
+    "tier": "alex"
+   },
+   {
+    "name": "Sausage",
+    "tier": "alex"
+   },
+   {
+    "name": "Bacon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ham",
+    "tier": "meelad"
+   },
+   {
+    "name": "Onions",
+    "tier": "meelad",
+    "aliases": [
+     "Onion"
+    ]
+   },
+   {
+    "name": "Green peppers",
+    "tier": "meelad",
+    "aliases": [
+     "Peppers",
+     "Bell peppers"
+    ]
+   },
+   {
+    "name": "Olives",
+    "tier": "meelad",
+    "aliases": [
+     "Black olives"
+    ]
+   },
+   {
+    "name": "Tomatoes",
+    "tier": "meelad",
+    "aliases": [
+     "Tomato"
+    ]
+   },
+   {
+    "name": "Spinach",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chicken",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jalapeños",
+    "tier": "meelad",
+    "aliases": [
+     "Jalapenos",
+     "Jalapeño"
+    ]
+   },
+   {
+    "name": "Anchovies",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ground beef",
+    "tier": "meelad",
+    "aliases": [
+     "Beef"
+    ]
+   },
+   {
+    "name": "Basil",
+    "tier": "meelad"
+   },
+   {
+    "name": "Feta",
+    "tier": "meelad"
+   },
+   {
+    "name": "Garlic",
+    "tier": "meelad"
+   },
+   {
+    "name": "Artichoke",
+    "tier": "niall",
+    "aliases": [
+     "Artichokes"
+    ]
+   },
+   {
+    "name": "Banana peppers",
+    "tier": "niall"
+   },
+   {
+    "name": "Red onion",
+    "tier": "niall"
+   },
+   {
+    "name": "Sun-dried tomatoes",
+    "tier": "niall"
+   },
+   {
+    "name": "Prosciutto",
+    "tier": "niall"
+   },
+   {
+    "name": "Salami",
+    "tier": "niall"
+   },
+   {
+    "name": "Meatballs",
+    "tier": "niall"
+   },
+   {
+    "name": "Arugula",
+    "tier": "niall",
+    "aliases": [
+     "Rocket"
+    ]
+   },
+   {
+    "name": "Goat cheese",
+    "tier": "niall"
+   },
+   {
+    "name": "Parmesan",
+    "tier": "niall"
+   },
+   {
+    "name": "Ricotta",
+    "tier": "niall"
+   },
+   {
+    "name": "Pesto",
+    "tier": "niall"
+   },
+   {
+    "name": "Buffalo chicken",
+    "tier": "niall"
+   },
+   {
+    "name": "BBQ chicken",
+    "tier": "niall"
+   },
+   {
+    "name": "Hot honey",
+    "tier": "niall"
+   },
+   {
+    "name": "Corn",
+    "tier": "niall"
+   },
+   {
+    "name": "Capers",
+    "tier": "niall"
+   },
+   {
+    "name": "Shrimp",
+    "tier": "niall"
+   },
+   {
+    "name": "Broccoli",
+    "tier": "niall"
+   },
+   {
+    "name": "Zucchini",
+    "tier": "niall"
+   },
+   {
+    "name": "Eggplant",
+    "tier": "niall"
+   },
+   {
+    "name": "Roasted red peppers",
+    "tier": "niall"
+   },
+   {
+    "name": "Capicola",
+    "tier": "ryan"
+   },
+   {
+    "name": "Soppressata",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nduja",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chorizo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pancetta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gorgonzola",
+    "tier": "ryan"
+   },
+   {
+    "name": "Truffle oil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Egg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Potato",
+    "tier": "ryan"
+   },
+   {
+    "name": "Clams",
+    "tier": "ryan"
+   },
+   {
+    "name": "Figs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kale",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tuna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Smoked salmon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brussels sprouts",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "reject": [
+   "Crust",
+   "Dough",
+   "Pizza"
+  ]
+ },
+ {
+  "id": "food-dessert",
+  "text": "Name a type of cake (like cheesecake)",
+  "answers": [
+   {
+    "name": "Cheesecake",
+    "tier": "alex"
+   },
+   {
+    "name": "Chocolate cake",
+    "tier": "alex"
+   },
+   {
+    "name": "Carrot cake",
+    "tier": "alex"
+   },
+   {
+    "name": "Red velvet",
+    "tier": "alex",
+    "aliases": [
+     "Red velvet cake"
+    ]
+   },
+   {
+    "name": "Cupcake",
+    "tier": "alex",
+    "aliases": [
+     "Cupcakes"
+    ]
+   },
+   {
+    "name": "Angel food cake",
+    "tier": "meelad",
+    "aliases": [
+     "Angel food"
+    ]
+   },
+   {
+    "name": "Pound cake",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sponge cake",
+    "tier": "meelad"
+   },
+   {
+    "name": "Black Forest cake",
+    "tier": "meelad",
+    "aliases": [
+     "Black Forest"
+    ]
+   },
+   {
+    "name": "Tiramisu",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ice cream cake",
+    "tier": "meelad"
+   },
+   {
+    "name": "Funfetti",
+    "tier": "meelad",
+    "aliases": [
+     "Funfetti cake"
+    ]
+   },
+   {
+    "name": "Coffee cake",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fruitcake",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lava cake",
+    "tier": "meelad",
+    "aliases": [
+     "Molten lava cake",
+     "Chocolate lava cake"
+    ]
+   },
+   {
+    "name": "Upside-down cake",
+    "tier": "meelad",
+    "aliases": [
+     "Pineapple upside-down cake"
+    ]
+   },
+   {
+    "name": "Bundt cake",
+    "tier": "meelad",
+    "aliases": [
+     "Bundt"
+    ]
+   },
+   {
+    "name": "Birthday cake",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wedding cake",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lemon cake",
+    "tier": "meelad",
+    "aliases": [
+     "Lemon drizzle cake"
+    ]
+   },
+   {
+    "name": "Tres leches",
+    "tier": "meelad",
+    "aliases": [
+     "Tres leches cake"
+    ]
+   },
+   {
+    "name": "Shortcake",
+    "tier": "meelad",
+    "aliases": [
+     "Strawberry shortcake"
+    ]
+   },
+   {
+    "name": "Banana bread",
+    "tier": "meelad",
+    "aliases": [
+     "Banana cake"
+    ]
+   },
+   {
+    "name": "Vanilla cake",
+    "tier": "meelad"
+   },
+   {
+    "name": "Marble cake",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chiffon cake",
+    "tier": "niall"
+   },
+   {
+    "name": "Devil's food cake",
+    "tier": "niall",
+    "aliases": [
+     "Devil's food"
+    ]
+   },
+   {
+    "name": "German chocolate cake",
+    "tier": "niall"
+   },
+   {
+    "name": "Victoria sponge",
+    "tier": "niall",
+    "aliases": [
+     "Victoria sponge cake"
+    ]
+   },
+   {
+    "name": "Battenberg",
+    "tier": "niall",
+    "aliases": [
+     "Battenberg cake"
+    ]
+   },
+   {
+    "name": "Swiss roll",
+    "tier": "niall",
+    "aliases": [
+     "Jelly roll"
+    ]
+   },
+   {
+    "name": "Yule log",
+    "tier": "niall",
+    "aliases": [
+     "Bûche de Noël"
+    ]
+   },
+   {
+    "name": "Boston cream pie",
+    "tier": "niall"
+   },
+   {
+    "name": "Opera cake",
+    "tier": "niall"
+   },
+   {
+    "name": "Sacher torte",
+    "tier": "niall",
+    "aliases": [
+     "Sachertorte"
+    ]
+   },
+   {
+    "name": "Dobos torte",
+    "tier": "niall"
+   },
+   {
+    "name": "Hummingbird cake",
+    "tier": "niall"
+   },
+   {
+    "name": "Mille-feuille",
+    "tier": "niall",
+    "aliases": [
+     "Mille crepe cake",
+     "Crepe cake"
+    ]
+   },
+   {
+    "name": "Rum cake",
+    "tier": "niall"
+   },
+   {
+    "name": "Baked Alaska",
+    "tier": "niall"
+   },
+   {
+    "name": "Ice box cake",
+    "tier": "niall",
+    "aliases": [
+     "Icebox cake"
+    ]
+   },
+   {
+    "name": "Dump cake",
+    "tier": "niall"
+   },
+   {
+    "name": "Mud cake",
+    "tier": "niall",
+    "aliases": [
+     "Mississippi mud cake"
+    ]
+   },
+   {
+    "name": "Gooey butter cake",
+    "tier": "niall"
+   },
+   {
+    "name": "Lady Baltimore cake",
+    "tier": "niall"
+   },
+   {
+    "name": "Madeleine",
+    "tier": "niall",
+    "aliases": [
+     "Madeleines"
+    ]
+   },
+   {
+    "name": "Financier",
+    "tier": "niall"
+   },
+   {
+    "name": "Kuchen",
+    "tier": "niall"
+   },
+   {
+    "name": "Castella",
+    "tier": "niall"
+   },
+   {
+    "name": "Basque cheesecake",
+    "tier": "niall"
+   },
+   {
+    "name": "Mooncake",
+    "tier": "niall"
+   },
+   {
+    "name": "Pavlova",
+    "tier": "niall"
+   },
+   {
+    "name": "Charlotte",
+    "tier": "niall"
+   },
+   {
+    "name": "Babka",
+    "tier": "niall"
+   },
+   {
+    "name": "Panettone",
+    "tier": "niall"
+   },
+   {
+    "name": "Stollen",
+    "tier": "niall"
+   },
+   {
+    "name": "Kulich",
+    "tier": "niall"
+   },
+   {
+    "name": "Simnel cake",
+    "tier": "niall"
+   },
+   {
+    "name": "King cake",
+    "tier": "niall"
+   },
+   {
+    "name": "Smith Island cake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doberge cake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hummingbird",
+    "tier": "ryan"
+   },
+   {
+    "name": "Prinsesstårta",
+    "tier": "ryan",
+    "aliases": [
+     "Princess cake"
+    ]
+   },
+   {
+    "name": "Esterházy torte",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kyiv cake",
+    "tier": "ryan",
+    "aliases": [
+     "Kiev cake"
+    ]
+   },
+   {
+    "name": "Medovik",
+    "tier": "ryan",
+    "aliases": [
+     "Honey cake"
+    ]
+   },
+   {
+    "name": "Napoleon cake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spit cake",
+    "tier": "ryan",
+    "aliases": [
+     "Baumkuchen"
+    ]
+   },
+   {
+    "name": "Lamington",
+    "tier": "ryan",
+    "aliases": [
+     "Lamingtons"
+    ]
+   },
+   {
+    "name": "Jaffa cake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Eccles cake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Genoise",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dacquoise",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fraisier",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tarta de Santiago",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bolo de rolo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Basbousa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tea cake",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "generic": [
+   "cake",
+   "cakes"
+  ],
+  "reject": [
+   "Pie",
+   "Cookie",
+   "Brownie",
+   "Ice cream"
+  ]
+ },
+ {
+  "id": "food-nut",
+  "text": "Name a nut (or anything people call a nut, like a peanut)",
+  "answers": [
+   {
+    "name": "Peanut",
+    "tier": "alex"
+   },
+   {
+    "name": "Almond",
+    "tier": "alex"
+   },
+   {
+    "name": "Cashew",
+    "tier": "alex"
+   },
+   {
+    "name": "Walnut",
+    "tier": "alex"
+   },
+   {
+    "name": "Pistachio",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pecan",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hazelnut",
+    "tier": "meelad",
+    "aliases": [
+     "Filbert",
+     "Cobnut"
+    ]
+   },
+   {
+    "name": "Macadamia",
+    "tier": "meelad",
+    "aliases": [
+     "Macadamia nut"
+    ]
+   },
+   {
+    "name": "Brazil nut",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pine nut",
+    "tier": "meelad",
+    "aliases": [
+     "Pignoli"
+    ]
+   },
+   {
+    "name": "Coconut",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chestnut",
+    "tier": "meelad"
+   },
+   {
+    "name": "Acorn",
+    "tier": "niall"
+   },
+   {
+    "name": "Hickory nut",
+    "tier": "niall",
+    "aliases": [
+     "Hickory"
+    ]
+   },
+   {
+    "name": "Beechnut",
+    "tier": "niall",
+    "aliases": [
+     "Beech nut"
+    ]
+   },
+   {
+    "name": "Butternut",
+    "tier": "niall"
+   },
+   {
+    "name": "Kola nut",
+    "tier": "niall",
+    "aliases": [
+     "Cola nut"
+    ]
+   },
+   {
+    "name": "Betel nut",
+    "tier": "niall",
+    "aliases": [
+     "Areca nut"
+    ]
+   },
+   {
+    "name": "Water chestnut",
+    "tier": "niall"
+   },
+   {
+    "name": "Horse chestnut",
+    "tier": "niall",
+    "aliases": [
+     "Conker"
+    ]
+   },
+   {
+    "name": "Tiger nut",
+    "tier": "niall"
+   },
+   {
+    "name": "Candlenut",
+    "tier": "niall",
+    "aliases": [
+     "Kukui nut"
+    ]
+   },
+   {
+    "name": "Ginkgo nut",
+    "tier": "niall"
+   },
+   {
+    "name": "Pili nut",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bunya nut",
+    "tier": "ryan"
+   },
+   {
+    "name": "Baru nut",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mongongo nut",
+    "tier": "ryan"
+   },
+   {
+    "name": "Marcona almond",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sacha inchi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jackfruit seed",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shea nut",
+    "tier": "ryan"
+   },
+   {
+    "name": "Black walnut",
+    "tier": "ryan"
+   },
+   {
+    "name": "Heartnut",
+    "tier": "ryan"
+   },
+   {
+    "name": "Monkey puzzle nut",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "generic": [
+   "nut",
+   "nuts"
+  ],
+  "reject": [
+   "Raisin",
+   "Seed",
+   "Bean"
+  ]
+ },
+ {
+  "id": "food-grate",
+  "text": "Name a food you'd grate (kinds of cheese count once)",
+  "answers": [
+   {
+    "name": "Cheese",
+    "tier": "alex",
+    "aliases": [
+     "Parmesan",
+     "Cheddar",
+     "Mozzarella"
+    ]
+   },
+   {
+    "name": "Carrot",
+    "tier": "alex",
+    "aliases": [
+     "Carrots"
+    ]
+   },
+   {
+    "name": "Potato",
+    "tier": "alex",
+    "aliases": [
+     "Potatoes"
+    ]
+   },
+   {
+    "name": "Zucchini",
+    "tier": "meelad",
+    "aliases": [
+     "Courgette"
+    ]
+   },
+   {
+    "name": "Ginger",
+    "tier": "meelad"
+   },
+   {
+    "name": "Garlic",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nutmeg",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lemon",
+    "tier": "meelad",
+    "aliases": [
+     "Lemon zest"
+    ]
+   },
+   {
+    "name": "Lime",
+    "tier": "meelad",
+    "aliases": [
+     "Lime zest"
+    ]
+   },
+   {
+    "name": "Orange",
+    "tier": "meelad",
+    "aliases": [
+     "Orange zest"
+    ]
+   },
+   {
+    "name": "Chocolate",
+    "tier": "meelad"
+   },
+   {
+    "name": "Onion",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cabbage",
+    "tier": "meelad"
+   },
+   {
+    "name": "Apple",
+    "tier": "meelad"
+   },
+   {
+    "name": "Beet",
+    "tier": "niall",
+    "aliases": [
+     "Beetroot"
+    ]
+   },
+   {
+    "name": "Cucumber",
+    "tier": "niall"
+   },
+   {
+    "name": "Radish",
+    "tier": "niall"
+   },
+   {
+    "name": "Horseradish",
+    "tier": "niall"
+   },
+   {
+    "name": "Wasabi",
+    "tier": "niall"
+   },
+   {
+    "name": "Coconut",
+    "tier": "niall"
+   },
+   {
+    "name": "Cinnamon",
+    "tier": "niall",
+    "aliases": [
+     "Cinnamon stick"
+    ]
+   },
+   {
+    "name": "Butter",
+    "tier": "niall"
+   },
+   {
+    "name": "Tomato",
+    "tier": "niall"
+   },
+   {
+    "name": "Daikon",
+    "tier": "niall"
+   },
+   {
+    "name": "Sweet potato",
+    "tier": "niall"
+   },
+   {
+    "name": "Parsnip",
+    "tier": "niall"
+   },
+   {
+    "name": "Pear",
+    "tier": "niall"
+   },
+   {
+    "name": "Turmeric",
+    "tier": "niall"
+   },
+   {
+    "name": "Celeriac",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jicama",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cauliflower",
+    "tier": "ryan"
+   },
+   {
+    "name": "Broccoli stem",
+    "tier": "ryan",
+    "aliases": [
+     "Broccoli"
+    ]
+   },
+   {
+    "name": "Truffle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Green papaya",
+    "tier": "ryan",
+    "aliases": [
+     "Papaya"
+    ]
+   },
+   {
+    "name": "Green mango",
+    "tier": "ryan",
+    "aliases": [
+     "Mango"
+    ]
+   },
+   {
+    "name": "Squash",
+    "tier": "ryan",
+    "aliases": [
+     "Butternut squash"
+    ]
+   },
+   {
+    "name": "Hard-boiled egg",
+    "tier": "ryan",
+    "aliases": [
+     "Egg"
+    ]
+   },
+   {
+    "name": "Tonka bean",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kohlrabi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fennel",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "generic": [
+   "grated"
+  ],
+  "reject": [
+   "Bread crumbs",
+   "Salt"
+  ]
+ },
+ {
+  "id": "food-fictional",
+  "text": "Name a fictional food or drink (like Butterbeer)",
+  "answers": [
+   {
+    "name": "Butterbeer",
+    "tier": "alex"
+   },
+   {
+    "name": "Krabby Patty",
+    "tier": "alex"
+   },
+   {
+    "name": "Duff Beer",
+    "tier": "alex",
+    "aliases": [
+     "Duff"
+    ]
+   },
+   {
+    "name": "Bertie Bott's Every Flavour Beans",
+    "tier": "alex",
+    "aliases": [
+     "Every Flavour Beans"
+    ]
+   },
+   {
+    "name": "Chocolate Frog",
+    "tier": "alex",
+    "aliases": [
+     "Chocolate Frogs"
+    ]
+   },
+   {
+    "name": "Lembas",
+    "tier": "meelad",
+    "aliases": [
+     "Lembas bread"
+    ]
+   },
+   {
+    "name": "Soylent Green",
+    "tier": "meelad"
+   },
+   {
+    "name": "Everlasting Gobstopper",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wonka Bar",
+    "tier": "meelad"
+   },
+   {
+    "name": "Scooby Snacks",
+    "tier": "meelad",
+    "aliases": [
+     "Scooby Snack"
+    ]
+   },
+   {
+    "name": "Pumpkin juice",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nuka-Cola",
+    "tier": "meelad",
+    "aliases": [
+     "Nuka Cola"
+    ]
+   },
+   {
+    "name": "Slurm",
+    "tier": "meelad"
+   },
+   {
+    "name": "Blue milk",
+    "tier": "meelad"
+   },
+   {
+    "name": "Senzu bean",
+    "tier": "meelad",
+    "aliases": [
+     "Senzu beans"
+    ]
+   },
+   {
+    "name": "Devil Fruit",
+    "tier": "meelad"
+   },
+   {
+    "name": "Polyjuice Potion",
+    "tier": "meelad"
+   },
+   {
+    "name": "Big Kahuna Burger",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fizzy Lifting Drink",
+    "tier": "meelad",
+    "aliases": [
+     "Fizzy lifting drinks"
+    ]
+   },
+   {
+    "name": "Snozzcumber",
+    "tier": "meelad",
+    "aliases": [
+     "Snozzcumbers"
+    ]
+   },
+   {
+    "name": "Frobscottle",
+    "tier": "meelad"
+   },
+   {
+    "name": "Romulan ale",
+    "tier": "niall"
+   },
+   {
+    "name": "Pan Galactic Gargle Blaster",
+    "tier": "niall"
+   },
+   {
+    "name": "Green milk",
+    "tier": "niall"
+   },
+   {
+    "name": "Buzz Cola",
+    "tier": "niall"
+   },
+   {
+    "name": "Krusty-O's",
+    "tier": "niall",
+    "aliases": [
+     "Krusty O's"
+    ]
+   },
+   {
+    "name": "Squishee",
+    "tier": "niall"
+   },
+   {
+    "name": "Felix Felicis",
+    "tier": "niall",
+    "aliases": [
+     "Liquid luck"
+    ]
+   },
+   {
+    "name": "Ambrosia",
+    "tier": "niall"
+   },
+   {
+    "name": "Nectar",
+    "tier": "niall"
+   },
+   {
+    "name": "Cram",
+    "tier": "niall"
+   },
+   {
+    "name": "Miruvor",
+    "tier": "niall"
+   },
+   {
+    "name": "Raktajino",
+    "tier": "niall"
+   },
+   {
+    "name": "Gagh",
+    "tier": "niall"
+   },
+   {
+    "name": "Brawndo",
+    "tier": "niall"
+   },
+   {
+    "name": "Moloko Plus",
+    "tier": "niall",
+    "aliases": [
+     "Moloko"
+    ]
+   },
+   {
+    "name": "Melange",
+    "tier": "niall",
+    "aliases": [
+     "Spice",
+     "The Spice"
+    ]
+   },
+   {
+    "name": "Sapho juice",
+    "tier": "niall"
+   },
+   {
+    "name": "Mooby's",
+    "tier": "niall",
+    "aliases": [
+     "Mooby"
+    ]
+   },
+   {
+    "name": "Kelp shake",
+    "tier": "niall"
+   },
+   {
+    "name": "Lickable wallpaper",
+    "tier": "niall"
+   },
+   {
+    "name": "Purple stuff",
+    "tier": "niall"
+   },
+   {
+    "name": "Soma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sea-Salt Ice Cream",
+    "tier": "ryan"
+   },
+   {
+    "name": "Elixir",
+    "tier": "ryan"
+   },
+   {
+    "name": "Potion of healing",
+    "tier": "ryan",
+    "aliases": [
+     "Health potion"
+    ]
+   },
+   {
+    "name": "Rare Candy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bacta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Grog",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Coca-Cola",
+   "Pizza",
+   "Burger"
+  ]
+ }
+]

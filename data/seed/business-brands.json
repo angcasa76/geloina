@@ -1,0 +1,6078 @@
+[
+ {
+  "id": "biz-fast-food",
+  "text": "Name a fast food chain",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "McDonald's",
+    "tier": "alex",
+    "aliases": [
+     "McDonalds",
+     "McD's",
+     "Mickey D's"
+    ]
+   },
+   {
+    "name": "Tim Hortons",
+    "tier": "alex",
+    "aliases": [
+     "Tims",
+     "Timmies"
+    ]
+   },
+   {
+    "name": "Burger King",
+    "tier": "meelad",
+    "aliases": [
+     "BK"
+    ]
+   },
+   {
+    "name": "Wendy's",
+    "tier": "meelad",
+    "aliases": [
+     "Wendys"
+    ]
+   },
+   {
+    "name": "KFC",
+    "tier": "meelad",
+    "aliases": [
+     "Kentucky Fried Chicken"
+    ]
+   },
+   {
+    "name": "Subway",
+    "tier": "meelad"
+   },
+   {
+    "name": "Taco Bell",
+    "tier": "meelad"
+   },
+   {
+    "name": "A&W",
+    "tier": "niall",
+    "aliases": [
+     "A and W"
+    ]
+   },
+   {
+    "name": "Popeyes",
+    "tier": "niall"
+   },
+   {
+    "name": "Pizza Pizza",
+    "tier": "niall"
+   },
+   {
+    "name": "Chick-fil-A",
+    "tier": "niall",
+    "aliases": [
+     "Chick fil A"
+    ]
+   },
+   {
+    "name": "Starbucks",
+    "tier": "niall"
+   },
+   {
+    "name": "Harvey's",
+    "tier": "niall",
+    "aliases": [
+     "Harveys"
+    ]
+   },
+   {
+    "name": "Domino's",
+    "tier": "niall",
+    "aliases": [
+     "Dominos"
+    ]
+   },
+   {
+    "name": "Pizza Hut",
+    "tier": "niall"
+   },
+   {
+    "name": "Mary Brown's",
+    "tier": "niall",
+    "aliases": [
+     "Mary Browns"
+    ]
+   },
+   {
+    "name": "Five Guys",
+    "tier": "niall"
+   },
+   {
+    "name": "Dairy Queen",
+    "tier": "ryan",
+    "aliases": [
+     "DQ"
+    ]
+   },
+   {
+    "name": "Chipotle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arby's",
+    "tier": "ryan",
+    "aliases": [
+     "Arbys"
+    ]
+   },
+   {
+    "name": "Little Caesars",
+    "tier": "ryan"
+   },
+   {
+    "name": "Papa John's",
+    "tier": "ryan",
+    "aliases": [
+     "Papa Johns"
+    ]
+   },
+   {
+    "name": "Burrito Boyz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Osmow's",
+    "tier": "ryan",
+    "aliases": [
+     "Osmows"
+    ]
+   },
+   {
+    "name": "Freshii",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mucho Burrito",
+    "tier": "ryan"
+   },
+   {
+    "name": "Panda Express",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jollibee",
+    "tier": "ryan"
+   },
+   {
+    "name": "In-N-Out",
+    "tier": "ryan",
+    "aliases": [
+     "In N Out"
+    ]
+   },
+   {
+    "name": "Shake Shack",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sonic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jack in the Box",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carl's Jr.",
+    "tier": "ryan",
+    "aliases": [
+     "Carls Jr"
+    ]
+   },
+   {
+    "name": "Hardee's",
+    "tier": "ryan"
+   },
+   {
+    "name": "Whataburger",
+    "tier": "ryan"
+   },
+   {
+    "name": "Culver's",
+    "tier": "ryan"
+   },
+   {
+    "name": "Raising Cane's",
+    "tier": "ryan",
+    "aliases": [
+     "Raising Canes",
+     "Canes"
+    ]
+   },
+   {
+    "name": "Wingstop",
+    "tier": "ryan"
+   },
+   {
+    "name": "Church's",
+    "tier": "ryan",
+    "aliases": [
+     "Church's Chicken"
+    ]
+   },
+   {
+    "name": "Dunkin'",
+    "tier": "ryan",
+    "aliases": [
+     "Dunkin Donuts",
+     "Dunkin"
+    ]
+   },
+   {
+    "name": "Krispy Kreme",
+    "tier": "ryan"
+   },
+   {
+    "name": "Smoke's Poutinerie",
+    "tier": "ryan",
+    "aliases": [
+     "Smokes"
+    ]
+   },
+   {
+    "name": "New York Fries",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mr. Sub",
+    "tier": "ryan",
+    "aliases": [
+     "Mr Sub"
+    ]
+   },
+   {
+    "name": "Quiznos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jimmy John's",
+    "tier": "ryan"
+   },
+   {
+    "name": "Firehouse Subs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jersey Mike's",
+    "tier": "ryan",
+    "aliases": [
+     "Jersey Mikes"
+    ]
+   },
+   {
+    "name": "Panera",
+    "tier": "ryan",
+    "aliases": [
+     "Panera Bread"
+    ]
+   },
+   {
+    "name": "Taco Time",
+    "tier": "ryan"
+   },
+   {
+    "name": "Del Taco",
+    "tier": "ryan"
+   },
+   {
+    "name": "Qdoba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nando's",
+    "tier": "ryan",
+    "aliases": [
+     "Nandos"
+    ]
+   },
+   {
+    "name": "Barburrito",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pita Pit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thai Express",
+    "tier": "ryan"
+   },
+   {
+    "name": "Manchu Wok",
+    "tier": "ryan"
+   },
+   {
+    "name": "Edo Japan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Booster Juice",
+    "tier": "ryan"
+   },
+   {
+    "name": "Second Cup",
+    "tier": "ryan"
+   },
+   {
+    "name": "Coffee Time",
+    "tier": "ryan"
+   },
+   {
+    "name": "Country Style",
+    "tier": "ryan"
+   },
+   {
+    "name": "Swiss Chalet",
+    "tier": "ryan"
+   },
+   {
+    "name": "St-Hubert",
+    "tier": "ryan",
+    "aliases": [
+     "St Hubert"
+    ]
+   },
+   {
+    "name": "White Castle",
+    "tier": "triston"
+   },
+   {
+    "name": "Krystal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steak 'n Shake",
+    "tier": "gelo",
+    "aliases": [
+     "Steak n Shake"
+    ]
+   },
+   {
+    "name": "Checkers",
+    "tier": "gelo",
+    "aliases": [
+     "Rally's"
+    ]
+   },
+   {
+    "name": "Zaxby's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bojangles",
+    "tier": "gelo"
+   },
+   {
+    "name": "El Pollo Loco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wienerschnitzel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nathan's",
+    "tier": "gelo",
+    "aliases": [
+     "Nathans"
+    ]
+   },
+   {
+    "name": "Long John Silver's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Captain D's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sbarro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Papa Murphy's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marco's Pizza",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pizza Nova",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gino's Pizza",
+    "tier": "gelo",
+    "aliases": [
+     "Ginos"
+    ]
+   },
+   {
+    "name": "241 Pizza",
+    "tier": "gelo"
+   },
+   {
+    "name": "Panago",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boston Pizza",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fatburger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Johnny Rockets",
+    "tier": "gelo"
+   },
+   {
+    "name": "Red Rooster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hungry Jack's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Greggs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pret A Manger",
+    "tier": "gelo",
+    "aliases": [
+     "Pret"
+    ]
+   },
+   {
+    "name": "Wimpy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lotteria",
+    "tier": "gelo"
+   },
+   {
+    "name": "MOS Burger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yoshinoya",
+    "tier": "gelo"
+   },
+   {
+    "name": "CoCo Ichibanya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pollo Campero",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tropical Chicken",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chick'n Chick",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mary's Chicken",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fryer's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lick's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Webers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Johnny's Hamburgers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big Smoke Burger",
+    "tier": "gelo"
+   },
+   {
+    "name": "South St. Burger",
+    "tier": "gelo",
+    "aliases": [
+     "South Street Burger"
+    ]
+   },
+   {
+    "name": "Burger Priest",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wahlburgers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smashburger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hero Certified Burgers",
+    "tier": "gelo",
+    "aliases": [
+     "Hero Burger"
+    ]
+   },
+   {
+    "name": "Uncle Tetsu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cinnabon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Auntie Anne's",
+    "tier": "gelo",
+    "aliases": [
+     "Auntie Annes"
+    ]
+   },
+   {
+    "name": "Pretzelmaker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orange Julius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coffee Culture",
+    "tier": "gelo"
+   },
+   {
+    "name": "Williams Fresh Cafe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dutch Bros",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peet's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caribou Coffee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Biggby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blenz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bridgehead",
+    "tier": "gelo"
+   },
+   {
+    "name": "Balzac's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pho Hoa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ramen Isshin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kinton Ramen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sushi Shop",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sushi Kan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Basil Box",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mad Radish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Copper Branch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fresh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kupfert & Kim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chopt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sweetgreen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cava",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tropical Smoothie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jamba",
+    "tier": "gelo",
+    "aliases": [
+     "Jamba Juice"
+    ]
+   },
+   {
+    "name": "Menchie's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yogen Fruz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marble Slab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baskin-Robbins",
+    "tier": "gelo",
+    "aliases": [
+     "Baskin Robbins"
+    ]
+   },
+   {
+    "name": "Cold Stone",
+    "tier": "gelo",
+    "aliases": [
+     "Cold Stone Creamery"
+    ]
+   },
+   {
+    "name": "Arctic Circle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bob's Big Boy",
+    "tier": "gelo",
+    "aliases": [
+     "Big Boy"
+    ]
+   },
+   {
+    "name": "Hooters",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Fast food",
+   "Restaurant",
+   "Costco food court"
+  ]
+ },
+ {
+  "id": "biz-store",
+  "text": "Name a store chain in Canada (like Canadian Tire)",
+  "answers": [
+   {
+    "name": "Walmart",
+    "tier": "alex"
+   },
+   {
+    "name": "Canadian Tire",
+    "tier": "alex"
+   },
+   {
+    "name": "Costco",
+    "tier": "alex"
+   },
+   {
+    "name": "Shoppers Drug Mart",
+    "tier": "alex",
+    "aliases": [
+     "Shoppers"
+    ]
+   },
+   {
+    "name": "Loblaws",
+    "tier": "meelad"
+   },
+   {
+    "name": "No Frills",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sobeys",
+    "tier": "meelad"
+   },
+   {
+    "name": "Metro",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dollarama",
+    "tier": "meelad"
+   },
+   {
+    "name": "Winners",
+    "tier": "meelad"
+   },
+   {
+    "name": "HomeSense",
+    "tier": "meelad"
+   },
+   {
+    "name": "Marshalls",
+    "tier": "meelad"
+   },
+   {
+    "name": "Best Buy",
+    "tier": "meelad"
+   },
+   {
+    "name": "The Home Depot",
+    "tier": "meelad",
+    "aliases": [
+     "Home Depot"
+    ]
+   },
+   {
+    "name": "Rona",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lowe's",
+    "tier": "meelad"
+   },
+   {
+    "name": "Staples",
+    "tier": "meelad"
+   },
+   {
+    "name": "Indigo",
+    "tier": "meelad",
+    "aliases": [
+     "Chapters",
+     "Indigo Chapters"
+    ]
+   },
+   {
+    "name": "Sport Chek",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hudson's Bay",
+    "tier": "meelad",
+    "aliases": [
+     "The Bay",
+     "HBC"
+    ]
+   },
+   {
+    "name": "Roots",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lululemon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Aritzia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Real Canadian Superstore",
+    "tier": "meelad",
+    "aliases": [
+     "Superstore"
+    ]
+   },
+   {
+    "name": "Food Basics",
+    "tier": "meelad"
+   },
+   {
+    "name": "FreshCo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Giant Tiger",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rexall",
+    "tier": "meelad"
+   },
+   {
+    "name": "London Drugs",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pharmasave",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jean Coutu",
+    "tier": "meelad"
+   },
+   {
+    "name": "IKEA",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mark's",
+    "tier": "meelad",
+    "aliases": [
+     "Mark's Work Wearhouse"
+    ]
+   },
+   {
+    "name": "Sephora",
+    "tier": "meelad"
+   },
+   {
+    "name": "Simons",
+    "tier": "meelad"
+   },
+   {
+    "name": "Holt Renfrew",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dollar Tree",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bulk Barn",
+    "tier": "meelad"
+   },
+   {
+    "name": "Petsmart",
+    "tier": "meelad",
+    "aliases": [
+     "PetSmart"
+    ]
+   },
+   {
+    "name": "Pet Valu",
+    "tier": "meelad"
+   },
+   {
+    "name": "Michaels",
+    "tier": "meelad"
+   },
+   {
+    "name": "Toys \"R\" Us",
+    "tier": "meelad",
+    "aliases": [
+     "Toys R Us"
+    ]
+   },
+   {
+    "name": "EB Games",
+    "tier": "meelad",
+    "aliases": [
+     "GameStop"
+    ]
+   },
+   {
+    "name": "The Source",
+    "tier": "meelad"
+   },
+   {
+    "name": "LCBO",
+    "tier": "meelad"
+   },
+   {
+    "name": "The Beer Store",
+    "tier": "meelad",
+    "aliases": [
+     "Beer Store"
+    ]
+   },
+   {
+    "name": "SAQ",
+    "tier": "meelad"
+   },
+   {
+    "name": "Zehrs",
+    "tier": "niall"
+   },
+   {
+    "name": "Fortinos",
+    "tier": "niall"
+   },
+   {
+    "name": "Valu-mart",
+    "tier": "niall"
+   },
+   {
+    "name": "Your Independent Grocer",
+    "tier": "niall",
+    "aliases": [
+     "Independent"
+    ]
+   },
+   {
+    "name": "Provigo",
+    "tier": "niall"
+   },
+   {
+    "name": "Maxi",
+    "tier": "niall"
+   },
+   {
+    "name": "IGA",
+    "tier": "niall"
+   },
+   {
+    "name": "Save-On-Foods",
+    "tier": "niall"
+   },
+   {
+    "name": "Safeway",
+    "tier": "niall"
+   },
+   {
+    "name": "Thrifty Foods",
+    "tier": "niall"
+   },
+   {
+    "name": "Co-op",
+    "tier": "niall"
+   },
+   {
+    "name": "Longo's",
+    "tier": "niall"
+   },
+   {
+    "name": "Farm Boy",
+    "tier": "niall"
+   },
+   {
+    "name": "Whole Foods",
+    "tier": "niall"
+   },
+   {
+    "name": "T&T Supermarket",
+    "tier": "niall",
+    "aliases": [
+     "T&T"
+    ]
+   },
+   {
+    "name": "Adonis",
+    "tier": "niall"
+   },
+   {
+    "name": "Foodland",
+    "tier": "niall"
+   },
+   {
+    "name": "Freshmart",
+    "tier": "niall"
+   },
+   {
+    "name": "Atlantic Superstore",
+    "tier": "niall"
+   },
+   {
+    "name": "Princess Auto",
+    "tier": "niall"
+   },
+   {
+    "name": "Peavey Mart",
+    "tier": "niall"
+   },
+   {
+    "name": "Home Hardware",
+    "tier": "niall"
+   },
+   {
+    "name": "TSC Stores",
+    "tier": "niall"
+   },
+   {
+    "name": "Lee Valley",
+    "tier": "niall"
+   },
+   {
+    "name": "Kent",
+    "tier": "niall"
+   },
+   {
+    "name": "Cabela's",
+    "tier": "niall"
+   },
+   {
+    "name": "Bass Pro Shops",
+    "tier": "niall",
+    "aliases": [
+     "Bass Pro"
+    ]
+   },
+   {
+    "name": "Atmosphere",
+    "tier": "niall"
+   },
+   {
+    "name": "Sporting Life",
+    "tier": "niall"
+   },
+   {
+    "name": "MEC",
+    "tier": "niall",
+    "aliases": [
+     "Mountain Equipment Company"
+    ]
+   },
+   {
+    "name": "Decathlon",
+    "tier": "niall"
+   },
+   {
+    "name": "La Maison Simons",
+    "tier": "niall"
+   },
+   {
+    "name": "Reitmans",
+    "tier": "niall"
+   },
+   {
+    "name": "Ardene",
+    "tier": "niall"
+   },
+   {
+    "name": "La Senza",
+    "tier": "niall"
+   },
+   {
+    "name": "Garage",
+    "tier": "niall"
+   },
+   {
+    "name": "Dynamite",
+    "tier": "niall"
+   },
+   {
+    "name": "Urban Planet",
+    "tier": "niall"
+   },
+   {
+    "name": "Le Château",
+    "tier": "niall",
+    "aliases": [
+     "Le Chateau"
+    ]
+   },
+   {
+    "name": "Suzy Shier",
+    "tier": "niall"
+   },
+   {
+    "name": "Penningtons",
+    "tier": "niall"
+   },
+   {
+    "name": "Addition Elle",
+    "tier": "niall"
+   },
+   {
+    "name": "Bluenotes",
+    "tier": "niall"
+   },
+   {
+    "name": "West 49",
+    "tier": "niall"
+   },
+   {
+    "name": "Hart",
+    "tier": "niall"
+   },
+   {
+    "name": "Structube",
+    "tier": "niall"
+   },
+   {
+    "name": "The Brick",
+    "tier": "niall"
+   },
+   {
+    "name": "Leon's",
+    "tier": "niall"
+   },
+   {
+    "name": "Sleep Country",
+    "tier": "niall",
+    "aliases": [
+     "Sleep Country Canada"
+    ]
+   },
+   {
+    "name": "EQ3",
+    "tier": "niall"
+   },
+   {
+    "name": "Bouclair",
+    "tier": "niall"
+   },
+   {
+    "name": "Kitchen Stuff Plus",
+    "tier": "niall"
+   },
+   {
+    "name": "Linen Chest",
+    "tier": "niall"
+   },
+   {
+    "name": "Stokes",
+    "tier": "niall"
+   },
+   {
+    "name": "Peoples Jewellers",
+    "tier": "niall",
+    "aliases": [
+     "Peoples"
+    ]
+   },
+   {
+    "name": "Birks",
+    "tier": "niall",
+    "aliases": [
+     "Maison Birks"
+    ]
+   },
+   {
+    "name": "Visions Electronics",
+    "tier": "niall"
+   },
+   {
+    "name": "Visions",
+    "tier": "niall"
+   },
+   {
+    "name": "Tepperman's",
+    "tier": "niall"
+   },
+   {
+    "name": "Mastermind Toys",
+    "tier": "niall"
+   },
+   {
+    "name": "Hudson's Bay Company",
+    "tier": "niall"
+   },
+   {
+    "name": "Northern",
+    "tier": "ryan",
+    "aliases": [
+     "The North West Company",
+     "NorthMart"
+    ]
+   },
+   {
+    "name": "Red Apple",
+    "tier": "ryan",
+    "aliases": [
+     "The Red Apple"
+    ]
+   },
+   {
+    "name": "Your Dollar Store With More",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dollar Giant",
+    "tier": "ryan"
+   },
+   {
+    "name": "Buck or Two",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sail",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pro Hockey Life",
+    "tier": "ryan"
+   },
+   {
+    "name": "Running Room",
+    "tier": "ryan"
+   },
+   {
+    "name": "Golf Town",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sport Experts",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hockey Experts",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fabricland",
+    "tier": "ryan"
+   },
+   {
+    "name": "Party City",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sobeys Urban Fresh",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sunterra Market",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quality Foods",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nesters Market",
+    "tier": "ryan"
+   },
+   {
+    "name": "Buy-Low Foods",
+    "tier": "ryan"
+   },
+   {
+    "name": "Choices Markets",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nature's Fare",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pusateri's",
+    "tier": "ryan"
+   },
+   {
+    "name": "Highland Farms",
+    "tier": "ryan"
+   },
+   {
+    "name": "Starsky",
+    "tier": "ryan"
+   },
+   {
+    "name": "Galleria Supermarket",
+    "tier": "ryan"
+   },
+   {
+    "name": "PAT Mart",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fiesta Farms",
+    "tier": "ryan"
+   }
+  ],
+  "when": "current",
+  "generic": [
+   "store",
+   "stores"
+  ],
+  "reject": [
+   "Kmart",
+   "Sears",
+   "Zellers"
+  ]
+ },
+ {
+  "id": "biz-leader",
+  "text": "Name a tech company founder (like Bill Gates)",
+  "answers": [
+   {
+    "name": "Bill Gates",
+    "tier": "alex",
+    "aliases": [
+     "Gates"
+    ]
+   },
+   {
+    "name": "Steve Jobs",
+    "tier": "alex",
+    "aliases": [
+     "Jobs"
+    ]
+   },
+   {
+    "name": "Mark Zuckerberg",
+    "tier": "alex",
+    "aliases": [
+     "Zuckerberg"
+    ]
+   },
+   {
+    "name": "Elon Musk",
+    "tier": "alex",
+    "aliases": [
+     "Musk"
+    ]
+   },
+   {
+    "name": "Jeff Bezos",
+    "tier": "alex",
+    "aliases": [
+     "Bezos"
+    ]
+   },
+   {
+    "name": "Steve Wozniak",
+    "tier": "meelad",
+    "aliases": [
+     "Wozniak",
+     "Woz"
+    ]
+   },
+   {
+    "name": "Larry Page",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sergey Brin",
+    "tier": "meelad"
+   },
+   {
+    "name": "Paul Allen",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jack Dorsey",
+    "tier": "meelad",
+    "aliases": [
+     "Dorsey"
+    ]
+   },
+   {
+    "name": "Evan Spiegel",
+    "tier": "meelad"
+   },
+   {
+    "name": "Reed Hastings",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sam Altman",
+    "tier": "meelad",
+    "aliases": [
+     "Altman"
+    ]
+   },
+   {
+    "name": "Jensen Huang",
+    "tier": "meelad"
+   },
+   {
+    "name": "Michael Dell",
+    "tier": "meelad",
+    "aliases": [
+     "Dell"
+    ]
+   },
+   {
+    "name": "Larry Ellison",
+    "tier": "meelad",
+    "aliases": [
+     "Ellison"
+    ]
+   },
+   {
+    "name": "Jack Ma",
+    "tier": "meelad"
+   },
+   {
+    "name": "Travis Kalanick",
+    "tier": "meelad",
+    "aliases": [
+     "Kalanick"
+    ]
+   },
+   {
+    "name": "Brian Chesky",
+    "tier": "meelad",
+    "aliases": [
+     "Chesky"
+    ]
+   },
+   {
+    "name": "Kevin Systrom",
+    "tier": "meelad",
+    "aliases": [
+     "Systrom"
+    ]
+   },
+   {
+    "name": "Jan Koum",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pierre Omidyar",
+    "tier": "meelad",
+    "aliases": [
+     "Omidyar"
+    ]
+   },
+   {
+    "name": "Peter Thiel",
+    "tier": "meelad",
+    "aliases": [
+     "Thiel"
+    ]
+   },
+   {
+    "name": "Marc Andreessen",
+    "tier": "meelad",
+    "aliases": [
+     "Andreessen"
+    ]
+   },
+   {
+    "name": "Bill Hewlett",
+    "tier": "meelad",
+    "aliases": [
+     "Hewlett"
+    ]
+   },
+   {
+    "name": "David Packard",
+    "tier": "meelad",
+    "aliases": [
+     "Packard"
+    ]
+   },
+   {
+    "name": "Gordon Moore",
+    "tier": "meelad"
+   },
+   {
+    "name": "Robert Noyce",
+    "tier": "meelad",
+    "aliases": [
+     "Noyce"
+    ]
+   },
+   {
+    "name": "Steve Chen",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chad Hurley",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jawed Karim",
+    "tier": "meelad"
+   },
+   {
+    "name": "Daniel Ek",
+    "tier": "meelad"
+   },
+   {
+    "name": "Drew Houston",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tobi Lütke",
+    "tier": "meelad",
+    "aliases": [
+     "Tobi Lutke",
+     "Lütke"
+    ]
+   },
+   {
+    "name": "Mike Lazaridis",
+    "tier": "meelad",
+    "aliases": [
+     "Lazaridis"
+    ]
+   },
+   {
+    "name": "Demis Hassabis",
+    "tier": "meelad",
+    "aliases": [
+     "Hassabis"
+    ]
+   },
+   {
+    "name": "Whitney Wolfe Herd",
+    "tier": "meelad"
+   },
+   {
+    "name": "Garrett Camp",
+    "tier": "meelad",
+    "aliases": [
+     "Camp"
+    ]
+   },
+   {
+    "name": "Stewart Butterfield",
+    "tier": "meelad",
+    "aliases": [
+     "Butterfield"
+    ]
+   },
+   {
+    "name": "Biz Stone",
+    "tier": "niall"
+   },
+   {
+    "name": "Evan Williams",
+    "tier": "niall"
+   },
+   {
+    "name": "Reid Hoffman",
+    "tier": "niall",
+    "aliases": [
+     "Hoffman"
+    ]
+   },
+   {
+    "name": "Max Levchin",
+    "tier": "niall",
+    "aliases": [
+     "Levchin"
+    ]
+   },
+   {
+    "name": "Jerry Yang",
+    "tier": "niall"
+   },
+   {
+    "name": "David Filo",
+    "tier": "niall"
+   },
+   {
+    "name": "Marc Benioff",
+    "tier": "niall",
+    "aliases": [
+     "Benioff"
+    ]
+   },
+   {
+    "name": "Eric Yuan",
+    "tier": "niall"
+   },
+   {
+    "name": "Patrick Collison",
+    "tier": "niall"
+   },
+   {
+    "name": "John Collison",
+    "tier": "niall"
+   },
+   {
+    "name": "Dustin Moskovitz",
+    "tier": "niall",
+    "aliases": [
+     "Moskovitz"
+    ]
+   },
+   {
+    "name": "Eduardo Saverin",
+    "tier": "niall",
+    "aliases": [
+     "Saverin"
+    ]
+   },
+   {
+    "name": "Andy Bechtolsheim",
+    "tier": "niall"
+   },
+   {
+    "name": "Scott McNealy",
+    "tier": "niall"
+   },
+   {
+    "name": "Vinod Khosla",
+    "tier": "niall"
+   },
+   {
+    "name": "Bill Joy",
+    "tier": "niall"
+   },
+   {
+    "name": "Jim Clark",
+    "tier": "niall"
+   },
+   {
+    "name": "Andy Grove",
+    "tier": "niall"
+   },
+   {
+    "name": "Masayoshi Son",
+    "tier": "niall"
+   },
+   {
+    "name": "Ma Huateng",
+    "tier": "niall",
+    "aliases": [
+     "Pony Ma"
+    ]
+   },
+   {
+    "name": "Lei Jun",
+    "tier": "niall"
+   },
+   {
+    "name": "Robin Li",
+    "tier": "niall"
+   },
+   {
+    "name": "Zhang Yiming",
+    "tier": "niall"
+   },
+   {
+    "name": "Ren Zhengfei",
+    "tier": "niall"
+   },
+   {
+    "name": "Lee Byung-chul",
+    "tier": "niall"
+   },
+   {
+    "name": "Akio Morita",
+    "tier": "niall"
+   },
+   {
+    "name": "Masaru Ibuka",
+    "tier": "niall"
+   },
+   {
+    "name": "Konosuke Matsushita",
+    "tier": "niall"
+   },
+   {
+    "name": "Vitalik Buterin",
+    "tier": "niall"
+   },
+   {
+    "name": "Brian Armstrong",
+    "tier": "niall"
+   },
+   {
+    "name": "Sam Bankman-Fried",
+    "tier": "niall"
+   },
+   {
+    "name": "Changpeng Zhao",
+    "tier": "niall",
+    "aliases": [
+     "CZ"
+    ]
+   },
+   {
+    "name": "Tony Fadell",
+    "tier": "niall"
+   },
+   {
+    "name": "Palmer Luckey",
+    "tier": "niall"
+   },
+   {
+    "name": "Gabe Newell",
+    "tier": "niall"
+   },
+   {
+    "name": "Markus Persson",
+    "tier": "niall",
+    "aliases": [
+     "Notch"
+    ]
+   },
+   {
+    "name": "Nolan Bushnell",
+    "tier": "niall"
+   },
+   {
+    "name": "Steve Huffman",
+    "tier": "niall"
+   },
+   {
+    "name": "Alexis Ohanian",
+    "tier": "niall"
+   },
+   {
+    "name": "Aaron Swartz",
+    "tier": "niall"
+   },
+   {
+    "name": "Craig Newmark",
+    "tier": "niall"
+   },
+   {
+    "name": "Jimmy Wales",
+    "tier": "niall"
+   },
+   {
+    "name": "Mark Pincus",
+    "tier": "niall"
+   },
+   {
+    "name": "Ben Silbermann",
+    "tier": "niall"
+   },
+   {
+    "name": "Tom Anderson",
+    "tier": "niall"
+   },
+   {
+    "name": "Chris DeWolfe",
+    "tier": "niall"
+   },
+   {
+    "name": "Logan Green",
+    "tier": "niall"
+   },
+   {
+    "name": "Bobby Murphy",
+    "tier": "niall"
+   },
+   {
+    "name": "Mike Krieger",
+    "tier": "niall"
+   },
+   {
+    "name": "Joe Gebbia",
+    "tier": "niall"
+   },
+   {
+    "name": "Nathan Blecharczyk",
+    "tier": "niall"
+   },
+   {
+    "name": "Mustafa Suleyman",
+    "tier": "niall"
+   },
+   {
+    "name": "Greg Brockman",
+    "tier": "niall"
+   },
+   {
+    "name": "Arthur Mensch",
+    "tier": "niall"
+   },
+   {
+    "name": "Alexandr Wang",
+    "tier": "niall"
+   },
+   {
+    "name": "Aidan Gomez",
+    "tier": "niall"
+   },
+   {
+    "name": "Ryan Holmes",
+    "tier": "niall"
+   },
+   {
+    "name": "Paul Graham",
+    "tier": "niall"
+   },
+   {
+    "name": "Jessica Livingston",
+    "tier": "niall"
+   },
+   {
+    "name": "Adam Osborne",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jack Tramiel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ken Olsen",
+    "tier": "ryan"
+   },
+   {
+    "name": "An Wang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ross Perot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Michael Bloomberg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Charles Wang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jeff Hawkins",
+    "tier": "ryan"
+   },
+   {
+    "name": "Donna Dubinsky",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sandy Lerner",
+    "tier": "ryan"
+   },
+   {
+    "name": "Leonard Bosack",
+    "tier": "ryan"
+   },
+   {
+    "name": "John Warnock",
+    "tier": "ryan"
+   },
+   {
+    "name": "Charles Geschke",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mitch Kapor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dan Bricklin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Philippe Kahn",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jerry Sanders",
+    "tier": "ryan"
+   },
+   {
+    "name": "Federico Faggin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Morris Chang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chris Malachowsky",
+    "tier": "ryan"
+   },
+   {
+    "name": "Curtis Priem",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sabeer Bhatia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Niklas Zennström",
+    "tier": "ryan"
+   },
+   {
+    "name": "Janus Friis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Marc Lore",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tony Hsieh",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "surnames": true,
+  "reject": [
+   "Warren Buffett",
+   "Henry Ford",
+   "Oprah Winfrey",
+   "Walt Disney"
+  ]
+ },
+ {
+  "id": "biz-soda",
+  "text": "Name a soft drink brand (like Sprite)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Coca-Cola",
+    "tier": "alex",
+    "aliases": [
+     "Coke",
+     "Coca Cola"
+    ]
+   },
+   {
+    "name": "Pepsi",
+    "tier": "alex"
+   },
+   {
+    "name": "Sprite",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fanta",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dr Pepper",
+    "tier": "meelad",
+    "aliases": [
+     "Dr. Pepper"
+    ]
+   },
+   {
+    "name": "7 Up",
+    "tier": "meelad",
+    "aliases": [
+     "7Up",
+     "Seven Up"
+    ]
+   },
+   {
+    "name": "Ginger ale",
+    "tier": "meelad",
+    "aliases": [
+     "Canada Dry"
+    ]
+   },
+   {
+    "name": "Mountain Dew",
+    "tier": "niall",
+    "aliases": [
+     "Mtn Dew"
+    ]
+   },
+   {
+    "name": "Root beer",
+    "tier": "niall",
+    "aliases": [
+     "A&W root beer"
+    ]
+   },
+   {
+    "name": "Diet Coke",
+    "tier": "niall"
+   },
+   {
+    "name": "Coke Zero",
+    "tier": "niall"
+   },
+   {
+    "name": "Crush",
+    "tier": "niall",
+    "aliases": [
+     "Orange Crush"
+    ]
+   },
+   {
+    "name": "Schweppes",
+    "tier": "niall"
+   },
+   {
+    "name": "Red Bull",
+    "tier": "niall"
+   },
+   {
+    "name": "Monster",
+    "tier": "niall"
+   },
+   {
+    "name": "Pepsi Max",
+    "tier": "ryan"
+   },
+   {
+    "name": "Diet Pepsi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cherry Coke",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vanilla Coke",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mug Root Beer",
+    "tier": "ryan",
+    "aliases": [
+     "Mug"
+    ]
+   },
+   {
+    "name": "Barq's",
+    "tier": "ryan",
+    "aliases": [
+     "Barqs"
+    ]
+   },
+   {
+    "name": "Sunkist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mountain Dew Code Red",
+    "tier": "ryan",
+    "aliases": [
+     "Code Red"
+    ]
+   },
+   {
+    "name": "Baja Blast",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brisk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lipton Iced Tea",
+    "tier": "ryan",
+    "aliases": [
+     "Lipton"
+    ]
+   },
+   {
+    "name": "Nestea",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arizona",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snapple",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gatorade",
+    "tier": "ryan"
+   },
+   {
+    "name": "Powerade",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vitaminwater",
+    "tier": "ryan",
+    "aliases": [
+     "vitamin water"
+    ]
+   },
+   {
+    "name": "Bubly",
+    "tier": "ryan"
+   },
+   {
+    "name": "La Croix",
+    "tier": "ryan",
+    "aliases": [
+     "LaCroix"
+    ]
+   },
+   {
+    "name": "Perrier",
+    "tier": "ryan"
+   },
+   {
+    "name": "San Pellegrino",
+    "tier": "ryan",
+    "aliases": [
+     "Pellegrino"
+    ]
+   },
+   {
+    "name": "Clamato",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ginger beer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cream soda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Club soda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tonic water",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sprite Zero",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fresca",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mello Yello",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sierra Mist",
+    "tier": "ryan",
+    "aliases": [
+     "Starry"
+    ]
+   },
+   {
+    "name": "Pibb",
+    "tier": "ryan",
+    "aliases": [
+     "Mr. Pibb",
+     "Pibb Xtra"
+    ]
+   },
+   {
+    "name": "RC Cola",
+    "tier": "ryan",
+    "aliases": [
+     "Royal Crown"
+    ]
+   },
+   {
+    "name": "Jones Soda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Faygo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Big Red",
+    "tier": "ryan"
+   },
+   {
+    "name": "Squirt",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jarritos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Inca Kola",
+    "tier": "ryan"
+   },
+   {
+    "name": "Irn-Bru",
+    "tier": "ryan",
+    "aliases": [
+     "Irn Bru"
+    ]
+   },
+   {
+    "name": "Ramune",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yakult",
+    "tier": "ryan"
+   },
+   {
+    "name": "Celsius",
+    "tier": "ryan"
+   },
+   {
+    "name": "Prime",
+    "tier": "ryan"
+   },
+   {
+    "name": "Olipop",
+    "tier": "ryan"
+   },
+   {
+    "name": "Poppi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rockstar",
+    "tier": "ryan"
+   },
+   {
+    "name": "NOS",
+    "tier": "ryan"
+   },
+   {
+    "name": "5-hour Energy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crystal Pepsi",
+    "tier": "triston"
+   },
+   {
+    "name": "Pepsi Blue",
+    "tier": "gelo"
+   },
+   {
+    "name": "Surge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Josta",
+    "tier": "gelo"
+   },
+   {
+    "name": "OK Soda",
+    "tier": "gelo"
+   },
+   {
+    "name": "New Coke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vault",
+    "tier": "gelo"
+   },
+   {
+    "name": "Slice",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orangina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lucozade",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tango",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vimto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ribena",
+    "tier": "gelo"
+   },
+   {
+    "name": "Appletiser",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fentimans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bundaberg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fever-Tree",
+    "tier": "gelo",
+    "aliases": [
+     "Fever Tree"
+    ]
+   },
+   {
+    "name": "Q Mixers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zevia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spindrift",
+    "tier": "gelo"
+   },
+   {
+    "name": "Waterloo",
+    "tier": "gelo"
+   },
+   {
+    "name": "AHA",
+    "tier": "gelo"
+   },
+   {
+    "name": "Polar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Klarbrunn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Montellier",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eska",
+    "tier": "gelo"
+   },
+   {
+    "name": "Naya",
+    "tier": "gelo"
+   },
+   {
+    "name": "President's Choice",
+    "tier": "gelo",
+    "aliases": [
+     "PC Cola"
+    ]
+   },
+   {
+    "name": "Cott",
+    "tier": "gelo"
+   },
+   {
+    "name": "No Name cola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big 8",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kirks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chinotto",
+    "tier": "gelo"
+   },
+   {
+    "name": "San Benedetto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lemonsoda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aranciata",
+    "tier": "gelo"
+   },
+   {
+    "name": "Limca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thums Up",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maaza",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mirinda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fruitopia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kool-Aid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sunny D",
+    "tier": "gelo",
+    "aliases": [
+     "SunnyD"
+    ]
+   },
+   {
+    "name": "Hawaiian Punch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Capri Sun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Five Alive",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oasis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tropicana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Minute Maid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Simply",
+    "tier": "gelo"
+   },
+   {
+    "name": "Welch's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ocean Spray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clearly Canadian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sweet Leaf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Honest Tea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pure Leaf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gold Peak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fuze",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Body Armor",
+    "tier": "gelo",
+    "aliases": [
+     "BodyArmor"
+    ]
+   },
+   {
+    "name": "Liquid Death",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hint",
+    "tier": "gelo"
+   },
+   {
+    "name": "Glaceau Smartwater",
+    "tier": "gelo",
+    "aliases": [
+     "Smartwater"
+    ]
+   },
+   {
+    "name": "Fiji",
+    "tier": "gelo"
+   },
+   {
+    "name": "Evian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dasani",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aquafina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Volvic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Voss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Topo Chico",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mexican Coke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dr Pepper Cream Soda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pepsi Wild Cherry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coke Life",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coke Stevia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cactus Cooler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moxie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cheerwine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sun Drop",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ale-8-One",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vernors",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blenheim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boylan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stewart's",
+    "tier": "gelo"
+   },
+   {
+    "name": "IBC",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dad's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hires",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frostie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bubble Up",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dr. Brown's",
+    "tier": "gelo",
+    "aliases": [
+     "Dr Browns"
+    ]
+   },
+   {
+    "name": "Kickapoo Joy Juice",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ting",
+    "tier": "gelo"
+   },
+   {
+    "name": "D&G",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kola Champagne",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guarana Antarctica",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kvass",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sarsaparilla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Birch beer",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Water",
+   "Beer",
+   "Juice",
+   "Coffee"
+  ]
+ },
+ {
+  "id": "biz-cereal",
+  "text": "Name a breakfast cereal",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Cheerios",
+    "tier": "alex"
+   },
+   {
+    "name": "Froot Loops",
+    "tier": "alex",
+    "aliases": [
+     "Fruit Loops"
+    ]
+   },
+   {
+    "name": "Frosted Flakes",
+    "tier": "meelad",
+    "aliases": [
+     "Frosties"
+    ]
+   },
+   {
+    "name": "Corn Flakes",
+    "tier": "meelad",
+    "aliases": [
+     "Cornflakes"
+    ]
+   },
+   {
+    "name": "Lucky Charms",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cinnamon Toast Crunch",
+    "tier": "meelad",
+    "aliases": [
+     "Cinnamon Toast"
+    ]
+   },
+   {
+    "name": "Rice Krispies",
+    "tier": "niall"
+   },
+   {
+    "name": "Honey Nut Cheerios",
+    "tier": "niall"
+   },
+   {
+    "name": "Special K",
+    "tier": "niall"
+   },
+   {
+    "name": "Cap'n Crunch",
+    "tier": "niall",
+    "aliases": [
+     "Captain Crunch"
+    ]
+   },
+   {
+    "name": "Cocoa Puffs",
+    "tier": "niall"
+   },
+   {
+    "name": "Trix",
+    "tier": "niall"
+   },
+   {
+    "name": "Raisin Bran",
+    "tier": "niall"
+   },
+   {
+    "name": "Shreddies",
+    "tier": "niall"
+   },
+   {
+    "name": "Apple Jacks",
+    "tier": "niall"
+   },
+   {
+    "name": "Reese's Puffs",
+    "tier": "niall",
+    "aliases": [
+     "Reeses Puffs"
+    ]
+   },
+   {
+    "name": "Honeycomb",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mini-Wheats",
+    "tier": "ryan",
+    "aliases": [
+     "Frosted Mini Wheats"
+    ]
+   },
+   {
+    "name": "Corn Pops",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fruity Pebbles",
+    "tier": "ryan",
+    "aliases": [
+     "Pebbles"
+    ]
+   },
+   {
+    "name": "Cocoa Pebbles",
+    "tier": "ryan"
+   },
+   {
+    "name": "Golden Grahams",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cookie Crisp",
+    "tier": "ryan"
+   },
+   {
+    "name": "Life",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kix",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chex",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wheaties",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shredded Wheat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alpha-Bits",
+    "tier": "ryan",
+    "aliases": [
+     "Alphabits"
+    ]
+   },
+   {
+    "name": "Count Chocula",
+    "tier": "ryan"
+   },
+   {
+    "name": "Honey Bunches of Oats",
+    "tier": "ryan"
+   },
+   {
+    "name": "Multi-Grain Cheerios",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vector",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mini Spoonfuls",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crunchy Nut",
+    "tier": "ryan"
+   },
+   {
+    "name": "Krave",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cracklin' Oat Bran",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fibre 1",
+    "tier": "ryan",
+    "aliases": [
+     "Fiber One"
+    ]
+   },
+   {
+    "name": "All-Bran",
+    "tier": "ryan",
+    "aliases": [
+     "All Bran"
+    ]
+   },
+   {
+    "name": "Cocoa Krispies",
+    "tier": "ryan"
+   },
+   {
+    "name": "Captain Crunch Berries",
+    "tier": "ryan",
+    "aliases": [
+     "Crunch Berries"
+    ]
+   },
+   {
+    "name": "Grape-Nuts",
+    "tier": "triston",
+    "aliases": [
+     "Grape Nuts"
+    ]
+   },
+   {
+    "name": "Muesli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weetabix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bran Flakes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Just Right",
+    "tier": "gelo"
+   },
+   {
+    "name": "Product 19",
+    "tier": "gelo"
+   },
+   {
+    "name": "Total",
+    "tier": "gelo"
+   },
+   {
+    "name": "Basic 4",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smart Start",
+    "tier": "gelo"
+   },
+   {
+    "name": "Optimum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oatmeal Crisp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Harvest Crunch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quaker Oatmeal Squares",
+    "tier": "gelo",
+    "aliases": [
+     "Oatmeal Squares"
+    ]
+   },
+   {
+    "name": "Puffed Wheat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Puffed Rice",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corn Bran",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crispix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rice Chex",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wheat Chex",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corn Chex",
+    "tier": "gelo"
+   },
+   {
+    "name": "French Toast Crunch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Waffle Crisp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oreo O's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chips Ahoy cereal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smacks",
+    "tier": "gelo",
+    "aliases": [
+     "Honey Smacks",
+     "Sugar Smacks"
+    ]
+   },
+   {
+    "name": "Sugar Crisp",
+    "tier": "gelo",
+    "aliases": [
+     "Golden Crisp"
+    ]
+   },
+   {
+    "name": "Super Sugar Crisp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boo Berry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Franken Berry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fruit Brute",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yummy Mummy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quisp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quake",
+    "tier": "gelo"
+   },
+   {
+    "name": "King Vitaman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. T cereal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghostbusters cereal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nerds cereal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hidden Treasures",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rice Krispies Treats cereal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cinnamon Chex",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peanut Butter Crunch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peanut Butter Toast Crunch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cinnamon Toast Crunch Churros",
+    "tier": "gelo",
+    "aliases": [
+     "Churros cereal"
+    ]
+   },
+   {
+    "name": "Trix Yogurt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Golden Puffs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kashi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nature's Path",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bob's Red Mill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Love Grown",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cascadian Farm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barbara's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Puffins",
+    "tier": "gelo"
+   },
+   {
+    "name": "Envirokidz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cheerios Protein",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apple Cinnamon Cheerios",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chocolate Cheerios",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frosted Cheerios",
+    "tier": "gelo"
+   },
+   {
+    "name": "Berry Burst Cheerios",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fruity Cheerios",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shreddies Frosted",
+    "tier": "gelo",
+    "aliases": [
+     "Frosted Shreddies"
+    ]
+   }
+  ],
+  "reject": [
+   "Oatmeal",
+   "Granola bar",
+   "Pancakes"
+  ]
+ },
+ {
+  "id": "biz-chocolate",
+  "text": "Name a candy or chocolate bar",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "KitKat",
+    "tier": "alex",
+    "aliases": [
+     "Kit Kat"
+    ]
+   },
+   {
+    "name": "Reese's",
+    "tier": "alex",
+    "aliases": [
+     "Reeses",
+     "Reese's Peanut Butter Cups"
+    ]
+   },
+   {
+    "name": "M&M's",
+    "tier": "alex",
+    "aliases": [
+     "M&Ms"
+    ]
+   },
+   {
+    "name": "Snickers",
+    "tier": "meelad"
+   },
+   {
+    "name": "Twix",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mars",
+    "tier": "meelad"
+   },
+   {
+    "name": "Coffee Crisp",
+    "tier": "meelad"
+   },
+   {
+    "name": "Aero",
+    "tier": "meelad"
+   },
+   {
+    "name": "Skittles",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hershey's",
+    "tier": "meelad",
+    "aliases": [
+     "Hersheys"
+    ]
+   },
+   {
+    "name": "Smarties",
+    "tier": "niall"
+   },
+   {
+    "name": "Oh Henry!",
+    "tier": "niall",
+    "aliases": [
+     "Oh Henry"
+    ]
+   },
+   {
+    "name": "Caramilk",
+    "tier": "niall"
+   },
+   {
+    "name": "Crunchie",
+    "tier": "niall"
+   },
+   {
+    "name": "Mr. Big",
+    "tier": "niall",
+    "aliases": [
+     "Mr Big"
+    ]
+   },
+   {
+    "name": "Wunderbar",
+    "tier": "niall"
+   },
+   {
+    "name": "Kinder",
+    "tier": "niall",
+    "aliases": [
+     "Kinder Surprise",
+     "Kinder Bueno"
+    ]
+   },
+   {
+    "name": "Toblerone",
+    "tier": "niall"
+   },
+   {
+    "name": "Ferrero Rocher",
+    "tier": "niall"
+   },
+   {
+    "name": "Lindt",
+    "tier": "niall"
+   },
+   {
+    "name": "Cadbury",
+    "tier": "niall",
+    "aliases": [
+     "Dairy Milk"
+    ]
+   },
+   {
+    "name": "Starburst",
+    "tier": "niall"
+   },
+   {
+    "name": "Sour Patch Kids",
+    "tier": "niall"
+   },
+   {
+    "name": "Nerds",
+    "tier": "niall"
+   },
+   {
+    "name": "Jolly Rancher",
+    "tier": "niall"
+   },
+   {
+    "name": "3 Musketeers",
+    "tier": "ryan",
+    "aliases": [
+     "Three Musketeers"
+    ]
+   },
+   {
+    "name": "Milky Way",
+    "tier": "ryan"
+   },
+   {
+    "name": "Butterfinger",
+    "tier": "ryan"
+   },
+   {
+    "name": "Baby Ruth",
+    "tier": "ryan"
+   },
+   {
+    "name": "Almond Joy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mounds",
+    "tier": "ryan"
+   },
+   {
+    "name": "Heath",
+    "tier": "ryan"
+   },
+   {
+    "name": "Skor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Whatchamacallit",
+    "tier": "ryan"
+   },
+   {
+    "name": "PayDay",
+    "tier": "ryan"
+   },
+   {
+    "name": "100 Grand",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crispy Crunch",
+    "tier": "ryan"
+   },
+   {
+    "name": "Eat-More",
+    "tier": "ryan",
+    "aliases": [
+     "Eat More"
+    ]
+   },
+   {
+    "name": "Big Turk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mirage",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jersey Milk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Malteser",
+    "tier": "ryan",
+    "aliases": [
+     "Maltesers"
+    ]
+   },
+   {
+    "name": "Rolo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Milky Bar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bounty",
+    "tier": "ryan"
+   },
+   {
+    "name": "Twirl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Flake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Turtles",
+    "tier": "ryan"
+   },
+   {
+    "name": "Glosette",
+    "tier": "ryan"
+   },
+   {
+    "name": "Swedish Fish",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fuzzy Peach",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gummy bears",
+    "tier": "ryan",
+    "aliases": [
+     "gummies"
+    ]
+   },
+   {
+    "name": "Twizzlers",
+    "tier": "ryan"
+   },
+   {
+    "name": "Red Vines",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nibs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Licorice",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tootsie Roll",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tootsie Pop",
+    "tier": "ryan"
+   },
+   {
+    "name": "Blow Pop",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ring Pop",
+    "tier": "ryan"
+   },
+   {
+    "name": "Push Pop",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pez",
+    "tier": "ryan"
+   },
+   {
+    "name": "Warheads",
+    "tier": "ryan"
+   },
+   {
+    "name": "Airheads",
+    "tier": "ryan"
+   },
+   {
+    "name": "Laffy Taffy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fun Dip",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pop Rocks",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mike and Ike",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hot Tamales",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jelly Belly",
+    "tier": "ryan",
+    "aliases": [
+     "jelly beans"
+    ]
+   },
+   {
+    "name": "Haribo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trolli",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mentos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tic Tac",
+    "tier": "ryan"
+   },
+   {
+    "name": "Life Savers",
+    "tier": "ryan",
+    "aliases": [
+     "Lifesavers"
+    ]
+   },
+   {
+    "name": "Werther's",
+    "tier": "ryan",
+    "aliases": [
+     "Werther's Original"
+    ]
+   },
+   {
+    "name": "Hubba Bubba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bubblicious",
+    "tier": "ryan"
+   },
+   {
+    "name": "Juicy Fruit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Double Bubble",
+    "tier": "ryan"
+   },
+   {
+    "name": "Candy corn",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cotton candy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lollipop",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gobstopper",
+    "tier": "ryan",
+    "aliases": [
+     "Everlasting Gobstopper"
+    ]
+   },
+   {
+    "name": "Wonka Bar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sweet Marie",
+    "tier": "triston"
+   },
+   {
+    "name": "Cherry Blossom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rocky Road",
+    "tier": "gelo"
+   },
+   {
+    "name": "Neilson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Laura Secord",
+    "tier": "gelo"
+   },
+   {
+    "name": "Purdy's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rogers Chocolates",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ganong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peppermint Patty",
+    "tier": "gelo",
+    "aliases": [
+     "York"
+    ]
+   },
+   {
+    "name": "Junior Mints",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raisinets",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goobers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sno-Caps",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whoppers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Milk Duds",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reese's Pieces",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kisses",
+    "tier": "gelo",
+    "aliases": [
+     "Hershey's Kisses"
+    ]
+   },
+   {
+    "name": "Hershey's Cookies 'n' Creme",
+    "tier": "gelo"
+   },
+   {
+    "name": "Symphony",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Goodbar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Krackel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Take 5",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zero bar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charleston Chew",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bit-O-Honey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sugar Daddy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Abba-Zaba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chick-O-Stick",
+    "tier": "gelo"
+   },
+   {
+    "name": "Valomilk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goo Goo Cluster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Idaho Spud",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clark Bar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chunky",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dove",
+    "tier": "gelo"
+   },
+   {
+    "name": "Galaxy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghirardelli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Godiva",
+    "tier": "gelo"
+   },
+   {
+    "name": "Russell Stover",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whitman's",
+    "tier": "gelo"
+   },
+   {
+    "name": "See's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Milka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ritter Sport",
+    "tier": "gelo"
+   },
+   {
+    "name": "Côte d'Or",
+    "tier": "gelo",
+    "aliases": [
+     "Cote d'Or"
+    ]
+   },
+   {
+    "name": "Tony's Chocolonely",
+    "tier": "gelo",
+    "aliases": [
+     "Tonys"
+    ]
+   },
+   {
+    "name": "Green & Black's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hershey's Special Dark",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lindor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ferrero Raffaello",
+    "tier": "gelo",
+    "aliases": [
+     "Raffaello"
+    ]
+   },
+   {
+    "name": "Kinder Joy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duplo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yorkie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Picnic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boost",
+    "tier": "gelo"
+   },
+   {
+    "name": "Double Decker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wispa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fudge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Curly Wurly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fry's Turkish Delight",
+    "tier": "gelo",
+    "aliases": [
+     "Turkish Delight"
+    ]
+   },
+   {
+    "name": "Fry's Chocolate Cream",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caramac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lion bar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toffee Crisp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Drifter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Topic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Freddo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cherry Ripe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Violet Crumble",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tim Tam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pocky",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meiji",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hi-Chew",
+    "tier": "gelo",
+    "aliases": [
+     "Hi Chew"
+    ]
+   },
+   {
+    "name": "Botan rice candy",
+    "tier": "gelo"
+   },
+   {
+    "name": "White Rabbit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pulparindo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duvalin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mazapan",
+    "tier": "gelo",
+    "aliases": [
+     "De la Rosa"
+    ]
+   },
+   {
+    "name": "Lucas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pelon Pelo Rico",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vero Mango",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kinder Chocolate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ovomaltine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Daim",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marabou",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fazer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Freia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kvikk Lunsj",
+    "tier": "gelo"
+   },
+   {
+    "name": "After Eight",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quality Street",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roses",
+    "tier": "gelo"
+   },
+   {
+    "name": "Celebrations",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heroes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Matchmakers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Terry's Chocolate Orange",
+    "tier": "gelo",
+    "aliases": [
+     "Chocolate Orange"
+    ]
+   },
+   {
+    "name": "Creme Egg",
+    "tier": "gelo",
+    "aliases": [
+     "Cadbury Creme Egg"
+    ]
+   },
+   {
+    "name": "Mini Eggs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caramel Egg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maynards",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wine Gums",
+    "tier": "gelo"
+   },
+   {
+    "name": "Allsorts",
+    "tier": "gelo",
+    "aliases": [
+     "Licorice Allsorts"
+    ]
+   },
+   {
+    "name": "Jujubes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thrills gum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rockets",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dweebs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Runts",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nerds Rope",
+    "tier": "gelo",
+    "aliases": [
+     "Nerds Gummy Clusters"
+    ]
+   },
+   {
+    "name": "Sour Punch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sour Skittles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Black Cat gum",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Candy",
+   "Chocolate",
+   "Sugar"
+  ]
+ },
+ {
+  "id": "biz-sport-brand",
+  "text": "Name a clothing or shoe brand",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Nike",
+    "tier": "alex"
+   },
+   {
+    "name": "Adidas",
+    "tier": "alex"
+   },
+   {
+    "name": "Lululemon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Under Armour",
+    "tier": "meelad"
+   },
+   {
+    "name": "Puma",
+    "tier": "meelad"
+   },
+   {
+    "name": "Gucci",
+    "tier": "meelad"
+   },
+   {
+    "name": "Louis Vuitton",
+    "tier": "meelad",
+    "aliases": [
+     "LV"
+    ]
+   },
+   {
+    "name": "Zara",
+    "tier": "meelad"
+   },
+   {
+    "name": "H&M",
+    "tier": "meelad"
+   },
+   {
+    "name": "Champion",
+    "tier": "niall"
+   },
+   {
+    "name": "Reebok",
+    "tier": "niall"
+   },
+   {
+    "name": "New Balance",
+    "tier": "niall"
+   },
+   {
+    "name": "Converse",
+    "tier": "niall"
+   },
+   {
+    "name": "Vans",
+    "tier": "niall"
+   },
+   {
+    "name": "Levi's",
+    "tier": "niall",
+    "aliases": [
+     "Levis"
+    ]
+   },
+   {
+    "name": "Gap",
+    "tier": "niall"
+   },
+   {
+    "name": "Old Navy",
+    "tier": "niall"
+   },
+   {
+    "name": "Aritzia",
+    "tier": "niall"
+   },
+   {
+    "name": "Roots",
+    "tier": "niall"
+   },
+   {
+    "name": "Canada Goose",
+    "tier": "niall"
+   },
+   {
+    "name": "The North Face",
+    "tier": "niall",
+    "aliases": [
+     "North Face"
+    ]
+   },
+   {
+    "name": "Supreme",
+    "tier": "niall"
+   },
+   {
+    "name": "Ralph Lauren",
+    "tier": "niall",
+    "aliases": [
+     "Polo Ralph Lauren",
+     "Polo"
+    ]
+   },
+   {
+    "name": "Tommy Hilfiger",
+    "tier": "niall",
+    "aliases": [
+     "Tommy"
+    ]
+   },
+   {
+    "name": "Prada",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chanel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Versace",
+    "tier": "ryan"
+   },
+   {
+    "name": "Balenciaga",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dior",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hermes",
+    "tier": "ryan"
+   },
+   {
+    "name": "Burberry",
+    "tier": "ryan"
+   },
+   {
+    "name": "Givenchy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fendi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Saint Laurent",
+    "tier": "ryan",
+    "aliases": [
+     "YSL"
+    ]
+   },
+   {
+    "name": "Off-White",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fear of God",
+    "tier": "ryan",
+    "aliases": [
+     "Essentials"
+    ]
+   },
+   {
+    "name": "Stussy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carhartt",
+    "tier": "ryan"
+   },
+   {
+    "name": "Patagonia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arc'teryx",
+    "tier": "ryan",
+    "aliases": [
+     "Arcteryx"
+    ]
+   },
+   {
+    "name": "Columbia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Timberland",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dr. Martens",
+    "tier": "ryan",
+    "aliases": [
+     "Doc Martens",
+     "Docs"
+    ]
+   },
+   {
+    "name": "Crocs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Birkenstock",
+    "tier": "ryan"
+   },
+   {
+    "name": "UGG",
+    "tier": "ryan",
+    "aliases": [
+     "Uggs"
+    ]
+   },
+   {
+    "name": "Skechers",
+    "tier": "ryan"
+   },
+   {
+    "name": "Asics",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hoka",
+    "tier": "ryan"
+   },
+   {
+    "name": "On",
+    "tier": "ryan",
+    "aliases": [
+     "On Running"
+    ]
+   },
+   {
+    "name": "Salomon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fila",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kappa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Umbro",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lacoste",
+    "tier": "ryan"
+   },
+   {
+    "name": "Calvin Klein",
+    "tier": "ryan",
+    "aliases": [
+     "CK"
+    ]
+   },
+   {
+    "name": "Guess",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hollister",
+    "tier": "ryan"
+   },
+   {
+    "name": "Abercrombie & Fitch",
+    "tier": "ryan",
+    "aliases": [
+     "Abercrombie"
+    ]
+   },
+   {
+    "name": "American Eagle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Uniqlo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shein",
+    "tier": "ryan"
+   },
+   {
+    "name": "Garage",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dynamite",
+    "tier": "ryan"
+   },
+   {
+    "name": "Club Monaco",
+    "tier": "ryan"
+   },
+   {
+    "name": "Banana Republic",
+    "tier": "ryan"
+   },
+   {
+    "name": "J.Crew",
+    "tier": "ryan",
+    "aliases": [
+     "J Crew"
+    ]
+   },
+   {
+    "name": "Gymshark",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alo",
+    "tier": "ryan",
+    "aliases": [
+     "Alo Yoga"
+    ]
+   },
+   {
+    "name": "Skims",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jordan",
+    "tier": "ryan",
+    "aliases": [
+     "Air Jordan",
+     "Jordans"
+    ]
+   },
+   {
+    "name": "Yeezy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bape",
+    "tier": "triston",
+    "aliases": [
+     "A Bathing Ape"
+    ]
+   },
+   {
+    "name": "Moncler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mackage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nobis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moose Knuckles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kanuk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kotn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frank And Oak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Province of Canada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Muttonhead",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peace Collective",
+    "tier": "gelo"
+   },
+   {
+    "name": "OVO",
+    "tier": "gelo",
+    "aliases": [
+     "October's Very Own"
+    ]
+   },
+   {
+    "name": "Reigning Champ",
+    "tier": "gelo"
+   },
+   {
+    "name": "Herschel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sorel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kodiak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bauer",
+    "tier": "gelo"
+   },
+   {
+    "name": "CCM",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joe Fresh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mark's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Simons",
+    "tier": "gelo"
+   },
+   {
+    "name": "Le Chateau",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reitmans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ardene",
+    "tier": "gelo"
+   },
+   {
+    "name": "RW&Co.",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tristan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mexx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Esprit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Benetton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Diesel",
+    "tier": "gelo"
+   },
+   {
+    "name": "G-Star",
+    "tier": "gelo"
+   },
+   {
+    "name": "True Religion",
+    "tier": "gelo"
+   },
+   {
+    "name": "7 For All Mankind",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wrangler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dickies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ben Sherman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fred Perry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barbour",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hunter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Belstaff",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stone Island",
+    "tier": "gelo"
+   },
+   {
+    "name": "C.P. Company",
+    "tier": "gelo"
+   },
+   {
+    "name": "Acne Studios",
+    "tier": "gelo"
+   },
+   {
+    "name": "A.P.C.",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ami",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kenzo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maison Margiela",
+    "tier": "gelo",
+    "aliases": [
+     "Margiela"
+    ]
+   },
+   {
+    "name": "Comme des Garcons",
+    "tier": "gelo",
+    "aliases": [
+     "CDG"
+    ]
+   },
+   {
+    "name": "Issey Miyake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yohji Yamamoto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rick Owens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raf Simons",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jil Sander",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bottega Veneta",
+    "tier": "gelo",
+    "aliases": [
+     "Bottega"
+    ]
+   },
+   {
+    "name": "Celine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Loewe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Valentino",
+    "tier": "gelo"
+   },
+   {
+    "name": "Armani",
+    "tier": "gelo",
+    "aliases": [
+     "Giorgio Armani"
+    ]
+   },
+   {
+    "name": "Dolce & Gabbana",
+    "tier": "gelo",
+    "aliases": [
+     "D&G"
+    ]
+   },
+   {
+    "name": "Moschino",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miu Miu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Etro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Missoni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Max Mara",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brunello Cucinelli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Loro Piana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zegna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tom Ford",
+    "tier": "gelo"
+   },
+   {
+    "name": "Michael Kors",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kate Spade",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tory Burch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marc Jacobs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vera Wang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oscar de la Renta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carolina Herrera",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alexander McQueen",
+    "tier": "gelo",
+    "aliases": [
+     "McQueen"
+    ]
+   },
+   {
+    "name": "Vivienne Westwood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stella McCartney",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paul Smith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ted Baker",
+    "tier": "gelo"
+   },
+   {
+    "name": "AllSaints",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reiss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Superdry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jack Wills",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jack & Jones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pull&Bear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bershka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stradivarius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Massimo Dutti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mango",
+    "tier": "gelo"
+   },
+   {
+    "name": "COS",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arket",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weekday",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monki",
+    "tier": "gelo"
+   },
+   {
+    "name": "& Other Stories",
+    "tier": "gelo"
+   },
+   {
+    "name": "Urban Outfitters",
+    "tier": "gelo"
+   },
+   {
+    "name": "Free People",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anthropologie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Madewell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Everlane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reformation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Princess Polly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fashion Nova",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boohoo",
+    "tier": "gelo"
+   },
+   {
+    "name": "PrettyLittleThing",
+    "tier": "gelo"
+   },
+   {
+    "name": "ASOS",
+    "tier": "gelo"
+   },
+   {
+    "name": "Forever 21",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hot Topic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pacsun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zumiez",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brandy Melville",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edikted",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lulus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sperry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sebago",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clarks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ecco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aldo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Call It Spring",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steve Madden",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sam Edelman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stuart Weitzman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jimmy Choo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manolo Blahnik",
+    "tier": "gelo"
+   },
+   {
+    "name": "Christian Louboutin",
+    "tier": "gelo",
+    "aliases": [
+     "Louboutin"
+    ]
+   },
+   {
+    "name": "Golden Goose",
+    "tier": "gelo"
+   },
+   {
+    "name": "Common Projects",
+    "tier": "gelo"
+   },
+   {
+    "name": "Veja",
+    "tier": "gelo"
+   },
+   {
+    "name": "Allbirds",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rothy's",
+    "tier": "gelo"
+   },
+   {
+    "name": "Keds",
+    "tier": "gelo"
+   },
+   {
+    "name": "K-Swiss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saucony",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brooks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mizuno",
+    "tier": "gelo"
+   },
+   {
+    "name": "Diadora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Le Coq Sportif",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ellesse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sergio Tacchini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lotto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hummel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Russell Athletic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Starter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mitchell & Ness",
+    "tier": "gelo"
+   },
+   {
+    "name": "New Era",
+    "tier": "gelo"
+   },
+   {
+    "name": "'47",
+    "tier": "gelo",
+    "aliases": [
+     "47 Brand"
+    ]
+   },
+   {
+    "name": "Fanatics",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rapha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Castelli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oakley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ray-Ban",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quiksilver",
+    "tier": "gelo"
+   },
+   {
+    "name": "Billabong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rip Curl",
+    "tier": "gelo"
+   },
+   {
+    "name": "O'Neill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Volcom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hurley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Element",
+    "tier": "gelo"
+   },
+   {
+    "name": "DC Shoes",
+    "tier": "gelo",
+    "aliases": [
+     "DC"
+    ]
+   },
+   {
+    "name": "Etnies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Globe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thrasher",
+    "tier": "gelo"
+   },
+   {
+    "name": "Palace",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aime Leon Dore",
+    "tier": "gelo",
+    "aliases": [
+     "ALD"
+    ]
+   },
+   {
+    "name": "Rhude",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amiri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chrome Hearts",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gallery Dept",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corteiz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trapstar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sp5der",
+    "tier": "gelo"
+   },
+   {
+    "name": "Broken Planet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hellstar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Denim Tears",
+    "tier": "gelo"
+   },
+   {
+    "name": "Represent",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cole Buxton",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Clothes",
+   "Shoes",
+   "Fashion"
+  ]
+ },
+ {
+  "id": "biz-bank",
+  "text": "Name a bank",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "RBC",
+    "tier": "alex",
+    "aliases": [
+     "Royal Bank",
+     "Royal Bank of Canada"
+    ]
+   },
+   {
+    "name": "TD",
+    "tier": "alex",
+    "aliases": [
+     "TD Bank",
+     "Toronto-Dominion"
+    ]
+   },
+   {
+    "name": "Scotiabank",
+    "tier": "meelad",
+    "aliases": [
+     "Bank of Nova Scotia"
+    ]
+   },
+   {
+    "name": "BMO",
+    "tier": "meelad",
+    "aliases": [
+     "Bank of Montreal"
+    ]
+   },
+   {
+    "name": "CIBC",
+    "tier": "meelad"
+   },
+   {
+    "name": "National Bank",
+    "tier": "niall",
+    "aliases": [
+     "National Bank of Canada"
+    ]
+   },
+   {
+    "name": "Tangerine",
+    "tier": "niall"
+   },
+   {
+    "name": "Simplii",
+    "tier": "niall",
+    "aliases": [
+     "Simplii Financial"
+    ]
+   },
+   {
+    "name": "Desjardins",
+    "tier": "niall"
+   },
+   {
+    "name": "PC Financial",
+    "tier": "niall"
+   },
+   {
+    "name": "EQ Bank",
+    "tier": "niall"
+   },
+   {
+    "name": "Wealthsimple",
+    "tier": "niall"
+   },
+   {
+    "name": "HSBC",
+    "tier": "niall"
+   },
+   {
+    "name": "Chase",
+    "tier": "niall",
+    "aliases": [
+     "JPMorgan Chase",
+     "JP Morgan"
+    ]
+   },
+   {
+    "name": "Bank of America",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wells Fargo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Citibank",
+    "tier": "ryan",
+    "aliases": [
+     "Citi"
+    ]
+   },
+   {
+    "name": "Goldman Sachs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Morgan Stanley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Capital One",
+    "tier": "ryan"
+   },
+   {
+    "name": "American Express",
+    "tier": "ryan",
+    "aliases": [
+     "Amex"
+    ]
+   },
+   {
+    "name": "Visa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mastercard",
+    "tier": "ryan"
+   },
+   {
+    "name": "PayPal",
+    "tier": "ryan"
+   },
+   {
+    "name": "Barclays",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lloyds",
+    "tier": "ryan"
+   },
+   {
+    "name": "NatWest",
+    "tier": "ryan"
+   },
+   {
+    "name": "Santander",
+    "tier": "ryan"
+   },
+   {
+    "name": "BNP Paribas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Deutsche Bank",
+    "tier": "ryan"
+   },
+   {
+    "name": "UBS",
+    "tier": "ryan"
+   },
+   {
+    "name": "Credit Suisse",
+    "tier": "ryan"
+   },
+   {
+    "name": "ING",
+    "tier": "ryan"
+   },
+   {
+    "name": "Laurentian Bank",
+    "tier": "ryan"
+   },
+   {
+    "name": "ATB",
+    "tier": "ryan",
+    "aliases": [
+     "ATB Financial"
+    ]
+   },
+   {
+    "name": "Meridian",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alterna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Koho",
+    "tier": "ryan"
+   },
+   {
+    "name": "Neo Financial",
+    "tier": "ryan"
+   },
+   {
+    "name": "Questrade",
+    "tier": "ryan"
+   },
+   {
+    "name": "Manulife",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sun Life",
+    "tier": "ryan"
+   },
+   {
+    "name": "Great-West Life",
+    "tier": "ryan",
+    "aliases": [
+     "Canada Life"
+    ]
+   },
+   {
+    "name": "Federal Reserve",
+    "tier": "ryan",
+    "aliases": [
+     "Fed"
+    ]
+   },
+   {
+    "name": "Bank of Canada",
+    "tier": "triston"
+   },
+   {
+    "name": "Vancity",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coast Capital",
+    "tier": "gelo"
+   },
+   {
+    "name": "Servus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Libro",
+    "tier": "gelo"
+   },
+   {
+    "name": "DUCA",
+    "tier": "gelo"
+   },
+   {
+    "name": "FirstOntario",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prospera",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steinbach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Conexus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Affinity",
+    "tier": "gelo"
+   },
+   {
+    "name": "Motusbank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manulife Bank",
+    "tier": "gelo"
+   },
+   {
+    "name": "HomeEquity Bank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Home Trust",
+    "tier": "gelo"
+   },
+   {
+    "name": "CWB",
+    "tier": "gelo",
+    "aliases": [
+     "Canadian Western Bank"
+    ]
+   },
+   {
+    "name": "Equitable Bank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hollis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mogo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Borrowell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Credit Karma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Interac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moneris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Square",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stripe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shopify Payments",
+    "tier": "gelo"
+   },
+   {
+    "name": "Klarna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Afterpay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Affirm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Venmo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zelle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cash App",
+    "tier": "gelo"
+   },
+   {
+    "name": "Revolut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monzo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Starling",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chime",
+    "tier": "gelo"
+   },
+   {
+    "name": "SoFi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ally",
+    "tier": "gelo"
+   },
+   {
+    "name": "Discover",
+    "tier": "gelo"
+   },
+   {
+    "name": "Synchrony",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charles Schwab",
+    "tier": "gelo",
+    "aliases": [
+     "Schwab"
+    ]
+   },
+   {
+    "name": "Fidelity",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vanguard",
+    "tier": "gelo"
+   },
+   {
+    "name": "BlackRock",
+    "tier": "gelo"
+   },
+   {
+    "name": "State Street",
+    "tier": "gelo"
+   },
+   {
+    "name": "Robinhood",
+    "tier": "gelo"
+   },
+   {
+    "name": "E*Trade",
+    "tier": "gelo",
+    "aliases": [
+     "E-Trade"
+    ]
+   },
+   {
+    "name": "Interactive Brokers",
+    "tier": "gelo"
+   },
+   {
+    "name": "TD Ameritrade",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edward Jones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raymond James",
+    "tier": "gelo"
+   },
+   {
+    "name": "Merrill Lynch",
+    "tier": "gelo",
+    "aliases": [
+     "Merrill"
+    ]
+   },
+   {
+    "name": "Lehman Brothers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bear Stearns",
+    "tier": "gelo"
+   },
+   {
+    "name": "Washington Mutual",
+    "tier": "gelo",
+    "aliases": [
+     "WaMu"
+    ]
+   },
+   {
+    "name": "Silicon Valley Bank",
+    "tier": "gelo",
+    "aliases": [
+     "SVB"
+    ]
+   },
+   {
+    "name": "First Republic",
+    "tier": "gelo"
+   },
+   {
+    "name": "US Bank",
+    "tier": "gelo",
+    "aliases": [
+     "U.S. Bank"
+    ]
+   },
+   {
+    "name": "PNC",
+    "tier": "gelo"
+   },
+   {
+    "name": "Truist",
+    "tier": "gelo"
+   },
+   {
+    "name": "Citizens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fifth Third",
+    "tier": "gelo"
+   },
+   {
+    "name": "KeyBank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Regions",
+    "tier": "gelo"
+   },
+   {
+    "name": "M&T",
+    "tier": "gelo"
+   },
+   {
+    "name": "Huntington",
+    "tier": "gelo"
+   },
+   {
+    "name": "BMO Harris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Standard Chartered",
+    "tier": "gelo"
+   },
+   {
+    "name": "RBS",
+    "tier": "gelo",
+    "aliases": [
+     "Royal Bank of Scotland"
+    ]
+   },
+   {
+    "name": "Halifax",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nationwide",
+    "tier": "gelo"
+   },
+   {
+    "name": "Commerzbank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Societe Generale",
+    "tier": "gelo"
+   },
+   {
+    "name": "Credit Agricole",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rabobank",
+    "tier": "gelo"
+   },
+   {
+    "name": "ABN AMRO",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nordea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Danske Bank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Handelsbanken",
+    "tier": "gelo"
+   },
+   {
+    "name": "SEB",
+    "tier": "gelo"
+   },
+   {
+    "name": "Intesa Sanpaolo",
+    "tier": "gelo"
+   },
+   {
+    "name": "UniCredit",
+    "tier": "gelo"
+   },
+   {
+    "name": "BBVA",
+    "tier": "gelo"
+   },
+   {
+    "name": "CaixaBank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sberbank",
+    "tier": "gelo"
+   },
+   {
+    "name": "ICBC",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bank of China",
+    "tier": "gelo"
+   },
+   {
+    "name": "China Construction Bank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Agricultural Bank of China",
+    "tier": "gelo"
+   },
+   {
+    "name": "MUFG",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mizuho",
+    "tier": "gelo"
+   },
+   {
+    "name": "SMBC",
+    "tier": "gelo",
+    "aliases": [
+     "Sumitomo Mitsui"
+    ]
+   },
+   {
+    "name": "Nomura",
+    "tier": "gelo"
+   },
+   {
+    "name": "DBS",
+    "tier": "gelo"
+   },
+   {
+    "name": "OCBC",
+    "tier": "gelo"
+   },
+   {
+    "name": "UOB",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maybank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Commonwealth Bank",
+    "tier": "gelo",
+    "aliases": [
+     "CommBank"
+    ]
+   },
+   {
+    "name": "Westpac",
+    "tier": "gelo"
+   },
+   {
+    "name": "ANZ",
+    "tier": "gelo"
+   },
+   {
+    "name": "NAB",
+    "tier": "gelo"
+   },
+   {
+    "name": "State Bank of India",
+    "tier": "gelo",
+    "aliases": [
+     "SBI"
+    ]
+   },
+   {
+    "name": "HDFC",
+    "tier": "gelo"
+   },
+   {
+    "name": "ICICI",
+    "tier": "gelo"
+   },
+   {
+    "name": "Itau",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bradesco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Banco do Brasil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nubank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Banorte",
+    "tier": "gelo"
+   },
+   {
+    "name": "World Bank",
+    "tier": "gelo"
+   },
+   {
+    "name": "IMF",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bank for International Settlements",
+    "tier": "gelo",
+    "aliases": [
+     "BIS"
+    ]
+   },
+   {
+    "name": "European Central Bank",
+    "tier": "gelo",
+    "aliases": [
+     "ECB"
+    ]
+   },
+   {
+    "name": "Bank of England",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bank of Japan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Swiss National Bank",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Money",
+   "Piggy bank",
+   "ATM"
+  ]
+ },
+ {
+  "id": "biz-laptop-brand",
+  "text": "Name a laptop brand",
+  "answers": [
+   {
+    "name": "Apple",
+    "tier": "alex",
+    "aliases": [
+     "MacBook",
+     "Mac"
+    ]
+   },
+   {
+    "name": "Dell",
+    "tier": "alex"
+   },
+   {
+    "name": "HP",
+    "tier": "alex",
+    "aliases": [
+     "Hewlett-Packard"
+    ]
+   },
+   {
+    "name": "Lenovo",
+    "tier": "alex"
+   },
+   {
+    "name": "ASUS",
+    "tier": "meelad",
+    "aliases": [
+     "Asus"
+    ]
+   },
+   {
+    "name": "Acer",
+    "tier": "meelad"
+   },
+   {
+    "name": "Microsoft",
+    "tier": "meelad",
+    "aliases": [
+     "Surface"
+    ]
+   },
+   {
+    "name": "Samsung",
+    "tier": "meelad"
+   },
+   {
+    "name": "Razer",
+    "tier": "meelad"
+   },
+   {
+    "name": "MSI",
+    "tier": "meelad"
+   },
+   {
+    "name": "Toshiba",
+    "tier": "meelad"
+   },
+   {
+    "name": "Alienware",
+    "tier": "meelad"
+   },
+   {
+    "name": "Google Pixelbook",
+    "tier": "meelad",
+    "aliases": [
+     "Pixelbook"
+    ]
+   },
+   {
+    "name": "ThinkPad",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sony",
+    "tier": "meelad",
+    "aliases": [
+     "VAIO"
+    ]
+   },
+   {
+    "name": "Huawei",
+    "tier": "niall"
+   },
+   {
+    "name": "LG",
+    "tier": "niall"
+   },
+   {
+    "name": "Gigabyte",
+    "tier": "niall",
+    "aliases": [
+     "Aorus"
+    ]
+   },
+   {
+    "name": "Framework",
+    "tier": "niall"
+   },
+   {
+    "name": "System76",
+    "tier": "niall"
+   },
+   {
+    "name": "Fujitsu",
+    "tier": "niall"
+   },
+   {
+    "name": "Panasonic",
+    "tier": "niall",
+    "aliases": [
+     "Toughbook"
+    ]
+   },
+   {
+    "name": "Xiaomi",
+    "tier": "niall"
+   },
+   {
+    "name": "Dynabook",
+    "tier": "niall"
+   },
+   {
+    "name": "Gateway",
+    "tier": "niall"
+   },
+   {
+    "name": "Compaq",
+    "tier": "niall"
+   },
+   {
+    "name": "IBM",
+    "tier": "niall"
+   },
+   {
+    "name": "Medion",
+    "tier": "niall"
+   },
+   {
+    "name": "Honor",
+    "tier": "niall"
+   },
+   {
+    "name": "Clevo",
+    "tier": "niall"
+   },
+   {
+    "name": "Purism",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tuxedo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Eluktronics",
+    "tier": "ryan"
+   },
+   {
+    "name": "XPG",
+    "tier": "ryan"
+   },
+   {
+    "name": "Schenker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Getac",
+    "tier": "ryan"
+   },
+   {
+    "name": "Durabook",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chuwi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Teclast",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jumper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Infinix",
+    "tier": "ryan"
+   },
+   {
+    "name": "Realme",
+    "tier": "ryan"
+   },
+   {
+    "name": "Avita",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Intel",
+   "AMD",
+   "Nvidia",
+   "Windows",
+   "Google Chrome"
+  ]
+ }
+]

@@ -1,0 +1,2157 @@
+[
+ {
+  "id": "ani-series",
+  "text": "Name an anime",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Naruto",
+    "tier": "alex"
+   },
+   {
+    "name": "Dragon Ball Z",
+    "tier": "alex",
+    "aliases": [
+     "Dragon Ball",
+     "DBZ"
+    ]
+   },
+   {
+    "name": "One Piece",
+    "tier": "alex"
+   },
+   {
+    "name": "Attack on Titan",
+    "tier": "meelad",
+    "aliases": [
+     "Shingeki no Kyojin",
+     "AOT"
+    ]
+   },
+   {
+    "name": "Demon Slayer",
+    "tier": "meelad",
+    "aliases": [
+     "Kimetsu no Yaiba"
+    ]
+   },
+   {
+    "name": "Pokemon",
+    "tier": "meelad",
+    "aliases": [
+     "Pokémon"
+    ]
+   },
+   {
+    "name": "Death Note",
+    "tier": "meelad"
+   },
+   {
+    "name": "My Hero Academia",
+    "tier": "meelad",
+    "aliases": [
+     "Boku no Hero Academia",
+     "MHA"
+    ]
+   },
+   {
+    "name": "Jujutsu Kaisen",
+    "tier": "meelad",
+    "aliases": [
+     "JJK"
+    ]
+   },
+   {
+    "name": "Fullmetal Alchemist",
+    "tier": "niall",
+    "aliases": [
+     "Fullmetal Alchemist: Brotherhood",
+     "FMA"
+    ]
+   },
+   {
+    "name": "Hunter x Hunter",
+    "tier": "niall",
+    "aliases": [
+     "HxH"
+    ]
+   },
+   {
+    "name": "Bleach",
+    "tier": "niall"
+   },
+   {
+    "name": "Sailor Moon",
+    "tier": "niall"
+   },
+   {
+    "name": "One Punch Man",
+    "tier": "niall"
+   },
+   {
+    "name": "Chainsaw Man",
+    "tier": "niall"
+   },
+   {
+    "name": "Tokyo Ghoul",
+    "tier": "niall"
+   },
+   {
+    "name": "Spy x Family",
+    "tier": "niall"
+   },
+   {
+    "name": "Cowboy Bebop",
+    "tier": "niall"
+   },
+   {
+    "name": "Neon Genesis Evangelion",
+    "tier": "niall",
+    "aliases": [
+     "Evangelion"
+    ]
+   },
+   {
+    "name": "Sword Art Online",
+    "tier": "niall",
+    "aliases": [
+     "SAO"
+    ]
+   },
+   {
+    "name": "Haikyu!!",
+    "tier": "niall",
+    "aliases": [
+     "Haikyuu"
+    ]
+   },
+   {
+    "name": "Mob Psycho 100",
+    "tier": "niall"
+   },
+   {
+    "name": "JoJo's Bizarre Adventure",
+    "tier": "niall",
+    "aliases": [
+     "JoJo"
+    ]
+   },
+   {
+    "name": "Code Geass",
+    "tier": "niall"
+   },
+   {
+    "name": "Yu-Gi-Oh!",
+    "tier": "niall",
+    "aliases": [
+     "Yugioh"
+    ]
+   },
+   {
+    "name": "Digimon",
+    "tier": "niall"
+   },
+   {
+    "name": "Solo Leveling",
+    "tier": "niall"
+   },
+   {
+    "name": "Black Clover",
+    "tier": "niall"
+   },
+   {
+    "name": "Fairy Tail",
+    "tier": "niall"
+   },
+   {
+    "name": "Steins",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gate",
+    "tier": "ryan",
+    "aliases": [
+     "Steins Gate"
+    ]
+   },
+   {
+    "name": "Your Lie in April",
+    "tier": "ryan"
+   },
+   {
+    "name": "Clannad",
+    "tier": "ryan"
+   },
+   {
+    "name": "Toradora!",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fruits Basket",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ouran High School Host Club",
+    "tier": "ryan"
+   },
+   {
+    "name": "Inuyasha",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yu Yu Hakusho",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rurouni Kenshin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trigun",
+    "tier": "ryan"
+   },
+   {
+    "name": "Samurai Champloo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ghost in the Shell",
+    "tier": "ryan"
+   },
+   {
+    "name": "Akira",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gurren Lagann",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kill la Kill",
+    "tier": "ryan"
+   },
+   {
+    "name": "Erased",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Promised Neverland",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vinland Saga",
+    "tier": "ryan"
+   },
+   {
+    "name": "Made in Abyss",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dr. Stone",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fire Force",
+    "tier": "ryan"
+   },
+   {
+    "name": "Blue Lock",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kaguya-sama: Love Is War",
+    "tier": "ryan",
+    "aliases": [
+     "Kaguya-sama"
+    ]
+   },
+   {
+    "name": "Oshi no Ko",
+    "tier": "ryan"
+   },
+   {
+    "name": "Frieren",
+    "tier": "ryan",
+    "aliases": [
+     "Frieren: Beyond Journey's End"
+    ]
+   },
+   {
+    "name": "Dandadan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kaiju No. 8",
+    "tier": "ryan"
+   },
+   {
+    "name": "Re:Zero",
+    "tier": "ryan"
+   },
+   {
+    "name": "Konosuba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Overlord",
+    "tier": "ryan"
+   },
+   {
+    "name": "That Time I Got Reincarnated as a Slime",
+    "tier": "ryan",
+    "aliases": [
+     "Slime"
+    ]
+   },
+   {
+    "name": "Mushoku Tensei",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bocchi the Rock!",
+    "tier": "ryan"
+   },
+   {
+    "name": "Violet Evergarden",
+    "tier": "ryan"
+   },
+   {
+    "name": "A Silent Voice",
+    "tier": "ryan"
+   },
+   {
+    "name": "Your Name",
+    "tier": "ryan",
+    "aliases": [
+     "Kimi no Na wa"
+    ]
+   },
+   {
+    "name": "Gintama",
+    "tier": "ryan"
+   },
+   {
+    "name": "Assassination Classroom",
+    "tier": "ryan"
+   },
+   {
+    "name": "Soul Eater",
+    "tier": "ryan"
+   },
+   {
+    "name": "D.Gray-man",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hellsing",
+    "tier": "ryan"
+   },
+   {
+    "name": "Berserk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Parasyte",
+    "tier": "ryan"
+   },
+   {
+    "name": "Devilman Crybaby",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cyberpunk: Edgerunners",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dragon Ball Super",
+    "tier": "ryan"
+   },
+   {
+    "name": "Boruto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beyblade",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bakugan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Serial Experiments Lain",
+    "tier": "triston",
+    "aliases": [
+     "Lain"
+    ]
+   },
+   {
+    "name": "Monster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paranoia Agent",
+    "tier": "gelo"
+   },
+   {
+    "name": "Perfect Blue",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ergo Proxy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Texhnolyze",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mushishi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Natsume's Book of Friends",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barakamon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silver Spoon",
+    "tier": "gelo"
+   },
+   {
+    "name": "March Comes in Like a Lion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nichijou",
+    "tier": "gelo"
+   },
+   {
+    "name": "Azumanga Daioh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lucky Star",
+    "tier": "gelo"
+   },
+   {
+    "name": "K-On!",
+    "tier": "gelo"
+   },
+   {
+    "name": "Haruhi Suzumiya",
+    "tier": "gelo",
+    "aliases": [
+     "The Melancholy of Haruhi Suzumiya"
+    ]
+   },
+   {
+    "name": "Durarara!!",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baccano!",
+    "tier": "gelo"
+   },
+   {
+    "name": "Psycho-Pass",
+    "tier": "gelo"
+   },
+   {
+    "name": "Darker than Black",
+    "tier": "gelo"
+   },
+   {
+    "name": "Black Lagoon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Space Dandy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Great Teacher Onizuka",
+    "tier": "gelo",
+    "aliases": [
+     "GTO"
+    ]
+   },
+   {
+    "name": "Slam Dunk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hajime no Ippo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kuroko's Basketball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yuri on Ice",
+    "tier": "gelo"
+   },
+   {
+    "name": "Free!",
+    "tier": "gelo"
+   },
+   {
+    "name": "Run with the Wind",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ping Pong the Animation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Megalobox",
+    "tier": "gelo"
+   },
+   {
+    "name": "Initial D",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tokyo Revengers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hell's Paradise",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mashle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Undead Unluck",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sakamoto Days",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wind Breaker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zom 100",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bungo Stray Dogs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Noragami",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akame ga Kill!",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seraph of the End",
+    "tier": "gelo"
+   },
+   {
+    "name": "Highschool of the Dead",
+    "tier": "gelo"
+   },
+   {
+    "name": "Angel Beats!",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charlotte",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plastic Memories",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anohana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Golden Time",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nisekoi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rent-a-Girlfriend",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Quintessential Quintuplets",
+    "tier": "gelo"
+   },
+   {
+    "name": "My Dress-Up Darling",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horimiya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kakegurui",
+    "tier": "gelo"
+   },
+   {
+    "name": "Classroom of the Elite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Food Wars!",
+    "tier": "gelo",
+    "aliases": [
+     "Shokugeki no Soma"
+    ]
+   },
+   {
+    "name": "Lycoris Recoil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pluto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ranma ½",
+    "tier": "gelo",
+    "aliases": [
+     "Ranma 1/2"
+    ]
+   },
+   {
+    "name": "Urusei Yatsura",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lupin the Third",
+    "tier": "gelo",
+    "aliases": [
+     "Lupin III"
+    ]
+   },
+   {
+    "name": "Mobile Suit Gundam",
+    "tier": "gelo",
+    "aliases": [
+     "Gundam"
+    ]
+   },
+   {
+    "name": "Macross",
+    "tier": "gelo"
+   },
+   {
+    "name": "Captain Tsubasa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Doraemon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crayon Shin-chan",
+    "tier": "gelo",
+    "aliases": [
+     "Shin-chan"
+    ]
+   },
+   {
+    "name": "Detective Conan",
+    "tier": "gelo",
+    "aliases": [
+     "Case Closed"
+    ]
+   },
+   {
+    "name": "Hamtaro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cardcaptor Sakura",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magic Knight Rayearth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Revolutionary Girl Utena",
+    "tier": "gelo"
+   },
+   {
+    "name": "Princess Tutu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Puella Magi Madoka Magica",
+    "tier": "gelo",
+    "aliases": [
+     "Madoka Magica"
+    ]
+   },
+   {
+    "name": "Little Witch Academia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Delicious in Dungeon",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Apothecary Diaries",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sk8 the Infinity",
+    "tier": "gelo"
+   },
+   {
+    "name": "Odd Taxi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ranking of Kings",
+    "tier": "gelo"
+   },
+   {
+    "name": "To Your Eternity",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orb: On the Movements of the Earth",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "SpongeBob",
+   "Avatar: The Last Airbender",
+   "The Simpsons"
+  ]
+ },
+ {
+  "id": "ani-character",
+  "text": "Name an anime character",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Naruto Uzumaki",
+    "tier": "alex",
+    "aliases": [
+     "Naruto"
+    ]
+   },
+   {
+    "name": "Goku",
+    "tier": "alex",
+    "aliases": [
+     "Son Goku"
+    ]
+   },
+   {
+    "name": "Luffy",
+    "tier": "alex",
+    "aliases": [
+     "Monkey D. Luffy"
+    ]
+   },
+   {
+    "name": "Sasuke Uchiha",
+    "tier": "meelad",
+    "aliases": [
+     "Sasuke"
+    ]
+   },
+   {
+    "name": "Vegeta",
+    "tier": "meelad"
+   },
+   {
+    "name": "Light Yagami",
+    "tier": "meelad",
+    "aliases": [
+     "Light",
+     "Kira"
+    ]
+   },
+   {
+    "name": "L",
+    "tier": "meelad"
+   },
+   {
+    "name": "Eren Yeager",
+    "tier": "meelad",
+    "aliases": [
+     "Eren"
+    ]
+   },
+   {
+    "name": "Levi",
+    "tier": "meelad",
+    "aliases": [
+     "Levi Ackerman"
+    ]
+   },
+   {
+    "name": "Tanjiro Kamado",
+    "tier": "meelad",
+    "aliases": [
+     "Tanjiro"
+    ]
+   },
+   {
+    "name": "Nezuko",
+    "tier": "meelad"
+   },
+   {
+    "name": "Gojo",
+    "tier": "meelad",
+    "aliases": [
+     "Satoru Gojo"
+    ]
+   },
+   {
+    "name": "Kakashi",
+    "tier": "meelad",
+    "aliases": [
+     "Kakashi Hatake"
+    ]
+   },
+   {
+    "name": "Itachi Uchiha",
+    "tier": "niall",
+    "aliases": [
+     "Itachi"
+    ]
+   },
+   {
+    "name": "Zoro",
+    "tier": "niall",
+    "aliases": [
+     "Roronoa Zoro"
+    ]
+   },
+   {
+    "name": "Sanji",
+    "tier": "niall"
+   },
+   {
+    "name": "Nami",
+    "tier": "niall"
+   },
+   {
+    "name": "Gohan",
+    "tier": "niall"
+   },
+   {
+    "name": "Piccolo",
+    "tier": "niall"
+   },
+   {
+    "name": "Frieza",
+    "tier": "niall"
+   },
+   {
+    "name": "Cell",
+    "tier": "niall"
+   },
+   {
+    "name": "Majin Buu",
+    "tier": "niall",
+    "aliases": [
+     "Buu"
+    ]
+   },
+   {
+    "name": "Mikasa Ackerman",
+    "tier": "niall",
+    "aliases": [
+     "Mikasa"
+    ]
+   },
+   {
+    "name": "Armin",
+    "tier": "niall"
+   },
+   {
+    "name": "Deku",
+    "tier": "niall",
+    "aliases": [
+     "Izuku Midoriya"
+    ]
+   },
+   {
+    "name": "Bakugo",
+    "tier": "niall",
+    "aliases": [
+     "Katsuki Bakugo"
+    ]
+   },
+   {
+    "name": "All Might",
+    "tier": "niall"
+   },
+   {
+    "name": "Todoroki",
+    "tier": "niall",
+    "aliases": [
+     "Shoto Todoroki"
+    ]
+   },
+   {
+    "name": "Saitama",
+    "tier": "niall"
+   },
+   {
+    "name": "Ichigo Kurosaki",
+    "tier": "niall",
+    "aliases": [
+     "Ichigo"
+    ]
+   },
+   {
+    "name": "Edward Elric",
+    "tier": "niall",
+    "aliases": [
+     "Ed"
+    ]
+   },
+   {
+    "name": "Alphonse Elric",
+    "tier": "niall",
+    "aliases": [
+     "Al"
+    ]
+   },
+   {
+    "name": "Gon",
+    "tier": "niall"
+   },
+   {
+    "name": "Killua",
+    "tier": "niall"
+   },
+   {
+    "name": "Sailor Moon",
+    "tier": "niall",
+    "aliases": [
+     "Usagi"
+    ]
+   },
+   {
+    "name": "Spike Spiegel",
+    "tier": "niall",
+    "aliases": [
+     "Spike"
+    ]
+   },
+   {
+    "name": "Yuji Itadori",
+    "tier": "niall",
+    "aliases": [
+     "Yuji"
+    ]
+   },
+   {
+    "name": "Sukuna",
+    "tier": "niall"
+   },
+   {
+    "name": "Megumi",
+    "tier": "niall"
+   },
+   {
+    "name": "Nobara",
+    "tier": "niall"
+   },
+   {
+    "name": "Denji",
+    "tier": "niall"
+   },
+   {
+    "name": "Power",
+    "tier": "niall"
+   },
+   {
+    "name": "Makima",
+    "tier": "niall"
+   },
+   {
+    "name": "Inosuke",
+    "tier": "niall"
+   },
+   {
+    "name": "Zenitsu",
+    "tier": "niall"
+   },
+   {
+    "name": "Rengoku",
+    "tier": "niall"
+   },
+   {
+    "name": "Jiraiya",
+    "tier": "niall"
+   },
+   {
+    "name": "Sakura Haruno",
+    "tier": "niall",
+    "aliases": [
+     "Sakura"
+    ]
+   },
+   {
+    "name": "Hinata",
+    "tier": "niall"
+   },
+   {
+    "name": "Gaara",
+    "tier": "niall"
+   },
+   {
+    "name": "Madara",
+    "tier": "niall"
+   },
+   {
+    "name": "Pain",
+    "tier": "niall",
+    "aliases": [
+     "Nagato"
+    ]
+   },
+   {
+    "name": "Orochimaru",
+    "tier": "niall"
+   },
+   {
+    "name": "Kurapika",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hisoka",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chrollo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ace",
+    "tier": "ryan",
+    "aliases": [
+     "Portgas D. Ace"
+    ]
+   },
+   {
+    "name": "Shanks",
+    "tier": "ryan"
+   },
+   {
+    "name": "Blackbeard",
+    "tier": "ryan"
+   },
+   {
+    "name": "Usopp",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chopper",
+    "tier": "ryan",
+    "aliases": [
+     "Tony Tony Chopper"
+    ]
+   },
+   {
+    "name": "Robin",
+    "tier": "ryan",
+    "aliases": [
+     "Nico Robin"
+    ]
+   },
+   {
+    "name": "Franky",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brook",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jinbe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Boa Hancock",
+    "tier": "ryan"
+   },
+   {
+    "name": "Law",
+    "tier": "ryan",
+    "aliases": [
+     "Trafalgar Law"
+    ]
+   },
+   {
+    "name": "Kaido",
+    "tier": "ryan"
+   },
+   {
+    "name": "Big Mom",
+    "tier": "ryan"
+   },
+   {
+    "name": "Whitebeard",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trunks",
+    "tier": "ryan"
+   },
+   {
+    "name": "Goten",
+    "tier": "ryan"
+   },
+   {
+    "name": "Krillin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bulma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Master Roshi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beerus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Whis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Broly",
+    "tier": "ryan"
+   },
+   {
+    "name": "Android 18",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bardock",
+    "tier": "ryan"
+   },
+   {
+    "name": "Reiner",
+    "tier": "ryan"
+   },
+   {
+    "name": "Annie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Erwin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hange",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zeke",
+    "tier": "ryan"
+   },
+   {
+    "name": "Muzan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Akaza",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kokushibo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shinobu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Giyu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mitsuri",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tengen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Toji",
+    "tier": "ryan"
+   },
+   {
+    "name": "Geto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nanami",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mahito",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yuta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maki",
+    "tier": "ryan"
+   },
+   {
+    "name": "Inumaki",
+    "tier": "ryan"
+   },
+   {
+    "name": "Panda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aizawa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Endeavor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hawks",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shigaraki",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dabi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Toga",
+    "tier": "ryan"
+   },
+   {
+    "name": "Uraraka",
+    "tier": "ryan"
+   },
+   {
+    "name": "Iida",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kirishima",
+    "tier": "ryan"
+   },
+   {
+    "name": "Roy Mustang",
+    "tier": "ryan",
+    "aliases": [
+     "Mustang"
+    ]
+   },
+   {
+    "name": "Winry",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Envy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mob",
+    "tier": "ryan",
+    "aliases": [
+     "Shigeo Kageyama"
+    ]
+   },
+   {
+    "name": "Reigen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rukia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Byakuya",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aizen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kenpachi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yoruichi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ryuk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Misa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lelouch",
+    "tier": "ryan"
+   },
+   {
+    "name": "C.C.",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jotaro",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Giorno",
+    "tier": "ryan"
+   },
+   {
+    "name": "Josuke",
+    "tier": "ryan"
+   },
+   {
+    "name": "Asuna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kirito",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shinji",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rei",
+    "tier": "ryan"
+   },
+   {
+    "name": "Asuka",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Faye",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ed (Bebop)",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vash",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kenshin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Inuyasha",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kagome",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sesshomaru",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yusuke",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hiei",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kurama",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ash Ketchum",
+    "tier": "ryan",
+    "aliases": [
+     "Ash"
+    ]
+   },
+   {
+    "name": "Misty",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brock",
+    "tier": "ryan"
+   },
+   {
+    "name": "Team Rocket",
+    "tier": "ryan",
+    "aliases": [
+     "Jessie",
+     "James"
+    ]
+   },
+   {
+    "name": "Yugi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kaiba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Joey Wheeler",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tai",
+    "tier": "ryan"
+   },
+   {
+    "name": "Agumon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anya",
+    "tier": "ryan"
+   },
+   {
+    "name": "Loid",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Frieren",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fern",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stark",
+    "tier": "ryan"
+   },
+   {
+    "name": "Himmel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sung Jinwoo",
+    "tier": "ryan",
+    "aliases": [
+     "Jinwoo"
+    ]
+   },
+   {
+    "name": "Isagi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bachira",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shoyo Hinata",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kageyama",
+    "tier": "ryan"
+   },
+   {
+    "name": "Momo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Okarun",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kaguya",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ai Hoshino",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aqua",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ruby",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rimuru",
+    "tier": "ryan"
+   },
+   {
+    "name": "Subaru",
+    "tier": "ryan"
+   },
+   {
+    "name": "Emilia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rem",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kazuma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aqua (Konosuba)",
+    "tier": "ryan"
+   },
+   {
+    "name": "Megumin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Darkness",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ainz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Albedo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bocchi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Violet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bandit Keith",
+    "tier": "triston"
+   },
+   {
+    "name": "Kaneki",
+    "tier": "gelo",
+    "aliases": [
+     "Ken Kaneki"
+    ]
+   },
+   {
+    "name": "Touka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rize",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jason (Tokyo Ghoul)",
+    "tier": "gelo"
+   },
+   {
+    "name": "Okabe",
+    "tier": "gelo",
+    "aliases": [
+     "Okabe Rintaro"
+    ]
+   },
+   {
+    "name": "Kurisu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mayuri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kosei",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kaori",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taiga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ryuji",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tohru",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kyo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yuki Sohma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Haruhi Fujioka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tamaki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akira Kaneda",
+    "tier": "gelo",
+    "aliases": [
+     "Kaneda"
+    ]
+   },
+   {
+    "name": "Tetsuo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Motoko Kusanagi",
+    "tier": "gelo",
+    "aliases": [
+     "Major"
+    ]
+   },
+   {
+    "name": "Batou",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kamina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Simon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yoko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ryuko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Satsuki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Satoru Fujinuma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Emma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Norman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isabella",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thorfinn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Askeladd",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canute",
+    "tier": "gelo"
+   },
+   {
+    "name": "Riko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nanachi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bondrewd",
+    "tier": "gelo"
+   },
+   {
+    "name": "Senku",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chrome",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tsukasa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shinra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Benimaru",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gimmy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gintoki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kagura",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shinpachi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Koro-sensei",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nagisa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Karma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Soul",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Death the Kid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Allen Walker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alucard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seras",
+    "tier": "gelo"
+   },
+   {
+    "name": "Integra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guts",
+    "tier": "gelo"
+   },
+   {
+    "name": "Griffith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Casca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shinichi Izumi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Migi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akira Fudo",
+    "tier": "gelo"
+   },
+   {
+    "name": "David Martinez",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lucy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rebecca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Johan Liebert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kenzo Tenma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hachiman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gendo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kaworu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Misato",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pen Pen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Haruhi Suzumiya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kyon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yuki Nagato",
+    "tier": "gelo"
+   },
+   {
+    "name": "Celty",
+    "tier": "gelo"
+   },
+   {
+    "name": "Izaya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shizuo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kogami",
+    "tier": "gelo"
+   },
+   {
+    "name": "Makishima",
+    "tier": "gelo"
+   },
+   {
+    "name": "Onizuka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hanamichi Sakuragi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rukawa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ippo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kuroko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kagami",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yuri Katsuki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Victor Nikiforov",
+    "tier": "gelo"
+   },
+   {
+    "name": "Haruka Nanase",
+    "tier": "gelo"
+   },
+   {
+    "name": "Takumi Fujiwara",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mikey (Tokyo Revengers)",
+    "tier": "gelo"
+   },
+   {
+    "name": "Takemichi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Draken",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gabimaru",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sagiri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mash Burnedead",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fuuko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taro Sakamoto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atsushi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dazai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yato",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hiyori",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tatsumi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akame",
+    "tier": "gelo"
+   },
+   {
+    "name": "Esdeath",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kurumi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rintaro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lupin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jigen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goemon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fujiko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zenigata",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amuro Ray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Char Aznable",
+    "tier": "gelo"
+   },
+   {
+    "name": "Doraemon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nobita",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shin-chan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Conan Edogawa",
+    "tier": "gelo",
+    "aliases": [
+     "Conan"
+    ]
+   },
+   {
+    "name": "Sakura Kinomoto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kero",
+    "tier": "gelo"
+   },
+   {
+    "name": "Madoka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Homura",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kyubey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Laios",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marcille",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chilchuck",
+    "tier": "gelo"
+   },
+   {
+    "name": "Senshi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maomao",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jinshi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bojji",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Pikachu",
+   "Mickey Mouse",
+   "SpongeBob"
+  ]
+ }
+]

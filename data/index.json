@@ -1,0 +1,159 @@
+{
+  "genres": [
+    {
+      "id": "gen-nba",
+      "name": "NBA (every player)",
+      "manifest": "genres/gen-nba.manifest.json"
+    },
+    {
+      "id": "gen-soccer",
+      "name": "Soccer (every player)",
+      "manifest": "genres/gen-soccer.manifest.json"
+    },
+    {
+      "id": "gen-nfl",
+      "name": "NFL (every player)",
+      "manifest": "genres/gen-nfl.manifest.json"
+    },
+    {
+      "id": "gen-ufc",
+      "name": "UFC (every fighter)",
+      "manifest": "genres/gen-ufc.manifest.json"
+    },
+    {
+      "id": "geography",
+      "name": "Geography",
+      "manifest": "genres/geography.manifest.json"
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "manifest": "genres/science.manifest.json"
+    },
+    {
+      "id": "nature",
+      "name": "Nature and Animals",
+      "manifest": "genres/nature.manifest.json"
+    },
+    {
+      "id": "food",
+      "name": "Food and Drink",
+      "manifest": "genres/food.manifest.json"
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "manifest": "genres/history.manifest.json"
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "manifest": "genres/sport.manifest.json"
+    },
+    {
+      "id": "film-tv",
+      "name": "Film and TV",
+      "manifest": "genres/film-tv.manifest.json"
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "manifest": "genres/music.manifest.json"
+    },
+    {
+      "id": "arts-lit",
+      "name": "Art and Literature",
+      "manifest": "genres/arts-lit.manifest.json"
+    },
+    {
+      "id": "language",
+      "name": "Language and Words",
+      "manifest": "genres/language.manifest.json"
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "manifest": "genres/technology.manifest.json"
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "manifest": "genres/space.manifest.json"
+    },
+    {
+      "id": "body",
+      "name": "The Human Body",
+      "manifest": "genres/body.manifest.json"
+    },
+    {
+      "id": "mythology-religion",
+      "name": "Mythology and Religion",
+      "manifest": "genres/mythology-religion.manifest.json"
+    },
+    {
+      "id": "transport",
+      "name": "Cars and Transport",
+      "manifest": "genres/transport.manifest.json"
+    },
+    {
+      "id": "business-brands",
+      "name": "Business and Brands",
+      "manifest": "genres/business-brands.manifest.json"
+    },
+    {
+      "id": "games-toys",
+      "name": "Games and Toys",
+      "manifest": "genres/games-toys.manifest.json"
+    },
+    {
+      "id": "everyday",
+      "name": "Everyday Life",
+      "manifest": "genres/everyday.manifest.json"
+    },
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "manifest": "genres/nfl.manifest.json"
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "manifest": "genres/nba.manifest.json"
+    },
+    {
+      "id": "soccer",
+      "name": "Soccer",
+      "manifest": "genres/soccer.manifest.json"
+    },
+    {
+      "id": "ufc",
+      "name": "UFC and Martial Arts",
+      "manifest": "genres/ufc.manifest.json"
+    },
+    {
+      "id": "music-modern",
+      "name": "Music since 2000",
+      "manifest": "genres/music-modern.manifest.json"
+    },
+    {
+      "id": "characters",
+      "name": "Characters",
+      "manifest": "genres/characters.manifest.json"
+    },
+    {
+      "id": "anime",
+      "name": "Anime",
+      "manifest": "genres/anime.manifest.json"
+    },
+    {
+      "id": "twists",
+      "name": "Twists",
+      "manifest": "genres/twists.manifest.json"
+    },
+    {
+      "id": "oddballs",
+      "name": "Oddly Specific",
+      "manifest": "genres/oddballs.manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"prompts":[{"id":"nfl-team","text":"Name an NFL team (any name it has had)","when":"all-time","chunk":"genres/nfl/0.json","variants":[]},{"id":"nfl-coach","text":"Name an NFL head coach","when":"all-time","chunk":"genres/nfl/0.json","variants":[]}]}

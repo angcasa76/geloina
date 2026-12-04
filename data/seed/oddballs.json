@@ -1,0 +1,4158 @@
+[
+ {
+  "id": "odd-wc-final-stadium",
+  "text": "Name a stadium that has hosted a men's World Cup final",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Maracana",
+    "tier": "alex",
+    "aliases": [
+     "Estadio do Maracana"
+    ]
+   },
+   {
+    "name": "Wembley",
+    "tier": "alex",
+    "aliases": [
+     "Wembley Stadium"
+    ]
+   },
+   {
+    "name": "Estadio Azteca",
+    "tier": "meelad",
+    "aliases": [
+     "Azteca"
+    ]
+   },
+   {
+    "name": "Stade de France",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lusail Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "Lusail"
+    ]
+   },
+   {
+    "name": "Santiago Bernabeu",
+    "tier": "meelad",
+    "aliases": [
+     "Bernabeu"
+    ]
+   },
+   {
+    "name": "MetLife Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "MetLife"
+    ]
+   },
+   {
+    "name": "Rose Bowl",
+    "tier": "meelad"
+   },
+   {
+    "name": "Luzhniki Stadium",
+    "tier": "niall",
+    "aliases": [
+     "Luzhniki"
+    ]
+   },
+   {
+    "name": "Soccer City",
+    "tier": "niall",
+    "aliases": [
+     "FNB Stadium"
+    ]
+   },
+   {
+    "name": "Olympiastadion Berlin",
+    "tier": "niall",
+    "aliases": [
+     "Berlin Olympic Stadium",
+     "Olympic Stadium Berlin"
+    ]
+   },
+   {
+    "name": "Stadio Olimpico",
+    "tier": "niall",
+    "aliases": [
+     "Olimpico"
+    ]
+   },
+   {
+    "name": "Estadio Monumental",
+    "tier": "niall",
+    "aliases": [
+     "Monumental",
+     "River Plate Stadium"
+    ]
+   },
+   {
+    "name": "International Stadium Yokohama",
+    "tier": "ryan",
+    "aliases": [
+     "Yokohama Stadium",
+     "Nissan Stadium"
+    ]
+   },
+   {
+    "name": "Estadio Centenario",
+    "tier": "ryan",
+    "aliases": [
+     "Centenario"
+    ]
+   },
+   {
+    "name": "Olympiastadion Munich",
+    "tier": "ryan",
+    "aliases": [
+     "Munich Olympic Stadium",
+     "Olympic Stadium Munich"
+    ]
+   },
+   {
+    "name": "Wankdorf Stadium",
+    "tier": "ryan",
+    "aliases": [
+     "Wankdorf"
+    ]
+   },
+   {
+    "name": "Rasunda Stadium",
+    "tier": "triston",
+    "aliases": [
+     "Rasunda"
+    ]
+   },
+   {
+    "name": "Stade Olympique de Colombes",
+    "tier": "gelo",
+    "aliases": [
+     "Colombes",
+     "Stade Yves-du-Manoir"
+    ]
+   },
+   {
+    "name": "Estadio Nacional de Chile",
+    "tier": "gelo",
+    "aliases": [
+     "Estadio Nacional"
+    ]
+   },
+   {
+    "name": "Stadio Nazionale PNF",
+    "tier": "gelo",
+    "aliases": [
+     "Stadio Nazionale del PNF",
+     "Stadio Flaminio"
+    ]
+   }
+  ],
+  "generic": [
+   "stadium",
+   "estadio",
+   "stade",
+   "stadio",
+   "the"
+  ],
+  "reject": [
+   "Camp Nou",
+   "Old Trafford",
+   "Anfield",
+   "San Siro"
+  ]
+ },
+ {
+  "id": "odd-wc-host",
+  "text": "Name a country that has hosted, or is confirmed to host, men's World Cup matches",
+  "when": "1930-2034",
+  "answers": [
+   {
+    "name": "Brazil",
+    "tier": "alex"
+   },
+   {
+    "name": "USA",
+    "tier": "alex",
+    "aliases": [
+     "United States",
+     "America"
+    ]
+   },
+   {
+    "name": "Mexico",
+    "tier": "alex"
+   },
+   {
+    "name": "Qatar",
+    "tier": "alex"
+   },
+   {
+    "name": "Germany",
+    "tier": "meelad",
+    "aliases": [
+     "West Germany"
+    ]
+   },
+   {
+    "name": "France",
+    "tier": "meelad"
+   },
+   {
+    "name": "Italy",
+    "tier": "meelad"
+   },
+   {
+    "name": "England",
+    "tier": "meelad",
+    "aliases": [
+     "United Kingdom",
+     "UK"
+    ]
+   },
+   {
+    "name": "Russia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Canada",
+    "tier": "meelad"
+   },
+   {
+    "name": "Argentina",
+    "tier": "meelad"
+   },
+   {
+    "name": "Spain",
+    "tier": "meelad"
+   },
+   {
+    "name": "South Africa",
+    "tier": "meelad"
+   },
+   {
+    "name": "Japan",
+    "tier": "niall"
+   },
+   {
+    "name": "South Korea",
+    "tier": "niall",
+    "aliases": [
+     "Korea"
+    ]
+   },
+   {
+    "name": "Uruguay",
+    "tier": "niall"
+   },
+   {
+    "name": "Saudi Arabia",
+    "tier": "niall"
+   },
+   {
+    "name": "Portugal",
+    "tier": "niall"
+   },
+   {
+    "name": "Morocco",
+    "tier": "niall"
+   },
+   {
+    "name": "Sweden",
+    "tier": "ryan"
+   },
+   {
+    "name": "Switzerland",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chile",
+    "tier": "ryan"
+   },
+   {
+    "name": "Paraguay",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Australia",
+   "China",
+   "Netherlands",
+   "Belgium",
+   "Egypt"
+  ]
+ },
+ {
+  "id": "odd-stadium-name",
+  "text": "Name a soccer club whose home stadium is named after a person",
+  "when": "current",
+  "answers": [
+   {
+    "name": "Real Madrid",
+    "tier": "alex"
+   },
+   {
+    "name": "Napoli",
+    "tier": "meelad"
+   },
+   {
+    "name": "Inter Milan",
+    "tier": "meelad",
+    "aliases": [
+     "Inter",
+     "Internazionale"
+    ]
+   },
+   {
+    "name": "AC Milan",
+    "tier": "meelad",
+    "aliases": [
+     "Milan"
+    ]
+   },
+   {
+    "name": "Ajax",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sevilla",
+    "tier": "niall"
+   },
+   {
+    "name": "Real Betis",
+    "tier": "niall",
+    "aliases": [
+     "Betis"
+    ]
+   },
+   {
+    "name": "Sporting CP",
+    "tier": "niall",
+    "aliases": [
+     "Sporting Lisbon",
+     "Sporting"
+    ]
+   },
+   {
+    "name": "Monaco",
+    "tier": "niall",
+    "aliases": [
+     "AS Monaco"
+    ]
+   },
+   {
+    "name": "Fiorentina",
+    "tier": "niall"
+   },
+   {
+    "name": "Boca Juniors",
+    "tier": "niall",
+    "aliases": [
+     "Boca"
+    ]
+   },
+   {
+    "name": "River Plate",
+    "tier": "niall",
+    "aliases": [
+     "River"
+    ]
+   },
+   {
+    "name": "Fenerbahce",
+    "tier": "niall"
+   },
+   {
+    "name": "Flamengo",
+    "tier": "niall"
+   },
+   {
+    "name": "Fluminense",
+    "tier": "niall"
+   },
+   {
+    "name": "Bologna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Genoa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sampdoria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Saint-Etienne",
+    "tier": "ryan",
+    "aliases": [
+     "St Etienne"
+    ]
+   },
+   {
+    "name": "Anderlecht",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sao Paulo",
+    "tier": "ryan",
+    "aliases": [
+     "Sao Paulo FC"
+    ]
+   },
+   {
+    "name": "Parma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Getafe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hellas Verona",
+    "tier": "gelo",
+    "aliases": [
+     "Verona"
+    ]
+   },
+   {
+    "name": "Lens",
+    "tier": "gelo",
+    "aliases": [
+     "RC Lens"
+    ]
+   },
+   {
+    "name": "Santos",
+    "tier": "gelo"
+   }
+  ],
+  "generic": [
+   "fc",
+   "cf",
+   "ac",
+   "the"
+  ],
+  "reject": [
+   "Barcelona",
+   "Bayern Munich",
+   "Liverpool",
+   "Manchester United",
+   "Juventus",
+   "Arsenal"
+  ]
+ },
+ {
+  "id": "odd-euro-copa-gold",
+  "text": "Name a country that has won the Euros, the Copa America or the Gold Cup",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Argentina",
+    "tier": "alex"
+   },
+   {
+    "name": "Brazil",
+    "tier": "alex"
+   },
+   {
+    "name": "Spain",
+    "tier": "alex"
+   },
+   {
+    "name": "France",
+    "tier": "alex"
+   },
+   {
+    "name": "Germany",
+    "tier": "alex",
+    "aliases": [
+     "West Germany"
+    ]
+   },
+   {
+    "name": "Italy",
+    "tier": "alex"
+   },
+   {
+    "name": "Portugal",
+    "tier": "meelad"
+   },
+   {
+    "name": "Uruguay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mexico",
+    "tier": "meelad"
+   },
+   {
+    "name": "USA",
+    "tier": "meelad",
+    "aliases": [
+     "United States",
+     "America"
+    ]
+   },
+   {
+    "name": "Netherlands",
+    "tier": "meelad",
+    "aliases": [
+     "Holland"
+    ]
+   },
+   {
+    "name": "Chile",
+    "tier": "niall"
+   },
+   {
+    "name": "Colombia",
+    "tier": "niall"
+   },
+   {
+    "name": "Greece",
+    "tier": "niall"
+   },
+   {
+    "name": "Denmark",
+    "tier": "niall"
+   },
+   {
+    "name": "Canada",
+    "tier": "niall"
+   },
+   {
+    "name": "Paraguay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peru",
+    "tier": "ryan"
+   },
+   {
+    "name": "Soviet Union",
+    "tier": "ryan",
+    "aliases": [
+     "USSR"
+    ]
+   },
+   {
+    "name": "Czechoslovakia",
+    "tier": "triston"
+   },
+   {
+    "name": "Bolivia",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "England",
+   "Belgium",
+   "Croatia",
+   "Costa Rica",
+   "Ecuador",
+   "Jamaica",
+   "Panama"
+  ]
+ },
+ {
+  "id": "odd-finals-mvp",
+  "text": "Name a player who has won NBA Finals MVP",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "LeBron James",
+    "tier": "alex",
+    "aliases": [
+     "LeBron"
+    ]
+   },
+   {
+    "name": "Michael Jordan",
+    "tier": "alex",
+    "aliases": [
+     "Jordan"
+    ]
+   },
+   {
+    "name": "Stephen Curry",
+    "tier": "alex",
+    "aliases": [
+     "Steph Curry",
+     "Steph"
+    ]
+   },
+   {
+    "name": "Kobe Bryant",
+    "tier": "alex",
+    "aliases": [
+     "Kobe"
+    ]
+   },
+   {
+    "name": "Shaquille O'Neal",
+    "tier": "meelad",
+    "aliases": [
+     "Shaq"
+    ]
+   },
+   {
+    "name": "Kevin Durant",
+    "tier": "meelad",
+    "aliases": [
+     "Durant",
+     "KD"
+    ]
+   },
+   {
+    "name": "Kawhi Leonard",
+    "tier": "meelad",
+    "aliases": [
+     "Kawhi"
+    ]
+   },
+   {
+    "name": "Giannis Antetokounmpo",
+    "tier": "meelad",
+    "aliases": [
+     "Giannis"
+    ]
+   },
+   {
+    "name": "Nikola Jokic",
+    "tier": "meelad",
+    "aliases": [
+     "Jokic"
+    ]
+   },
+   {
+    "name": "Tim Duncan",
+    "tier": "meelad"
+   },
+   {
+    "name": "Magic Johnson",
+    "tier": "meelad",
+    "aliases": [
+     "Magic"
+    ]
+   },
+   {
+    "name": "Larry Bird",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dwyane Wade",
+    "tier": "niall",
+    "aliases": [
+     "Wade"
+    ]
+   },
+   {
+    "name": "Dirk Nowitzki",
+    "tier": "niall",
+    "aliases": [
+     "Dirk"
+    ]
+   },
+   {
+    "name": "Shai Gilgeous-Alexander",
+    "tier": "niall",
+    "aliases": [
+     "SGA",
+     "Shai"
+    ]
+   },
+   {
+    "name": "Jaylen Brown",
+    "tier": "niall"
+   },
+   {
+    "name": "Hakeem Olajuwon",
+    "tier": "niall",
+    "aliases": [
+     "Hakeem"
+    ]
+   },
+   {
+    "name": "Kareem Abdul-Jabbar",
+    "tier": "niall",
+    "aliases": [
+     "Kareem"
+    ]
+   },
+   {
+    "name": "Paul Pierce",
+    "tier": "niall"
+   },
+   {
+    "name": "Tony Parker",
+    "tier": "niall"
+   },
+   {
+    "name": "Isiah Thomas",
+    "tier": "niall"
+   },
+   {
+    "name": "Andre Iguodala",
+    "tier": "ryan",
+    "aliases": [
+     "Iguodala"
+    ]
+   },
+   {
+    "name": "Chauncey Billups",
+    "tier": "ryan",
+    "aliases": [
+     "Billups"
+    ]
+   },
+   {
+    "name": "Joe Dumars",
+    "tier": "ryan",
+    "aliases": [
+     "Dumars"
+    ]
+   },
+   {
+    "name": "Moses Malone",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jerry West",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wilt Chamberlain",
+    "tier": "ryan",
+    "aliases": [
+     "Wilt"
+    ]
+   },
+   {
+    "name": "Bill Walton",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cedric Maxwell",
+    "tier": "triston"
+   },
+   {
+    "name": "Willis Reed",
+    "tier": "gelo"
+   },
+   {
+    "name": "John Havlicek",
+    "tier": "gelo",
+    "aliases": [
+     "Havlicek"
+    ]
+   },
+   {
+    "name": "Rick Barry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jo Jo White",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wes Unseld",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dennis Johnson",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Charles Barkley",
+   "Karl Malone",
+   "Patrick Ewing",
+   "Allen Iverson",
+   "Chris Paul",
+   "Steve Nash"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "odd-sb-qb",
+  "text": "Name a quarterback who has started and won a Super Bowl",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Tom Brady",
+    "tier": "alex",
+    "aliases": [
+     "Brady"
+    ]
+   },
+   {
+    "name": "Patrick Mahomes",
+    "tier": "alex",
+    "aliases": [
+     "Mahomes"
+    ]
+   },
+   {
+    "name": "Peyton Manning",
+    "tier": "meelad"
+   },
+   {
+    "name": "Eli Manning",
+    "tier": "meelad"
+   },
+   {
+    "name": "Aaron Rodgers",
+    "tier": "meelad",
+    "aliases": [
+     "Rodgers"
+    ]
+   },
+   {
+    "name": "Drew Brees",
+    "tier": "meelad",
+    "aliases": [
+     "Brees"
+    ]
+   },
+   {
+    "name": "Russell Wilson",
+    "tier": "meelad"
+   },
+   {
+    "name": "Joe Montana",
+    "tier": "meelad",
+    "aliases": [
+     "Montana"
+    ]
+   },
+   {
+    "name": "John Elway",
+    "tier": "meelad",
+    "aliases": [
+     "Elway"
+    ]
+   },
+   {
+    "name": "Jalen Hurts",
+    "tier": "meelad",
+    "aliases": [
+     "Hurts"
+    ]
+   },
+   {
+    "name": "Ben Roethlisberger",
+    "tier": "niall",
+    "aliases": [
+     "Big Ben"
+    ]
+   },
+   {
+    "name": "Brett Favre",
+    "tier": "niall",
+    "aliases": [
+     "Favre"
+    ]
+   },
+   {
+    "name": "Matthew Stafford",
+    "tier": "niall",
+    "aliases": [
+     "Stafford"
+    ]
+   },
+   {
+    "name": "Troy Aikman",
+    "tier": "niall",
+    "aliases": [
+     "Aikman"
+    ]
+   },
+   {
+    "name": "Steve Young",
+    "tier": "niall"
+   },
+   {
+    "name": "Kurt Warner",
+    "tier": "niall"
+   },
+   {
+    "name": "Terry Bradshaw",
+    "tier": "niall",
+    "aliases": [
+     "Bradshaw"
+    ]
+   },
+   {
+    "name": "Nick Foles",
+    "tier": "niall",
+    "aliases": [
+     "Foles"
+    ]
+   },
+   {
+    "name": "Joe Flacco",
+    "tier": "niall",
+    "aliases": [
+     "Flacco"
+    ]
+   },
+   {
+    "name": "Roger Staubach",
+    "tier": "ryan",
+    "aliases": [
+     "Staubach"
+    ]
+   },
+   {
+    "name": "Joe Namath",
+    "tier": "ryan",
+    "aliases": [
+     "Namath"
+    ]
+   },
+   {
+    "name": "Bart Starr",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sam Darnold",
+    "tier": "ryan",
+    "aliases": [
+     "Darnold"
+    ]
+   },
+   {
+    "name": "Phil Simms",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jim Plunkett",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trent Dilfer",
+    "tier": "ryan",
+    "aliases": [
+     "Dilfer"
+    ]
+   },
+   {
+    "name": "Brad Johnson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doug Williams",
+    "tier": "triston"
+   },
+   {
+    "name": "Len Dawson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bob Griese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ken Stabler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joe Theismann",
+    "tier": "gelo",
+    "aliases": [
+     "Theismann"
+    ]
+   },
+   {
+    "name": "Jeff Hostetler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mark Rypien",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Dan Marino",
+   "Jim Kelly",
+   "Fran Tarkenton",
+   "Josh Allen",
+   "Lamar Jackson",
+   "Joe Burrow",
+   "Cam Newton",
+   "Matt Ryan",
+   "Philip Rivers"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "odd-relocated",
+  "text": "Name an NBA, NFL, NHL or MLB franchise that has moved to a new city",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Los Angeles Lakers",
+    "tier": "alex",
+    "aliases": [
+     "Lakers"
+    ]
+   },
+   {
+    "name": "Los Angeles Dodgers",
+    "tier": "alex",
+    "aliases": [
+     "Dodgers"
+    ]
+   },
+   {
+    "name": "Las Vegas Raiders",
+    "tier": "alex",
+    "aliases": [
+     "Raiders"
+    ]
+   },
+   {
+    "name": "Golden State Warriors",
+    "tier": "meelad",
+    "aliases": [
+     "Warriors"
+    ]
+   },
+   {
+    "name": "Oklahoma City Thunder",
+    "tier": "meelad",
+    "aliases": [
+     "Thunder"
+    ]
+   },
+   {
+    "name": "Los Angeles Rams",
+    "tier": "meelad",
+    "aliases": [
+     "Rams"
+    ]
+   },
+   {
+    "name": "Indianapolis Colts",
+    "tier": "meelad",
+    "aliases": [
+     "Colts"
+    ]
+   },
+   {
+    "name": "Los Angeles Chargers",
+    "tier": "meelad",
+    "aliases": [
+     "Chargers"
+    ]
+   },
+   {
+    "name": "San Francisco Giants",
+    "tier": "meelad",
+    "aliases": [
+     "Giants"
+    ]
+   },
+   {
+    "name": "Brooklyn Nets",
+    "tier": "meelad",
+    "aliases": [
+     "Nets"
+    ]
+   },
+   {
+    "name": "Los Angeles Clippers",
+    "tier": "meelad",
+    "aliases": [
+     "Clippers"
+    ]
+   },
+   {
+    "name": "Sacramento Kings",
+    "tier": "niall",
+    "aliases": [
+     "Kings"
+    ]
+   },
+   {
+    "name": "Memphis Grizzlies",
+    "tier": "niall",
+    "aliases": [
+     "Grizzlies"
+    ]
+   },
+   {
+    "name": "Utah Jazz",
+    "tier": "niall",
+    "aliases": [
+     "Jazz"
+    ]
+   },
+   {
+    "name": "Baltimore Ravens",
+    "tier": "niall",
+    "aliases": [
+     "Ravens"
+    ]
+   },
+   {
+    "name": "Tennessee Titans",
+    "tier": "niall",
+    "aliases": [
+     "Titans"
+    ]
+   },
+   {
+    "name": "Colorado Avalanche",
+    "tier": "niall",
+    "aliases": [
+     "Avalanche"
+    ]
+   },
+   {
+    "name": "Atlanta Braves",
+    "tier": "niall",
+    "aliases": [
+     "Braves"
+    ]
+   },
+   {
+    "name": "Athletics",
+    "tier": "niall",
+    "aliases": [
+     "Oakland Athletics",
+     "A's"
+    ]
+   },
+   {
+    "name": "Washington Nationals",
+    "tier": "niall",
+    "aliases": [
+     "Nationals"
+    ]
+   },
+   {
+    "name": "Dallas Stars",
+    "tier": "niall",
+    "aliases": [
+     "Stars"
+    ]
+   },
+   {
+    "name": "Carolina Hurricanes",
+    "tier": "niall",
+    "aliases": [
+     "Hurricanes"
+    ]
+   },
+   {
+    "name": "Winnipeg Jets",
+    "tier": "niall",
+    "aliases": [
+     "Jets"
+    ]
+   },
+   {
+    "name": "Calgary Flames",
+    "tier": "niall",
+    "aliases": [
+     "Flames"
+    ]
+   },
+   {
+    "name": "Houston Rockets",
+    "tier": "niall",
+    "aliases": [
+     "Rockets"
+    ]
+   },
+   {
+    "name": "Philadelphia 76ers",
+    "tier": "niall",
+    "aliases": [
+     "76ers",
+     "Sixers"
+    ]
+   },
+   {
+    "name": "Detroit Pistons",
+    "tier": "niall",
+    "aliases": [
+     "Pistons"
+    ]
+   },
+   {
+    "name": "Kansas City Chiefs",
+    "tier": "niall",
+    "aliases": [
+     "Chiefs"
+    ]
+   },
+   {
+    "name": "Arizona Cardinals",
+    "tier": "niall",
+    "aliases": [
+     "Cardinals"
+    ]
+   },
+   {
+    "name": "Minnesota Twins",
+    "tier": "ryan",
+    "aliases": [
+     "Twins"
+    ]
+   },
+   {
+    "name": "Baltimore Orioles",
+    "tier": "ryan",
+    "aliases": [
+     "Orioles"
+    ]
+   },
+   {
+    "name": "Washington Wizards",
+    "tier": "ryan",
+    "aliases": [
+     "Wizards"
+    ]
+   },
+   {
+    "name": "Atlanta Hawks",
+    "tier": "ryan",
+    "aliases": [
+     "Hawks"
+    ]
+   },
+   {
+    "name": "San Antonio Spurs",
+    "tier": "ryan",
+    "aliases": [
+     "Spurs"
+    ]
+   },
+   {
+    "name": "New Orleans Pelicans",
+    "tier": "ryan",
+    "aliases": [
+     "Pelicans"
+    ]
+   },
+   {
+    "name": "New Jersey Devils",
+    "tier": "ryan",
+    "aliases": [
+     "Devils"
+    ]
+   },
+   {
+    "name": "Texas Rangers",
+    "tier": "ryan",
+    "aliases": [
+     "Rangers"
+    ]
+   },
+   {
+    "name": "Milwaukee Brewers",
+    "tier": "ryan",
+    "aliases": [
+     "Brewers"
+    ]
+   },
+   {
+    "name": "Arizona Coyotes",
+    "tier": "triston",
+    "aliases": [
+     "Coyotes"
+    ]
+   },
+   {
+    "name": "Washington Commanders",
+    "tier": "gelo",
+    "aliases": [
+     "Commanders"
+    ]
+   }
+  ],
+  "generic": [
+   "the"
+  ],
+  "reject": [
+   "New York Yankees",
+   "Boston Celtics",
+   "Chicago Bulls",
+   "Green Bay Packers",
+   "Montreal Canadiens",
+   "Toronto Maple Leafs",
+   "Toronto Raptors"
+  ]
+ },
+ {
+  "id": "odd-sb-stadium",
+  "text": "Name a stadium that has hosted a Super Bowl",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Caesars Superdome",
+    "tier": "alex",
+    "aliases": [
+     "Superdome",
+     "Louisiana Superdome"
+    ]
+   },
+   {
+    "name": "Hard Rock Stadium",
+    "tier": "alex",
+    "aliases": [
+     "Joe Robbie Stadium",
+     "Pro Player Stadium",
+     "Dolphin Stadium",
+     "Sun Life Stadium"
+    ]
+   },
+   {
+    "name": "SoFi Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "SoFi"
+    ]
+   },
+   {
+    "name": "MetLife Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "MetLife"
+    ]
+   },
+   {
+    "name": "Allegiant Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "Allegiant"
+    ]
+   },
+   {
+    "name": "Rose Bowl",
+    "tier": "meelad"
+   },
+   {
+    "name": "Levi's Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "Levis Stadium"
+    ]
+   },
+   {
+    "name": "AT&T Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "Cowboys Stadium",
+     "Jerry World"
+    ]
+   },
+   {
+    "name": "Mercedes-Benz Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "Mercedes Benz Stadium"
+    ]
+   },
+   {
+    "name": "State Farm Stadium",
+    "tier": "niall",
+    "aliases": [
+     "University of Phoenix Stadium"
+    ]
+   },
+   {
+    "name": "NRG Stadium",
+    "tier": "niall",
+    "aliases": [
+     "Reliant Stadium"
+    ]
+   },
+   {
+    "name": "Lucas Oil Stadium",
+    "tier": "niall",
+    "aliases": [
+     "Lucas Oil"
+    ]
+   },
+   {
+    "name": "Raymond James Stadium",
+    "tier": "niall",
+    "aliases": [
+     "Raymond James"
+    ]
+   },
+   {
+    "name": "U.S. Bank Stadium",
+    "tier": "niall",
+    "aliases": [
+     "US Bank Stadium"
+    ]
+   },
+   {
+    "name": "Ford Field",
+    "tier": "niall"
+   },
+   {
+    "name": "Los Angeles Memorial Coliseum",
+    "tier": "niall",
+    "aliases": [
+     "LA Coliseum",
+     "Coliseum"
+    ]
+   },
+   {
+    "name": "Orange Bowl",
+    "tier": "niall"
+   },
+   {
+    "name": "Georgia Dome",
+    "tier": "ryan"
+   },
+   {
+    "name": "Metrodome",
+    "tier": "ryan",
+    "aliases": [
+     "Hubert H. Humphrey Metrodome"
+    ]
+   },
+   {
+    "name": "Qualcomm Stadium",
+    "tier": "ryan",
+    "aliases": [
+     "Jack Murphy Stadium",
+     "San Diego Stadium"
+    ]
+   },
+   {
+    "name": "Pontiac Silverdome",
+    "tier": "ryan",
+    "aliases": [
+     "Silverdome"
+    ]
+   },
+   {
+    "name": "Sun Devil Stadium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stanford Stadium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tampa Stadium",
+    "tier": "ryan"
+   },
+   {
+    "name": "EverBank Stadium",
+    "tier": "triston",
+    "aliases": [
+     "EverBank Field",
+     "Alltel Stadium",
+     "TIAA Bank Field"
+    ]
+   },
+   {
+    "name": "Tulane Stadium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rice Stadium",
+    "tier": "gelo"
+   }
+  ],
+  "generic": [
+   "stadium",
+   "field",
+   "the"
+  ],
+  "reject": [
+   "Lambeau Field",
+   "Soldier Field",
+   "Yankee Stadium",
+   "Fenway Park",
+   "Wrigley Field",
+   "Gillette Stadium"
+  ]
+ },
+ {
+  "id": "odd-wc-usa-can",
+  "text": "Name a stadium in the US or Canada that has hosted men's World Cup matches",
+  "when": "1994 or 2026",
+  "answers": [
+   {
+    "name": "MetLife Stadium",
+    "tier": "alex",
+    "aliases": [
+     "MetLife",
+     "New York New Jersey Stadium"
+    ]
+   },
+   {
+    "name": "SoFi Stadium",
+    "tier": "alex",
+    "aliases": [
+     "SoFi",
+     "Los Angeles Stadium"
+    ]
+   },
+   {
+    "name": "Rose Bowl",
+    "tier": "alex"
+   },
+   {
+    "name": "AT&T Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "Dallas Stadium",
+     "Cowboys Stadium"
+    ]
+   },
+   {
+    "name": "BMO Field",
+    "tier": "meelad",
+    "aliases": [
+     "Toronto Stadium"
+    ]
+   },
+   {
+    "name": "BC Place",
+    "tier": "meelad",
+    "aliases": [
+     "Vancouver Stadium"
+    ]
+   },
+   {
+    "name": "Mercedes-Benz Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "Mercedes Benz Stadium",
+     "Atlanta Stadium"
+    ]
+   },
+   {
+    "name": "Hard Rock Stadium",
+    "tier": "meelad",
+    "aliases": [
+     "Miami Stadium"
+    ]
+   },
+   {
+    "name": "Arrowhead Stadium",
+    "tier": "niall",
+    "aliases": [
+     "Arrowhead",
+     "GEHA Field at Arrowhead",
+     "Kansas City Stadium"
+    ]
+   },
+   {
+    "name": "NRG Stadium",
+    "tier": "niall",
+    "aliases": [
+     "Houston Stadium"
+    ]
+   },
+   {
+    "name": "Lincoln Financial Field",
+    "tier": "niall",
+    "aliases": [
+     "The Linc",
+     "Philadelphia Stadium"
+    ]
+   },
+   {
+    "name": "Lumen Field",
+    "tier": "niall",
+    "aliases": [
+     "Seattle Stadium"
+    ]
+   },
+   {
+    "name": "Levi's Stadium",
+    "tier": "niall",
+    "aliases": [
+     "Levis Stadium",
+     "San Francisco Bay Area Stadium"
+    ]
+   },
+   {
+    "name": "Gillette Stadium",
+    "tier": "niall",
+    "aliases": [
+     "Boston Stadium"
+    ]
+   },
+   {
+    "name": "Soldier Field",
+    "tier": "niall"
+   },
+   {
+    "name": "Giants Stadium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cotton Bowl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stanford Stadium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pontiac Silverdome",
+    "tier": "ryan",
+    "aliases": [
+     "Silverdome"
+    ]
+   },
+   {
+    "name": "Foxboro Stadium",
+    "tier": "triston"
+   },
+   {
+    "name": "RFK Stadium",
+    "tier": "gelo",
+    "aliases": [
+     "Robert F. Kennedy Memorial Stadium"
+    ]
+   },
+   {
+    "name": "Citrus Bowl",
+    "tier": "gelo",
+    "aliases": [
+     "Camping World Stadium"
+    ]
+   }
+  ],
+  "generic": [
+   "stadium",
+   "field",
+   "the"
+  ],
+  "reject": [
+   "Yankee Stadium",
+   "Rogers Centre",
+   "Olympic Stadium",
+   "Lambeau Field",
+   "Fenway Park"
+  ]
+ },
+ {
+  "id": "odd-halftime",
+  "text": "Name a singer, rapper or band that has performed at a Super Bowl halftime show",
+  "when": "since 2001",
+  "answers": [
+   {
+    "name": "Rihanna",
+    "tier": "alex"
+   },
+   {
+    "name": "Beyonce",
+    "tier": "alex"
+   },
+   {
+    "name": "The Weeknd",
+    "tier": "alex",
+    "aliases": [
+     "Weeknd"
+    ]
+   },
+   {
+    "name": "Kendrick Lamar",
+    "tier": "alex",
+    "aliases": [
+     "Kendrick"
+    ]
+   },
+   {
+    "name": "Usher",
+    "tier": "alex"
+   },
+   {
+    "name": "Shakira",
+    "tier": "alex"
+   },
+   {
+    "name": "Bruno Mars",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lady Gaga",
+    "tier": "meelad"
+   },
+   {
+    "name": "Katy Perry",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jennifer Lopez",
+    "tier": "meelad",
+    "aliases": [
+     "J.Lo",
+     "JLo"
+    ]
+   },
+   {
+    "name": "Eminem",
+    "tier": "meelad"
+   },
+   {
+    "name": "Snoop Dogg",
+    "tier": "meelad",
+    "aliases": [
+     "Snoop"
+    ]
+   },
+   {
+    "name": "Dr. Dre",
+    "tier": "meelad",
+    "aliases": [
+     "Dr Dre",
+     "Dre"
+    ]
+   },
+   {
+    "name": "Justin Timberlake",
+    "tier": "meelad",
+    "aliases": [
+     "Timberlake"
+    ]
+   },
+   {
+    "name": "Coldplay",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bad Bunny",
+    "tier": "meelad"
+   },
+   {
+    "name": "Madonna",
+    "tier": "meelad"
+   },
+   {
+    "name": "Prince",
+    "tier": "meelad"
+   },
+   {
+    "name": "Janet Jackson",
+    "tier": "niall"
+   },
+   {
+    "name": "Maroon 5",
+    "tier": "niall"
+   },
+   {
+    "name": "Travis Scott",
+    "tier": "niall"
+   },
+   {
+    "name": "Black Eyed Peas",
+    "tier": "niall"
+   },
+   {
+    "name": "Nicki Minaj",
+    "tier": "niall"
+   },
+   {
+    "name": "Alicia Keys",
+    "tier": "niall"
+   },
+   {
+    "name": "Paul McCartney",
+    "tier": "niall"
+   },
+   {
+    "name": "The Rolling Stones",
+    "tier": "niall",
+    "aliases": [
+     "Rolling Stones"
+    ]
+   },
+   {
+    "name": "Bruce Springsteen",
+    "tier": "niall",
+    "aliases": [
+     "Springsteen"
+    ]
+   },
+   {
+    "name": "50 Cent",
+    "tier": "niall"
+   },
+   {
+    "name": "SZA",
+    "tier": "niall"
+   },
+   {
+    "name": "U2",
+    "tier": "niall"
+   },
+   {
+    "name": "Britney Spears",
+    "tier": "niall",
+    "aliases": [
+     "Britney"
+    ]
+   },
+   {
+    "name": "Missy Elliott",
+    "tier": "ryan"
+   },
+   {
+    "name": "Red Hot Chili Peppers",
+    "tier": "ryan",
+    "aliases": [
+     "RHCP"
+    ]
+   },
+   {
+    "name": "Mary J. Blige",
+    "tier": "ryan",
+    "aliases": [
+     "Mary J Blige"
+    ]
+   },
+   {
+    "name": "Ludacris",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Jon",
+    "tier": "ryan"
+   },
+   {
+    "name": "J Balvin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Destiny's Child",
+    "tier": "ryan",
+    "aliases": [
+     "Destinys Child"
+    ]
+   },
+   {
+    "name": "NSYNC",
+    "tier": "ryan",
+    "aliases": [
+     "N Sync"
+    ]
+   },
+   {
+    "name": "Aerosmith",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tom Petty",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Who",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lenny Kravitz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shania Twain",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anderson .Paak",
+    "tier": "ryan",
+    "aliases": [
+     "Anderson Paak"
+    ]
+   },
+   {
+    "name": "H.E.R.",
+    "tier": "ryan",
+    "aliases": [
+     "HER"
+    ]
+   },
+   {
+    "name": "Slash",
+    "tier": "triston"
+   },
+   {
+    "name": "Big Boi",
+    "tier": "gelo"
+   },
+   {
+    "name": "LMFAO",
+    "tier": "gelo"
+   },
+   {
+    "name": "M.I.A.",
+    "tier": "gelo",
+    "aliases": [
+     "MIA"
+    ]
+   },
+   {
+    "name": "CeeLo Green",
+    "tier": "gelo",
+    "aliases": [
+     "Cee Lo Green"
+    ]
+   },
+   {
+    "name": "No Doubt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sting",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nelly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kid Rock",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jermaine Dupri",
+    "tier": "gelo"
+   },
+   {
+    "name": "will.i.am",
+    "tier": "gelo",
+    "aliases": [
+     "will i am"
+    ]
+   },
+   {
+    "name": "Jessica Simpson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sean Combs",
+    "tier": "gelo",
+    "aliases": [
+     "P. Diddy",
+     "Diddy",
+     "Puff Daddy"
+    ]
+   }
+  ],
+  "reject": [
+   "Taylor Swift",
+   "Drake",
+   "Elton John",
+   "Adele",
+   "Ed Sheeran"
+  ]
+ },
+ {
+  "id": "odd-lil-young",
+  "text": "Name a rapper whose stage name starts with \"Lil\" or \"Young\"",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Lil Wayne",
+    "tier": "alex"
+   },
+   {
+    "name": "Lil Nas X",
+    "tier": "alex"
+   },
+   {
+    "name": "Lil Baby",
+    "tier": "alex"
+   },
+   {
+    "name": "Young Thug",
+    "tier": "alex"
+   },
+   {
+    "name": "Lil Uzi Vert",
+    "tier": "meelad",
+    "aliases": [
+     "Lil Uzi"
+    ]
+   },
+   {
+    "name": "Lil Yachty",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lil Durk",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lil Peep",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lil Kim",
+    "tier": "meelad",
+    "aliases": [
+     "Lil' Kim"
+    ]
+   },
+   {
+    "name": "YoungBoy Never Broke Again",
+    "tier": "meelad",
+    "aliases": [
+     "NBA YoungBoy",
+     "YoungBoy"
+    ]
+   },
+   {
+    "name": "Lil Pump",
+    "tier": "niall"
+   },
+   {
+    "name": "Lil Jon",
+    "tier": "niall"
+   },
+   {
+    "name": "Lil Tecca",
+    "tier": "niall"
+   },
+   {
+    "name": "Lil Dicky",
+    "tier": "niall"
+   },
+   {
+    "name": "Young Jeezy",
+    "tier": "niall",
+    "aliases": [
+     "Jeezy"
+    ]
+   },
+   {
+    "name": "Young M.A",
+    "tier": "niall",
+    "aliases": [
+     "Young MA"
+    ]
+   },
+   {
+    "name": "Young Dolph",
+    "tier": "niall"
+   },
+   {
+    "name": "Lil Tjay",
+    "tier": "niall"
+   },
+   {
+    "name": "Lil Mosey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Skies",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Xan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Boosie",
+    "tier": "ryan",
+    "aliases": [
+     "Boosie Badazz",
+     "Boosie"
+    ]
+   },
+   {
+    "name": "Lil Bow Wow",
+    "tier": "ryan",
+    "aliases": [
+     "Bow Wow"
+    ]
+   },
+   {
+    "name": "Young Buck",
+    "tier": "ryan"
+   },
+   {
+    "name": "Young Nudy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lil Tay",
+    "tier": "triston"
+   },
+   {
+    "name": "Lil Keed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lil Tracy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lil Loaded",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Little Richard",
+   "Lil Wayne Jr",
+   "Young Money",
+   "Neil Young",
+   "Angus Young"
+  ]
+ },
+ {
+  "id": "odd-car-animal",
+  "text": "Name a car model or brand named after an animal",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Mustang",
+    "tier": "alex",
+    "aliases": [
+     "Ford Mustang"
+    ]
+   },
+   {
+    "name": "Beetle",
+    "tier": "alex",
+    "aliases": [
+     "VW Beetle",
+     "Volkswagen Beetle"
+    ]
+   },
+   {
+    "name": "Jaguar",
+    "tier": "alex"
+   },
+   {
+    "name": "Bronco",
+    "tier": "meelad",
+    "aliases": [
+     "Ford Bronco"
+    ]
+   },
+   {
+    "name": "Viper",
+    "tier": "meelad",
+    "aliases": [
+     "Dodge Viper"
+    ]
+   },
+   {
+    "name": "Impala",
+    "tier": "meelad",
+    "aliases": [
+     "Chevy Impala",
+     "Chevrolet Impala"
+    ]
+   },
+   {
+    "name": "Ram",
+    "tier": "meelad",
+    "aliases": [
+     "Ram Trucks"
+    ]
+   },
+   {
+    "name": "Cobra",
+    "tier": "meelad",
+    "aliases": [
+     "Shelby Cobra"
+    ]
+   },
+   {
+    "name": "Stingray",
+    "tier": "meelad",
+    "aliases": [
+     "Corvette Stingray"
+    ]
+   },
+   {
+    "name": "Panda",
+    "tier": "meelad",
+    "aliases": [
+     "Fiat Panda"
+    ]
+   },
+   {
+    "name": "Cougar",
+    "tier": "niall",
+    "aliases": [
+     "Mercury Cougar"
+    ]
+   },
+   {
+    "name": "Barracuda",
+    "tier": "niall",
+    "aliases": [
+     "Plymouth Barracuda"
+    ]
+   },
+   {
+    "name": "Pinto",
+    "tier": "niall",
+    "aliases": [
+     "Ford Pinto"
+    ]
+   },
+   {
+    "name": "Colt",
+    "tier": "niall",
+    "aliases": [
+     "Mitsubishi Colt"
+    ]
+   },
+   {
+    "name": "Puma",
+    "tier": "niall",
+    "aliases": [
+     "Ford Puma"
+    ]
+   },
+   {
+    "name": "Taurus",
+    "tier": "niall",
+    "aliases": [
+     "Ford Taurus"
+    ]
+   },
+   {
+    "name": "Hornet",
+    "tier": "niall",
+    "aliases": [
+     "AMC Hornet",
+     "Dodge Hornet"
+    ]
+   },
+   {
+    "name": "Falcon",
+    "tier": "niall",
+    "aliases": [
+     "Ford Falcon"
+    ]
+   },
+   {
+    "name": "Road Runner",
+    "tier": "niall",
+    "aliases": [
+     "Plymouth Road Runner",
+     "Roadrunner"
+    ]
+   },
+   {
+    "name": "Rabbit",
+    "tier": "niall",
+    "aliases": [
+     "VW Rabbit"
+    ]
+   },
+   {
+    "name": "Lynx",
+    "tier": "ryan",
+    "aliases": [
+     "Mercury Lynx"
+    ]
+   },
+   {
+    "name": "Bobcat",
+    "tier": "ryan",
+    "aliases": [
+     "Mercury Bobcat"
+    ]
+   },
+   {
+    "name": "Sable",
+    "tier": "ryan",
+    "aliases": [
+     "Mercury Sable"
+    ]
+   },
+   {
+    "name": "Marlin",
+    "tier": "ryan",
+    "aliases": [
+     "AMC Marlin"
+    ]
+   },
+   {
+    "name": "Skylark",
+    "tier": "ryan",
+    "aliases": [
+     "Buick Skylark"
+    ]
+   },
+   {
+    "name": "Wildcat",
+    "tier": "ryan",
+    "aliases": [
+     "Buick Wildcat"
+    ]
+   },
+   {
+    "name": "Spider",
+    "tier": "ryan",
+    "aliases": [
+     "Alfa Romeo Spider"
+    ]
+   },
+   {
+    "name": "Eagle",
+    "tier": "ryan",
+    "aliases": [
+     "AMC Eagle"
+    ]
+   },
+   {
+    "name": "Tiguan",
+    "tier": "triston",
+    "aliases": [
+     "VW Tiguan"
+    ]
+   },
+   {
+    "name": "Murcielago",
+    "tier": "triston",
+    "aliases": [
+     "Lamborghini Murcielago"
+    ]
+   },
+   {
+    "name": "Pony",
+    "tier": "gelo",
+    "aliases": [
+     "Hyundai Pony"
+    ]
+   },
+   {
+    "name": "Kodiak",
+    "tier": "gelo",
+    "aliases": [
+     "Chevrolet Kodiak"
+    ]
+   },
+   {
+    "name": "Fox",
+    "tier": "gelo",
+    "aliases": [
+     "VW Fox"
+    ]
+   },
+   {
+    "name": "Sunbeam Tiger",
+    "tier": "gelo",
+    "aliases": [
+     "Tiger"
+    ]
+   },
+   {
+    "name": "Stag",
+    "tier": "gelo",
+    "aliases": [
+     "Triumph Stag"
+    ]
+   },
+   {
+    "name": "Robin",
+    "tier": "gelo",
+    "aliases": [
+     "Reliant Robin"
+    ]
+   }
+  ],
+  "reject": [
+   "Corvette",
+   "Charger",
+   "Camaro",
+   "Civic",
+   "Thunderbird",
+   "Firebird"
+  ]
+ },
+ {
+  "id": "odd-star-flag",
+  "text": "Name a country whose flag has a star on it",
+  "when": "current",
+  "answers": [
+   {
+    "name": "USA",
+    "tier": "alex",
+    "aliases": [
+     "United States",
+     "America"
+    ]
+   },
+   {
+    "name": "China",
+    "tier": "alex"
+   },
+   {
+    "name": "Brazil",
+    "tier": "meelad"
+   },
+   {
+    "name": "Australia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Turkey",
+    "tier": "meelad"
+   },
+   {
+    "name": "Vietnam",
+    "tier": "meelad"
+   },
+   {
+    "name": "Israel",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chile",
+    "tier": "meelad"
+   },
+   {
+    "name": "New Zealand",
+    "tier": "meelad"
+   },
+   {
+    "name": "North Korea",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cuba",
+    "tier": "niall"
+   },
+   {
+    "name": "Venezuela",
+    "tier": "niall"
+   },
+   {
+    "name": "Pakistan",
+    "tier": "niall"
+   },
+   {
+    "name": "Singapore",
+    "tier": "niall"
+   },
+   {
+    "name": "Morocco",
+    "tier": "niall"
+   },
+   {
+    "name": "Ghana",
+    "tier": "niall"
+   },
+   {
+    "name": "Philippines",
+    "tier": "niall"
+   },
+   {
+    "name": "Panama",
+    "tier": "niall"
+   },
+   {
+    "name": "Algeria",
+    "tier": "niall"
+   },
+   {
+    "name": "Tunisia",
+    "tier": "niall"
+   },
+   {
+    "name": "Somalia",
+    "tier": "niall"
+   },
+   {
+    "name": "Senegal",
+    "tier": "niall"
+   },
+   {
+    "name": "Cameroon",
+    "tier": "niall"
+   },
+   {
+    "name": "Syria",
+    "tier": "niall"
+   },
+   {
+    "name": "Malaysia",
+    "tier": "niall"
+   },
+   {
+    "name": "Ethiopia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Liberia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jordan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Honduras",
+    "tier": "ryan"
+   },
+   {
+    "name": "Myanmar",
+    "tier": "ryan",
+    "aliases": [
+     "Burma"
+    ]
+   },
+   {
+    "name": "Libya",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zimbabwe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Angola",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mozambique",
+    "tier": "ryan"
+   },
+   {
+    "name": "DR Congo",
+    "tier": "ryan",
+    "aliases": [
+     "Democratic Republic of the Congo",
+     "DRC"
+    ]
+   },
+   {
+    "name": "Bosnia and Herzegovina",
+    "tier": "ryan",
+    "aliases": [
+     "Bosnia"
+    ]
+   },
+   {
+    "name": "Kosovo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Uzbekistan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Azerbaijan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Papua New Guinea",
+    "tier": "ryan",
+    "aliases": [
+     "PNG"
+    ]
+   },
+   {
+    "name": "Samoa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tajikistan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Turkmenistan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Togo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Burkina Faso",
+    "tier": "gelo"
+   },
+   {
+    "name": "Djibouti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mauritania",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cape Verde",
+    "tier": "gelo",
+    "aliases": [
+     "Cabo Verde"
+    ]
+   },
+   {
+    "name": "Equatorial Guinea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guinea-Bissau",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sao Tome and Principe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Comoros",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dominica",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grenada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saint Kitts and Nevis",
+    "tier": "gelo",
+    "aliases": [
+     "St Kitts and Nevis"
+    ]
+   },
+   {
+    "name": "Suriname",
+    "tier": "gelo"
+   },
+   {
+    "name": "Solomon Islands",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tuvalu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marshall Islands",
+    "tier": "gelo"
+   },
+   {
+    "name": "Micronesia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nauru",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Canada",
+   "Japan",
+   "Germany",
+   "France",
+   "Iraq",
+   "Puerto Rico",
+   "Nepal",
+   "Ireland"
+  ]
+ },
+ {
+  "id": "odd-drive-left",
+  "text": "Name a country where cars drive on the left",
+  "when": "current",
+  "answers": [
+   {
+    "name": "United Kingdom",
+    "tier": "alex",
+    "aliases": [
+     "UK",
+     "England",
+     "Britain",
+     "Great Britain"
+    ]
+   },
+   {
+    "name": "Japan",
+    "tier": "alex"
+   },
+   {
+    "name": "Australia",
+    "tier": "alex"
+   },
+   {
+    "name": "Ireland",
+    "tier": "meelad"
+   },
+   {
+    "name": "New Zealand",
+    "tier": "meelad"
+   },
+   {
+    "name": "India",
+    "tier": "meelad"
+   },
+   {
+    "name": "South Africa",
+    "tier": "meelad"
+   },
+   {
+    "name": "Jamaica",
+    "tier": "meelad"
+   },
+   {
+    "name": "Thailand",
+    "tier": "niall"
+   },
+   {
+    "name": "Singapore",
+    "tier": "niall"
+   },
+   {
+    "name": "Malaysia",
+    "tier": "niall"
+   },
+   {
+    "name": "Indonesia",
+    "tier": "niall"
+   },
+   {
+    "name": "Pakistan",
+    "tier": "niall"
+   },
+   {
+    "name": "Kenya",
+    "tier": "niall"
+   },
+   {
+    "name": "Bangladesh",
+    "tier": "niall"
+   },
+   {
+    "name": "Sri Lanka",
+    "tier": "niall"
+   },
+   {
+    "name": "Cyprus",
+    "tier": "niall"
+   },
+   {
+    "name": "Malta",
+    "tier": "niall"
+   },
+   {
+    "name": "Bahamas",
+    "tier": "niall"
+   },
+   {
+    "name": "Barbados",
+    "tier": "niall"
+   },
+   {
+    "name": "Nepal",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bhutan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brunei",
+    "tier": "ryan"
+   },
+   {
+    "name": "Uganda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tanzania",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zambia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zimbabwe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Botswana",
+    "tier": "ryan"
+   },
+   {
+    "name": "Namibia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mozambique",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trinidad and Tobago",
+    "tier": "ryan",
+    "aliases": [
+     "Trinidad"
+    ]
+   },
+   {
+    "name": "Guyana",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fiji",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mauritius",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maldives",
+    "tier": "ryan"
+   },
+   {
+    "name": "Malawi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lesotho",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eswatini",
+    "tier": "gelo",
+    "aliases": [
+     "Swaziland"
+    ]
+   },
+   {
+    "name": "Seychelles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Suriname",
+    "tier": "gelo"
+   },
+   {
+    "name": "East Timor",
+    "tier": "gelo",
+    "aliases": [
+     "Timor-Leste"
+    ]
+   },
+   {
+    "name": "Papua New Guinea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samoa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tonga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Antigua and Barbuda",
+    "tier": "gelo",
+    "aliases": [
+     "Antigua"
+    ]
+   },
+   {
+    "name": "Saint Lucia",
+    "tier": "gelo",
+    "aliases": [
+     "St Lucia"
+    ]
+   },
+   {
+    "name": "Grenada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dominica",
+    "tier": "gelo"
+   },
+   {
+    "name": "Solomon Islands",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kiribati",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tuvalu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nauru",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "USA",
+   "Canada",
+   "China",
+   "France",
+   "Germany",
+   "Hong Kong",
+   "Macau",
+   "Brazil"
+  ]
+ },
+ {
+  "id": "odd-element-named",
+  "text": "Name a chemical element named after a person or a place",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Einsteinium",
+    "tier": "alex"
+   },
+   {
+    "name": "Americium",
+    "tier": "alex"
+   },
+   {
+    "name": "Curium",
+    "tier": "meelad"
+   },
+   {
+    "name": "Californium",
+    "tier": "meelad"
+   },
+   {
+    "name": "Germanium",
+    "tier": "meelad"
+   },
+   {
+    "name": "Francium",
+    "tier": "meelad"
+   },
+   {
+    "name": "Polonium",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nobelium",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mendelevium",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fermium",
+    "tier": "niall"
+   },
+   {
+    "name": "Berkelium",
+    "tier": "niall"
+   },
+   {
+    "name": "Europium",
+    "tier": "niall"
+   },
+   {
+    "name": "Rutherfordium",
+    "tier": "niall"
+   },
+   {
+    "name": "Copernicium",
+    "tier": "niall"
+   },
+   {
+    "name": "Magnesium",
+    "tier": "niall"
+   },
+   {
+    "name": "Gallium",
+    "tier": "niall"
+   },
+   {
+    "name": "Scandium",
+    "tier": "niall"
+   },
+   {
+    "name": "Strontium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yttrium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ytterbium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Terbium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Erbium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lawrencium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Seaborgium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bohrium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Meitnerium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Roentgenium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nihonium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moscovium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tennessine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oganesson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dubnium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Darmstadtium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hassium",
+    "tier": "ryan"
+   },
+   {
+    "name": "Copper",
+    "tier": "triston"
+   },
+   {
+    "name": "Gadolinium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samarium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ruthenium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lutetium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hafnium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Holmium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thulium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhenium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Livermorium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flerovium",
+    "tier": "gelo"
+   }
+  ],
+  "generic": [
+   "element"
+  ],
+  "reject": [
+   "Hydrogen",
+   "Oxygen",
+   "Gold",
+   "Iron",
+   "Helium",
+   "Carbon",
+   "Neon"
+  ]
+ },
+ {
+  "id": "odd-food-colour",
+  "text": "Name a food or drink that is also the name of a colour",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Orange",
+    "tier": "alex"
+   },
+   {
+    "name": "Lime",
+    "tier": "alex"
+   },
+   {
+    "name": "Chocolate",
+    "tier": "alex"
+   },
+   {
+    "name": "Peach",
+    "tier": "meelad"
+   },
+   {
+    "name": "Plum",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cherry",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lemon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mint",
+    "tier": "meelad"
+   },
+   {
+    "name": "Salmon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Olive",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mustard",
+    "tier": "meelad"
+   },
+   {
+    "name": "Coffee",
+    "tier": "meelad"
+   },
+   {
+    "name": "Caramel",
+    "tier": "niall"
+   },
+   {
+    "name": "Cream",
+    "tier": "niall"
+   },
+   {
+    "name": "Raspberry",
+    "tier": "niall"
+   },
+   {
+    "name": "Apricot",
+    "tier": "niall"
+   },
+   {
+    "name": "Tangerine",
+    "tier": "niall"
+   },
+   {
+    "name": "Eggplant",
+    "tier": "niall",
+    "aliases": [
+     "Aubergine"
+    ]
+   },
+   {
+    "name": "Avocado",
+    "tier": "niall"
+   },
+   {
+    "name": "Honey",
+    "tier": "niall"
+   },
+   {
+    "name": "Vanilla",
+    "tier": "niall"
+   },
+   {
+    "name": "Cinnamon",
+    "tier": "niall"
+   },
+   {
+    "name": "Butterscotch",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pistachio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mocha",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chestnut",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mango",
+    "tier": "ryan"
+   },
+   {
+    "name": "Melon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Blueberry",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bubblegum",
+    "tier": "triston"
+   },
+   {
+    "name": "Paprika",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saffron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wheat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Champagne",
+    "tier": "gelo"
+   },
+   {
+    "name": "Almond",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Bread",
+   "Rice",
+   "Pasta",
+   "Pizza",
+   "Apple"
+  ]
+ },
+ {
+  "id": "odd-eurovision",
+  "text": "Name a country that has won the Eurovision Song Contest",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Sweden",
+    "tier": "alex"
+   },
+   {
+    "name": "Ireland",
+    "tier": "alex"
+   },
+   {
+    "name": "United Kingdom",
+    "tier": "alex",
+    "aliases": [
+     "UK",
+     "England"
+    ]
+   },
+   {
+    "name": "France",
+    "tier": "meelad"
+   },
+   {
+    "name": "Italy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Netherlands",
+    "tier": "meelad",
+    "aliases": [
+     "Holland"
+    ]
+   },
+   {
+    "name": "Norway",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ukraine",
+    "tier": "meelad"
+   },
+   {
+    "name": "Israel",
+    "tier": "meelad"
+   },
+   {
+    "name": "Germany",
+    "tier": "meelad"
+   },
+   {
+    "name": "Switzerland",
+    "tier": "meelad"
+   },
+   {
+    "name": "Denmark",
+    "tier": "niall"
+   },
+   {
+    "name": "Finland",
+    "tier": "niall"
+   },
+   {
+    "name": "Austria",
+    "tier": "niall"
+   },
+   {
+    "name": "Portugal",
+    "tier": "niall"
+   },
+   {
+    "name": "Greece",
+    "tier": "niall"
+   },
+   {
+    "name": "Spain",
+    "tier": "niall"
+   },
+   {
+    "name": "Russia",
+    "tier": "niall"
+   },
+   {
+    "name": "Belgium",
+    "tier": "niall"
+   },
+   {
+    "name": "Turkey",
+    "tier": "niall"
+   },
+   {
+    "name": "Estonia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Latvia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Serbia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Azerbaijan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Luxembourg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Monaco",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yugoslavia",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Canada",
+   "USA",
+   "Australia",
+   "Poland",
+   "Iceland",
+   "Hungary"
+  ]
+ },
+ {
+  "id": "odd-egg-not-bird",
+  "text": "Name an animal that lays eggs but is not a bird",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Platypus",
+    "tier": "alex"
+   },
+   {
+    "name": "Snake",
+    "tier": "alex"
+   },
+   {
+    "name": "Turtle",
+    "tier": "alex"
+   },
+   {
+    "name": "Frog",
+    "tier": "alex"
+   },
+   {
+    "name": "Crocodile",
+    "tier": "meelad"
+   },
+   {
+    "name": "Alligator",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lizard",
+    "tier": "meelad"
+   },
+   {
+    "name": "Spider",
+    "tier": "meelad"
+   },
+   {
+    "name": "Fish",
+    "tier": "meelad"
+   },
+   {
+    "name": "Shark",
+    "tier": "meelad"
+   },
+   {
+    "name": "Butterfly",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ant",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bee",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tortoise",
+    "tier": "meelad"
+   },
+   {
+    "name": "Echidna",
+    "tier": "niall"
+   },
+   {
+    "name": "Iguana",
+    "tier": "niall"
+   },
+   {
+    "name": "Gecko",
+    "tier": "niall"
+   },
+   {
+    "name": "Chameleon",
+    "tier": "niall"
+   },
+   {
+    "name": "Toad",
+    "tier": "niall"
+   },
+   {
+    "name": "Salmon",
+    "tier": "niall"
+   },
+   {
+    "name": "Octopus",
+    "tier": "niall"
+   },
+   {
+    "name": "Squid",
+    "tier": "niall"
+   },
+   {
+    "name": "Mosquito",
+    "tier": "niall"
+   },
+   {
+    "name": "Fly",
+    "tier": "niall"
+   },
+   {
+    "name": "Snail",
+    "tier": "niall"
+   },
+   {
+    "name": "Komodo Dragon",
+    "tier": "niall"
+   },
+   {
+    "name": "Sea Turtle",
+    "tier": "niall"
+   },
+   {
+    "name": "Ladybug",
+    "tier": "niall",
+    "aliases": [
+     "Ladybird"
+    ]
+   },
+   {
+    "name": "Salamander",
+    "tier": "ryan"
+   },
+   {
+    "name": "Newt",
+    "tier": "ryan"
+   },
+   {
+    "name": "Axolotl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cuttlefish",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lobster",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crab",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shrimp",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cockroach",
+    "tier": "ryan"
+   },
+   {
+    "name": "Termite",
+    "tier": "ryan"
+   },
+   {
+    "name": "Starfish",
+    "tier": "ryan",
+    "aliases": [
+     "Sea Star"
+    ]
+   },
+   {
+    "name": "Clownfish",
+    "tier": "ryan"
+   },
+   {
+    "name": "Slug",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tick",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dinosaur",
+    "tier": "triston"
+   },
+   {
+    "name": "Trout",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jellyfish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wasp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beetle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dragonfly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grasshopper",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Chicken",
+   "Duck",
+   "Ostrich",
+   "Penguin",
+   "Eagle",
+   "Scorpion",
+   "Dolphin",
+   "Whale",
+   "Bat"
+  ]
+ },
+ {
+  "id": "odd-brand-initials",
+  "text": "Name a brand or company known by its initials or an acronym",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "KFC",
+    "tier": "alex"
+   },
+   {
+    "name": "BMW",
+    "tier": "alex"
+   },
+   {
+    "name": "IBM",
+    "tier": "alex"
+   },
+   {
+    "name": "H&M",
+    "tier": "alex",
+    "aliases": [
+     "HM"
+    ]
+   },
+   {
+    "name": "HP",
+    "tier": "meelad"
+   },
+   {
+    "name": "LG",
+    "tier": "meelad"
+   },
+   {
+    "name": "IKEA",
+    "tier": "meelad"
+   },
+   {
+    "name": "UPS",
+    "tier": "meelad"
+   },
+   {
+    "name": "ESPN",
+    "tier": "meelad"
+   },
+   {
+    "name": "HBO",
+    "tier": "meelad"
+   },
+   {
+    "name": "CNN",
+    "tier": "meelad"
+   },
+   {
+    "name": "BBC",
+    "tier": "meelad"
+   },
+   {
+    "name": "AT&T",
+    "tier": "meelad",
+    "aliases": [
+     "ATT"
+    ]
+   },
+   {
+    "name": "3M",
+    "tier": "niall"
+   },
+   {
+    "name": "CVS",
+    "tier": "niall"
+   },
+   {
+    "name": "BP",
+    "tier": "niall"
+   },
+   {
+    "name": "DHL",
+    "tier": "niall"
+   },
+   {
+    "name": "NBC",
+    "tier": "niall"
+   },
+   {
+    "name": "ABC",
+    "tier": "niall"
+   },
+   {
+    "name": "CBS",
+    "tier": "niall"
+   },
+   {
+    "name": "MTV",
+    "tier": "niall"
+   },
+   {
+    "name": "AMD",
+    "tier": "niall"
+   },
+   {
+    "name": "JBL",
+    "tier": "niall"
+   },
+   {
+    "name": "A&W",
+    "tier": "niall",
+    "aliases": [
+     "AW"
+    ]
+   },
+   {
+    "name": "TD",
+    "tier": "niall",
+    "aliases": [
+     "TD Bank"
+    ]
+   },
+   {
+    "name": "RBC",
+    "tier": "niall"
+   },
+   {
+    "name": "GMC",
+    "tier": "ryan"
+   },
+   {
+    "name": "AMC",
+    "tier": "ryan"
+   },
+   {
+    "name": "KLM",
+    "tier": "ryan"
+   },
+   {
+    "name": "FIAT",
+    "tier": "ryan"
+   },
+   {
+    "name": "SEGA",
+    "tier": "ryan"
+   },
+   {
+    "name": "ASOS",
+    "tier": "ryan"
+   },
+   {
+    "name": "BMO",
+    "tier": "ryan"
+   },
+   {
+    "name": "CIBC",
+    "tier": "ryan"
+   },
+   {
+    "name": "CBC",
+    "tier": "ryan"
+   },
+   {
+    "name": "TSN",
+    "tier": "ryan"
+   },
+   {
+    "name": "HSBC",
+    "tier": "ryan"
+   },
+   {
+    "name": "UBS",
+    "tier": "ryan"
+   },
+   {
+    "name": "P&G",
+    "tier": "ryan",
+    "aliases": [
+     "PG"
+    ]
+   },
+   {
+    "name": "CN",
+    "tier": "ryan",
+    "aliases": [
+     "CN Rail"
+    ]
+   },
+   {
+    "name": "LCBO",
+    "tier": "ryan"
+   },
+   {
+    "name": "IGA",
+    "tier": "triston"
+   },
+   {
+    "name": "TCBY",
+    "tier": "gelo"
+   },
+   {
+    "name": "CP",
+    "tier": "gelo",
+    "aliases": [
+     "CP Rail"
+    ]
+   },
+   {
+    "name": "TNT",
+    "tier": "gelo"
+   },
+   {
+    "name": "BASF",
+    "tier": "gelo"
+   },
+   {
+    "name": "JVC",
+    "tier": "gelo"
+   },
+   {
+    "name": "NEC",
+    "tier": "gelo"
+   },
+   {
+    "name": "MGM",
+    "tier": "gelo"
+   },
+   {
+    "name": "RCA",
+    "tier": "gelo"
+   }
+  ],
+  "generic": [
+   "the"
+  ],
+  "reject": [
+   "Nike",
+   "Apple",
+   "Google",
+   "Amazon",
+   "Coca-Cola",
+   "Tesla"
+  ]
+ },
+ {
+  "id": "odd-talking-animal",
+  "text": "Name a talking animal character from a film or TV show",
+  "when": "since 1980",
+  "answers": [
+   {
+    "name": "Simba",
+    "tier": "alex"
+   },
+   {
+    "name": "Donkey",
+    "tier": "alex"
+   },
+   {
+    "name": "Nemo",
+    "tier": "alex"
+   },
+   {
+    "name": "Dory",
+    "tier": "alex"
+   },
+   {
+    "name": "Garfield",
+    "tier": "alex"
+   },
+   {
+    "name": "Timon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pumbaa",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mufasa",
+    "tier": "meelad"
+   },
+   {
+    "name": "Scar",
+    "tier": "meelad"
+   },
+   {
+    "name": "Puss in Boots",
+    "tier": "meelad",
+    "aliases": [
+     "Puss"
+    ]
+   },
+   {
+    "name": "Remy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Po",
+    "tier": "meelad"
+   },
+   {
+    "name": "Brian Griffin",
+    "tier": "meelad",
+    "aliases": [
+     "Brian"
+    ]
+   },
+   {
+    "name": "Judy Hopps",
+    "tier": "meelad",
+    "aliases": [
+     "Judy"
+    ]
+   },
+   {
+    "name": "Nick Wilde",
+    "tier": "meelad",
+    "aliases": [
+     "Nick"
+    ]
+   },
+   {
+    "name": "Bluey",
+    "tier": "meelad"
+   },
+   {
+    "name": "Peppa Pig",
+    "tier": "meelad",
+    "aliases": [
+     "Peppa"
+    ]
+   },
+   {
+    "name": "Paddington",
+    "tier": "meelad"
+   },
+   {
+    "name": "Marlin",
+    "tier": "niall"
+   },
+   {
+    "name": "Alex the Lion",
+    "tier": "niall",
+    "aliases": [
+     "Alex"
+    ]
+   },
+   {
+    "name": "Marty",
+    "tier": "niall"
+   },
+   {
+    "name": "Gloria",
+    "tier": "niall"
+   },
+   {
+    "name": "Melman",
+    "tier": "niall"
+   },
+   {
+    "name": "King Julien",
+    "tier": "niall",
+    "aliases": [
+     "Julien"
+    ]
+   },
+   {
+    "name": "Sid",
+    "tier": "niall"
+   },
+   {
+    "name": "Manny",
+    "tier": "niall"
+   },
+   {
+    "name": "Diego",
+    "tier": "niall"
+   },
+   {
+    "name": "Tigress",
+    "tier": "niall"
+   },
+   {
+    "name": "Shifu",
+    "tier": "niall",
+    "aliases": [
+     "Master Shifu"
+    ]
+   },
+   {
+    "name": "Sebastian",
+    "tier": "niall"
+   },
+   {
+    "name": "Flounder",
+    "tier": "niall"
+   },
+   {
+    "name": "Iago",
+    "tier": "niall"
+   },
+   {
+    "name": "Rocket Raccoon",
+    "tier": "niall",
+    "aliases": [
+     "Rocket"
+    ]
+   },
+   {
+    "name": "BoJack Horseman",
+    "tier": "niall",
+    "aliases": [
+     "BoJack"
+    ]
+   },
+   {
+    "name": "Dug",
+    "tier": "niall"
+   },
+   {
+    "name": "Rafiki",
+    "tier": "niall"
+   },
+   {
+    "name": "Zazu",
+    "tier": "niall"
+   },
+   {
+    "name": "Stuart Little",
+    "tier": "ryan",
+    "aliases": [
+     "Stuart"
+    ]
+   },
+   {
+    "name": "Babe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bingo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sven",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mushu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Meeko",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mr. Peanutbutter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Princess Carolyn",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kaa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Baloo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bagheera",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shere Khan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shenzi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nala",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crush",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sir Hiss",
+    "tier": "triston"
+   },
+   {
+    "name": "Mrs. Brisby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jeremy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Ages",
+    "tier": "gelo"
+   },
+   {
+    "name": "Snowball",
+    "tier": "gelo"
+   },
+   {
+    "name": "Max",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gidget",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chloe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duke Weaselton",
+    "tier": "gelo"
+   }
+  ],
+  "generic": [
+   "the"
+  ],
+  "reject": [
+   "Gromit",
+   "Scrat",
+   "Abu",
+   "Pikachu",
+   "Hedwig",
+   "Pascal"
+  ]
+ }
+]

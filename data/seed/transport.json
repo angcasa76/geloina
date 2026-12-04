@@ -1,0 +1,5003 @@
+[
+ {
+  "id": "trans-car-brand",
+  "text": "Name a car brand",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Toyota",
+    "tier": "alex"
+   },
+   {
+    "name": "Ford",
+    "tier": "alex"
+   },
+   {
+    "name": "Honda",
+    "tier": "alex"
+   },
+   {
+    "name": "BMW",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tesla",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mercedes",
+    "tier": "meelad",
+    "aliases": [
+     "Mercedes-Benz",
+     "Benz"
+    ]
+   },
+   {
+    "name": "Chevrolet",
+    "tier": "meelad",
+    "aliases": [
+     "Chevy"
+    ]
+   },
+   {
+    "name": "Audi",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nissan",
+    "tier": "niall"
+   },
+   {
+    "name": "Hyundai",
+    "tier": "niall"
+   },
+   {
+    "name": "Kia",
+    "tier": "niall"
+   },
+   {
+    "name": "Volkswagen",
+    "tier": "niall",
+    "aliases": [
+     "VW"
+    ]
+   },
+   {
+    "name": "Ferrari",
+    "tier": "niall"
+   },
+   {
+    "name": "Lamborghini",
+    "tier": "niall",
+    "aliases": [
+     "Lambo"
+    ]
+   },
+   {
+    "name": "Porsche",
+    "tier": "niall"
+   },
+   {
+    "name": "Jeep",
+    "tier": "niall"
+   },
+   {
+    "name": "Dodge",
+    "tier": "niall"
+   },
+   {
+    "name": "Mazda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Subaru",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lexus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Acura",
+    "tier": "ryan"
+   },
+   {
+    "name": "Infiniti",
+    "tier": "ryan"
+   },
+   {
+    "name": "Volvo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jaguar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Land Rover",
+    "tier": "ryan",
+    "aliases": [
+     "Range Rover"
+    ]
+   },
+   {
+    "name": "Mini",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fiat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cadillac",
+    "tier": "ryan"
+   },
+   {
+    "name": "Buick",
+    "tier": "ryan"
+   },
+   {
+    "name": "GMC",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chrysler",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ram",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lincoln",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mitsubishi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bentley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rolls-Royce",
+    "tier": "ryan",
+    "aliases": [
+     "Rolls Royce"
+    ]
+   },
+   {
+    "name": "Aston Martin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maserati",
+    "tier": "ryan"
+   },
+   {
+    "name": "McLaren",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bugatti",
+    "tier": "ryan"
+   },
+   {
+    "name": "Genesis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Polestar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rivian",
+    "tier": "ryan"
+   },
+   {
+    "name": "DeLorean",
+    "tier": "triston"
+   },
+   {
+    "name": "Alfa Romeo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lancia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Abarth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pagani",
+    "tier": "gelo"
+   },
+   {
+    "name": "Koenigsegg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lotus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Morgan",
+    "tier": "gelo"
+   },
+   {
+    "name": "MG",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vauxhall",
+    "tier": "gelo"
+   },
+   {
+    "name": "Opel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peugeot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Citroen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Renault",
+    "tier": "gelo"
+   },
+   {
+    "name": "DS",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dacia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skoda",
+    "tier": "gelo"
+   },
+   {
+    "name": "SEAT",
+    "tier": "gelo",
+    "aliases": [
+     "Cupra"
+    ]
+   },
+   {
+    "name": "Saab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smart",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maybach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Daewoo",
+    "tier": "gelo"
+   },
+   {
+    "name": "SsangYong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Suzuki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Daihatsu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isuzu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Datsun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Holden",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tata",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mahindra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maruti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Proton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Perodua",
+    "tier": "gelo"
+   },
+   {
+    "name": "BYD",
+    "tier": "gelo"
+   },
+   {
+    "name": "Geely",
+    "tier": "gelo"
+   },
+   {
+    "name": "NIO",
+    "tier": "gelo"
+   },
+   {
+    "name": "XPeng",
+    "tier": "gelo"
+   },
+   {
+    "name": "Li Auto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chery",
+    "tier": "gelo"
+   },
+   {
+    "name": "Great Wall",
+    "tier": "gelo"
+   },
+   {
+    "name": "Haval",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hongqi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lucid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fisker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Karma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saturn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pontiac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oldsmobile",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plymouth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mercury",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hummer",
+    "tier": "gelo"
+   },
+   {
+    "name": "AMC",
+    "tier": "gelo"
+   },
+   {
+    "name": "Studebaker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Packard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hudson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tucker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edsel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shelby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hennessey",
+    "tier": "gelo"
+   },
+   {
+    "name": "SSC",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rimac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spyker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trabant",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wartburg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yugo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zastava",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tatra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lagonda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Triumph",
+    "tier": "gelo"
+   },
+   {
+    "name": "Austin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rover",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sunbeam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hillman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reliant",
+    "tier": "gelo"
+   },
+   {
+    "name": "TVR",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caterham",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ariel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bristol",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jensen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cord",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duesenberg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pierce-Arrow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bricklin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Felino",
+    "tier": "gelo"
+   },
+   {
+    "name": "Campagna",
+    "tier": "gelo"
+   },
+   {
+    "name": "HTT Plethore",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Car",
+   "Uber"
+  ]
+ },
+ {
+  "id": "trans-vehicle",
+  "text": "Name a farm or construction vehicle (like a tractor)",
+  "answers": [
+   {
+    "name": "Tractor",
+    "tier": "alex"
+   },
+   {
+    "name": "Bulldozer",
+    "tier": "alex"
+   },
+   {
+    "name": "Excavator",
+    "tier": "alex",
+    "aliases": [
+     "Digger"
+    ]
+   },
+   {
+    "name": "Dump truck",
+    "tier": "alex"
+   },
+   {
+    "name": "Forklift",
+    "tier": "alex"
+   },
+   {
+    "name": "Crane",
+    "tier": "meelad"
+   },
+   {
+    "name": "Backhoe",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cement mixer",
+    "tier": "meelad",
+    "aliases": [
+     "Concrete mixer"
+    ]
+   },
+   {
+    "name": "Combine harvester",
+    "tier": "meelad",
+    "aliases": [
+     "Combine"
+    ]
+   },
+   {
+    "name": "Steamroller",
+    "tier": "meelad",
+    "aliases": [
+     "Road roller"
+    ]
+   },
+   {
+    "name": "Skid steer",
+    "tier": "meelad",
+    "aliases": [
+     "Bobcat"
+    ]
+   },
+   {
+    "name": "Front loader",
+    "tier": "meelad",
+    "aliases": [
+     "Wheel loader",
+     "Loader"
+    ]
+   },
+   {
+    "name": "Grader",
+    "tier": "meelad",
+    "aliases": [
+     "Motor grader"
+    ]
+   },
+   {
+    "name": "Cherry picker",
+    "tier": "meelad",
+    "aliases": [
+     "Boom lift"
+    ]
+   },
+   {
+    "name": "Tow truck",
+    "tier": "meelad"
+   },
+   {
+    "name": "Plow",
+    "tier": "meelad",
+    "aliases": [
+     "Snowplow"
+    ]
+   },
+   {
+    "name": "Trencher",
+    "tier": "niall"
+   },
+   {
+    "name": "Telehandler",
+    "tier": "niall"
+   },
+   {
+    "name": "Scraper",
+    "tier": "niall"
+   },
+   {
+    "name": "Compactor",
+    "tier": "niall"
+   },
+   {
+    "name": "Paver",
+    "tier": "niall",
+    "aliases": [
+     "Asphalt paver"
+    ]
+   },
+   {
+    "name": "Pile driver",
+    "tier": "niall"
+   },
+   {
+    "name": "Tipper truck",
+    "tier": "niall"
+   },
+   {
+    "name": "Flatbed truck",
+    "tier": "niall"
+   },
+   {
+    "name": "Crawler",
+    "tier": "niall"
+   },
+   {
+    "name": "Backhoe loader",
+    "tier": "niall"
+   },
+   {
+    "name": "Mini excavator",
+    "tier": "niall"
+   },
+   {
+    "name": "Scissor lift",
+    "tier": "niall"
+   },
+   {
+    "name": "Concrete pump truck",
+    "tier": "niall"
+   },
+   {
+    "name": "Water truck",
+    "tier": "niall"
+   },
+   {
+    "name": "Hay baler",
+    "tier": "niall",
+    "aliases": [
+     "Baler"
+    ]
+   },
+   {
+    "name": "Seed drill",
+    "tier": "niall",
+    "aliases": [
+     "Planter"
+    ]
+   },
+   {
+    "name": "Sprayer",
+    "tier": "niall",
+    "aliases": [
+     "Crop sprayer"
+    ]
+   },
+   {
+    "name": "Swather",
+    "tier": "niall",
+    "aliases": [
+     "Windrower"
+    ]
+   },
+   {
+    "name": "Forage harvester",
+    "tier": "niall"
+   },
+   {
+    "name": "Grain cart",
+    "tier": "niall"
+   },
+   {
+    "name": "Manure spreader",
+    "tier": "niall"
+   },
+   {
+    "name": "Tedder",
+    "tier": "niall"
+   },
+   {
+    "name": "Feller buncher",
+    "tier": "ryan"
+   },
+   {
+    "name": "Skidder",
+    "tier": "ryan"
+   },
+   {
+    "name": "Forwarder",
+    "tier": "ryan"
+   },
+   {
+    "name": "Harvester",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dragline",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trenchless borer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cold planer",
+    "tier": "ryan",
+    "aliases": [
+     "Milling machine"
+    ]
+   },
+   {
+    "name": "Reach stacker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Straddle carrier",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rock truck",
+    "tier": "ryan",
+    "aliases": [
+     "Articulated hauler"
+    ]
+   },
+   {
+    "name": "Cotton picker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Potato harvester",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beet harvester",
+    "tier": "ryan"
+   },
+   {
+    "name": "Grape harvester",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Car",
+   "Bicycle",
+   "Airplane",
+   "Boat"
+  ]
+ },
+ {
+  "id": "trans-airline",
+  "text": "Name an airline",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Air Canada",
+    "tier": "alex"
+   },
+   {
+    "name": "WestJet",
+    "tier": "alex"
+   },
+   {
+    "name": "Delta",
+    "tier": "meelad"
+   },
+   {
+    "name": "American Airlines",
+    "tier": "meelad",
+    "aliases": [
+     "American"
+    ]
+   },
+   {
+    "name": "United",
+    "tier": "meelad",
+    "aliases": [
+     "United Airlines"
+    ]
+   },
+   {
+    "name": "Porter",
+    "tier": "meelad",
+    "aliases": [
+     "Porter Airlines"
+    ]
+   },
+   {
+    "name": "Southwest",
+    "tier": "niall"
+   },
+   {
+    "name": "British Airways",
+    "tier": "niall"
+   },
+   {
+    "name": "Emirates",
+    "tier": "niall"
+   },
+   {
+    "name": "Air Transat",
+    "tier": "niall",
+    "aliases": [
+     "Transat"
+    ]
+   },
+   {
+    "name": "Lufthansa",
+    "tier": "niall"
+   },
+   {
+    "name": "Air France",
+    "tier": "niall"
+   },
+   {
+    "name": "Flair",
+    "tier": "niall",
+    "aliases": [
+     "Flair Airlines"
+    ]
+   },
+   {
+    "name": "Sunwing",
+    "tier": "niall"
+   },
+   {
+    "name": "KLM",
+    "tier": "ryan"
+   },
+   {
+    "name": "Qatar Airways",
+    "tier": "ryan",
+    "aliases": [
+     "Qatar"
+    ]
+   },
+   {
+    "name": "Etihad",
+    "tier": "ryan"
+   },
+   {
+    "name": "Singapore Airlines",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cathay Pacific",
+    "tier": "ryan"
+   },
+   {
+    "name": "Qantas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Japan Airlines",
+    "tier": "ryan",
+    "aliases": [
+     "JAL"
+    ]
+   },
+   {
+    "name": "ANA",
+    "tier": "ryan",
+    "aliases": [
+     "All Nippon Airways"
+    ]
+   },
+   {
+    "name": "Korean Air",
+    "tier": "ryan"
+   },
+   {
+    "name": "Turkish Airlines",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ryanair",
+    "tier": "ryan"
+   },
+   {
+    "name": "EasyJet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alaska Airlines",
+    "tier": "ryan",
+    "aliases": [
+     "Alaska"
+    ]
+   },
+   {
+    "name": "JetBlue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spirit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Frontier",
+    "tier": "ryan"
+   },
+   {
+    "name": "Swoop",
+    "tier": "ryan"
+   },
+   {
+    "name": "Virgin Atlantic",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aer Lingus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Iberia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alitalia",
+    "tier": "ryan",
+    "aliases": [
+     "ITA Airways",
+     "ITA"
+    ]
+   },
+   {
+    "name": "Swiss",
+    "tier": "ryan",
+    "aliases": [
+     "Swiss International"
+    ]
+   },
+   {
+    "name": "Air India",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aeromexico",
+    "tier": "ryan"
+   },
+   {
+    "name": "Copa",
+    "tier": "ryan"
+   },
+   {
+    "name": "LATAM",
+    "tier": "ryan"
+   },
+   {
+    "name": "Avianca",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pan Am",
+    "tier": "triston"
+   },
+   {
+    "name": "TWA",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eastern Air Lines",
+    "tier": "gelo",
+    "aliases": [
+     "Eastern"
+    ]
+   },
+   {
+    "name": "Continental",
+    "tier": "gelo"
+   },
+   {
+    "name": "Northwest",
+    "tier": "gelo"
+   },
+   {
+    "name": "US Airways",
+    "tier": "gelo"
+   },
+   {
+    "name": "America West",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canadian Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "CP Air",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wardair",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canada 3000",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zoom Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jetsgo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lynx Air",
+    "tier": "gelo",
+    "aliases": [
+     "Lynx"
+    ]
+   },
+   {
+    "name": "Canada Jetlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "Air North",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canadian North",
+    "tier": "gelo"
+   },
+   {
+    "name": "First Air",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pacific Coastal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Harbour Air",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pascan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Air Inuit",
+    "tier": "gelo"
+   },
+   {
+    "name": "PAL Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "Central Mountain Air",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hawaiian Airlines",
+    "tier": "gelo",
+    "aliases": [
+     "Hawaiian"
+    ]
+   },
+   {
+    "name": "Allegiant",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sun Country",
+    "tier": "gelo"
+   },
+   {
+    "name": "Breeze",
+    "tier": "gelo"
+   },
+   {
+    "name": "Avelo",
+    "tier": "gelo"
+   },
+   {
+    "name": "SkyWest",
+    "tier": "gelo"
+   },
+   {
+    "name": "Republic",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mesa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Envoy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Air Wisconsin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Austrian Airlines",
+    "tier": "gelo",
+    "aliases": [
+     "Austrian"
+    ]
+   },
+   {
+    "name": "Brussels Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "SAS",
+    "tier": "gelo",
+    "aliases": [
+     "Scandinavian Airlines"
+    ]
+   },
+   {
+    "name": "Finnair",
+    "tier": "gelo"
+   },
+   {
+    "name": "Norwegian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Icelandair",
+    "tier": "gelo"
+   },
+   {
+    "name": "PLAY",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wizz Air",
+    "tier": "gelo",
+    "aliases": [
+     "Wizz"
+    ]
+   },
+   {
+    "name": "Vueling",
+    "tier": "gelo"
+   },
+   {
+    "name": "TAP Air Portugal",
+    "tier": "gelo",
+    "aliases": [
+     "TAP"
+    ]
+   },
+   {
+    "name": "Aegean",
+    "tier": "gelo"
+   },
+   {
+    "name": "LOT",
+    "tier": "gelo"
+   },
+   {
+    "name": "Czech Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "Air Serbia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aeroflot",
+    "tier": "gelo"
+   },
+   {
+    "name": "S7",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pegasus",
+    "tier": "gelo"
+   },
+   {
+    "name": "El Al",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saudia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gulf Air",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oman Air",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kuwait Airways",
+    "tier": "gelo"
+   },
+   {
+    "name": "Royal Jordanian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Middle East Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "EgyptAir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ethiopian Airlines",
+    "tier": "gelo",
+    "aliases": [
+     "Ethiopian"
+    ]
+   },
+   {
+    "name": "Kenya Airways",
+    "tier": "gelo"
+   },
+   {
+    "name": "South African Airways",
+    "tier": "gelo"
+   },
+   {
+    "name": "Royal Air Maroc",
+    "tier": "gelo"
+   },
+   {
+    "name": "Air Mauritius",
+    "tier": "gelo"
+   },
+   {
+    "name": "China Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "EVA Air",
+    "tier": "gelo",
+    "aliases": [
+     "EVA"
+    ]
+   },
+   {
+    "name": "Air China",
+    "tier": "gelo"
+   },
+   {
+    "name": "China Eastern",
+    "tier": "gelo"
+   },
+   {
+    "name": "China Southern",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hainan Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "Asiana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jeju Air",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vietnam Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thai Airways",
+    "tier": "gelo",
+    "aliases": [
+     "Thai"
+    ]
+   },
+   {
+    "name": "Malaysia Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "AirAsia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Garuda Indonesia",
+    "tier": "gelo",
+    "aliases": [
+     "Garuda"
+    ]
+   },
+   {
+    "name": "Philippine Airlines",
+    "tier": "gelo",
+    "aliases": [
+     "PAL"
+    ]
+   },
+   {
+    "name": "Cebu Pacific",
+    "tier": "gelo"
+   },
+   {
+    "name": "IndiGo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vistara",
+    "tier": "gelo"
+   },
+   {
+    "name": "SpiceJet",
+    "tier": "gelo"
+   },
+   {
+    "name": "PIA",
+    "tier": "gelo"
+   },
+   {
+    "name": "Air New Zealand",
+    "tier": "gelo"
+   },
+   {
+    "name": "Virgin Australia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jetstar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fiji Airways",
+    "tier": "gelo"
+   },
+   {
+    "name": "Air Tahiti Nui",
+    "tier": "gelo"
+   },
+   {
+    "name": "GOL",
+    "tier": "gelo"
+   },
+   {
+    "name": "Azul",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aerolineas Argentinas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sky Airline",
+    "tier": "gelo"
+   },
+   {
+    "name": "JetSMART",
+    "tier": "gelo"
+   },
+   {
+    "name": "Volaris",
+    "tier": "gelo"
+   },
+   {
+    "name": "VivaAerobus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Interjet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caribbean Airlines",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bahamasair",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cayman Airways",
+    "tier": "gelo"
+   },
+   {
+    "name": "Air Jamaica",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Airport",
+   "Boeing",
+   "Airbus"
+  ]
+ },
+ {
+  "id": "trans-ship",
+  "text": "Name a ship that sank (like the Titanic)",
+  "answers": [
+   {
+    "name": "Titanic",
+    "tier": "alex",
+    "aliases": [
+     "RMS Titanic"
+    ]
+   },
+   {
+    "name": "Lusitania",
+    "tier": "alex",
+    "aliases": [
+     "RMS Lusitania"
+    ]
+   },
+   {
+    "name": "Bismarck",
+    "tier": "alex"
+   },
+   {
+    "name": "Edmund Fitzgerald",
+    "tier": "alex",
+    "aliases": [
+     "SS Edmund Fitzgerald"
+    ]
+   },
+   {
+    "name": "Andrea Doria",
+    "tier": "meelad",
+    "aliases": [
+     "SS Andrea Doria"
+    ]
+   },
+   {
+    "name": "Costa Concordia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Britannic",
+    "tier": "meelad",
+    "aliases": [
+     "HMHS Britannic"
+    ]
+   },
+   {
+    "name": "Empress of Ireland",
+    "tier": "meelad",
+    "aliases": [
+     "RMS Empress of Ireland"
+    ]
+   },
+   {
+    "name": "Mary Rose",
+    "tier": "meelad"
+   },
+   {
+    "name": "Vasa",
+    "tier": "meelad"
+   },
+   {
+    "name": "Arizona",
+    "tier": "meelad",
+    "aliases": [
+     "USS Arizona"
+    ]
+   },
+   {
+    "name": "Yamato",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hood",
+    "tier": "meelad",
+    "aliases": [
+     "HMS Hood"
+    ]
+   },
+   {
+    "name": "Kursk",
+    "tier": "meelad"
+   },
+   {
+    "name": "Endurance",
+    "tier": "meelad"
+   },
+   {
+    "name": "Erebus",
+    "tier": "meelad",
+    "aliases": [
+     "HMS Erebus"
+    ]
+   },
+   {
+    "name": "Terror",
+    "tier": "meelad",
+    "aliases": [
+     "HMS Terror"
+    ]
+   },
+   {
+    "name": "Lady Elgin",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wilhelm Gustloff",
+    "tier": "meelad",
+    "aliases": [
+     "MV Wilhelm Gustloff"
+    ]
+   },
+   {
+    "name": "Moskva",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sewol",
+    "tier": "meelad",
+    "aliases": [
+     "MV Sewol"
+    ]
+   },
+   {
+    "name": "Estonia",
+    "tier": "meelad",
+    "aliases": [
+     "MS Estonia"
+    ]
+   },
+   {
+    "name": "Indianapolis",
+    "tier": "meelad",
+    "aliases": [
+     "USS Indianapolis"
+    ]
+   },
+   {
+    "name": "Maine",
+    "tier": "meelad",
+    "aliases": [
+     "USS Maine"
+    ]
+   },
+   {
+    "name": "Musashi",
+    "tier": "niall"
+   },
+   {
+    "name": "Scharnhorst",
+    "tier": "niall"
+   },
+   {
+    "name": "Tirpitz",
+    "tier": "niall"
+   },
+   {
+    "name": "Admiral Graf Spee",
+    "tier": "niall",
+    "aliases": [
+     "Graf Spee"
+    ]
+   },
+   {
+    "name": "Prince of Wales",
+    "tier": "niall",
+    "aliases": [
+     "HMS Prince of Wales"
+    ]
+   },
+   {
+    "name": "Repulse",
+    "tier": "niall",
+    "aliases": [
+     "HMS Repulse"
+    ]
+   },
+   {
+    "name": "Royal Oak",
+    "tier": "niall",
+    "aliases": [
+     "HMS Royal Oak"
+    ]
+   },
+   {
+    "name": "Yorktown",
+    "tier": "niall",
+    "aliases": [
+     "USS Yorktown"
+    ]
+   },
+   {
+    "name": "Lexington",
+    "tier": "niall",
+    "aliases": [
+     "USS Lexington"
+    ]
+   },
+   {
+    "name": "Hornet",
+    "tier": "niall",
+    "aliases": [
+     "USS Hornet"
+    ]
+   },
+   {
+    "name": "Akagi",
+    "tier": "niall"
+   },
+   {
+    "name": "Kaga",
+    "tier": "niall"
+   },
+   {
+    "name": "Belgrano",
+    "tier": "niall",
+    "aliases": [
+     "General Belgrano",
+     "ARA General Belgrano"
+    ]
+   },
+   {
+    "name": "Eastland",
+    "tier": "niall",
+    "aliases": [
+     "SS Eastland"
+    ]
+   },
+   {
+    "name": "General Slocum",
+    "tier": "niall",
+    "aliases": [
+     "PS General Slocum"
+    ]
+   },
+   {
+    "name": "Sultana",
+    "tier": "niall"
+   },
+   {
+    "name": "Doña Paz",
+    "tier": "niall",
+    "aliases": [
+     "MV Doña Paz"
+    ]
+   },
+   {
+    "name": "Le Joola",
+    "tier": "niall",
+    "aliases": [
+     "MV Le Joola"
+    ]
+   },
+   {
+    "name": "Herald of Free Enterprise",
+    "tier": "niall",
+    "aliases": [
+     "MS Herald of Free Enterprise"
+    ]
+   },
+   {
+    "name": "Bounty",
+    "tier": "niall",
+    "aliases": [
+     "HMS Bounty"
+    ]
+   },
+   {
+    "name": "Whydah",
+    "tier": "niall",
+    "aliases": [
+     "Whydah Gally"
+    ]
+   },
+   {
+    "name": "Queen Anne's Revenge",
+    "tier": "niall"
+   },
+   {
+    "name": "Batavia",
+    "tier": "niall"
+   },
+   {
+    "name": "Atocha",
+    "tier": "niall",
+    "aliases": [
+     "Nuestra Señora de Atocha"
+    ]
+   },
+   {
+    "name": "La Belle",
+    "tier": "niall"
+   },
+   {
+    "name": "Carpathia",
+    "tier": "niall",
+    "aliases": [
+     "RMS Carpathia"
+    ]
+   },
+   {
+    "name": "Andrea Gail",
+    "tier": "niall"
+   },
+   {
+    "name": "Thresher",
+    "tier": "niall",
+    "aliases": [
+     "USS Thresher"
+    ]
+   },
+   {
+    "name": "Scorpion",
+    "tier": "niall",
+    "aliases": [
+     "USS Scorpion"
+    ]
+   },
+   {
+    "name": "Laconia",
+    "tier": "niall",
+    "aliases": [
+     "RMS Laconia"
+    ]
+   },
+   {
+    "name": "Lancastria",
+    "tier": "niall",
+    "aliases": [
+     "RMS Lancastria"
+    ]
+   },
+   {
+    "name": "Cap Arcona",
+    "tier": "niall"
+   },
+   {
+    "name": "Goya",
+    "tier": "niall"
+   },
+   {
+    "name": "Rainbow Warrior",
+    "tier": "niall"
+   },
+   {
+    "name": "Monitor",
+    "tier": "niall",
+    "aliases": [
+     "USS Monitor"
+    ]
+   },
+   {
+    "name": "Housatonic",
+    "tier": "niall",
+    "aliases": [
+     "USS Housatonic"
+    ]
+   },
+   {
+    "name": "H.L. Hunley",
+    "tier": "niall",
+    "aliases": [
+     "Hunley"
+    ]
+   },
+   {
+    "name": "Waratah",
+    "tier": "niall",
+    "aliases": [
+     "SS Waratah"
+    ]
+   },
+   {
+    "name": "Vestris",
+    "tier": "niall"
+   },
+   {
+    "name": "Morro Castle",
+    "tier": "niall"
+   },
+   {
+    "name": "Princess Alice",
+    "tier": "niall"
+   },
+   {
+    "name": "Royal Charter",
+    "tier": "niall"
+   },
+   {
+    "name": "Mont-Blanc",
+    "tier": "niall",
+    "aliases": [
+     "SS Mont-Blanc"
+    ]
+   },
+   {
+    "name": "Kronan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mars",
+    "tier": "ryan",
+    "aliases": [
+     "Mars (ship)"
+    ]
+   },
+   {
+    "name": "Gribshunden",
+    "tier": "ryan"
+   },
+   {
+    "name": "Antikythera wreck",
+    "tier": "ryan"
+   },
+   {
+    "name": "Uluburun",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mahdia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Belitung",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nanhai One",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mataró",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dunraven",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thistlegorm",
+    "tier": "ryan",
+    "aliases": [
+     "SS Thistlegorm"
+    ]
+   },
+   {
+    "name": "Zenobia",
+    "tier": "ryan",
+    "aliases": [
+     "MS Zenobia"
+    ]
+   },
+   {
+    "name": "Salem Express",
+    "tier": "ryan"
+   },
+   {
+    "name": "Princess Sophia",
+    "tier": "ryan",
+    "aliases": [
+     "SS Princess Sophia"
+    ]
+   },
+   {
+    "name": "Islander",
+    "tier": "ryan",
+    "aliases": [
+     "SS Islander"
+    ]
+   },
+   {
+    "name": "Atlantic",
+    "tier": "ryan",
+    "aliases": [
+     "SS Atlantic"
+    ]
+   },
+   {
+    "name": "Hungarian",
+    "tier": "ryan",
+    "aliases": [
+     "SS Hungarian"
+    ]
+   },
+   {
+    "name": "Carl D. Bradley",
+    "tier": "ryan",
+    "aliases": [
+     "SS Carl D. Bradley"
+    ]
+   },
+   {
+    "name": "Daniel J. Morrell",
+    "tier": "ryan",
+    "aliases": [
+     "SS Daniel J. Morrell"
+    ]
+   },
+   {
+    "name": "Ocean Ranger",
+    "tier": "ryan"
+   },
+   {
+    "name": "Noronic",
+    "tier": "ryan",
+    "aliases": [
+     "SS Noronic"
+    ]
+   },
+   {
+    "name": "Asia",
+    "tier": "ryan",
+    "aliases": [
+     "Asia (1873)"
+    ]
+   },
+   {
+    "name": "Algoma",
+    "tier": "ryan",
+    "aliases": [
+     "SS Algoma"
+    ]
+   }
+  ],
+  "when": "all-time",
+  "generic": [
+   "ship",
+   "the",
+   "hms",
+   "rms",
+   "uss",
+   "ss",
+   "ms"
+  ],
+  "reject": [
+   "Mayflower",
+   "Santa Maria",
+   "Black Pearl",
+   "Queen Mary 2"
+  ]
+ },
+ {
+  "id": "trans-road-trip",
+  "text": "Name a street in New York City (like Broadway)",
+  "answers": [
+   {
+    "name": "Broadway",
+    "tier": "alex"
+   },
+   {
+    "name": "Fifth Avenue",
+    "tier": "alex",
+    "aliases": [
+     "5th Avenue"
+    ]
+   },
+   {
+    "name": "Wall Street",
+    "tier": "alex"
+   },
+   {
+    "name": "Times Square",
+    "tier": "alex"
+   },
+   {
+    "name": "Park Avenue",
+    "tier": "meelad"
+   },
+   {
+    "name": "Madison Avenue",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lexington Avenue",
+    "tier": "meelad"
+   },
+   {
+    "name": "Canal Street",
+    "tier": "meelad"
+   },
+   {
+    "name": "Houston Street",
+    "tier": "meelad"
+   },
+   {
+    "name": "42nd Street",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bleecker Street",
+    "tier": "meelad"
+   },
+   {
+    "name": "Delancey Street",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mulberry Street",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lenox Avenue",
+    "tier": "meelad",
+    "aliases": [
+     "Malcolm X Boulevard"
+    ]
+   },
+   {
+    "name": "Seventh Avenue",
+    "tier": "meelad",
+    "aliases": [
+     "7th Avenue"
+    ]
+   },
+   {
+    "name": "Sixth Avenue",
+    "tier": "meelad",
+    "aliases": [
+     "6th Avenue",
+     "Avenue of the Americas"
+    ]
+   },
+   {
+    "name": "Eighth Avenue",
+    "tier": "meelad",
+    "aliases": [
+     "8th Avenue"
+    ]
+   },
+   {
+    "name": "34th Street",
+    "tier": "meelad"
+   },
+   {
+    "name": "125th Street",
+    "tier": "meelad"
+   },
+   {
+    "name": "Christopher Street",
+    "tier": "meelad"
+   },
+   {
+    "name": "Amsterdam Avenue",
+    "tier": "niall"
+   },
+   {
+    "name": "Columbus Avenue",
+    "tier": "niall"
+   },
+   {
+    "name": "Riverside Drive",
+    "tier": "niall"
+   },
+   {
+    "name": "West End Avenue",
+    "tier": "niall"
+   },
+   {
+    "name": "Central Park West",
+    "tier": "niall"
+   },
+   {
+    "name": "Central Park South",
+    "tier": "niall"
+   },
+   {
+    "name": "St. Marks Place",
+    "tier": "niall",
+    "aliases": [
+     "St Marks Place"
+    ]
+   },
+   {
+    "name": "Bowery",
+    "tier": "niall"
+   },
+   {
+    "name": "Mott Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Orchard Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Spring Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Prince Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Grand Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Chambers Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Fulton Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Water Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Pearl Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Hudson Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Greenwich Street",
+    "tier": "niall"
+   },
+   {
+    "name": "Bedford Avenue",
+    "tier": "niall"
+   },
+   {
+    "name": "Flatbush Avenue",
+    "tier": "niall"
+   },
+   {
+    "name": "Atlantic Avenue",
+    "tier": "niall"
+   },
+   {
+    "name": "Ocean Parkway",
+    "tier": "niall"
+   },
+   {
+    "name": "Eastern Parkway",
+    "tier": "niall"
+   },
+   {
+    "name": "FDR Drive",
+    "tier": "niall"
+   },
+   {
+    "name": "West Side Highway",
+    "tier": "niall"
+   },
+   {
+    "name": "Grand Concourse",
+    "tier": "niall"
+   },
+   {
+    "name": "Jamaica Avenue",
+    "tier": "niall"
+   },
+   {
+    "name": "Queens Boulevard",
+    "tier": "niall"
+   },
+   {
+    "name": "Doyers Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stone Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gay Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Minetta Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bayard Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pell Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mercer Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Greene Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wooster Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thompson Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sullivan Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "MacDougal Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Avenue A",
+    "tier": "ryan"
+   },
+   {
+    "name": "Avenue B",
+    "tier": "ryan"
+   },
+   {
+    "name": "Avenue C",
+    "tier": "ryan"
+   },
+   {
+    "name": "Avenue D",
+    "tier": "ryan"
+   },
+   {
+    "name": "Astor Place",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cortlandt Street",
+    "tier": "ryan"
+   },
+   {
+    "name": "Liberty Street",
+    "tier": "ryan"
+   }
+  ],
+  "when": "current",
+  "generic": [
+   "street",
+   "avenue",
+   "st",
+   "ave",
+   "the"
+  ],
+  "reject": [
+   "Yonge Street",
+   "Hollywood Boulevard",
+   "Bourbon Street",
+   "Abbey Road"
+  ]
+ },
+ {
+  "id": "trans-train",
+  "text": "Name a city with a subway or metro system (like Toronto)",
+  "answers": [
+   {
+    "name": "New York City",
+    "tier": "alex",
+    "aliases": [
+     "New York",
+     "NYC"
+    ]
+   },
+   {
+    "name": "London",
+    "tier": "alex"
+   },
+   {
+    "name": "Toronto",
+    "tier": "alex"
+   },
+   {
+    "name": "Paris",
+    "tier": "alex"
+   },
+   {
+    "name": "Tokyo",
+    "tier": "alex"
+   },
+   {
+    "name": "Montreal",
+    "tier": "alex",
+    "aliases": [
+     "Montréal"
+    ]
+   },
+   {
+    "name": "Moscow",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chicago",
+    "tier": "meelad"
+   },
+   {
+    "name": "Boston",
+    "tier": "meelad"
+   },
+   {
+    "name": "Washington, D.C.",
+    "tier": "meelad",
+    "aliases": [
+     "Washington",
+     "Washington DC",
+     "DC"
+    ]
+   },
+   {
+    "name": "San Francisco",
+    "tier": "meelad"
+   },
+   {
+    "name": "Los Angeles",
+    "tier": "meelad",
+    "aliases": [
+     "LA"
+    ]
+   },
+   {
+    "name": "Philadelphia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Atlanta",
+    "tier": "meelad"
+   },
+   {
+    "name": "Berlin",
+    "tier": "meelad"
+   },
+   {
+    "name": "Madrid",
+    "tier": "meelad"
+   },
+   {
+    "name": "Barcelona",
+    "tier": "meelad"
+   },
+   {
+    "name": "Rome",
+    "tier": "meelad"
+   },
+   {
+    "name": "Milan",
+    "tier": "meelad"
+   },
+   {
+    "name": "Vienna",
+    "tier": "meelad"
+   },
+   {
+    "name": "Munich",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hamburg",
+    "tier": "meelad"
+   },
+   {
+    "name": "Amsterdam",
+    "tier": "meelad"
+   },
+   {
+    "name": "Stockholm",
+    "tier": "meelad"
+   },
+   {
+    "name": "Copenhagen",
+    "tier": "meelad"
+   },
+   {
+    "name": "Oslo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Helsinki",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lisbon",
+    "tier": "meelad"
+   },
+   {
+    "name": "Athens",
+    "tier": "meelad"
+   },
+   {
+    "name": "Prague",
+    "tier": "meelad"
+   },
+   {
+    "name": "Budapest",
+    "tier": "meelad"
+   },
+   {
+    "name": "Warsaw",
+    "tier": "meelad"
+   },
+   {
+    "name": "Istanbul",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dubai",
+    "tier": "meelad"
+   },
+   {
+    "name": "Beijing",
+    "tier": "meelad"
+   },
+   {
+    "name": "Shanghai",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hong Kong",
+    "tier": "meelad"
+   },
+   {
+    "name": "Singapore",
+    "tier": "meelad"
+   },
+   {
+    "name": "Seoul",
+    "tier": "meelad"
+   },
+   {
+    "name": "Osaka",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bangkok",
+    "tier": "meelad"
+   },
+   {
+    "name": "Delhi",
+    "tier": "meelad",
+    "aliases": [
+     "New Delhi"
+    ]
+   },
+   {
+    "name": "Mumbai",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mexico City",
+    "tier": "meelad"
+   },
+   {
+    "name": "São Paulo",
+    "tier": "meelad",
+    "aliases": [
+     "Sao Paulo"
+    ]
+   },
+   {
+    "name": "Buenos Aires",
+    "tier": "meelad"
+   },
+   {
+    "name": "Santiago",
+    "tier": "meelad"
+   },
+   {
+    "name": "Vancouver",
+    "tier": "meelad"
+   },
+   {
+    "name": "Baltimore",
+    "tier": "niall"
+   },
+   {
+    "name": "Cleveland",
+    "tier": "niall"
+   },
+   {
+    "name": "Miami",
+    "tier": "niall"
+   },
+   {
+    "name": "Honolulu",
+    "tier": "niall"
+   },
+   {
+    "name": "Kyiv",
+    "tier": "niall",
+    "aliases": [
+     "Kiev"
+    ]
+   },
+   {
+    "name": "Saint Petersburg",
+    "tier": "niall",
+    "aliases": [
+     "St. Petersburg"
+    ]
+   },
+   {
+    "name": "Minsk",
+    "tier": "niall"
+   },
+   {
+    "name": "Bucharest",
+    "tier": "niall"
+   },
+   {
+    "name": "Sofia",
+    "tier": "niall"
+   },
+   {
+    "name": "Lyon",
+    "tier": "niall"
+   },
+   {
+    "name": "Marseille",
+    "tier": "niall"
+   },
+   {
+    "name": "Lille",
+    "tier": "niall"
+   },
+   {
+    "name": "Toulouse",
+    "tier": "niall"
+   },
+   {
+    "name": "Rennes",
+    "tier": "niall"
+   },
+   {
+    "name": "Brussels",
+    "tier": "niall"
+   },
+   {
+    "name": "Rotterdam",
+    "tier": "niall"
+   },
+   {
+    "name": "Glasgow",
+    "tier": "niall"
+   },
+   {
+    "name": "Newcastle",
+    "tier": "niall"
+   },
+   {
+    "name": "Nuremberg",
+    "tier": "niall"
+   },
+   {
+    "name": "Valencia",
+    "tier": "niall"
+   },
+   {
+    "name": "Bilbao",
+    "tier": "niall"
+   },
+   {
+    "name": "Seville",
+    "tier": "niall"
+   },
+   {
+    "name": "Málaga",
+    "tier": "niall"
+   },
+   {
+    "name": "Porto",
+    "tier": "niall"
+   },
+   {
+    "name": "Naples",
+    "tier": "niall"
+   },
+   {
+    "name": "Turin",
+    "tier": "niall"
+   },
+   {
+    "name": "Genoa",
+    "tier": "niall"
+   },
+   {
+    "name": "Catania",
+    "tier": "niall"
+   },
+   {
+    "name": "Brescia",
+    "tier": "niall"
+   },
+   {
+    "name": "Lausanne",
+    "tier": "niall"
+   },
+   {
+    "name": "Tehran",
+    "tier": "niall"
+   },
+   {
+    "name": "Cairo",
+    "tier": "niall"
+   },
+   {
+    "name": "Algiers",
+    "tier": "niall"
+   },
+   {
+    "name": "Lagos",
+    "tier": "niall"
+   },
+   {
+    "name": "Tel Aviv",
+    "tier": "niall"
+   },
+   {
+    "name": "Riyadh",
+    "tier": "niall"
+   },
+   {
+    "name": "Doha",
+    "tier": "niall"
+   },
+   {
+    "name": "Baku",
+    "tier": "niall"
+   },
+   {
+    "name": "Tashkent",
+    "tier": "niall"
+   },
+   {
+    "name": "Almaty",
+    "tier": "niall"
+   },
+   {
+    "name": "Tbilisi",
+    "tier": "niall"
+   },
+   {
+    "name": "Yerevan",
+    "tier": "niall"
+   },
+   {
+    "name": "Kolkata",
+    "tier": "niall"
+   },
+   {
+    "name": "Bangalore",
+    "tier": "niall",
+    "aliases": [
+     "Bengaluru"
+    ]
+   },
+   {
+    "name": "Chennai",
+    "tier": "niall"
+   },
+   {
+    "name": "Hyderabad",
+    "tier": "niall"
+   },
+   {
+    "name": "Ahmedabad",
+    "tier": "niall"
+   },
+   {
+    "name": "Lahore",
+    "tier": "niall"
+   },
+   {
+    "name": "Dhaka",
+    "tier": "niall"
+   },
+   {
+    "name": "Taipei",
+    "tier": "niall"
+   },
+   {
+    "name": "Kaohsiung",
+    "tier": "niall"
+   },
+   {
+    "name": "Guangzhou",
+    "tier": "niall"
+   },
+   {
+    "name": "Shenzhen",
+    "tier": "niall"
+   },
+   {
+    "name": "Chengdu",
+    "tier": "niall"
+   },
+   {
+    "name": "Wuhan",
+    "tier": "niall"
+   },
+   {
+    "name": "Nanjing",
+    "tier": "niall"
+   },
+   {
+    "name": "Chongqing",
+    "tier": "niall"
+   },
+   {
+    "name": "Xi'an",
+    "tier": "niall"
+   },
+   {
+    "name": "Hangzhou",
+    "tier": "niall"
+   },
+   {
+    "name": "Tianjin",
+    "tier": "niall"
+   },
+   {
+    "name": "Busan",
+    "tier": "niall"
+   },
+   {
+    "name": "Daegu",
+    "tier": "niall"
+   },
+   {
+    "name": "Incheon",
+    "tier": "niall"
+   },
+   {
+    "name": "Nagoya",
+    "tier": "niall"
+   },
+   {
+    "name": "Yokohama",
+    "tier": "niall"
+   },
+   {
+    "name": "Kyoto",
+    "tier": "niall"
+   },
+   {
+    "name": "Sapporo",
+    "tier": "niall"
+   },
+   {
+    "name": "Fukuoka",
+    "tier": "niall"
+   },
+   {
+    "name": "Kobe",
+    "tier": "niall"
+   },
+   {
+    "name": "Sendai",
+    "tier": "niall"
+   },
+   {
+    "name": "Pyongyang",
+    "tier": "niall"
+   },
+   {
+    "name": "Hanoi",
+    "tier": "niall"
+   },
+   {
+    "name": "Ho Chi Minh City",
+    "tier": "niall",
+    "aliases": [
+     "Saigon"
+    ]
+   },
+   {
+    "name": "Manila",
+    "tier": "niall"
+   },
+   {
+    "name": "Kuala Lumpur",
+    "tier": "niall"
+   },
+   {
+    "name": "Jakarta",
+    "tier": "niall"
+   },
+   {
+    "name": "Sydney",
+    "tier": "niall"
+   },
+   {
+    "name": "Caracas",
+    "tier": "niall"
+   },
+   {
+    "name": "Medellín",
+    "tier": "niall",
+    "aliases": [
+     "Medellin"
+    ]
+   },
+   {
+    "name": "Lima",
+    "tier": "niall"
+   },
+   {
+    "name": "Panama City",
+    "tier": "niall"
+   },
+   {
+    "name": "Santo Domingo",
+    "tier": "niall"
+   },
+   {
+    "name": "San Juan",
+    "tier": "niall"
+   },
+   {
+    "name": "Rio de Janeiro",
+    "tier": "niall",
+    "aliases": [
+     "Rio"
+    ]
+   },
+   {
+    "name": "Brasília",
+    "tier": "niall",
+    "aliases": [
+     "Brasilia"
+    ]
+   },
+   {
+    "name": "Porto Alegre",
+    "tier": "niall"
+   },
+   {
+    "name": "Recife",
+    "tier": "niall"
+   },
+   {
+    "name": "Belo Horizonte",
+    "tier": "niall"
+   },
+   {
+    "name": "Monterrey",
+    "tier": "niall"
+   },
+   {
+    "name": "Guadalajara",
+    "tier": "niall"
+   },
+   {
+    "name": "Mashhad",
+    "tier": "ryan"
+   },
+   {
+    "name": "Isfahan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shiraz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tabriz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Izmir",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ankara",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bursa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Adana",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kazan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nizhny Novgorod",
+    "tier": "ryan"
+   },
+   {
+    "name": "Novosibirsk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Samara",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yekaterinburg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dnipro",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kharkiv",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lucknow",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jaipur",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kochi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nagpur",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pune",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kanpur",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bhopal",
+    "tier": "ryan"
+   },
+   {
+    "name": "Indore",
+    "tier": "ryan"
+   },
+   {
+    "name": "Patna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Agra",
+    "tier": "ryan"
+   },
+   {
+    "name": "Suzhou",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zhengzhou",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shenyang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dalian",
+    "tier": "ryan"
+   },
+   {
+    "name": "Harbin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Changsha",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kunming",
+    "tier": "ryan"
+   },
+   {
+    "name": "Qingdao",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ningbo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hefei",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fuzhou",
+    "tier": "ryan"
+   },
+   {
+    "name": "Xiamen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nanning",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lanzhou",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ürümqi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Daejeon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gwangju",
+    "tier": "ryan"
+   },
+   {
+    "name": "Valparaíso",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fortaleza",
+    "tier": "ryan"
+   },
+   {
+    "name": "Salvador",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maracaibo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mecca",
+    "tier": "ryan"
+   }
+  ],
+  "when": "current",
+  "generic": [
+   "city"
+  ],
+  "reject": [
+   "Hamilton",
+   "London, Ontario",
+   "Las Vegas",
+   "Winnipeg"
+  ]
+ },
+ {
+  "id": "trans-car-part",
+  "text": "Name a part of a car (like the muffler)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Steering wheel",
+    "tier": "alex"
+   },
+   {
+    "name": "Tires",
+    "tier": "alex",
+    "aliases": [
+     "tire",
+     "tyres",
+     "wheels"
+    ]
+   },
+   {
+    "name": "Engine",
+    "tier": "meelad",
+    "aliases": [
+     "motor"
+    ]
+   },
+   {
+    "name": "Brakes",
+    "tier": "meelad",
+    "aliases": [
+     "brake"
+    ]
+   },
+   {
+    "name": "Seats",
+    "tier": "meelad",
+    "aliases": [
+     "seat"
+    ]
+   },
+   {
+    "name": "Doors",
+    "tier": "meelad",
+    "aliases": [
+     "door"
+    ]
+   },
+   {
+    "name": "Windshield",
+    "tier": "meelad",
+    "aliases": [
+     "windscreen"
+    ]
+   },
+   {
+    "name": "Trunk",
+    "tier": "niall",
+    "aliases": [
+     "boot"
+    ]
+   },
+   {
+    "name": "Hood",
+    "tier": "niall",
+    "aliases": [
+     "bonnet"
+    ]
+   },
+   {
+    "name": "Headlights",
+    "tier": "niall",
+    "aliases": [
+     "headlight"
+    ]
+   },
+   {
+    "name": "Mirrors",
+    "tier": "niall",
+    "aliases": [
+     "rear-view mirror",
+     "side mirror"
+    ]
+   },
+   {
+    "name": "Seatbelt",
+    "tier": "niall",
+    "aliases": [
+     "seat belt"
+    ]
+   },
+   {
+    "name": "Battery",
+    "tier": "niall"
+   },
+   {
+    "name": "Horn",
+    "tier": "niall"
+   },
+   {
+    "name": "Gas pedal",
+    "tier": "niall",
+    "aliases": [
+     "accelerator"
+    ]
+   },
+   {
+    "name": "Radio",
+    "tier": "niall"
+   },
+   {
+    "name": "Airbags",
+    "tier": "niall",
+    "aliases": [
+     "airbag"
+    ]
+   },
+   {
+    "name": "Bumper",
+    "tier": "niall"
+   },
+   {
+    "name": "Gas tank",
+    "tier": "niall",
+    "aliases": [
+     "fuel tank"
+    ]
+   },
+   {
+    "name": "Windshield wipers",
+    "tier": "ryan",
+    "aliases": [
+     "wipers"
+    ]
+   },
+   {
+    "name": "Transmission",
+    "tier": "ryan",
+    "aliases": [
+     "gearbox"
+    ]
+   },
+   {
+    "name": "Exhaust",
+    "tier": "ryan",
+    "aliases": [
+     "exhaust pipe",
+     "muffler"
+    ]
+   },
+   {
+    "name": "Radiator",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alternator",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spark plugs",
+    "tier": "ryan",
+    "aliases": [
+     "spark plug"
+    ]
+   },
+   {
+    "name": "Clutch",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gear shift",
+    "tier": "ryan",
+    "aliases": [
+     "gear stick",
+     "shifter"
+    ]
+   },
+   {
+    "name": "Dashboard",
+    "tier": "ryan",
+    "aliases": [
+     "dash"
+    ]
+   },
+   {
+    "name": "Speedometer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Odometer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Glove box",
+    "tier": "ryan",
+    "aliases": [
+     "glovebox"
+    ]
+   },
+   {
+    "name": "Sunroof",
+    "tier": "ryan",
+    "aliases": [
+     "moonroof"
+    ]
+   },
+   {
+    "name": "License plate",
+    "tier": "ryan",
+    "aliases": [
+     "licence plate"
+    ]
+   },
+   {
+    "name": "Taillights",
+    "tier": "ryan",
+    "aliases": [
+     "tail lights"
+    ]
+   },
+   {
+    "name": "Turn signal",
+    "tier": "ryan",
+    "aliases": [
+     "blinker",
+     "indicator"
+    ]
+   },
+   {
+    "name": "Cup holder",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rims",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hubcaps",
+    "tier": "ryan",
+    "aliases": [
+     "hubcap"
+    ]
+   },
+   {
+    "name": "Spare tire",
+    "tier": "ryan"
+   },
+   {
+    "name": "Axle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Suspension",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shocks",
+    "tier": "ryan",
+    "aliases": [
+     "shock absorbers"
+    ]
+   },
+   {
+    "name": "Fender",
+    "tier": "ryan"
+   },
+   {
+    "name": "Grille",
+    "tier": "ryan",
+    "aliases": [
+     "grill"
+    ]
+   },
+   {
+    "name": "Antenna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cruise control",
+    "tier": "ryan"
+   },
+   {
+    "name": "Air conditioning",
+    "tier": "ryan",
+    "aliases": [
+     "AC"
+    ]
+   },
+   {
+    "name": "Heater",
+    "tier": "ryan"
+   },
+   {
+    "name": "Starter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fuel pump",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oil filter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Air filter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Catalytic converter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Timing belt",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pistons",
+    "tier": "ryan",
+    "aliases": [
+     "piston"
+    ]
+   },
+   {
+    "name": "Cylinders",
+    "tier": "ryan",
+    "aliases": [
+     "cylinder"
+    ]
+   },
+   {
+    "name": "Camshaft",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crankshaft",
+    "tier": "ryan"
+   },
+   {
+    "name": "Differential",
+    "tier": "ryan"
+   },
+   {
+    "name": "Driveshaft",
+    "tier": "ryan"
+   },
+   {
+    "name": "Flux capacitor",
+    "tier": "triston"
+   },
+   {
+    "name": "Carburetor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fuel injectors",
+    "tier": "gelo",
+    "aliases": [
+     "fuel injector"
+    ]
+   },
+   {
+    "name": "Throttle body",
+    "tier": "gelo"
+   },
+   {
+    "name": "Intake manifold",
+    "tier": "gelo"
+   },
+   {
+    "name": "Exhaust manifold",
+    "tier": "gelo"
+   },
+   {
+    "name": "Turbocharger",
+    "tier": "gelo",
+    "aliases": [
+     "turbo"
+    ]
+   },
+   {
+    "name": "Supercharger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Intercooler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Head gasket",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cylinder head",
+    "tier": "gelo"
+   },
+   {
+    "name": "Valves",
+    "tier": "gelo"
+   },
+   {
+    "name": "Valve cover",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rocker arms",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lifters",
+    "tier": "gelo"
+   },
+   {
+    "name": "Connecting rods",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flywheel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Torque converter",
+    "tier": "gelo"
+   },
+   {
+    "name": "CV joint",
+    "tier": "gelo",
+    "aliases": [
+     "CV axle"
+    ]
+   },
+   {
+    "name": "U-joint",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tie rod",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ball joint",
+    "tier": "gelo"
+   },
+   {
+    "name": "Control arm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sway bar",
+    "tier": "gelo",
+    "aliases": [
+     "anti-roll bar"
+    ]
+   },
+   {
+    "name": "Strut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coil springs",
+    "tier": "gelo",
+    "aliases": [
+     "springs"
+    ]
+   },
+   {
+    "name": "Leaf springs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wheel bearing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brake pads",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brake rotors",
+    "tier": "gelo",
+    "aliases": [
+     "rotors"
+    ]
+   },
+   {
+    "name": "Brake calipers",
+    "tier": "gelo",
+    "aliases": [
+     "calipers"
+    ]
+   },
+   {
+    "name": "Brake drums",
+    "tier": "gelo"
+   },
+   {
+    "name": "Master cylinder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brake lines",
+    "tier": "gelo"
+   },
+   {
+    "name": "ABS",
+    "tier": "gelo"
+   },
+   {
+    "name": "Power steering pump",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steering rack",
+    "tier": "gelo",
+    "aliases": [
+     "rack and pinion"
+    ]
+   },
+   {
+    "name": "Serpentine belt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Water pump",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thermostat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coolant reservoir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Radiator hose",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oil pan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dipstick",
+    "tier": "gelo"
+   },
+   {
+    "name": "PCV valve",
+    "tier": "gelo"
+   },
+   {
+    "name": "EGR valve",
+    "tier": "gelo"
+   },
+   {
+    "name": "O2 sensor",
+    "tier": "gelo",
+    "aliases": [
+     "oxygen sensor"
+    ]
+   },
+   {
+    "name": "MAF sensor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Check engine light",
+    "tier": "gelo"
+   },
+   {
+    "name": "ECU",
+    "tier": "gelo",
+    "aliases": [
+     "engine control unit",
+     "computer"
+    ]
+   },
+   {
+    "name": "Fuse box",
+    "tier": "gelo"
+   },
+   {
+    "name": "Relay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wiring harness",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ignition coil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Distributor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spark plug wires",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ignition",
+    "tier": "gelo",
+    "aliases": [
+     "keyhole"
+    ]
+   },
+   {
+    "name": "Key fob",
+    "tier": "gelo"
+   },
+   {
+    "name": "Push start button",
+    "tier": "gelo"
+   },
+   {
+    "name": "Infotainment",
+    "tier": "gelo",
+    "aliases": [
+     "touchscreen"
+    ]
+   },
+   {
+    "name": "Backup camera",
+    "tier": "gelo"
+   },
+   {
+    "name": "Parking sensors",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blind spot monitor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lane assist",
+    "tier": "gelo"
+   },
+   {
+    "name": "Headliner",
+    "tier": "gelo"
+   },
+   {
+    "name": "Floor mats",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trunk lid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tailgate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Running boards",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roof rack",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tow hitch",
+    "tier": "gelo",
+    "aliases": [
+     "trailer hitch"
+    ]
+   },
+   {
+    "name": "Mud flaps",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wheel wells",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quarter panel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rocker panel",
+    "tier": "gelo"
+   },
+   {
+    "name": "A-pillar",
+    "tier": "gelo",
+    "aliases": [
+     "B-pillar",
+     "C-pillar"
+    ]
+   },
+   {
+    "name": "Chassis",
+    "tier": "gelo",
+    "aliases": [
+     "frame"
+    ]
+   },
+   {
+    "name": "Unibody",
+    "tier": "gelo"
+   },
+   {
+    "name": "Firewall",
+    "tier": "gelo"
+   },
+   {
+    "name": "Subframe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skid plate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Undercarriage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gas cap",
+    "tier": "gelo",
+    "aliases": [
+     "fuel cap"
+    ]
+   },
+   {
+    "name": "Fuel filler door",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horn button",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rearview camera",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heated seats",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sun visor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vanity mirror",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dome light",
+    "tier": "gelo"
+   },
+   {
+    "name": "Child lock",
+    "tier": "gelo"
+   },
+   {
+    "name": "Door handle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Window crank",
+    "tier": "gelo"
+   },
+   {
+    "name": "Power windows",
+    "tier": "gelo"
+   },
+   {
+    "name": "Defroster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Third brake light",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fog lights",
+    "tier": "gelo"
+   },
+   {
+    "name": "Daytime running lights",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spoiler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Diffuser",
+    "tier": "gelo"
+   },
+   {
+    "name": "Splitter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Side skirts",
+    "tier": "gelo"
+   },
+   {
+    "name": "Badge",
+    "tier": "gelo",
+    "aliases": [
+     "emblem"
+    ]
+   },
+   {
+    "name": "Hood ornament",
+    "tier": "gelo"
+   },
+   {
+    "name": "Exhaust tips",
+    "tier": "gelo"
+   },
+   {
+    "name": "Black optics",
+    "tier": "gelo",
+    "aliases": [
+     "black optics package"
+    ]
+   },
+   {
+    "name": "Wheel nuts",
+    "tier": "gelo",
+    "aliases": [
+     "lug nuts"
+    ]
+   },
+   {
+    "name": "Jack",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tire iron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Valve stem",
+    "tier": "gelo"
+   },
+   {
+    "name": "TPMS sensor",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Road",
+   "Driver",
+   "Passenger",
+   "Gas station"
+  ]
+ },
+ {
+  "id": "trans-aircraft",
+  "text": "Name an aircraft model or maker (like the Boeing 747)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Boeing",
+    "tier": "alex"
+   },
+   {
+    "name": "Airbus",
+    "tier": "alex"
+   },
+   {
+    "name": "Boeing 747",
+    "tier": "meelad",
+    "aliases": [
+     "747",
+     "Jumbo Jet"
+    ]
+   },
+   {
+    "name": "Concorde",
+    "tier": "meelad"
+   },
+   {
+    "name": "Air Force One",
+    "tier": "meelad"
+   },
+   {
+    "name": "Spitfire",
+    "tier": "niall"
+   },
+   {
+    "name": "Wright Flyer",
+    "tier": "niall",
+    "aliases": [
+     "Wright brothers plane"
+    ]
+   },
+   {
+    "name": "Cessna",
+    "tier": "niall"
+   },
+   {
+    "name": "Bombardier",
+    "tier": "niall"
+   },
+   {
+    "name": "Lockheed",
+    "tier": "niall",
+    "aliases": [
+     "Lockheed Martin"
+    ]
+   },
+   {
+    "name": "F-16",
+    "tier": "niall"
+   },
+   {
+    "name": "Blackbird",
+    "tier": "niall",
+    "aliases": [
+     "SR-71"
+    ]
+   },
+   {
+    "name": "Stealth bomber",
+    "tier": "niall",
+    "aliases": [
+     "B-2"
+    ]
+   },
+   {
+    "name": "Boeing 737",
+    "tier": "ryan",
+    "aliases": [
+     "737"
+    ]
+   },
+   {
+    "name": "Airbus A380",
+    "tier": "ryan",
+    "aliases": [
+     "A380"
+    ]
+   },
+   {
+    "name": "Boeing 787",
+    "tier": "ryan",
+    "aliases": [
+     "787",
+     "Dreamliner"
+    ]
+   },
+   {
+    "name": "Airbus A320",
+    "tier": "ryan",
+    "aliases": [
+     "A320"
+    ]
+   },
+   {
+    "name": "De Havilland Canada",
+    "tier": "ryan",
+    "aliases": [
+     "de Havilland"
+    ]
+   },
+   {
+    "name": "Dash 8",
+    "tier": "ryan",
+    "aliases": [
+     "Q400"
+    ]
+   },
+   {
+    "name": "Avro Arrow",
+    "tier": "ryan",
+    "aliases": [
+     "Arrow"
+    ]
+   },
+   {
+    "name": "Spirit of St. Louis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Enola Gay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hindenburg",
+    "tier": "ryan"
+   },
+   {
+    "name": "P-51 Mustang",
+    "tier": "ryan",
+    "aliases": [
+     "Mustang"
+    ]
+   },
+   {
+    "name": "F-22 Raptor",
+    "tier": "ryan",
+    "aliases": [
+     "F-22"
+    ]
+   },
+   {
+    "name": "F-35",
+    "tier": "ryan"
+   },
+   {
+    "name": "F-14 Tomcat",
+    "tier": "ryan",
+    "aliases": [
+     "Tomcat"
+    ]
+   },
+   {
+    "name": "Apache",
+    "tier": "ryan"
+   },
+   {
+    "name": "Black Hawk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chinook",
+    "tier": "ryan"
+   },
+   {
+    "name": "Osprey",
+    "tier": "ryan",
+    "aliases": [
+     "V-22"
+    ]
+   },
+   {
+    "name": "Harrier",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hercules",
+    "tier": "ryan",
+    "aliases": [
+     "C-130"
+    ]
+   },
+   {
+    "name": "Embraer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gulfstream",
+    "tier": "ryan"
+   },
+   {
+    "name": "Learjet",
+    "tier": "ryan"
+   },
+   {
+    "name": "Piper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beechcraft",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sikorsky",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bell",
+    "tier": "ryan"
+   },
+   {
+    "name": "Northrop Grumman",
+    "tier": "ryan",
+    "aliases": [
+     "Northrop"
+    ]
+   },
+   {
+    "name": "McDonnell Douglas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Messerschmitt",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mitsubishi Zero",
+    "tier": "ryan",
+    "aliases": [
+     "Zero"
+    ]
+   },
+   {
+    "name": "Sopwith Camel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Red Baron's Fokker",
+    "tier": "ryan",
+    "aliases": [
+     "Fokker"
+    ]
+   },
+   {
+    "name": "Spruce Goose",
+    "tier": "triston"
+   },
+   {
+    "name": "Douglas DC-3",
+    "tier": "gelo",
+    "aliases": [
+     "DC-3"
+    ]
+   },
+   {
+    "name": "DC-10",
+    "tier": "gelo"
+   },
+   {
+    "name": "MD-80",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boeing 707",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boeing 727",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boeing 757",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boeing 767",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boeing 777",
+    "tier": "gelo",
+    "aliases": [
+     "777"
+    ]
+   },
+   {
+    "name": "Airbus A300",
+    "tier": "gelo"
+   },
+   {
+    "name": "Airbus A330",
+    "tier": "gelo"
+   },
+   {
+    "name": "Airbus A350",
+    "tier": "gelo"
+   },
+   {
+    "name": "Airbus A220",
+    "tier": "gelo",
+    "aliases": [
+     "CSeries"
+    ]
+   },
+   {
+    "name": "CRJ",
+    "tier": "gelo",
+    "aliases": [
+     "Canadair Regional Jet"
+    ]
+   },
+   {
+    "name": "Challenger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Global Express",
+    "tier": "gelo",
+    "aliases": [
+     "Global 7500"
+    ]
+   },
+   {
+    "name": "Beaver",
+    "tier": "gelo",
+    "aliases": [
+     "DHC-2 Beaver"
+    ]
+   },
+   {
+    "name": "Otter",
+    "tier": "gelo",
+    "aliases": [
+     "Twin Otter"
+    ]
+   },
+   {
+    "name": "Buffalo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canso",
+    "tier": "gelo"
+   },
+   {
+    "name": "Canadair CL-415",
+    "tier": "gelo",
+    "aliases": [
+     "water bomber",
+     "Superscooper"
+    ]
+   },
+   {
+    "name": "Lancaster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Halifax",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hurricane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mosquito",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wellington",
+    "tier": "gelo"
+   },
+   {
+    "name": "B-17",
+    "tier": "gelo",
+    "aliases": [
+     "Flying Fortress"
+    ]
+   },
+   {
+    "name": "B-24 Liberator",
+    "tier": "gelo"
+   },
+   {
+    "name": "B-29 Superfortress",
+    "tier": "gelo",
+    "aliases": [
+     "B-29"
+    ]
+   },
+   {
+    "name": "B-52",
+    "tier": "gelo",
+    "aliases": [
+     "Stratofortress"
+    ]
+   },
+   {
+    "name": "B-1 Lancer",
+    "tier": "gelo"
+   },
+   {
+    "name": "F-4 Phantom",
+    "tier": "gelo"
+   },
+   {
+    "name": "F-15 Eagle",
+    "tier": "gelo"
+   },
+   {
+    "name": "F/A-18 Hornet",
+    "tier": "gelo",
+    "aliases": [
+     "F-18"
+    ]
+   },
+   {
+    "name": "CF-18",
+    "tier": "gelo"
+   },
+   {
+    "name": "CF-100 Canuck",
+    "tier": "gelo"
+   },
+   {
+    "name": "A-10 Warthog",
+    "tier": "gelo",
+    "aliases": [
+     "Warthog"
+    ]
+   },
+   {
+    "name": "U-2",
+    "tier": "gelo"
+   },
+   {
+    "name": "MiG-15",
+    "tier": "gelo"
+   },
+   {
+    "name": "MiG-21",
+    "tier": "gelo"
+   },
+   {
+    "name": "MiG-29",
+    "tier": "gelo"
+   },
+   {
+    "name": "Su-27",
+    "tier": "gelo"
+   },
+   {
+    "name": "Su-57",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eurofighter Typhoon",
+    "tier": "gelo",
+    "aliases": [
+     "Typhoon"
+    ]
+   },
+   {
+    "name": "Rafale",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gripen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tornado",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mirage",
+    "tier": "gelo"
+   },
+   {
+    "name": "J-20",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tu-144",
+    "tier": "gelo"
+   },
+   {
+    "name": "An-225",
+    "tier": "gelo",
+    "aliases": [
+     "Mriya"
+    ]
+   },
+   {
+    "name": "An-124",
+    "tier": "gelo"
+   },
+   {
+    "name": "Il-76",
+    "tier": "gelo"
+   },
+   {
+    "name": "Super Guppy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beluga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dreamlifter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Solar Impulse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Voyager",
+    "tier": "gelo"
+   },
+   {
+    "name": "SpaceShipOne",
+    "tier": "gelo"
+   },
+   {
+    "name": "X-15",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bell X-1",
+    "tier": "gelo"
+   },
+   {
+    "name": "Glamorous Glennis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Memphis Belle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bockscar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Graf Zeppelin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goodyear Blimp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Piper Cub",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cessna 172",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cirrus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Diamond",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pilatus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Daher",
+    "tier": "gelo"
+   },
+   {
+    "name": "Textron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Honda Jet",
+    "tier": "gelo",
+    "aliases": [
+     "HondaJet"
+    ]
+   },
+   {
+    "name": "Comac",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tupolev",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ilyushin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Antonov",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sukhoi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mikoyan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dassault",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leonardo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Viking Air",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Bird",
+   "Superman",
+   "Rocket"
+  ]
+ },
+ {
+  "id": "trans-car-feature",
+  "text": "Name a feature a modern car can have (like cruise control)",
+  "answers": [
+   {
+    "name": "Cruise control",
+    "tier": "alex"
+   },
+   {
+    "name": "Heated seats",
+    "tier": "alex"
+   },
+   {
+    "name": "Backup camera",
+    "tier": "alex",
+    "aliases": [
+     "Rearview camera",
+     "Reverse camera"
+    ]
+   },
+   {
+    "name": "Sunroof",
+    "tier": "alex"
+   },
+   {
+    "name": "Bluetooth",
+    "tier": "alex"
+   },
+   {
+    "name": "Adaptive cruise control",
+    "tier": "meelad"
+   },
+   {
+    "name": "Heated steering wheel",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cooled seats",
+    "tier": "meelad",
+    "aliases": [
+     "Ventilated seats"
+    ]
+   },
+   {
+    "name": "Moonroof",
+    "tier": "meelad"
+   },
+   {
+    "name": "Panoramic roof",
+    "tier": "meelad",
+    "aliases": [
+     "Panoramic sunroof"
+    ]
+   },
+   {
+    "name": "Parking sensors",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lane assist",
+    "tier": "meelad",
+    "aliases": [
+     "Lane keep assist",
+     "Lane keeping assist"
+    ]
+   },
+   {
+    "name": "Blind spot monitoring",
+    "tier": "meelad",
+    "aliases": [
+     "Blind spot monitor"
+    ]
+   },
+   {
+    "name": "Automatic emergency braking",
+    "tier": "meelad",
+    "aliases": [
+     "Emergency braking"
+    ]
+   },
+   {
+    "name": "Push-button start",
+    "tier": "meelad",
+    "aliases": [
+     "Push button start",
+     "Keyless start"
+    ]
+   },
+   {
+    "name": "Remote start",
+    "tier": "meelad"
+   },
+   {
+    "name": "Keyless entry",
+    "tier": "meelad"
+   },
+   {
+    "name": "Apple CarPlay",
+    "tier": "meelad",
+    "aliases": [
+     "CarPlay"
+    ]
+   },
+   {
+    "name": "Android Auto",
+    "tier": "meelad"
+   },
+   {
+    "name": "Navigation",
+    "tier": "meelad",
+    "aliases": [
+     "GPS",
+     "Built-in navigation"
+    ]
+   },
+   {
+    "name": "Heads-up display",
+    "tier": "meelad",
+    "aliases": [
+     "HUD"
+    ]
+   },
+   {
+    "name": "360 camera",
+    "tier": "niall",
+    "aliases": [
+     "Surround view camera"
+    ]
+   },
+   {
+    "name": "Power windows",
+    "tier": "niall"
+   },
+   {
+    "name": "Power locks",
+    "tier": "niall"
+   },
+   {
+    "name": "Power mirrors",
+    "tier": "niall"
+   },
+   {
+    "name": "Power seats",
+    "tier": "niall"
+   },
+   {
+    "name": "Memory seats",
+    "tier": "niall"
+   },
+   {
+    "name": "Automatic headlights",
+    "tier": "niall",
+    "aliases": [
+     "Auto headlights"
+    ]
+   },
+   {
+    "name": "LED headlights",
+    "tier": "niall"
+   },
+   {
+    "name": "Fog lights",
+    "tier": "niall"
+   },
+   {
+    "name": "Rain-sensing wipers",
+    "tier": "niall",
+    "aliases": [
+     "Automatic wipers"
+    ]
+   },
+   {
+    "name": "Auto-dimming mirror",
+    "tier": "niall"
+   },
+   {
+    "name": "Wireless charging",
+    "tier": "niall"
+   },
+   {
+    "name": "USB ports",
+    "tier": "niall"
+   },
+   {
+    "name": "Wi-Fi hotspot",
+    "tier": "niall",
+    "aliases": [
+     "WiFi hotspot"
+    ]
+   },
+   {
+    "name": "Satellite radio",
+    "tier": "niall",
+    "aliases": [
+     "SiriusXM"
+    ]
+   },
+   {
+    "name": "Premium sound system",
+    "tier": "niall",
+    "aliases": [
+     "Premium audio"
+    ]
+   },
+   {
+    "name": "All-wheel drive",
+    "tier": "niall",
+    "aliases": [
+     "AWD"
+    ]
+   },
+   {
+    "name": "Four-wheel drive",
+    "tier": "niall",
+    "aliases": [
+     "4WD"
+    ]
+   },
+   {
+    "name": "Start-stop",
+    "tier": "niall",
+    "aliases": [
+     "Auto start-stop"
+    ]
+   },
+   {
+    "name": "Self-parking",
+    "tier": "niall",
+    "aliases": [
+     "Park assist"
+    ]
+   },
+   {
+    "name": "Autopilot",
+    "tier": "niall",
+    "aliases": [
+     "Self-driving",
+     "Full self-driving"
+    ]
+   },
+   {
+    "name": "Dual-zone climate control",
+    "tier": "niall",
+    "aliases": [
+     "Climate control"
+    ]
+   },
+   {
+    "name": "Air conditioning",
+    "tier": "niall",
+    "aliases": [
+     "AC"
+    ]
+   },
+   {
+    "name": "Heated mirrors",
+    "tier": "ryan"
+   },
+   {
+    "name": "Power liftgate",
+    "tier": "ryan",
+    "aliases": [
+     "Power tailgate"
+    ]
+   },
+   {
+    "name": "Hands-free liftgate",
+    "tier": "ryan"
+   },
+   {
+    "name": "Third-row seating",
+    "tier": "ryan",
+    "aliases": [
+     "Third row"
+    ]
+   },
+   {
+    "name": "Tinted windows",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alloy wheels",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ambient lighting",
+    "tier": "ryan"
+   },
+   {
+    "name": "Traction control",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stability control",
+    "tier": "ryan"
+   },
+   {
+    "name": "ABS",
+    "tier": "ryan",
+    "aliases": [
+     "Anti-lock brakes"
+    ]
+   },
+   {
+    "name": "Airbags",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tire pressure monitoring",
+    "tier": "ryan",
+    "aliases": [
+     "TPMS"
+    ]
+   },
+   {
+    "name": "Hill start assist",
+    "tier": "ryan"
+   },
+   {
+    "name": "Paddle shifters",
+    "tier": "ryan"
+   },
+   {
+    "name": "Drive modes",
+    "tier": "ryan",
+    "aliases": [
+     "Sport mode"
+    ]
+   },
+   {
+    "name": "Trailer hitch",
+    "tier": "ryan",
+    "aliases": [
+     "Tow hitch"
+    ]
+   },
+   {
+    "name": "Roof rails",
+    "tier": "ryan",
+    "aliases": [
+     "Roof rack"
+    ]
+   },
+   {
+    "name": "Heated rear seats",
+    "tier": "ryan"
+   },
+   {
+    "name": "Massaging seats",
+    "tier": "ryan"
+   },
+   {
+    "name": "Night vision",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rear entertainment system",
+    "tier": "ryan"
+   },
+   {
+    "name": "Digital key",
+    "tier": "ryan",
+    "aliases": [
+     "Phone as key"
+    ]
+   }
+  ],
+  "when": "current",
+  "reject": [
+   "Wheels",
+   "Engine",
+   "Steering wheel",
+   "Doors"
+  ]
+ }
+]

@@ -1,0 +1,3301 @@
+[
+ {
+  "id": "film-pixar-disney",
+  "text": "Name a Disney or Pixar animated movie",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Toy Story",
+    "tier": "alex"
+   },
+   {
+    "name": "Frozen",
+    "tier": "alex"
+   },
+   {
+    "name": "The Lion King",
+    "tier": "alex",
+    "aliases": [
+     "Lion King"
+    ]
+   },
+   {
+    "name": "Finding Nemo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cars",
+    "tier": "meelad"
+   },
+   {
+    "name": "Up",
+    "tier": "meelad"
+   },
+   {
+    "name": "Moana",
+    "tier": "meelad"
+   },
+   {
+    "name": "Aladdin",
+    "tier": "niall"
+   },
+   {
+    "name": "Coco",
+    "tier": "niall"
+   },
+   {
+    "name": "Inside Out",
+    "tier": "niall"
+   },
+   {
+    "name": "Monsters Inc",
+    "tier": "niall",
+    "aliases": [
+     "Monsters, Inc."
+    ]
+   },
+   {
+    "name": "The Incredibles",
+    "tier": "niall",
+    "aliases": [
+     "Incredibles"
+    ]
+   },
+   {
+    "name": "Encanto",
+    "tier": "niall"
+   },
+   {
+    "name": "Zootopia",
+    "tier": "niall"
+   },
+   {
+    "name": "Beauty and the Beast",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Little Mermaid",
+    "tier": "ryan",
+    "aliases": [
+     "Little Mermaid"
+    ]
+   },
+   {
+    "name": "Cinderella",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snow White",
+    "tier": "ryan",
+    "aliases": [
+     "Snow White and the Seven Dwarfs"
+    ]
+   },
+   {
+    "name": "Ratatouille",
+    "tier": "ryan"
+   },
+   {
+    "name": "WALL-E",
+    "tier": "ryan",
+    "aliases": [
+     "Wall E"
+    ]
+   },
+   {
+    "name": "Tangled",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mulan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brave",
+    "tier": "ryan"
+   },
+   {
+    "name": "Big Hero 6",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bambi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pinocchio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dumbo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peter Pan",
+    "tier": "ryan"
+   },
+   {
+    "name": "A Bug's Life",
+    "tier": "ryan",
+    "aliases": [
+     "Bugs Life"
+    ]
+   },
+   {
+    "name": "Lilo and Stitch",
+    "tier": "ryan",
+    "aliases": [
+     "Lilo & Stitch"
+    ]
+   },
+   {
+    "name": "Hercules",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pocahontas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wreck-It Ralph",
+    "tier": "ryan",
+    "aliases": [
+     "Wreck It Ralph"
+    ]
+   },
+   {
+    "name": "Fantasia",
+    "tier": "triston"
+   },
+   {
+    "name": "Sleeping Beauty",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lady and the Tramp",
+    "tier": "gelo"
+   },
+   {
+    "name": "101 Dalmatians",
+    "tier": "gelo",
+    "aliases": [
+     "One Hundred and One Dalmatians"
+    ]
+   },
+   {
+    "name": "The Jungle Book",
+    "tier": "gelo",
+    "aliases": [
+     "Jungle Book"
+    ]
+   },
+   {
+    "name": "The Aristocats",
+    "tier": "gelo",
+    "aliases": [
+     "Aristocats"
+    ]
+   },
+   {
+    "name": "Robin Hood",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Rescuers",
+    "tier": "gelo",
+    "aliases": [
+     "Rescuers"
+    ]
+   },
+   {
+    "name": "The Fox and the Hound",
+    "tier": "gelo",
+    "aliases": [
+     "Fox and the Hound"
+    ]
+   },
+   {
+    "name": "The Black Cauldron",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Great Mouse Detective",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oliver and Company",
+    "tier": "gelo",
+    "aliases": [
+     "Oliver & Company"
+    ]
+   },
+   {
+    "name": "The Hunchback of Notre Dame",
+    "tier": "gelo",
+    "aliases": [
+     "Hunchback"
+    ]
+   },
+   {
+    "name": "Tarzan",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Emperor's New Groove",
+    "tier": "gelo",
+    "aliases": [
+     "Emperors New Groove"
+    ]
+   },
+   {
+    "name": "Atlantis",
+    "tier": "gelo",
+    "aliases": [
+     "Atlantis The Lost Empire"
+    ]
+   },
+   {
+    "name": "Treasure Planet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brother Bear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Home on the Range",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chicken Little",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meet the Robinsons",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bolt",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Princess and the Frog",
+    "tier": "gelo",
+    "aliases": [
+     "Princess and the Frog"
+    ]
+   },
+   {
+    "name": "Raya and the Last Dragon",
+    "tier": "gelo",
+    "aliases": [
+     "Raya"
+    ]
+   },
+   {
+    "name": "Wish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Strange World",
+    "tier": "gelo"
+   },
+   {
+    "name": "Finding Dory",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cars 2",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cars 3",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monsters University",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Good Dinosaur",
+    "tier": "gelo",
+    "aliases": [
+     "Good Dinosaur"
+    ]
+   },
+   {
+    "name": "Onward",
+    "tier": "gelo"
+   },
+   {
+    "name": "Soul",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Turning Red",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lightyear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elemental",
+    "tier": "gelo"
+   },
+   {
+    "name": "Inside Out 2",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toy Story 2",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toy Story 3",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toy Story 4",
+    "tier": "gelo"
+   },
+   {
+    "name": "Incredibles 2",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frozen 2",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moana 2",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zootopia 2",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fantasia 2000",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Sword in the Stone",
+    "tier": "gelo",
+    "aliases": [
+     "Sword in the Stone"
+    ]
+   },
+   {
+    "name": "Alice in Wonderland",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Nightmare Before Christmas",
+    "tier": "gelo",
+    "aliases": [
+     "Nightmare Before Christmas"
+    ]
+   }
+  ],
+  "generic": [
+   "the"
+  ],
+  "reject": [
+   "Shrek",
+   "Despicable Me",
+   "Minions",
+   "Kung Fu Panda",
+   "Madagascar",
+   "Ice Age"
+  ]
+ },
+ {
+  "id": "film-superhero",
+  "text": "Name a superhero",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Spider-Man",
+    "tier": "alex",
+    "aliases": [
+     "Spiderman",
+     "Spider Man"
+    ]
+   },
+   {
+    "name": "Batman",
+    "tier": "alex"
+   },
+   {
+    "name": "Superman",
+    "tier": "alex"
+   },
+   {
+    "name": "Iron Man",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wonder Woman",
+    "tier": "meelad"
+   },
+   {
+    "name": "Captain America",
+    "tier": "meelad",
+    "aliases": [
+     "Cap"
+    ]
+   },
+   {
+    "name": "Hulk",
+    "tier": "niall",
+    "aliases": [
+     "The Hulk",
+     "Incredible Hulk"
+    ]
+   },
+   {
+    "name": "Thor",
+    "tier": "niall"
+   },
+   {
+    "name": "Black Panther",
+    "tier": "niall"
+   },
+   {
+    "name": "Wolverine",
+    "tier": "niall"
+   },
+   {
+    "name": "The Flash",
+    "tier": "niall",
+    "aliases": [
+     "Flash"
+    ]
+   },
+   {
+    "name": "Black Widow",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aquaman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Green Lantern",
+    "tier": "ryan"
+   },
+   {
+    "name": "Deadpool",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doctor Strange",
+    "tier": "ryan",
+    "aliases": [
+     "Dr Strange"
+    ]
+   },
+   {
+    "name": "Captain Marvel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ant-Man",
+    "tier": "ryan",
+    "aliases": [
+     "Ant Man"
+    ]
+   },
+   {
+    "name": "Hawkeye",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scarlet Witch",
+    "tier": "ryan",
+    "aliases": [
+     "Wanda"
+    ]
+   },
+   {
+    "name": "Groot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Star-Lord",
+    "tier": "ryan",
+    "aliases": [
+     "Star Lord"
+    ]
+   },
+   {
+    "name": "Robin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cyclops",
+    "tier": "ryan"
+   },
+   {
+    "name": "Storm",
+    "tier": "ryan"
+   },
+   {
+    "name": "Daredevil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Green Arrow",
+    "tier": "ryan"
+   },
+   {
+    "name": "Squirrel Girl",
+    "tier": "triston"
+   },
+   {
+    "name": "Vision",
+    "tier": "gelo"
+   },
+   {
+    "name": "Falcon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Winter Soldier",
+    "tier": "gelo",
+    "aliases": [
+     "Bucky"
+    ]
+   },
+   {
+    "name": "War Machine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shang-Chi",
+    "tier": "gelo",
+    "aliases": [
+     "Shang Chi"
+    ]
+   },
+   {
+    "name": "Moon Knight",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ms. Marvel",
+    "tier": "gelo",
+    "aliases": [
+     "Ms Marvel",
+     "Kamala Khan"
+    ]
+   },
+   {
+    "name": "She-Hulk",
+    "tier": "gelo",
+    "aliases": [
+     "She Hulk"
+    ]
+   },
+   {
+    "name": "Silver Surfer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mister Fantastic",
+    "tier": "gelo",
+    "aliases": [
+     "Mr Fantastic",
+     "Reed Richards"
+    ]
+   },
+   {
+    "name": "Invisible Woman",
+    "tier": "gelo",
+    "aliases": [
+     "Sue Storm"
+    ]
+   },
+   {
+    "name": "Human Torch",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Thing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nightcrawler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rogue",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jean Grey",
+    "tier": "gelo",
+    "aliases": [
+     "Phoenix"
+    ]
+   },
+   {
+    "name": "Beast",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gambit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Colossus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iceman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Professor X",
+    "tier": "gelo",
+    "aliases": [
+     "Charles Xavier"
+    ]
+   },
+   {
+    "name": "Cable",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blade",
+    "tier": "gelo"
+   },
+   {
+    "name": "Punisher",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghost Rider",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luke Cage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jessica Jones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iron Fist",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nova",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hercules",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gamora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rocket",
+    "tier": "gelo",
+    "aliases": [
+     "Rocket Raccoon"
+    ]
+   },
+   {
+    "name": "Drax",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mantis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nebula",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hawkgirl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Martian Manhunter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cyborg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shazam",
+    "tier": "gelo",
+    "aliases": [
+     "Captain Marvel DC"
+    ]
+   },
+   {
+    "name": "Supergirl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Batgirl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nightwing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Catwoman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zatanna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Swamp Thing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blue Beetle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Booster Gold",
+    "tier": "gelo"
+   },
+   {
+    "name": "Static",
+    "tier": "gelo",
+    "aliases": [
+     "Static Shock"
+    ]
+   },
+   {
+    "name": "Spawn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hellboy",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Tick",
+    "tier": "gelo"
+   },
+   {
+    "name": "Invincible",
+    "tier": "gelo"
+   },
+   {
+    "name": "Omni-Man",
+    "tier": "gelo",
+    "aliases": [
+     "Omni Man"
+    ]
+   },
+   {
+    "name": "Homelander",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atom Eve",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Incredible",
+    "tier": "gelo",
+    "aliases": [
+     "Mister Incredible"
+    ]
+   },
+   {
+    "name": "Elastigirl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frozone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Underdog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mighty Mouse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miles Morales",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spider-Gwen",
+    "tier": "gelo",
+    "aliases": [
+     "Gwen Stacy",
+     "Spider-Woman",
+     "Spider Woman"
+    ]
+   }
+  ],
+  "reject": [
+   "Superhero",
+   "Hero",
+   "Villain",
+   "Joker",
+   "Thanos",
+   "Darth Vader"
+  ]
+ },
+ {
+  "id": "film-tv-sitcom",
+  "text": "Name a sitcom (like Friends)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Friends",
+    "tier": "alex"
+   },
+   {
+    "name": "The Office",
+    "tier": "alex",
+    "aliases": [
+     "Office"
+    ]
+   },
+   {
+    "name": "Seinfeld",
+    "tier": "meelad"
+   },
+   {
+    "name": "The Big Bang Theory",
+    "tier": "meelad",
+    "aliases": [
+     "Big Bang Theory"
+    ]
+   },
+   {
+    "name": "How I Met Your Mother",
+    "tier": "meelad",
+    "aliases": [
+     "HIMYM"
+    ]
+   },
+   {
+    "name": "Brooklyn Nine-Nine",
+    "tier": "niall",
+    "aliases": [
+     "Brooklyn 99",
+     "B99"
+    ]
+   },
+   {
+    "name": "Parks and Recreation",
+    "tier": "niall",
+    "aliases": [
+     "Parks and Rec"
+    ]
+   },
+   {
+    "name": "Modern Family",
+    "tier": "niall"
+   },
+   {
+    "name": "The Simpsons",
+    "tier": "niall",
+    "aliases": [
+     "Simpsons"
+    ]
+   },
+   {
+    "name": "Schitt's Creek",
+    "tier": "niall",
+    "aliases": [
+     "Schitts Creek"
+    ]
+   },
+   {
+    "name": "Family Guy",
+    "tier": "niall"
+   },
+   {
+    "name": "Two and a Half Men",
+    "tier": "ryan"
+   },
+   {
+    "name": "New Girl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arrested Development",
+    "tier": "ryan"
+   },
+   {
+    "name": "It's Always Sunny in Philadelphia",
+    "tier": "ryan",
+    "aliases": [
+     "Always Sunny"
+    ]
+   },
+   {
+    "name": "Community",
+    "tier": "ryan"
+   },
+   {
+    "name": "Curb Your Enthusiasm",
+    "tier": "ryan",
+    "aliases": [
+     "Curb"
+    ]
+   },
+   {
+    "name": "That '70s Show",
+    "tier": "ryan",
+    "aliases": [
+     "That 70s Show"
+    ]
+   },
+   {
+    "name": "Fresh Prince of Bel-Air",
+    "tier": "ryan",
+    "aliases": [
+     "Fresh Prince"
+    ]
+   },
+   {
+    "name": "Full House",
+    "tier": "ryan"
+   },
+   {
+    "name": "Abbott Elementary",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ted Lasso",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kim's Convenience",
+    "tier": "ryan",
+    "aliases": [
+     "Kims Convenience"
+    ]
+   },
+   {
+    "name": "Letterkenny",
+    "tier": "ryan"
+   },
+   {
+    "name": "Superstore",
+    "tier": "ryan"
+   },
+   {
+    "name": "30 Rock",
+    "tier": "ryan"
+   },
+   {
+    "name": "Corner Gas",
+    "tier": "triston"
+   },
+   {
+    "name": "Cheers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frasier",
+    "tier": "gelo"
+   },
+   {
+    "name": "M*A*S*H",
+    "tier": "gelo",
+    "aliases": [
+     "MASH"
+    ]
+   },
+   {
+    "name": "I Love Lucy",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Honeymooners",
+    "tier": "gelo",
+    "aliases": [
+     "Honeymooners"
+    ]
+   },
+   {
+    "name": "Happy Days",
+    "tier": "gelo"
+   },
+   {
+    "name": "Laverne and Shirley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taxi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Three's Company",
+    "tier": "gelo",
+    "aliases": [
+     "Threes Company"
+    ]
+   },
+   {
+    "name": "The Jeffersons",
+    "tier": "gelo"
+   },
+   {
+    "name": "All in the Family",
+    "tier": "gelo"
+   },
+   {
+    "name": "Golden Girls",
+    "tier": "gelo",
+    "aliases": [
+     "The Golden Girls"
+    ]
+   },
+   {
+    "name": "Family Ties",
+    "tier": "gelo"
+   },
+   {
+    "name": "Growing Pains",
+    "tier": "gelo"
+   },
+   {
+    "name": "Who's the Boss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roseanne",
+    "tier": "gelo"
+   },
+   {
+    "name": "Home Improvement",
+    "tier": "gelo"
+   },
+   {
+    "name": "Everybody Loves Raymond",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malcolm in the Middle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scrubs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Will and Grace",
+    "tier": "gelo",
+    "aliases": [
+     "Will & Grace"
+    ]
+   },
+   {
+    "name": "The King of Queens",
+    "tier": "gelo",
+    "aliases": [
+     "King of Queens"
+    ]
+   },
+   {
+    "name": "King of the Hill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Futurama",
+    "tier": "gelo"
+   },
+   {
+    "name": "South Park",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bob's Burgers",
+    "tier": "gelo",
+    "aliases": [
+     "Bobs Burgers"
+    ]
+   },
+   {
+    "name": "Rick and Morty",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silicon Valley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Veep",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Good Place",
+    "tier": "gelo",
+    "aliases": [
+     "Good Place"
+    ]
+   },
+   {
+    "name": "Black-ish",
+    "tier": "gelo",
+    "aliases": [
+     "Blackish"
+    ]
+   },
+   {
+    "name": "Fresh Off the Boat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Young Sheldon",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Middle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Workaholics",
+    "tier": "gelo"
+   },
+   {
+    "name": "What We Do in the Shadows",
+    "tier": "gelo"
+   },
+   {
+    "name": "Only Murders in the Building",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hacks",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Bear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fleabag",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Bean",
+    "tier": "gelo",
+    "aliases": [
+     "Mr Bean"
+    ]
+   },
+   {
+    "name": "Fawlty Towers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blackadder",
+    "tier": "gelo"
+   },
+   {
+    "name": "The IT Crowd",
+    "tier": "gelo",
+    "aliases": [
+     "IT Crowd"
+    ]
+   },
+   {
+    "name": "Peep Show",
+    "tier": "gelo"
+   },
+   {
+    "name": "Derry Girls",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trailer Park Boys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kenan & Kel",
+    "tier": "gelo",
+    "aliases": [
+     "Kenan and Kel"
+    ]
+   },
+   {
+    "name": "iCarly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Drake and Josh",
+    "tier": "gelo",
+    "aliases": [
+     "Drake & Josh"
+    ]
+   },
+   {
+    "name": "Hannah Montana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wizards of Waverly Place",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saved by the Bell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boy Meets World",
+    "tier": "gelo"
+   },
+   {
+    "name": "Step by Step",
+    "tier": "gelo"
+   },
+   {
+    "name": "Family Matters",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Nanny",
+    "tier": "gelo",
+    "aliases": [
+     "Nanny"
+    ]
+   },
+   {
+    "name": "Married with Children",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Game of Thrones",
+   "Breaking Bad",
+   "Grey's Anatomy",
+   "Survivor"
+  ]
+ },
+ {
+  "id": "film-director",
+  "text": "Name a film director (like Christopher Nolan)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Steven Spielberg",
+    "tier": "alex",
+    "aliases": [
+     "Spielberg"
+    ]
+   },
+   {
+    "name": "Christopher Nolan",
+    "tier": "meelad",
+    "aliases": [
+     "Nolan"
+    ]
+   },
+   {
+    "name": "Quentin Tarantino",
+    "tier": "meelad",
+    "aliases": [
+     "Tarantino"
+    ]
+   },
+   {
+    "name": "Martin Scorsese",
+    "tier": "meelad",
+    "aliases": [
+     "Scorsese"
+    ]
+   },
+   {
+    "name": "James Cameron",
+    "tier": "niall",
+    "aliases": [
+     "Cameron"
+    ]
+   },
+   {
+    "name": "Alfred Hitchcock",
+    "tier": "niall",
+    "aliases": [
+     "Hitchcock"
+    ]
+   },
+   {
+    "name": "George Lucas",
+    "tier": "niall",
+    "aliases": [
+     "Lucas"
+    ]
+   },
+   {
+    "name": "Tim Burton",
+    "tier": "niall",
+    "aliases": [
+     "Burton"
+    ]
+   },
+   {
+    "name": "Stanley Kubrick",
+    "tier": "ryan",
+    "aliases": [
+     "Kubrick"
+    ]
+   },
+   {
+    "name": "Francis Ford Coppola",
+    "tier": "ryan",
+    "aliases": [
+     "Coppola"
+    ]
+   },
+   {
+    "name": "Ridley Scott",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peter Jackson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Denis Villeneuve",
+    "tier": "ryan",
+    "aliases": [
+     "Villeneuve"
+    ]
+   },
+   {
+    "name": "Greta Gerwig",
+    "tier": "ryan",
+    "aliases": [
+     "Gerwig"
+    ]
+   },
+   {
+    "name": "Michael Bay",
+    "tier": "ryan"
+   },
+   {
+    "name": "Guillermo del Toro",
+    "tier": "ryan",
+    "aliases": [
+     "del Toro"
+    ]
+   },
+   {
+    "name": "David Fincher",
+    "tier": "ryan",
+    "aliases": [
+     "Fincher"
+    ]
+   },
+   {
+    "name": "Jordan Peele",
+    "tier": "ryan",
+    "aliases": [
+     "Peele"
+    ]
+   },
+   {
+    "name": "Wes Anderson",
+    "tier": "triston"
+   },
+   {
+    "name": "Akira Kurosawa",
+    "tier": "gelo",
+    "aliases": [
+     "Kurosawa"
+    ]
+   },
+   {
+    "name": "Hayao Miyazaki",
+    "tier": "gelo",
+    "aliases": [
+     "Miyazaki"
+    ]
+   },
+   {
+    "name": "Bong Joon-ho",
+    "tier": "gelo",
+    "aliases": [
+     "Bong Joon Ho"
+    ]
+   },
+   {
+    "name": "Park Chan-wook",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ingmar Bergman",
+    "tier": "gelo",
+    "aliases": [
+     "Bergman"
+    ]
+   },
+   {
+    "name": "Federico Fellini",
+    "tier": "gelo",
+    "aliases": [
+     "Fellini"
+    ]
+   },
+   {
+    "name": "Jean-Luc Godard",
+    "tier": "gelo",
+    "aliases": [
+     "Godard"
+    ]
+   },
+   {
+    "name": "Francois Truffaut",
+    "tier": "gelo",
+    "aliases": [
+     "Truffaut"
+    ]
+   },
+   {
+    "name": "Orson Welles",
+    "tier": "gelo",
+    "aliases": [
+     "Welles"
+    ]
+   },
+   {
+    "name": "Billy Wilder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charlie Chaplin",
+    "tier": "gelo",
+    "aliases": [
+     "Chaplin"
+    ]
+   },
+   {
+    "name": "John Ford",
+    "tier": "gelo"
+   },
+   {
+    "name": "Howard Hawks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sergio Leone",
+    "tier": "gelo",
+    "aliases": [
+     "Leone"
+    ]
+   },
+   {
+    "name": "Clint Eastwood",
+    "tier": "gelo",
+    "aliases": [
+     "Eastwood"
+    ]
+   },
+   {
+    "name": "Robert Zemeckis",
+    "tier": "gelo",
+    "aliases": [
+     "Zemeckis"
+    ]
+   },
+   {
+    "name": "Ron Howard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spike Lee",
+    "tier": "gelo"
+   },
+   {
+    "name": "John Carpenter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wes Craven",
+    "tier": "gelo"
+   },
+   {
+    "name": "David Lynch",
+    "tier": "gelo",
+    "aliases": [
+     "Lynch"
+    ]
+   },
+   {
+    "name": "David Cronenberg",
+    "tier": "gelo",
+    "aliases": [
+     "Cronenberg"
+    ]
+   },
+   {
+    "name": "Sofia Coppola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kathryn Bigelow",
+    "tier": "gelo",
+    "aliases": [
+     "Bigelow"
+    ]
+   },
+   {
+    "name": "Paul Thomas Anderson",
+    "tier": "gelo",
+    "aliases": [
+     "PTA"
+    ]
+   },
+   {
+    "name": "Coen Brothers",
+    "tier": "gelo",
+    "aliases": [
+     "Coen",
+     "Joel Coen",
+     "Ethan Coen"
+    ]
+   },
+   {
+    "name": "Darren Aronofsky",
+    "tier": "gelo",
+    "aliases": [
+     "Aronofsky"
+    ]
+   },
+   {
+    "name": "Damien Chazelle",
+    "tier": "gelo",
+    "aliases": [
+     "Chazelle"
+    ]
+   },
+   {
+    "name": "Ari Aster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Robert Eggers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taika Waititi",
+    "tier": "gelo",
+    "aliases": [
+     "Waititi"
+    ]
+   },
+   {
+    "name": "Sam Raimi",
+    "tier": "gelo",
+    "aliases": [
+     "Raimi"
+    ]
+   },
+   {
+    "name": "Zack Snyder",
+    "tier": "gelo",
+    "aliases": [
+     "Snyder"
+    ]
+   },
+   {
+    "name": "James Gunn",
+    "tier": "gelo",
+    "aliases": [
+     "Gunn"
+    ]
+   },
+   {
+    "name": "Jon Favreau",
+    "tier": "gelo",
+    "aliases": [
+     "Favreau"
+    ]
+   },
+   {
+    "name": "Russo Brothers",
+    "tier": "gelo",
+    "aliases": [
+     "Russo"
+    ]
+   },
+   {
+    "name": "J.J. Abrams",
+    "tier": "gelo",
+    "aliases": [
+     "JJ Abrams",
+     "Abrams"
+    ]
+   },
+   {
+    "name": "Rian Johnson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edgar Wright",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guy Ritchie",
+    "tier": "gelo",
+    "aliases": [
+     "Ritchie"
+    ]
+   },
+   {
+    "name": "Danny Boyle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sam Mendes",
+    "tier": "gelo",
+    "aliases": [
+     "Mendes"
+    ]
+   },
+   {
+    "name": "Ang Lee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alfonso Cuaron",
+    "tier": "gelo",
+    "aliases": [
+     "Cuaron"
+    ]
+   },
+   {
+    "name": "Alejandro Inarritu",
+    "tier": "gelo",
+    "aliases": [
+     "Inarritu"
+    ]
+   },
+   {
+    "name": "Pedro Almodovar",
+    "tier": "gelo",
+    "aliases": [
+     "Almodovar"
+    ]
+   },
+   {
+    "name": "Lars von Trier",
+    "tier": "gelo"
+   },
+   {
+    "name": "Michael Mann",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oliver Stone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mel Brooks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Woody Allen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sidney Lumet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brian De Palma",
+    "tier": "gelo",
+    "aliases": [
+     "De Palma"
+    ]
+   },
+   {
+    "name": "Terry Gilliam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ivan Reitman",
+    "tier": "gelo",
+    "aliases": [
+     "Reitman"
+    ]
+   },
+   {
+    "name": "Jason Reitman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sarah Polley",
+    "tier": "gelo",
+    "aliases": [
+     "Polley"
+    ]
+   },
+   {
+    "name": "Xavier Dolan",
+    "tier": "gelo",
+    "aliases": [
+     "Dolan"
+    ]
+   },
+   {
+    "name": "Chloe Zhao",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barry Jenkins",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ryan Coogler",
+    "tier": "gelo",
+    "aliases": [
+     "Coogler"
+    ]
+   },
+   {
+    "name": "Jordan Vogt-Roberts",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Tom Cruise",
+   "Leonardo DiCaprio",
+   "Brad Pitt",
+   "Director"
+  ],
+  "surnames": true
+ },
+ {
+  "id": "film-movie-villain",
+  "text": "Name a Disney villain (like Ursula)",
+  "answers": [
+   {
+    "name": "Ursula",
+    "tier": "alex"
+   },
+   {
+    "name": "Scar",
+    "tier": "alex"
+   },
+   {
+    "name": "Maleficent",
+    "tier": "alex"
+   },
+   {
+    "name": "Jafar",
+    "tier": "alex"
+   },
+   {
+    "name": "Cruella de Vil",
+    "tier": "alex",
+    "aliases": [
+     "Cruella"
+    ]
+   },
+   {
+    "name": "Captain Hook",
+    "tier": "meelad",
+    "aliases": [
+     "Hook"
+    ]
+   },
+   {
+    "name": "Gaston",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hades",
+    "tier": "meelad"
+   },
+   {
+    "name": "Evil Queen",
+    "tier": "meelad",
+    "aliases": [
+     "Queen Grimhilde"
+    ]
+   },
+   {
+    "name": "Mother Gothel",
+    "tier": "meelad"
+   },
+   {
+    "name": "Shan Yu",
+    "tier": "meelad"
+   },
+   {
+    "name": "Frollo",
+    "tier": "meelad",
+    "aliases": [
+     "Judge Claude Frollo"
+    ]
+   },
+   {
+    "name": "Lady Tremaine",
+    "tier": "meelad",
+    "aliases": [
+     "Wicked Stepmother"
+    ]
+   },
+   {
+    "name": "Queen of Hearts",
+    "tier": "meelad"
+   },
+   {
+    "name": "Shere Khan",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dr. Facilier",
+    "tier": "meelad",
+    "aliases": [
+     "Facilier"
+    ]
+   },
+   {
+    "name": "Hans",
+    "tier": "meelad",
+    "aliases": [
+     "Prince Hans"
+    ]
+   },
+   {
+    "name": "Yzma",
+    "tier": "meelad"
+   },
+   {
+    "name": "Madam Mim",
+    "tier": "meelad"
+   },
+   {
+    "name": "Medusa",
+    "tier": "meelad",
+    "aliases": [
+     "Madame Medusa"
+    ]
+   },
+   {
+    "name": "Ratigan",
+    "tier": "meelad",
+    "aliases": [
+     "Professor Ratigan"
+    ]
+   },
+   {
+    "name": "Sid",
+    "tier": "meelad",
+    "aliases": [
+     "Sid Phillips"
+    ]
+   },
+   {
+    "name": "Syndrome",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lotso",
+    "tier": "meelad"
+   },
+   {
+    "name": "Stinky Pete",
+    "tier": "meelad",
+    "aliases": [
+     "Prospector"
+    ]
+   },
+   {
+    "name": "Randall",
+    "tier": "meelad"
+   },
+   {
+    "name": "Chef Skinner",
+    "tier": "meelad",
+    "aliases": [
+     "Skinner"
+    ]
+   },
+   {
+    "name": "Charles Muntz",
+    "tier": "meelad",
+    "aliases": [
+     "Muntz"
+    ]
+   },
+   {
+    "name": "Te Kā",
+    "tier": "meelad",
+    "aliases": [
+     "Te Ka"
+    ]
+   },
+   {
+    "name": "Tamatoa",
+    "tier": "meelad"
+   },
+   {
+    "name": "King Candy",
+    "tier": "meelad",
+    "aliases": [
+     "Turbo"
+    ]
+   },
+   {
+    "name": "Bellwether",
+    "tier": "meelad",
+    "aliases": [
+     "Dawn Bellwether"
+    ]
+   },
+   {
+    "name": "Magnifico",
+    "tier": "meelad",
+    "aliases": [
+     "King Magnifico"
+    ]
+   },
+   {
+    "name": "Governor Ratcliffe",
+    "tier": "niall",
+    "aliases": [
+     "Ratcliffe"
+    ]
+   },
+   {
+    "name": "Clayton",
+    "tier": "niall"
+   },
+   {
+    "name": "Kaa",
+    "tier": "niall"
+   },
+   {
+    "name": "Edgar",
+    "tier": "niall",
+    "aliases": [
+     "Edgar Balthazar"
+    ]
+   },
+   {
+    "name": "Prince John",
+    "tier": "niall"
+   },
+   {
+    "name": "Sir Hiss",
+    "tier": "niall"
+   },
+   {
+    "name": "Horned King",
+    "tier": "niall"
+   },
+   {
+    "name": "Chernabog",
+    "tier": "niall"
+   },
+   {
+    "name": "Stromboli",
+    "tier": "niall"
+   },
+   {
+    "name": "Monstro",
+    "tier": "niall"
+   },
+   {
+    "name": "Lady Tremaine's daughters",
+    "tier": "niall",
+    "aliases": [
+     "Drizella",
+     "Anastasia"
+    ]
+   },
+   {
+    "name": "Rourke",
+    "tier": "niall",
+    "aliases": [
+     "Commander Rourke"
+    ]
+   },
+   {
+    "name": "Captain Gantu",
+    "tier": "niall",
+    "aliases": [
+     "Gantu"
+    ]
+   },
+   {
+    "name": "Dr. Hämsterviel",
+    "tier": "niall",
+    "aliases": [
+     "Hamsterviel"
+    ]
+   },
+   {
+    "name": "Mr. Waternoose",
+    "tier": "niall",
+    "aliases": [
+     "Waternoose"
+    ]
+   },
+   {
+    "name": "Hopper",
+    "tier": "niall"
+   },
+   {
+    "name": "Chick Hicks",
+    "tier": "niall"
+   },
+   {
+    "name": "Ernesto de la Cruz",
+    "tier": "niall",
+    "aliases": [
+     "Ernesto"
+    ]
+   },
+   {
+    "name": "AUTO",
+    "tier": "niall"
+   },
+   {
+    "name": "Evelyn Deavor",
+    "tier": "niall",
+    "aliases": [
+     "Evelyn"
+    ]
+   },
+   {
+    "name": "Sykes",
+    "tier": "niall"
+   },
+   {
+    "name": "Percival McLeach",
+    "tier": "niall",
+    "aliases": [
+     "McLeach"
+    ]
+   },
+   {
+    "name": "Shenzi",
+    "tier": "niall"
+   },
+   {
+    "name": "Banzai",
+    "tier": "niall"
+   },
+   {
+    "name": "Ed",
+    "tier": "niall"
+   },
+   {
+    "name": "Pete",
+    "tier": "niall",
+    "aliases": [
+     "Big Pete"
+    ]
+   },
+   {
+    "name": "Pain and Panic",
+    "tier": "niall"
+   },
+   {
+    "name": "The Coachman",
+    "tier": "ryan",
+    "aliases": [
+     "Coachman"
+    ]
+   },
+   {
+    "name": "Honest John",
+    "tier": "ryan"
+   },
+   {
+    "name": "Si and Am",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lucifer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mor'du",
+    "tier": "ryan",
+    "aliases": [
+     "Mordu"
+    ]
+   },
+   {
+    "name": "Zurg",
+    "tier": "ryan",
+    "aliases": [
+     "Emperor Zurg"
+    ]
+   },
+   {
+    "name": "Al McWhiggin",
+    "tier": "ryan",
+    "aliases": [
+     "Al"
+    ]
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Darth Vader",
+   "Joker",
+   "Voldemort",
+   "Thanos"
+  ]
+ },
+ {
+  "id": "film-tv-drama",
+  "text": "Name a TV drama series (like Breaking Bad)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Breaking Bad",
+    "tier": "alex"
+   },
+   {
+    "name": "Game of Thrones",
+    "tier": "alex",
+    "aliases": [
+     "GoT"
+    ]
+   },
+   {
+    "name": "Stranger Things",
+    "tier": "meelad"
+   },
+   {
+    "name": "Grey's Anatomy",
+    "tier": "meelad",
+    "aliases": [
+     "Greys Anatomy"
+    ]
+   },
+   {
+    "name": "The Sopranos",
+    "tier": "meelad",
+    "aliases": [
+     "Sopranos"
+    ]
+   },
+   {
+    "name": "The Walking Dead",
+    "tier": "niall",
+    "aliases": [
+     "Walking Dead"
+    ]
+   },
+   {
+    "name": "Squid Game",
+    "tier": "niall"
+   },
+   {
+    "name": "Succession",
+    "tier": "niall"
+   },
+   {
+    "name": "Better Call Saul",
+    "tier": "niall"
+   },
+   {
+    "name": "Suits",
+    "tier": "niall"
+   },
+   {
+    "name": "The Crown",
+    "tier": "niall",
+    "aliases": [
+     "Crown"
+    ]
+   },
+   {
+    "name": "The Last of Us",
+    "tier": "ryan"
+   },
+   {
+    "name": "House of the Dragon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mad Men",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Wire",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lost",
+    "tier": "ryan"
+   },
+   {
+    "name": "Euphoria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yellowstone",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peaky Blinders",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ozark",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Boys",
+    "tier": "ryan"
+   },
+   {
+    "name": "Severance",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wednesday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Downton Abbey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gossip Girl",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Bear",
+    "tier": "ryan"
+   },
+   {
+    "name": "Westworld",
+    "tier": "ryan"
+   },
+   {
+    "name": "True Detective",
+    "tier": "ryan"
+   },
+   {
+    "name": "Black Mirror",
+    "tier": "ryan"
+   },
+   {
+    "name": "House",
+    "tier": "ryan",
+    "aliases": [
+     "House MD"
+    ]
+   },
+   {
+    "name": "Dexter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Prison Break",
+    "tier": "ryan"
+   },
+   {
+    "name": "Supernatural",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vampire Diaries",
+    "tier": "ryan"
+   },
+   {
+    "name": "Riverdale",
+    "tier": "ryan"
+   },
+   {
+    "name": "Outer Banks",
+    "tier": "ryan"
+   },
+   {
+    "name": "This Is Us",
+    "tier": "ryan"
+   },
+   {
+    "name": "Heartland",
+    "tier": "triston"
+   },
+   {
+    "name": "The West Wing",
+    "tier": "gelo",
+    "aliases": [
+     "West Wing"
+    ]
+   },
+   {
+    "name": "ER",
+    "tier": "gelo"
+   },
+   {
+    "name": "Law and Order",
+    "tier": "gelo",
+    "aliases": [
+     "Law & Order"
+    ]
+   },
+   {
+    "name": "CSI",
+    "tier": "gelo"
+   },
+   {
+    "name": "NCIS",
+    "tier": "gelo"
+   },
+   {
+    "name": "Criminal Minds",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Castle",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Mentalist",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lie to Me",
+    "tier": "gelo"
+   },
+   {
+    "name": "24",
+    "tier": "gelo"
+   },
+   {
+    "name": "Homeland",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boardwalk Empire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deadwood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Six Feet Under",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oz",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Shield",
+    "tier": "gelo"
+   },
+   {
+    "name": "Battlestar Galactica",
+    "tier": "gelo"
+   },
+   {
+    "name": "The X-Files",
+    "tier": "gelo",
+    "aliases": [
+     "X-Files"
+    ]
+   },
+   {
+    "name": "Twin Peaks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Buffy the Vampire Slayer",
+    "tier": "gelo",
+    "aliases": [
+     "Buffy"
+    ]
+   },
+   {
+    "name": "Smallville",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gilmore Girls",
+    "tier": "gelo"
+   },
+   {
+    "name": "One Tree Hill",
+    "tier": "gelo"
+   },
+   {
+    "name": "The O.C.",
+    "tier": "gelo",
+    "aliases": [
+     "The OC"
+    ]
+   },
+   {
+    "name": "Dawson's Creek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Friday Night Lights",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sons of Anarchy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fargo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hannibal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Robot",
+    "tier": "gelo",
+    "aliases": [
+     "Mr Robot"
+    ]
+   },
+   {
+    "name": "The Handmaid's Tale",
+    "tier": "gelo",
+    "aliases": [
+     "Handmaids Tale"
+    ]
+   },
+   {
+    "name": "Big Little Lies",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Leftovers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fringe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orphan Black",
+    "tier": "gelo"
+   },
+   {
+    "name": "Killing Eve",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shogun",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Morning Show",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andor",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Mandalorian",
+    "tier": "gelo",
+    "aliases": [
+     "Mandalorian"
+    ]
+   },
+   {
+    "name": "The Witcher",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bridgerton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reacher",
+    "tier": "gelo"
+   },
+   {
+    "name": "Slow Horses",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Pitt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Industry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dark",
+    "tier": "gelo"
+   },
+   {
+    "name": "Money Heist",
+    "tier": "gelo",
+    "aliases": [
+     "La Casa de Papel"
+    ]
+   },
+   {
+    "name": "Narcos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mindhunter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orange Is the New Black",
+    "tier": "gelo"
+   },
+   {
+    "name": "House of Cards",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Americans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chernobyl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Band of Brothers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rome",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vikings",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Tudors",
+    "tier": "gelo"
+   },
+   {
+    "name": "Murdoch Mysteries",
+    "tier": "gelo"
+   },
+   {
+    "name": "Degrassi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flashpoint",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rookie Blue",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Good Wife",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blue Bloods",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chicago Fire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chicago PD",
+    "tier": "gelo"
+   },
+   {
+    "name": "Station 19",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scandal",
+    "tier": "gelo"
+   },
+   {
+    "name": "How to Get Away with Murder",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Good Doctor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pretty Little Liars",
+    "tier": "gelo"
+   },
+   {
+    "name": "13 Reasons Why",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sex Education",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skins",
+    "tier": "gelo"
+   },
+   {
+    "name": "Doctor Who",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sherlock",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luther",
+    "tier": "gelo"
+   },
+   {
+    "name": "Line of Duty",
+    "tier": "gelo"
+   },
+   {
+    "name": "Broadchurch",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Friends",
+   "The Office",
+   "Seinfeld",
+   "Simpsons"
+  ]
+ },
+ {
+  "id": "film-animated-tv",
+  "text": "Name a cartoon TV series (like SpongeBob SquarePants)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "SpongeBob SquarePants",
+    "tier": "alex",
+    "aliases": [
+     "SpongeBob"
+    ]
+   },
+   {
+    "name": "The Simpsons",
+    "tier": "alex",
+    "aliases": [
+     "Simpsons"
+    ]
+   },
+   {
+    "name": "Family Guy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Scooby-Doo",
+    "tier": "meelad",
+    "aliases": [
+     "Scooby Doo"
+    ]
+   },
+   {
+    "name": "Pokemon",
+    "tier": "meelad",
+    "aliases": [
+     "Pokémon"
+    ]
+   },
+   {
+    "name": "Avatar: The Last Airbender",
+    "tier": "niall",
+    "aliases": [
+     "Avatar",
+     "Last Airbender",
+     "ATLA"
+    ]
+   },
+   {
+    "name": "Rick and Morty",
+    "tier": "niall"
+   },
+   {
+    "name": "South Park",
+    "tier": "niall"
+   },
+   {
+    "name": "Phineas and Ferb",
+    "tier": "niall"
+   },
+   {
+    "name": "Looney Tunes",
+    "tier": "niall",
+    "aliases": [
+     "Bugs Bunny"
+    ]
+   },
+   {
+    "name": "Tom and Jerry",
+    "tier": "niall"
+   },
+   {
+    "name": "Futurama",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bob's Burgers",
+    "tier": "ryan",
+    "aliases": [
+     "Bobs Burgers"
+    ]
+   },
+   {
+    "name": "Adventure Time",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gravity Falls",
+    "tier": "ryan"
+   },
+   {
+    "name": "Teen Titans",
+    "tier": "ryan",
+    "aliases": [
+     "Teen Titans Go"
+    ]
+   },
+   {
+    "name": "The Fairly OddParents",
+    "tier": "ryan",
+    "aliases": [
+     "Fairly Odd Parents"
+    ]
+   },
+   {
+    "name": "Dexter's Laboratory",
+    "tier": "ryan",
+    "aliases": [
+     "Dexters Lab"
+    ]
+   },
+   {
+    "name": "The Powerpuff Girls",
+    "tier": "ryan",
+    "aliases": [
+     "Powerpuff Girls"
+    ]
+   },
+   {
+    "name": "Arthur",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peppa Pig",
+    "tier": "ryan"
+   },
+   {
+    "name": "Paw Patrol",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bluey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dragon Ball Z",
+    "tier": "ryan",
+    "aliases": [
+     "Dragon Ball",
+     "DBZ"
+    ]
+   },
+   {
+    "name": "Naruto",
+    "tier": "ryan"
+   },
+   {
+    "name": "The Flintstones",
+    "tier": "ryan",
+    "aliases": [
+     "Flintstones"
+    ]
+   },
+   {
+    "name": "The Jetsons",
+    "tier": "ryan",
+    "aliases": [
+     "Jetsons"
+    ]
+   },
+   {
+    "name": "Regular Show",
+    "tier": "ryan"
+   },
+   {
+    "name": "Steven Universe",
+    "tier": "ryan"
+   },
+   {
+    "name": "King of the Hill",
+    "tier": "ryan"
+   },
+   {
+    "name": "American Dad",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bojack Horseman",
+    "tier": "triston"
+   },
+   {
+    "name": "Rugrats",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hey Arnold",
+    "tier": "gelo"
+   },
+   {
+    "name": "Doug",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rocko's Modern Life",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ren and Stimpy",
+    "tier": "gelo"
+   },
+   {
+    "name": "CatDog",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Wild Thornberrys",
+    "tier": "gelo",
+    "aliases": [
+     "Wild Thornberrys"
+    ]
+   },
+   {
+    "name": "Danny Phantom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jimmy Neutron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kim Possible",
+    "tier": "gelo"
+   },
+   {
+    "name": "Recess",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pepper Ann",
+    "tier": "gelo"
+   },
+   {
+    "name": "Johnny Bravo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ed, Edd n Eddy",
+    "tier": "gelo",
+    "aliases": [
+     "Ed Edd and Eddy"
+    ]
+   },
+   {
+    "name": "Courage the Cowardly Dog",
+    "tier": "gelo",
+    "aliases": [
+     "Courage"
+    ]
+   },
+   {
+    "name": "Codename: Kids Next Door",
+    "tier": "gelo",
+    "aliases": [
+     "Kids Next Door"
+    ]
+   },
+   {
+    "name": "Samurai Jack",
+    "tier": "gelo"
+   },
+   {
+    "name": "Batman: The Animated Series",
+    "tier": "gelo",
+    "aliases": [
+     "Batman The Animated Series"
+    ]
+   },
+   {
+    "name": "X-Men: The Animated Series",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spider-Man animated series",
+    "tier": "gelo"
+   },
+   {
+    "name": "Teenage Mutant Ninja Turtles",
+    "tier": "gelo",
+    "aliases": [
+     "Ninja Turtles",
+     "TMNT"
+    ]
+   },
+   {
+    "name": "Transformers",
+    "tier": "gelo"
+   },
+   {
+    "name": "G.I. Joe",
+    "tier": "gelo",
+    "aliases": [
+     "GI Joe"
+    ]
+   },
+   {
+    "name": "He-Man",
+    "tier": "gelo"
+   },
+   {
+    "name": "ThunderCats",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Smurfs",
+    "tier": "gelo",
+    "aliases": [
+     "Smurfs"
+    ]
+   },
+   {
+    "name": "Care Bears",
+    "tier": "gelo"
+   },
+   {
+    "name": "My Little Pony",
+    "tier": "gelo"
+   },
+   {
+    "name": "DuckTales",
+    "tier": "gelo",
+    "aliases": [
+     "Duck Tales"
+    ]
+   },
+   {
+    "name": "Chip 'n Dale Rescue Rangers",
+    "tier": "gelo",
+    "aliases": [
+     "Rescue Rangers"
+    ]
+   },
+   {
+    "name": "Darkwing Duck",
+    "tier": "gelo"
+   },
+   {
+    "name": "TaleSpin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gargoyles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Animaniacs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pinky and the Brain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tiny Toon Adventures",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beavis and Butt-Head",
+    "tier": "gelo"
+   },
+   {
+    "name": "Daria",
+    "tier": "gelo"
+   },
+   {
+    "name": "Archer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big Mouth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Invincible",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arcane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Castlevania",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Legend of Korra",
+    "tier": "gelo",
+    "aliases": [
+     "Korra"
+    ]
+   },
+   {
+    "name": "Sailor Moon",
+    "tier": "gelo"
+   },
+   {
+    "name": "One Piece",
+    "tier": "gelo"
+   },
+   {
+    "name": "Attack on Titan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Demon Slayer",
+    "tier": "gelo"
+   },
+   {
+    "name": "My Hero Academia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jujutsu Kaisen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Death Note",
+    "tier": "gelo"
+   },
+   {
+    "name": "Totally Spies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caillou",
+    "tier": "gelo"
+   },
+   {
+    "name": "Franklin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Babar",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Magic School Bus",
+    "tier": "gelo",
+    "aliases": [
+     "Magic School Bus"
+    ]
+   },
+   {
+    "name": "Dora the Explorer",
+    "tier": "gelo",
+    "aliases": [
+     "Dora"
+    ]
+   },
+   {
+    "name": "Blue's Clues",
+    "tier": "gelo",
+    "aliases": [
+     "Blues Clues"
+    ]
+   },
+   {
+    "name": "Backyardigans",
+    "tier": "gelo"
+   },
+   {
+    "name": "Max and Ruby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Little Bear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rolie Polie Olie",
+    "tier": "gelo"
+   },
+   {
+    "name": "6teen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Total Drama",
+    "tier": "gelo",
+    "aliases": [
+     "Total Drama Island"
+    ]
+   },
+   {
+    "name": "Johnny Test",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sidekick",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clone Wars",
+    "tier": "gelo",
+    "aliases": [
+     "Star Wars The Clone Wars"
+    ]
+   },
+   {
+    "name": "Amphibia",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Owl House",
+    "tier": "gelo",
+    "aliases": [
+     "Owl House"
+    ]
+   },
+   {
+    "name": "Kipo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hilda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Over the Garden Wall",
+    "tier": "gelo"
+   },
+   {
+    "name": "Infinity Train",
+    "tier": "gelo"
+   },
+   {
+    "name": "Star vs the Forces of Evil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ben 10",
+    "tier": "gelo"
+   },
+   {
+    "name": "Generator Rex",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chowder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flapjack",
+    "tier": "gelo"
+   },
+   {
+    "name": "Camp Lazlo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Foster's Home for Imaginary Friends",
+    "tier": "gelo",
+    "aliases": [
+     "Fosters Home"
+    ]
+   },
+   {
+    "name": "The Amazing World of Gumball",
+    "tier": "gelo",
+    "aliases": [
+     "Gumball"
+    ]
+   },
+   {
+    "name": "Clarence",
+    "tier": "gelo"
+   },
+   {
+    "name": "We Bare Bears",
+    "tier": "gelo"
+   },
+   {
+    "name": "Craig of the Creek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Primal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hazbin Hotel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Helluva Boss",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Toy Story",
+   "Shrek",
+   "Frozen"
+  ]
+ }
+]

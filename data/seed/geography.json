@@ -1,0 +1,2621 @@
+[
+ {
+  "id": "geo-country-europe",
+  "text": "Name a European country",
+  "when": "current",
+  "answers": [
+   {
+    "name": "Liechtenstein",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andorra",
+    "tier": "gelo"
+   },
+   {
+    "name": "San Marino",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moldova",
+    "tier": "gelo"
+   },
+   {
+    "name": "Montenegro",
+    "tier": "gelo"
+   },
+   {
+    "name": "North Macedonia",
+    "tier": "gelo",
+    "aliases": [
+     "Macedonia"
+    ]
+   },
+   {
+    "name": "Kosovo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monaco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luxembourg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Belarus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bosnia and Herzegovina",
+    "tier": "gelo",
+    "aliases": [
+     "Bosnia"
+    ]
+   },
+   {
+    "name": "Albania",
+    "tier": "gelo"
+   },
+   {
+    "name": "Estonia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Latvia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lithuania",
+    "tier": "gelo"
+   },
+   {
+    "name": "Slovenia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Slovakia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iceland",
+    "tier": "ryan"
+   },
+   {
+    "name": "Serbia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Croatia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bulgaria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Romania",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ukraine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Czech Republic",
+    "tier": "ryan",
+    "aliases": [
+     "Czechia"
+    ]
+   },
+   {
+    "name": "Hungary",
+    "tier": "ryan"
+   },
+   {
+    "name": "Finland",
+    "tier": "ryan"
+   },
+   {
+    "name": "Denmark",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cyprus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Austria",
+    "tier": "niall"
+   },
+   {
+    "name": "Belgium",
+    "tier": "niall"
+   },
+   {
+    "name": "Netherlands",
+    "tier": "niall",
+    "aliases": [
+     "Holland"
+    ]
+   },
+   {
+    "name": "Switzerland",
+    "tier": "niall"
+   },
+   {
+    "name": "Norway",
+    "tier": "niall"
+   },
+   {
+    "name": "Sweden",
+    "tier": "niall"
+   },
+   {
+    "name": "Poland",
+    "tier": "niall"
+   },
+   {
+    "name": "Portugal",
+    "tier": "niall"
+   },
+   {
+    "name": "Ireland",
+    "tier": "niall"
+   },
+   {
+    "name": "Greece",
+    "tier": "niall"
+   },
+   {
+    "name": "Russia",
+    "tier": "meelad"
+   },
+   {
+    "name": "United Kingdom",
+    "tier": "meelad",
+    "aliases": [
+     "UK",
+     "Britain",
+     "Great Britain"
+    ]
+   },
+   {
+    "name": "Vatican City",
+    "tier": "triston",
+    "aliases": [
+     "Vatican",
+     "Holy See"
+    ]
+   },
+   {
+    "name": "France",
+    "tier": "alex"
+   },
+   {
+    "name": "Germany",
+    "tier": "alex"
+   },
+   {
+    "name": "Italy",
+    "tier": "alex"
+   },
+   {
+    "name": "Spain",
+    "tier": "alex"
+   }
+  ],
+  "generic": [
+   "republic of"
+  ],
+  "reject": [
+   "Australia",
+   "Europe",
+   "Scandinavia",
+   "England",
+   "Scotland",
+   "Wales"
+  ]
+ },
+ {
+  "id": "geo-capital",
+  "text": "Name a country's capital city (like Ottawa)",
+  "when": "current",
+  "answers": [
+   {
+    "name": "Ulaanbaatar",
+    "tier": "gelo",
+    "aliases": [
+     "Ulan Bator"
+    ]
+   },
+   {
+    "name": "Thimphu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ouagadougou",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bishkek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ashgabat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tbilisi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yerevan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baku",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vientiane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Windhoek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Asmara",
+    "tier": "gelo"
+   },
+   {
+    "name": "Montevideo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Asuncion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quito",
+    "tier": "gelo"
+   },
+   {
+    "name": "La Paz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tegucigalpa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Valletta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vaduz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reykjavik",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tallinn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Riga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vilnius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ljubljana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bratislava",
+    "tier": "gelo"
+   },
+   {
+    "name": "Podgorica",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skopje",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tirana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chisinau",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kigali",
+    "tier": "gelo"
+   },
+   {
+    "name": "Accra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dakar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Addis Ababa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kampala",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lusaka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Harare",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wellington",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ottawa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brasilia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Buenos Aires",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lima",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bogota",
+    "tier": "ryan"
+   },
+   {
+    "name": "Santiago",
+    "tier": "ryan"
+   },
+   {
+    "name": "Caracas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nairobi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cairo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hanoi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jakarta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Manila",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kuala Lumpur",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bangkok",
+    "tier": "ryan"
+   },
+   {
+    "name": "Helsinki",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oslo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stockholm",
+    "tier": "ryan"
+   },
+   {
+    "name": "Copenhagen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Warsaw",
+    "tier": "ryan"
+   },
+   {
+    "name": "Prague",
+    "tier": "ryan"
+   },
+   {
+    "name": "Budapest",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vienna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bucharest",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sofia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Belgrade",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ankara",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tehran",
+    "tier": "ryan"
+   },
+   {
+    "name": "Baghdad",
+    "tier": "ryan"
+   },
+   {
+    "name": "Riyadh",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kyiv",
+    "tier": "ryan",
+    "aliases": [
+     "Kiev"
+    ]
+   },
+   {
+    "name": "Dublin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lisbon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brussels",
+    "tier": "ryan"
+   },
+   {
+    "name": "Amsterdam",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bern",
+    "tier": "ryan"
+   },
+   {
+    "name": "Athens",
+    "tier": "ryan"
+   },
+   {
+    "name": "Seoul",
+    "tier": "ryan"
+   },
+   {
+    "name": "New Delhi",
+    "tier": "ryan",
+    "aliases": [
+     "Delhi"
+    ]
+   },
+   {
+    "name": "Islamabad",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moscow",
+    "tier": "niall"
+   },
+   {
+    "name": "Beijing",
+    "tier": "niall",
+    "aliases": [
+     "Peking"
+    ]
+   },
+   {
+    "name": "Mexico City",
+    "tier": "niall"
+   },
+   {
+    "name": "Berlin",
+    "tier": "niall"
+   },
+   {
+    "name": "Madrid",
+    "tier": "niall"
+   },
+   {
+    "name": "Rome",
+    "tier": "meelad"
+   },
+   {
+    "name": "Tokyo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Canberra",
+    "tier": "triston"
+   },
+   {
+    "name": "Paris",
+    "tier": "alex"
+   },
+   {
+    "name": "London",
+    "tier": "alex"
+   },
+   {
+    "name": "Washington D.C.",
+    "tier": "alex",
+    "aliases": [
+     "Washington",
+     "Washington DC"
+    ]
+   }
+  ],
+  "reject": [
+   "Sydney",
+   "Toronto",
+   "New York",
+   "Istanbul",
+   "Rio de Janeiro",
+   "Mumbai",
+   "Shanghai"
+  ],
+  "broad": true
+ },
+ {
+  "id": "geo-river",
+  "text": "Name a river (like the Nile)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Zambezi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Niger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orinoco",
+    "tier": "gelo"
+   },
+   {
+    "name": "Irrawaddy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brahmaputra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Indus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tigris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Euphrates",
+    "tier": "gelo"
+   },
+   {
+    "name": "Volga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dnieper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lena",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yenisei",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ob",
+    "tier": "gelo"
+   },
+   {
+    "name": "Murray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Darling",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fraser",
+    "tier": "gelo"
+   },
+   {
+    "name": "Columbia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rio Grande",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tagus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Loire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Po",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elbe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vistula",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shannon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Severn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Douro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ebro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Limpopo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Okavango",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ganges",
+    "tier": "gelo",
+    "aliases": [
+     "Ganga"
+    ]
+   },
+   {
+    "name": "Yellow River",
+    "tier": "gelo",
+    "aliases": [
+     "Huang He"
+    ]
+   },
+   {
+    "name": "Mekong",
+    "tier": "ryan"
+   },
+   {
+    "name": "Congo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Danube",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rhine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Seine",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yukon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Missouri",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ohio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Colorado",
+    "tier": "ryan"
+   },
+   {
+    "name": "Saint Lawrence",
+    "tier": "ryan",
+    "aliases": [
+     "St Lawrence",
+     "St. Lawrence"
+    ]
+   },
+   {
+    "name": "Jordan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hudson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tiber",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thames",
+    "tier": "niall"
+   },
+   {
+    "name": "Mackenzie",
+    "tier": "niall"
+   },
+   {
+    "name": "Niagara",
+    "tier": "niall"
+   },
+   {
+    "name": "Mississippi",
+    "tier": "meelad"
+   },
+   {
+    "name": "Yangtze",
+    "tier": "triston",
+    "aliases": [
+     "Chang Jiang"
+    ]
+   },
+   {
+    "name": "Nile",
+    "tier": "alex"
+   },
+   {
+    "name": "Amazon",
+    "tier": "alex"
+   }
+  ],
+  "generic": [
+   "river"
+  ],
+  "reject": [
+   "Rivers",
+   "Amazon river forest"
+  ],
+  "broad": true
+ },
+ {
+  "id": "geo-us-state",
+  "text": "Name a US state",
+  "when": "current",
+  "answers": [
+   {
+    "name": "Wyoming",
+    "tier": "gelo"
+   },
+   {
+    "name": "North Dakota",
+    "tier": "gelo"
+   },
+   {
+    "name": "South Dakota",
+    "tier": "gelo"
+   },
+   {
+    "name": "Montana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Idaho",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nebraska",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kansas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oklahoma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arkansas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iowa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Missouri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kentucky",
+    "tier": "gelo"
+   },
+   {
+    "name": "West Virginia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhode Island",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vermont",
+    "tier": "gelo"
+   },
+   {
+    "name": "New Hampshire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Connecticut",
+    "tier": "gelo"
+   },
+   {
+    "name": "South Carolina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mississippi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alabama",
+    "tier": "gelo"
+   },
+   {
+    "name": "Indiana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wisconsin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Minnesota",
+    "tier": "gelo"
+   },
+   {
+    "name": "New Mexico",
+    "tier": "gelo"
+   },
+   {
+    "name": "Utah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nevada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oregon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alaska",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hawaii",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arizona",
+    "tier": "ryan"
+   },
+   {
+    "name": "Colorado",
+    "tier": "ryan"
+   },
+   {
+    "name": "Louisiana",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tennessee",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maryland",
+    "tier": "ryan"
+   },
+   {
+    "name": "Virginia",
+    "tier": "ryan"
+   },
+   {
+    "name": "North Carolina",
+    "tier": "ryan"
+   },
+   {
+    "name": "Georgia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pennsylvania",
+    "tier": "ryan"
+   },
+   {
+    "name": "New Jersey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Massachusetts",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ohio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Michigan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Illinois",
+    "tier": "ryan"
+   },
+   {
+    "name": "Washington",
+    "tier": "niall"
+   },
+   {
+    "name": "Texas",
+    "tier": "meelad"
+   },
+   {
+    "name": "Delaware",
+    "tier": "triston"
+   },
+   {
+    "name": "California",
+    "tier": "alex"
+   },
+   {
+    "name": "Florida",
+    "tier": "alex"
+   },
+   {
+    "name": "New York",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Washington DC",
+   "Puerto Rico",
+   "Guam",
+   "Dakota",
+   "Carolina",
+   "Virginias"
+  ],
+  "broad": true
+ },
+ {
+  "id": "geo-mountain",
+  "text": "Name a mountain or mountain range (like Everest or the Rockies)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Kangchenjunga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lhotse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Makalu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Annapurna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nanga Parbat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aconcagua",
+    "tier": "gelo"
+   },
+   {
+    "name": "Denali",
+    "tier": "gelo",
+    "aliases": [
+     "Mount McKinley"
+    ]
+   },
+   {
+    "name": "Mount Elbrus",
+    "tier": "gelo",
+    "aliases": [
+     "Elbrus"
+    ]
+   },
+   {
+    "name": "Mont Blanc",
+    "tier": "gelo"
+   },
+   {
+    "name": "Matterhorn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eiger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ben Nevis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mount Logan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mount Robson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mount Rainier",
+    "tier": "gelo",
+    "aliases": [
+     "Rainier"
+    ]
+   },
+   {
+    "name": "Mount St. Helens",
+    "tier": "gelo",
+    "aliases": [
+     "Mount Saint Helens",
+     "St Helens"
+    ]
+   },
+   {
+    "name": "Mount Etna",
+    "tier": "gelo",
+    "aliases": [
+     "Etna"
+    ]
+   },
+   {
+    "name": "Vesuvius",
+    "tier": "gelo",
+    "aliases": [
+     "Mount Vesuvius"
+    ]
+   },
+   {
+    "name": "Mount Olympus",
+    "tier": "gelo",
+    "aliases": [
+     "Olympus"
+    ]
+   },
+   {
+    "name": "Mount Sinai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mount Kenya",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ural Mountains",
+    "tier": "gelo",
+    "aliases": [
+     "Urals"
+    ]
+   },
+   {
+    "name": "Atlas Mountains",
+    "tier": "gelo",
+    "aliases": [
+     "Atlas"
+    ]
+   },
+   {
+    "name": "Pyrenees",
+    "tier": "gelo"
+   },
+   {
+    "name": "Carpathians",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apennines",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caucasus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hindu Kush",
+    "tier": "gelo"
+   },
+   {
+    "name": "Karakoram",
+    "tier": "gelo"
+   },
+   {
+    "name": "Appalachians",
+    "tier": "gelo",
+    "aliases": [
+     "Appalachian Mountains"
+    ]
+   },
+   {
+    "name": "Sierra Nevada",
+    "tier": "gelo"
+   },
+   {
+    "name": "Adirondacks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blue Ridge Mountains",
+    "tier": "gelo"
+   },
+   {
+    "name": "Smoky Mountains",
+    "tier": "gelo",
+    "aliases": [
+     "Great Smoky Mountains"
+    ]
+   },
+   {
+    "name": "Mount Cook",
+    "tier": "gelo",
+    "aliases": [
+     "Aoraki"
+    ]
+   },
+   {
+    "name": "Mount Fuji",
+    "tier": "ryan",
+    "aliases": [
+     "Fuji",
+     "Fujisan"
+    ]
+   },
+   {
+    "name": "Andes",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alps",
+    "tier": "ryan"
+   },
+   {
+    "name": "Himalayas",
+    "tier": "ryan",
+    "aliases": [
+     "Himalaya"
+    ]
+   },
+   {
+    "name": "Rocky Mountains",
+    "tier": "niall",
+    "aliases": [
+     "Rockies"
+    ]
+   },
+   {
+    "name": "Kilimanjaro",
+    "tier": "meelad",
+    "aliases": [
+     "Mount Kilimanjaro"
+    ]
+   },
+   {
+    "name": "K2",
+    "tier": "triston"
+   },
+   {
+    "name": "Mount Everest",
+    "tier": "alex",
+    "aliases": [
+     "Everest"
+    ]
+   }
+  ],
+  "generic": [
+   "mount",
+   "mountains",
+   "mountain",
+   "mt"
+  ],
+  "reject": [
+   "Mountains",
+   "Hill"
+  ]
+ },
+ {
+  "id": "geo-island",
+  "text": "Name an island (like Greenland)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Svalbard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sardinia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corsica",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crete",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cyprus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhodes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Santorini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mykonos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Capri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Malta",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gozo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Majorca",
+    "tier": "gelo",
+    "aliases": [
+     "Mallorca"
+    ]
+   },
+   {
+    "name": "Ibiza",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tenerife",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isle of Man",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isle of Skye",
+    "tier": "gelo",
+    "aliases": [
+     "Skye"
+    ]
+   },
+   {
+    "name": "Anglesey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Faroe Islands",
+    "tier": "gelo",
+    "aliases": [
+     "Faroes"
+    ]
+   },
+   {
+    "name": "Sri Lanka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Borneo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sumatra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Java",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sulawesi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mindanao",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luzon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taiwan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hokkaido",
+    "tier": "gelo"
+   },
+   {
+    "name": "Okinawa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tasmania",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fiji",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samoa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tahiti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bora Bora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Galapagos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Easter Island",
+    "tier": "gelo",
+    "aliases": [
+     "Rapa Nui"
+    ]
+   },
+   {
+    "name": "Zanzibar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mauritius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seychelles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cuba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jamaica",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barbados",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trinidad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bermuda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Newfoundland",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baffin Island",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prince Edward Island",
+    "tier": "gelo",
+    "aliases": [
+     "PEI"
+    ]
+   },
+   {
+    "name": "Vancouver Island",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cape Breton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manitoulin Island",
+    "tier": "gelo",
+    "aliases": [
+     "Manitoulin"
+    ]
+   },
+   {
+    "name": "Long Island",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manhattan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Martha's Vineyard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nantucket",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alcatraz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sicily",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bali",
+    "tier": "gelo"
+   },
+   {
+    "name": "Madagascar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Iceland",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ireland",
+    "tier": "ryan"
+   },
+   {
+    "name": "New Zealand",
+    "tier": "ryan"
+   },
+   {
+    "name": "Japan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Philippines",
+    "tier": "ryan"
+   },
+   {
+    "name": "Puerto Rico",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maui",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oahu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Great Britain",
+    "tier": "niall",
+    "aliases": [
+     "Britain"
+    ]
+   },
+   {
+    "name": "Hawaii",
+    "tier": "meelad"
+   },
+   {
+    "name": "Greenland",
+    "tier": "triston"
+   },
+   {
+    "name": "Australia",
+    "tier": "alex"
+   }
+  ],
+  "generic": [
+   "island",
+   "islands",
+   "isle of",
+   "isle"
+  ],
+  "reject": [
+   "Atlantis",
+   "Island"
+  ]
+ },
+ {
+  "id": "geo-canada-city",
+  "text": "Name a city or town in Canada",
+  "when": "current",
+  "answers": [
+   {
+    "name": "Saskatoon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Regina",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moncton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fredericton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saint John",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charlottetown",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whitehorse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yellowknife",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thunder Bay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sudbury",
+    "tier": "gelo",
+    "aliases": [
+     "Greater Sudbury"
+    ]
+   },
+   {
+    "name": "Sault Ste. Marie",
+    "tier": "gelo",
+    "aliases": [
+     "Sault Ste Marie",
+     "Sault Sainte Marie",
+     "the Soo"
+    ]
+   },
+   {
+    "name": "North Bay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Timmins",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kingston",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peterborough",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barrie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guelph",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kitchener",
+    "tier": "gelo"
+   },
+   {
+    "name": "Waterloo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cambridge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brantford",
+    "tier": "gelo"
+   },
+   {
+    "name": "St. Catharines",
+    "tier": "gelo",
+    "aliases": [
+     "St Catharines",
+     "Saint Catharines"
+    ]
+   },
+   {
+    "name": "Niagara Falls",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oshawa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sarnia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Windsor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Belleville",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sherbrooke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trois-Rivieres",
+    "tier": "gelo",
+    "aliases": [
+     "Trois Rivieres"
+    ]
+   },
+   {
+    "name": "Saguenay",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gatineau",
+    "tier": "gelo"
+   },
+   {
+    "name": "Laval",
+    "tier": "gelo"
+   },
+   {
+    "name": "Longueuil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kelowna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kamloops",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nanaimo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prince George",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lethbridge",
+    "tier": "gelo"
+   },
+   {
+    "name": "Red Deer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Medicine Hat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fort McMurray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brandon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mississauga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brampton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Markham",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vaughan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oakville",
+    "tier": "gelo"
+   },
+   {
+    "name": "Burlington",
+    "tier": "gelo"
+   },
+   {
+    "name": "Surrey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Burnaby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Richmond",
+    "tier": "gelo"
+   },
+   {
+    "name": "Abbotsford",
+    "tier": "gelo"
+   },
+   {
+    "name": "St. John's",
+    "tier": "gelo",
+    "aliases": [
+     "St Johns",
+     "Saint Johns"
+    ]
+   },
+   {
+    "name": "Corner Brook",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sydney",
+    "tier": "gelo"
+   },
+   {
+    "name": "Halifax",
+    "tier": "ryan"
+   },
+   {
+    "name": "Victoria",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hamilton",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quebec City",
+    "tier": "ryan",
+    "aliases": [
+     "Quebec"
+    ]
+   },
+   {
+    "name": "London",
+    "tier": "ryan"
+   },
+   {
+    "name": "Edmonton",
+    "tier": "niall"
+   },
+   {
+    "name": "Winnipeg",
+    "tier": "niall"
+   },
+   {
+    "name": "Ottawa",
+    "tier": "niall"
+   },
+   {
+    "name": "Calgary",
+    "tier": "meelad"
+   },
+   {
+    "name": "Iqaluit",
+    "tier": "triston"
+   },
+   {
+    "name": "Toronto",
+    "tier": "alex"
+   },
+   {
+    "name": "Montreal",
+    "tier": "alex"
+   },
+   {
+    "name": "Vancouver",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Canada",
+   "Ontario",
+   "Alberta",
+   "British Columbia"
+  ],
+  "generic": [
+   "city"
+  ],
+  "broad": true
+ },
+ {
+  "id": "geo-desert",
+  "text": "Name a desert (like the Sahara)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Atacama",
+    "tier": "gelo"
+   },
+   {
+    "name": "Namib",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kalahari",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taklamakan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Great Victoria Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Simpson Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Great Sandy Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gibson Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arabian Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rub al Khali",
+    "tier": "gelo",
+    "aliases": [
+     "Empty Quarter"
+    ]
+   },
+   {
+    "name": "Syrian Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Negev",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sinai Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Libyan Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nubian Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Karakum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kyzylkum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chihuahuan Desert",
+    "tier": "gelo",
+    "aliases": [
+     "Chihuahuan"
+    ]
+   },
+   {
+    "name": "Sonoran Desert",
+    "tier": "gelo",
+    "aliases": [
+     "Sonoran"
+    ]
+   },
+   {
+    "name": "Great Basin Desert",
+    "tier": "gelo",
+    "aliases": [
+     "Great Basin"
+    ]
+   },
+   {
+    "name": "Painted Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Patagonian Desert",
+    "tier": "gelo",
+    "aliases": [
+     "Patagonia"
+    ]
+   },
+   {
+    "name": "Black Rock Desert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dasht-e Kavir",
+    "tier": "gelo",
+    "aliases": [
+     "Dasht e Kavir"
+    ]
+   },
+   {
+    "name": "Dasht-e Lut",
+    "tier": "gelo",
+    "aliases": [
+     "Lut Desert"
+    ]
+   },
+   {
+    "name": "Arctic",
+    "tier": "ryan",
+    "aliases": [
+     "Arctic Desert"
+    ]
+   },
+   {
+    "name": "Gobi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mojave",
+    "tier": "niall"
+   },
+   {
+    "name": "Death Valley",
+    "tier": "meelad"
+   },
+   {
+    "name": "Antarctica",
+    "tier": "triston",
+    "aliases": [
+     "Antarctic Desert"
+    ]
+   },
+   {
+    "name": "Sahara",
+    "tier": "alex"
+   }
+  ],
+  "generic": [
+   "desert"
+  ],
+  "reject": [
+   "Desert",
+   "Dessert",
+   "Dune"
+  ]
+ },
+ {
+  "id": "geo-lake",
+  "text": "Name a lake (like Lake Superior)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Lake Baikal",
+    "tier": "gelo",
+    "aliases": [
+     "Baikal"
+    ]
+   },
+   {
+    "name": "Lake Tanganyika",
+    "tier": "gelo",
+    "aliases": [
+     "Tanganyika"
+    ]
+   },
+   {
+    "name": "Lake Malawi",
+    "tier": "gelo",
+    "aliases": [
+     "Lake Nyasa"
+    ]
+   },
+   {
+    "name": "Lake Titicaca",
+    "tier": "gelo",
+    "aliases": [
+     "Titicaca"
+    ]
+   },
+   {
+    "name": "Lake Como",
+    "tier": "gelo",
+    "aliases": [
+     "Como"
+    ]
+   },
+   {
+    "name": "Lake Geneva",
+    "tier": "gelo",
+    "aliases": [
+     "Lac Leman"
+    ]
+   },
+   {
+    "name": "Loch Lomond",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Tahoe",
+    "tier": "gelo",
+    "aliases": [
+     "Tahoe"
+    ]
+   },
+   {
+    "name": "Crater Lake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Great Salt Lake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Winnipeg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Great Bear Lake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Great Slave Lake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Nipissing",
+    "tier": "gelo",
+    "aliases": [
+     "Nipissing"
+    ]
+   },
+   {
+    "name": "Lake Simcoe",
+    "tier": "gelo",
+    "aliases": [
+     "Simcoe"
+    ]
+   },
+   {
+    "name": "Lake Muskoka",
+    "tier": "gelo",
+    "aliases": [
+     "Muskoka"
+    ]
+   },
+   {
+    "name": "Lake Champlain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Okeechobee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Louise",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moraine Lake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Chad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Garda",
+    "tier": "gelo",
+    "aliases": [
+     "Garda"
+    ]
+   },
+   {
+    "name": "Lake Bled",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Ladoga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Balaton",
+    "tier": "gelo",
+    "aliases": [
+     "Balaton"
+    ]
+   },
+   {
+    "name": "Dead Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caspian Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aral Sea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Mead",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Powell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fanshawe Lake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lake Victoria",
+    "tier": "gelo",
+    "aliases": [
+     "Victoria"
+    ]
+   },
+   {
+    "name": "Lake Michigan",
+    "tier": "ryan",
+    "aliases": [
+     "Michigan"
+    ]
+   },
+   {
+    "name": "Lake Superior",
+    "tier": "ryan",
+    "aliases": [
+     "Superior"
+    ]
+   },
+   {
+    "name": "Lake St. Clair",
+    "tier": "ryan",
+    "aliases": [
+     "Lake Saint Clair"
+    ]
+   },
+   {
+    "name": "Lake Huron",
+    "tier": "niall",
+    "aliases": [
+     "Huron"
+    ]
+   },
+   {
+    "name": "Lake Erie",
+    "tier": "meelad",
+    "aliases": [
+     "Erie"
+    ]
+   },
+   {
+    "name": "Loch Ness",
+    "tier": "triston"
+   },
+   {
+    "name": "Lake Ontario",
+    "tier": "alex",
+    "aliases": [
+     "Ontario"
+    ]
+   }
+  ],
+  "generic": [
+   "lake",
+   "loch",
+   "lac"
+  ],
+  "reject": [
+   "Lake",
+   "Pond",
+   "Ocean"
+  ]
+ },
+ {
+  "id": "geo-world-region",
+  "text": "Name a region that spans several countries (like Scandinavia)",
+  "answers": [
+   {
+    "name": "Scandinavia",
+    "tier": "alex"
+   },
+   {
+    "name": "Middle East",
+    "tier": "alex"
+   },
+   {
+    "name": "Caribbean",
+    "tier": "alex"
+   },
+   {
+    "name": "Balkans",
+    "tier": "alex"
+   },
+   {
+    "name": "Latin America",
+    "tier": "alex"
+   },
+   {
+    "name": "Central America",
+    "tier": "meelad"
+   },
+   {
+    "name": "Southeast Asia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Central Asia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Eastern Europe",
+    "tier": "meelad"
+   },
+   {
+    "name": "Western Europe",
+    "tier": "meelad"
+   },
+   {
+    "name": "Baltics",
+    "tier": "meelad",
+    "aliases": [
+     "Baltic states"
+    ]
+   },
+   {
+    "name": "Mediterranean",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nordic countries",
+    "tier": "meelad",
+    "aliases": [
+     "Nordics"
+    ]
+   },
+   {
+    "name": "North Africa",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sub-Saharan Africa",
+    "tier": "meelad"
+   },
+   {
+    "name": "West Africa",
+    "tier": "meelad"
+   },
+   {
+    "name": "East Africa",
+    "tier": "meelad"
+   },
+   {
+    "name": "Southern Africa",
+    "tier": "meelad"
+   },
+   {
+    "name": "South Asia",
+    "tier": "meelad",
+    "aliases": [
+     "Indian subcontinent"
+    ]
+   },
+   {
+    "name": "East Asia",
+    "tier": "meelad"
+   },
+   {
+    "name": "Middle America",
+    "tier": "meelad"
+   },
+   {
+    "name": "Arctic",
+    "tier": "meelad"
+   },
+   {
+    "name": "Benelux",
+    "tier": "niall",
+    "aliases": [
+     "Low Countries"
+    ]
+   },
+   {
+    "name": "Iberia",
+    "tier": "niall",
+    "aliases": [
+     "Iberian Peninsula"
+    ]
+   },
+   {
+    "name": "British Isles",
+    "tier": "niall"
+   },
+   {
+    "name": "Levant",
+    "tier": "niall"
+   },
+   {
+    "name": "Maghreb",
+    "tier": "niall"
+   },
+   {
+    "name": "Sahel",
+    "tier": "niall"
+   },
+   {
+    "name": "Horn of Africa",
+    "tier": "niall"
+   },
+   {
+    "name": "Caucasus",
+    "tier": "niall"
+   },
+   {
+    "name": "Arabian Peninsula",
+    "tier": "niall"
+   },
+   {
+    "name": "Persian Gulf",
+    "tier": "niall",
+    "aliases": [
+     "Gulf states"
+    ]
+   },
+   {
+    "name": "Central Europe",
+    "tier": "niall"
+   },
+   {
+    "name": "Mesoamerica",
+    "tier": "niall"
+   },
+   {
+    "name": "Patagonia",
+    "tier": "niall"
+   },
+   {
+    "name": "Amazon",
+    "tier": "niall",
+    "aliases": [
+     "Amazonia"
+    ]
+   },
+   {
+    "name": "Andes",
+    "tier": "niall"
+   },
+   {
+    "name": "Alps",
+    "tier": "niall"
+   },
+   {
+    "name": "Himalayas",
+    "tier": "niall"
+   },
+   {
+    "name": "Indochina",
+    "tier": "niall"
+   },
+   {
+    "name": "Polynesia",
+    "tier": "niall"
+   },
+   {
+    "name": "Melanesia",
+    "tier": "niall"
+   },
+   {
+    "name": "Micronesia",
+    "tier": "niall"
+   },
+   {
+    "name": "Sahara",
+    "tier": "niall"
+   },
+   {
+    "name": "Kurdistan",
+    "tier": "niall"
+   },
+   {
+    "name": "Lapland",
+    "tier": "niall"
+   },
+   {
+    "name": "Tyrol",
+    "tier": "ryan"
+   },
+   {
+    "name": "Silesia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Basque Country",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pacific Northwest",
+    "tier": "ryan",
+    "aliases": [
+     "Cascadia"
+    ]
+   },
+   {
+    "name": "Guianas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Southern Cone",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gran Chaco",
+    "tier": "ryan"
+   },
+   {
+    "name": "Danube region",
+    "tier": "ryan"
+   },
+   {
+    "name": "Great Lakes region",
+    "tier": "ryan"
+   },
+   {
+    "name": "Transcaucasia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Balochistan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Punjab",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bengal",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kashmir",
+    "tier": "ryan"
+   },
+   {
+    "name": "Galicia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pomerania",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lusatia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Karelia",
+    "tier": "ryan"
+   }
+  ],
+  "when": "current",
+  "reject": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "North America",
+   "South America",
+   "Oceania",
+   "Antarctica"
+  ]
+ }
+]

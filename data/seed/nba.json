@@ -1,0 +1,587 @@
+[
+ {
+  "id": "nba-team",
+  "text": "Name an NBA team (any name it has had)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Los Angeles Lakers",
+    "tier": "alex",
+    "aliases": [
+     "Lakers",
+     "LA Lakers"
+    ]
+   },
+   {
+    "name": "Toronto Raptors",
+    "tier": "alex",
+    "aliases": [
+     "Raptors"
+    ]
+   },
+   {
+    "name": "Golden State Warriors",
+    "tier": "meelad",
+    "aliases": [
+     "Warriors"
+    ]
+   },
+   {
+    "name": "Boston Celtics",
+    "tier": "meelad",
+    "aliases": [
+     "Celtics"
+    ]
+   },
+   {
+    "name": "Chicago Bulls",
+    "tier": "meelad",
+    "aliases": [
+     "Bulls"
+    ]
+   },
+   {
+    "name": "Miami Heat",
+    "tier": "meelad",
+    "aliases": [
+     "Heat"
+    ]
+   },
+   {
+    "name": "New York Knicks",
+    "tier": "niall",
+    "aliases": [
+     "Knicks"
+    ]
+   },
+   {
+    "name": "Brooklyn Nets",
+    "tier": "niall",
+    "aliases": [
+     "Nets"
+    ]
+   },
+   {
+    "name": "Cleveland Cavaliers",
+    "tier": "niall",
+    "aliases": [
+     "Cavaliers",
+     "Cavs"
+    ]
+   },
+   {
+    "name": "Oklahoma City Thunder",
+    "tier": "niall",
+    "aliases": [
+     "Thunder",
+     "OKC"
+    ]
+   },
+   {
+    "name": "Dallas Mavericks",
+    "tier": "niall",
+    "aliases": [
+     "Mavericks",
+     "Mavs"
+    ]
+   },
+   {
+    "name": "Milwaukee Bucks",
+    "tier": "niall",
+    "aliases": [
+     "Bucks"
+    ]
+   },
+   {
+    "name": "Denver Nuggets",
+    "tier": "niall",
+    "aliases": [
+     "Nuggets"
+    ]
+   },
+   {
+    "name": "Phoenix Suns",
+    "tier": "niall",
+    "aliases": [
+     "Suns"
+    ]
+   },
+   {
+    "name": "San Antonio Spurs",
+    "tier": "niall",
+    "aliases": [
+     "Spurs"
+    ]
+   },
+   {
+    "name": "Philadelphia 76ers",
+    "tier": "niall",
+    "aliases": [
+     "76ers",
+     "Sixers"
+    ]
+   },
+   {
+    "name": "Houston Rockets",
+    "tier": "niall",
+    "aliases": [
+     "Rockets"
+    ]
+   },
+   {
+    "name": "Los Angeles Clippers",
+    "tier": "niall",
+    "aliases": [
+     "Clippers"
+    ]
+   },
+   {
+    "name": "Detroit Pistons",
+    "tier": "ryan",
+    "aliases": [
+     "Pistons"
+    ]
+   },
+   {
+    "name": "Atlanta Hawks",
+    "tier": "ryan",
+    "aliases": [
+     "Hawks"
+    ]
+   },
+   {
+    "name": "Minnesota Timberwolves",
+    "tier": "ryan",
+    "aliases": [
+     "Timberwolves",
+     "Wolves"
+    ]
+   },
+   {
+    "name": "Memphis Grizzlies",
+    "tier": "ryan",
+    "aliases": [
+     "Grizzlies"
+    ]
+   },
+   {
+    "name": "Orlando Magic",
+    "tier": "ryan",
+    "aliases": [
+     "Magic"
+    ]
+   },
+   {
+    "name": "Indiana Pacers",
+    "tier": "ryan",
+    "aliases": [
+     "Pacers"
+    ]
+   },
+   {
+    "name": "Utah Jazz",
+    "tier": "ryan",
+    "aliases": [
+     "Jazz"
+    ]
+   },
+   {
+    "name": "Sacramento Kings",
+    "tier": "ryan",
+    "aliases": [
+     "Kings"
+    ]
+   },
+   {
+    "name": "Portland Trail Blazers",
+    "tier": "ryan",
+    "aliases": [
+     "Trail Blazers",
+     "Blazers"
+    ]
+   },
+   {
+    "name": "New Orleans Pelicans",
+    "tier": "ryan",
+    "aliases": [
+     "Pelicans"
+    ]
+   },
+   {
+    "name": "Charlotte Hornets",
+    "tier": "ryan",
+    "aliases": [
+     "Hornets"
+    ]
+   },
+   {
+    "name": "Washington Wizards",
+    "tier": "ryan",
+    "aliases": [
+     "Wizards"
+    ]
+   },
+   {
+    "name": "Vancouver Grizzlies",
+    "tier": "triston"
+   },
+   {
+    "name": "Seattle SuperSonics",
+    "tier": "gelo",
+    "aliases": [
+     "SuperSonics",
+     "Sonics"
+    ]
+   },
+   {
+    "name": "New Jersey Nets",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charlotte Bobcats",
+    "tier": "gelo",
+    "aliases": [
+     "Bobcats"
+    ]
+   },
+   {
+    "name": "New Orleans Hornets",
+    "tier": "gelo"
+   },
+   {
+    "name": "Washington Bullets",
+    "tier": "gelo",
+    "aliases": [
+     "Bullets"
+    ]
+   },
+   {
+    "name": "Kansas City Kings",
+    "tier": "gelo"
+   },
+   {
+    "name": "Buffalo Braves",
+    "tier": "gelo"
+   },
+   {
+    "name": "San Diego Clippers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Minneapolis Lakers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Philadelphia Warriors",
+    "tier": "gelo"
+   },
+   {
+    "name": "San Francisco Warriors",
+    "tier": "gelo"
+   },
+   {
+    "name": "Syracuse Nationals",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cincinnati Royals",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baltimore Bullets",
+    "tier": "gelo"
+   },
+   {
+    "name": "New Orleans Jazz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fort Wayne Pistons",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tri-Cities Blackhawks",
+    "tier": "gelo"
+   },
+   {
+    "name": "St. Louis Hawks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rochester Royals",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toronto Huskies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anderson Packers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Providence Steamrollers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chicago Zephyrs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kentucky Colonels",
+    "tier": "gelo"
+   },
+   {
+    "name": "San Diego Rockets",
+    "tier": "gelo"
+   },
+   {
+    "name": "New Orleans/Oklahoma City Hornets",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Toronto Blue Jays",
+   "Harlem Globetrotters"
+  ]
+ },
+ {
+  "id": "nba-mvp",
+  "text": "Name an NBA MVP (regular season)",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Michael Jordan",
+    "tier": "alex",
+    "aliases": [
+     "Jordan",
+     "MJ"
+    ]
+   },
+   {
+    "name": "LeBron James",
+    "tier": "alex",
+    "aliases": [
+     "LeBron"
+    ]
+   },
+   {
+    "name": "Stephen Curry",
+    "tier": "meelad",
+    "aliases": [
+     "Steph Curry",
+     "Curry"
+    ]
+   },
+   {
+    "name": "Nikola Jokic",
+    "tier": "meelad",
+    "aliases": [
+     "Jokic"
+    ]
+   },
+   {
+    "name": "Giannis Antetokounmpo",
+    "tier": "meelad",
+    "aliases": [
+     "Giannis"
+    ]
+   },
+   {
+    "name": "Kobe Bryant",
+    "tier": "meelad",
+    "aliases": [
+     "Kobe"
+    ]
+   },
+   {
+    "name": "Kevin Durant",
+    "tier": "niall",
+    "aliases": [
+     "KD"
+    ]
+   },
+   {
+    "name": "Shaquille O'Neal",
+    "tier": "niall",
+    "aliases": [
+     "Shaq"
+    ]
+   },
+   {
+    "name": "Tim Duncan",
+    "tier": "niall",
+    "aliases": [
+     "Duncan"
+    ]
+   },
+   {
+    "name": "Magic Johnson",
+    "tier": "niall",
+    "aliases": [
+     "Magic"
+    ]
+   },
+   {
+    "name": "Larry Bird",
+    "tier": "niall",
+    "aliases": [
+     "Bird"
+    ]
+   },
+   {
+    "name": "Kareem Abdul-Jabbar",
+    "tier": "niall",
+    "aliases": [
+     "Kareem"
+    ]
+   },
+   {
+    "name": "Shai Gilgeous-Alexander",
+    "tier": "niall",
+    "aliases": [
+     "SGA"
+    ]
+   },
+   {
+    "name": "Joel Embiid",
+    "tier": "niall",
+    "aliases": [
+     "Embiid"
+    ]
+   },
+   {
+    "name": "James Harden",
+    "tier": "niall",
+    "aliases": [
+     "Harden"
+    ]
+   },
+   {
+    "name": "Russell Westbrook",
+    "tier": "niall",
+    "aliases": [
+     "Westbrook"
+    ]
+   },
+   {
+    "name": "Steve Nash",
+    "tier": "ryan",
+    "aliases": [
+     "Nash"
+    ]
+   },
+   {
+    "name": "Dirk Nowitzki",
+    "tier": "ryan",
+    "aliases": [
+     "Dirk"
+    ]
+   },
+   {
+    "name": "Kevin Garnett",
+    "tier": "ryan",
+    "aliases": [
+     "KG"
+    ]
+   },
+   {
+    "name": "Allen Iverson",
+    "tier": "ryan",
+    "aliases": [
+     "Iverson"
+    ]
+   },
+   {
+    "name": "Hakeem Olajuwon",
+    "tier": "ryan",
+    "aliases": [
+     "Hakeem"
+    ]
+   },
+   {
+    "name": "Charles Barkley",
+    "tier": "ryan",
+    "aliases": [
+     "Barkley"
+    ]
+   },
+   {
+    "name": "Karl Malone",
+    "tier": "ryan",
+    "aliases": [
+     "Malone"
+    ]
+   },
+   {
+    "name": "David Robinson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wilt Chamberlain",
+    "tier": "ryan",
+    "aliases": [
+     "Wilt"
+    ]
+   },
+   {
+    "name": "Bill Russell",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moses Malone",
+    "tier": "ryan"
+   },
+   {
+    "name": "Derrick Rose",
+    "tier": "triston",
+    "aliases": [
+     "D-Rose"
+    ]
+   },
+   {
+    "name": "Bob Pettit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bob Cousy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oscar Robertson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wes Unseld",
+    "tier": "gelo"
+   },
+   {
+    "name": "Willis Reed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dave Cowens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bob McAdoo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bill Walton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Julius Erving",
+    "tier": "gelo",
+    "aliases": [
+     "Dr. J"
+    ]
+   }
+  ],
+  "reject": [
+   "Finals MVP"
+  ],
+  "surnames": true
+ }
+]

@@ -1,0 +1,7022 @@
+[
+ {
+  "id": "chr-marvel",
+  "text": "Name a Marvel character",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Spider-Man",
+    "tier": "alex",
+    "aliases": [
+     "Spiderman",
+     "Peter Parker"
+    ]
+   },
+   {
+    "name": "Iron Man",
+    "tier": "alex",
+    "aliases": [
+     "Tony Stark"
+    ]
+   },
+   {
+    "name": "Captain America",
+    "tier": "meelad",
+    "aliases": [
+     "Steve Rogers"
+    ]
+   },
+   {
+    "name": "Thor",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hulk",
+    "tier": "meelad",
+    "aliases": [
+     "Bruce Banner"
+    ]
+   },
+   {
+    "name": "Thanos",
+    "tier": "meelad"
+   },
+   {
+    "name": "Black Widow",
+    "tier": "meelad",
+    "aliases": [
+     "Natasha Romanoff"
+    ]
+   },
+   {
+    "name": "Wolverine",
+    "tier": "meelad",
+    "aliases": [
+     "Logan"
+    ]
+   },
+   {
+    "name": "Deadpool",
+    "tier": "meelad"
+   },
+   {
+    "name": "Loki",
+    "tier": "niall"
+   },
+   {
+    "name": "Black Panther",
+    "tier": "niall",
+    "aliases": [
+     "T'Challa"
+    ]
+   },
+   {
+    "name": "Doctor Strange",
+    "tier": "niall",
+    "aliases": [
+     "Dr Strange"
+    ]
+   },
+   {
+    "name": "Scarlet Witch",
+    "tier": "niall",
+    "aliases": [
+     "Wanda",
+     "Wanda Maximoff"
+    ]
+   },
+   {
+    "name": "Hawkeye",
+    "tier": "niall",
+    "aliases": [
+     "Clint Barton"
+    ]
+   },
+   {
+    "name": "Captain Marvel",
+    "tier": "niall",
+    "aliases": [
+     "Carol Danvers"
+    ]
+   },
+   {
+    "name": "Ant-Man",
+    "tier": "niall",
+    "aliases": [
+     "Scott Lang"
+    ]
+   },
+   {
+    "name": "Groot",
+    "tier": "niall"
+   },
+   {
+    "name": "Rocket",
+    "tier": "niall",
+    "aliases": [
+     "Rocket Raccoon"
+    ]
+   },
+   {
+    "name": "Star-Lord",
+    "tier": "niall",
+    "aliases": [
+     "Peter Quill"
+    ]
+   },
+   {
+    "name": "Gamora",
+    "tier": "niall"
+   },
+   {
+    "name": "Venom",
+    "tier": "niall"
+   },
+   {
+    "name": "Green Goblin",
+    "tier": "niall"
+   },
+   {
+    "name": "Vision",
+    "tier": "niall"
+   },
+   {
+    "name": "Nick Fury",
+    "tier": "niall",
+    "aliases": [
+     "Fury"
+    ]
+   },
+   {
+    "name": "Magneto",
+    "tier": "niall"
+   },
+   {
+    "name": "Professor X",
+    "tier": "niall",
+    "aliases": [
+     "Charles Xavier"
+    ]
+   },
+   {
+    "name": "Storm",
+    "tier": "niall"
+   },
+   {
+    "name": "Jean Grey",
+    "tier": "niall"
+   },
+   {
+    "name": "Falcon",
+    "tier": "ryan",
+    "aliases": [
+     "Sam Wilson"
+    ]
+   },
+   {
+    "name": "Winter Soldier",
+    "tier": "ryan",
+    "aliases": [
+     "Bucky",
+     "Bucky Barnes"
+    ]
+   },
+   {
+    "name": "War Machine",
+    "tier": "ryan",
+    "aliases": [
+     "Rhodey"
+    ]
+   },
+   {
+    "name": "Shang-Chi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ms. Marvel",
+    "tier": "ryan",
+    "aliases": [
+     "Kamala Khan"
+    ]
+   },
+   {
+    "name": "Moon Knight",
+    "tier": "ryan"
+   },
+   {
+    "name": "She-Hulk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Daredevil",
+    "tier": "ryan",
+    "aliases": [
+     "Matt Murdock"
+    ]
+   },
+   {
+    "name": "Punisher",
+    "tier": "ryan",
+    "aliases": [
+     "Frank Castle"
+    ]
+   },
+   {
+    "name": "Ghost Rider",
+    "tier": "ryan"
+   },
+   {
+    "name": "Blade",
+    "tier": "ryan"
+   },
+   {
+    "name": "Silver Surfer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Drax",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mantis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nebula",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yondu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ultron",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hela",
+    "tier": "ryan"
+   },
+   {
+    "name": "Killmonger",
+    "tier": "ryan"
+   },
+   {
+    "name": "Red Skull",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doctor Doom",
+    "tier": "ryan",
+    "aliases": [
+     "Dr Doom"
+    ]
+   },
+   {
+    "name": "Galactus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mysterio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doctor Octopus",
+    "tier": "ryan",
+    "aliases": [
+     "Doc Ock"
+    ]
+   },
+   {
+    "name": "Vulture",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sandman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Electro",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kingpin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carnage",
+    "tier": "ryan"
+   },
+   {
+    "name": "Miles Morales",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gwen Stacy",
+    "tier": "ryan",
+    "aliases": [
+     "Spider-Gwen"
+    ]
+   },
+   {
+    "name": "Mary Jane",
+    "tier": "ryan",
+    "aliases": [
+     "MJ"
+    ]
+   },
+   {
+    "name": "Aunt May",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pepper Potts",
+    "tier": "ryan"
+   },
+   {
+    "name": "Happy Hogan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shuri",
+    "tier": "ryan"
+   },
+   {
+    "name": "Okoye",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wong",
+    "tier": "ryan"
+   },
+   {
+    "name": "Agatha Harkness",
+    "tier": "ryan",
+    "aliases": [
+     "Agatha"
+    ]
+   },
+   {
+    "name": "Yelena Belova",
+    "tier": "ryan",
+    "aliases": [
+     "Yelena"
+    ]
+   },
+   {
+    "name": "Cyclops",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beast",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rogue",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gambit",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nightcrawler",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mystique",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sabretooth",
+    "tier": "ryan"
+   },
+   {
+    "name": "Juggernaut",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cable",
+    "tier": "ryan"
+   },
+   {
+    "name": "Colossus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mister Fantastic",
+    "tier": "ryan",
+    "aliases": [
+     "Reed Richards"
+    ]
+   },
+   {
+    "name": "Invisible Woman",
+    "tier": "ryan",
+    "aliases": [
+     "Sue Storm"
+    ]
+   },
+   {
+    "name": "Human Torch",
+    "tier": "ryan",
+    "aliases": [
+     "Johnny Storm"
+    ]
+   },
+   {
+    "name": "The Thing",
+    "tier": "ryan",
+    "aliases": [
+     "Ben Grimm"
+    ]
+   },
+   {
+    "name": "Howard the Duck",
+    "tier": "triston"
+   },
+   {
+    "name": "Squirrel Girl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moon Girl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Devil Dinosaur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kitty Pryde",
+    "tier": "gelo",
+    "aliases": [
+     "Shadowcat"
+    ]
+   },
+   {
+    "name": "Iceman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Angel",
+    "tier": "gelo",
+    "aliases": [
+     "Archangel"
+    ]
+   },
+   {
+    "name": "Psylocke",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bishop",
+    "tier": "gelo"
+   },
+   {
+    "name": "Domino",
+    "tier": "gelo"
+   },
+   {
+    "name": "X-23",
+    "tier": "gelo",
+    "aliases": [
+     "Laura Kinney"
+    ]
+   },
+   {
+    "name": "Emma Frost",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sentinel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Apocalypse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mister Sinister",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dormammu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mephisto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thanos's Black Order",
+    "tier": "gelo",
+    "aliases": [
+     "Black Order"
+    ]
+   },
+   {
+    "name": "Ebony Maw",
+    "tier": "gelo"
+   },
+   {
+    "name": "Proxima Midnight",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corvus Glaive",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ronan",
+    "tier": "gelo",
+    "aliases": [
+     "Ronan the Accuser"
+    ]
+   },
+   {
+    "name": "Korath",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ego",
+    "tier": "gelo"
+   },
+   {
+    "name": "Adam Warlock",
+    "tier": "gelo"
+   },
+   {
+    "name": "High Evolutionary",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grandmaster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Collector",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taskmaster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baron Zemo",
+    "tier": "gelo",
+    "aliases": [
+     "Zemo"
+    ]
+   },
+   {
+    "name": "Crossbones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghost",
+    "tier": "gelo"
+   },
+   {
+    "name": "Abomination",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leader",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whiplash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Justin Hammer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aldrich Killian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mandarin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wenwu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kraven the Hunter",
+    "tier": "gelo",
+    "aliases": [
+     "Kraven"
+    ]
+   },
+   {
+    "name": "Lizard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhino",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scorpion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shocker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hydro-Man",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chameleon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hobgoblin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Morbius",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spider-Woman",
+    "tier": "gelo",
+    "aliases": [
+     "Jessica Drew"
+    ]
+   },
+   {
+    "name": "Spider-Ham",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miguel O'Hara",
+    "tier": "gelo",
+    "aliases": [
+     "Spider-Man 2099"
+    ]
+   },
+   {
+    "name": "Peni Parker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elektra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bullseye",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luke Cage",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jessica Jones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iron Fist",
+    "tier": "gelo",
+    "aliases": [
+     "Danny Rand"
+    ]
+   },
+   {
+    "name": "Hercules",
+    "tier": "gelo"
+   },
+   {
+    "name": "Valkyrie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sif",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heimdall",
+    "tier": "gelo"
+   },
+   {
+    "name": "Odin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frigga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Black Bolt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Medusa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quicksilver",
+    "tier": "gelo"
+   },
+   {
+    "name": "Namor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nova",
+    "tier": "gelo"
+   },
+   {
+    "name": "Captain Britain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sersi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ikaris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thena",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kingo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Makkari",
+    "tier": "gelo"
+   },
+   {
+    "name": "Druig",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gilgamesh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phastos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sprite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ajak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Echo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kate Bishop",
+    "tier": "gelo"
+   },
+   {
+    "name": "America Chavez",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monica Rambeau",
+    "tier": "gelo"
+   },
+   {
+    "name": "White Vision",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sylvie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mobius",
+    "tier": "gelo"
+   },
+   {
+    "name": "He Who Remains",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alioth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jeff the Land Shark",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lockjaw",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cosmo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goose the cat",
+    "tier": "gelo",
+    "aliases": [
+     "Goose"
+    ]
+   },
+   {
+    "name": "Throg",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Batman",
+   "Superman",
+   "Wonder Woman",
+   "Joker"
+  ]
+ },
+ {
+  "id": "chr-dc",
+  "text": "Name a DC character",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Batman",
+    "tier": "alex",
+    "aliases": [
+     "Bruce Wayne"
+    ]
+   },
+   {
+    "name": "Superman",
+    "tier": "alex",
+    "aliases": [
+     "Clark Kent"
+    ]
+   },
+   {
+    "name": "Wonder Woman",
+    "tier": "meelad",
+    "aliases": [
+     "Diana"
+    ]
+   },
+   {
+    "name": "The Joker",
+    "tier": "meelad",
+    "aliases": [
+     "Joker"
+    ]
+   },
+   {
+    "name": "The Flash",
+    "tier": "meelad",
+    "aliases": [
+     "Flash",
+     "Barry Allen"
+    ]
+   },
+   {
+    "name": "Aquaman",
+    "tier": "meelad"
+   },
+   {
+    "name": "Harley Quinn",
+    "tier": "meelad",
+    "aliases": [
+     "Harley"
+    ]
+   },
+   {
+    "name": "Robin",
+    "tier": "niall",
+    "aliases": [
+     "Dick Grayson"
+    ]
+   },
+   {
+    "name": "Catwoman",
+    "tier": "niall",
+    "aliases": [
+     "Selina Kyle"
+    ]
+   },
+   {
+    "name": "Lex Luthor",
+    "tier": "niall",
+    "aliases": [
+     "Luthor"
+    ]
+   },
+   {
+    "name": "Green Lantern",
+    "tier": "niall",
+    "aliases": [
+     "Hal Jordan"
+    ]
+   },
+   {
+    "name": "Cyborg",
+    "tier": "niall"
+   },
+   {
+    "name": "Bane",
+    "tier": "niall"
+   },
+   {
+    "name": "The Riddler",
+    "tier": "niall",
+    "aliases": [
+     "Riddler"
+    ]
+   },
+   {
+    "name": "The Penguin",
+    "tier": "niall",
+    "aliases": [
+     "Penguin"
+    ]
+   },
+   {
+    "name": "Two-Face",
+    "tier": "niall",
+    "aliases": [
+     "Harvey Dent"
+    ]
+   },
+   {
+    "name": "Poison Ivy",
+    "tier": "niall"
+   },
+   {
+    "name": "Shazam",
+    "tier": "niall"
+   },
+   {
+    "name": "Supergirl",
+    "tier": "niall"
+   },
+   {
+    "name": "Green Arrow",
+    "tier": "niall",
+    "aliases": [
+     "Oliver Queen"
+    ]
+   },
+   {
+    "name": "Alfred",
+    "tier": "niall",
+    "aliases": [
+     "Alfred Pennyworth"
+    ]
+   },
+   {
+    "name": "Commissioner Gordon",
+    "tier": "niall",
+    "aliases": [
+     "Jim Gordon"
+    ]
+   },
+   {
+    "name": "Darkseid",
+    "tier": "niall"
+   },
+   {
+    "name": "Nightwing",
+    "tier": "ryan"
+   },
+   {
+    "name": "Batgirl",
+    "tier": "ryan",
+    "aliases": [
+     "Barbara Gordon"
+    ]
+   },
+   {
+    "name": "Red Hood",
+    "tier": "ryan",
+    "aliases": [
+     "Jason Todd"
+    ]
+   },
+   {
+    "name": "Martian Manhunter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hawkman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hawkgirl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Black Adam",
+    "tier": "ryan"
+   },
+   {
+    "name": "Black Canary",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zatanna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Constantine",
+    "tier": "ryan",
+    "aliases": [
+     "John Constantine"
+    ]
+   },
+   {
+    "name": "Swamp Thing",
+    "tier": "ryan"
+   },
+   {
+    "name": "Blue Beetle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Booster Gold",
+    "tier": "ryan"
+   },
+   {
+    "name": "Static",
+    "tier": "ryan",
+    "aliases": [
+     "Static Shock"
+    ]
+   },
+   {
+    "name": "Raven",
+    "tier": "ryan"
+   },
+   {
+    "name": "Starfire",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beast Boy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Deathstroke",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scarecrow",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mr. Freeze",
+    "tier": "ryan"
+   },
+   {
+    "name": "Killer Croc",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ra's al Ghul",
+    "tier": "ryan",
+    "aliases": [
+     "Ras al Ghul"
+    ]
+   },
+   {
+    "name": "Talia al Ghul",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doomsday",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brainiac",
+    "tier": "ryan"
+   },
+   {
+    "name": "General Zod",
+    "tier": "ryan",
+    "aliases": [
+     "Zod"
+    ]
+   },
+   {
+    "name": "Sinestro",
+    "tier": "ryan"
+   },
+   {
+    "name": "Reverse-Flash",
+    "tier": "ryan",
+    "aliases": [
+     "Reverse Flash"
+    ]
+   },
+   {
+    "name": "Captain Cold",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gorilla Grodd",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cheetah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Black Manta",
+    "tier": "ryan"
+   },
+   {
+    "name": "Amanda Waller",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peacemaker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bloodsport",
+    "tier": "ryan"
+   },
+   {
+    "name": "King Shark",
+    "tier": "ryan"
+   },
+   {
+    "name": "Deadshot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Captain Boomerang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lois Lane",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jimmy Olsen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Krypto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Damian Wayne",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tim Drake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Batwoman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Condiment King",
+    "tier": "triston"
+   },
+   {
+    "name": "Ace the Bat-Hound",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bat-Mite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mister Mxyzptlk",
+    "tier": "gelo",
+    "aliases": [
+     "Mxyzptlk"
+    ]
+   },
+   {
+    "name": "Parasite",
+    "tier": "gelo"
+   },
+   {
+    "name": "Metallo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bizarro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toyman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lobo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Etrigan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phantom Stranger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spectre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Doctor Fate",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atom",
+    "tier": "gelo",
+    "aliases": [
+     "Ray Palmer"
+    ]
+   },
+   {
+    "name": "Firestorm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plastic Man",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elongated Man",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mister Miracle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big Barda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Steppenwolf",
+    "tier": "gelo"
+   },
+   {
+    "name": "DeSaad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Granny Goodness",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kilowog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guy Gardner",
+    "tier": "gelo"
+   },
+   {
+    "name": "John Stewart",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kyle Rayner",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jessica Cruz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Simon Baz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Atrocitus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Larfleeze",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saint Walker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mongul",
+    "tier": "gelo"
+   },
+   {
+    "name": "Despero",
+    "tier": "gelo"
+   },
+   {
+    "name": "Starro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amazo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Solomon Grundy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clayface",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mad Hatter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hush",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ventriloquist",
+    "tier": "gelo"
+   },
+   {
+    "name": "Man-Bat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Firefly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Professor Pyg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Court of Owls",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joker's Daughter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Polka-Dot Man",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ratcatcher",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weasel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Javelin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mongal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gizmo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mammoth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brother Blood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trigon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Terra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kid Flash",
+    "tier": "gelo",
+    "aliases": [
+     "Wally West"
+    ]
+   },
+   {
+    "name": "Impulse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jesse Quick",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wonder Girl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Donna Troy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Superboy",
+    "tier": "gelo",
+    "aliases": [
+     "Conner Kent"
+    ]
+   },
+   {
+    "name": "Power Girl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Huntress",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vixen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Black Lightning",
+    "tier": "gelo"
+   },
+   {
+    "name": "Katana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Enchantress",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silver Banshee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Livewire",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maxwell Lord",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ozymandias",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rorschach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Doctor Manhattan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Comedian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nite Owl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silk Spectre",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sandman",
+    "tier": "gelo",
+    "aliases": [
+     "Dream"
+    ]
+   },
+   {
+    "name": "Death of the Endless",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lucifer Morningstar",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Spider-Man",
+   "Iron Man",
+   "Thor",
+   "Hulk"
+  ]
+ },
+ {
+  "id": "chr-starwars",
+  "text": "Name a Star Wars character",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Darth Vader",
+    "tier": "alex",
+    "aliases": [
+     "Vader",
+     "Anakin Skywalker",
+     "Anakin"
+    ]
+   },
+   {
+    "name": "Luke Skywalker",
+    "tier": "alex",
+    "aliases": [
+     "Luke"
+    ]
+   },
+   {
+    "name": "Yoda",
+    "tier": "alex"
+   },
+   {
+    "name": "Han Solo",
+    "tier": "meelad",
+    "aliases": [
+     "Han"
+    ]
+   },
+   {
+    "name": "Princess Leia",
+    "tier": "meelad",
+    "aliases": [
+     "Leia"
+    ]
+   },
+   {
+    "name": "Chewbacca",
+    "tier": "meelad",
+    "aliases": [
+     "Chewie"
+    ]
+   },
+   {
+    "name": "R2-D2",
+    "tier": "meelad",
+    "aliases": [
+     "R2D2"
+    ]
+   },
+   {
+    "name": "C-3PO",
+    "tier": "meelad",
+    "aliases": [
+     "C3PO"
+    ]
+   },
+   {
+    "name": "Obi-Wan Kenobi",
+    "tier": "meelad",
+    "aliases": [
+     "Obi-Wan",
+     "Obi Wan"
+    ]
+   },
+   {
+    "name": "Baby Yoda",
+    "tier": "meelad",
+    "aliases": [
+     "Grogu"
+    ]
+   },
+   {
+    "name": "Darth Maul",
+    "tier": "niall",
+    "aliases": [
+     "Maul"
+    ]
+   },
+   {
+    "name": "Emperor Palpatine",
+    "tier": "niall",
+    "aliases": [
+     "Palpatine",
+     "Darth Sidious",
+     "Sidious"
+    ]
+   },
+   {
+    "name": "Boba Fett",
+    "tier": "niall"
+   },
+   {
+    "name": "Kylo Ren",
+    "tier": "niall",
+    "aliases": [
+     "Ben Solo"
+    ]
+   },
+   {
+    "name": "Rey",
+    "tier": "niall"
+   },
+   {
+    "name": "Finn",
+    "tier": "niall"
+   },
+   {
+    "name": "Poe Dameron",
+    "tier": "niall",
+    "aliases": [
+     "Poe"
+    ]
+   },
+   {
+    "name": "BB-8",
+    "tier": "niall",
+    "aliases": [
+     "BB8"
+    ]
+   },
+   {
+    "name": "Jabba the Hutt",
+    "tier": "niall",
+    "aliases": [
+     "Jabba"
+    ]
+   },
+   {
+    "name": "Lando Calrissian",
+    "tier": "niall",
+    "aliases": [
+     "Lando"
+    ]
+   },
+   {
+    "name": "Padme Amidala",
+    "tier": "niall",
+    "aliases": [
+     "Padme"
+    ]
+   },
+   {
+    "name": "Mace Windu",
+    "tier": "niall"
+   },
+   {
+    "name": "Count Dooku",
+    "tier": "niall",
+    "aliases": [
+     "Dooku"
+    ]
+   },
+   {
+    "name": "General Grievous",
+    "tier": "niall",
+    "aliases": [
+     "Grievous"
+    ]
+   },
+   {
+    "name": "Jar Jar Binks",
+    "tier": "niall",
+    "aliases": [
+     "Jar Jar"
+    ]
+   },
+   {
+    "name": "Qui-Gon Jinn",
+    "tier": "niall",
+    "aliases": [
+     "Qui-Gon"
+    ]
+   },
+   {
+    "name": "The Mandalorian",
+    "tier": "niall",
+    "aliases": [
+     "Mando",
+     "Din Djarin"
+    ]
+   },
+   {
+    "name": "Ahsoka Tano",
+    "tier": "niall",
+    "aliases": [
+     "Ahsoka"
+    ]
+   },
+   {
+    "name": "Stormtrooper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jango Fett",
+    "tier": "ryan"
+   },
+   {
+    "name": "Grand Moff Tarkin",
+    "tier": "ryan",
+    "aliases": [
+     "Tarkin"
+    ]
+   },
+   {
+    "name": "Admiral Ackbar",
+    "tier": "ryan",
+    "aliases": [
+     "Ackbar"
+    ]
+   },
+   {
+    "name": "Wedge Antilles",
+    "tier": "ryan",
+    "aliases": [
+     "Wedge"
+    ]
+   },
+   {
+    "name": "Greedo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wicket",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ewok",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snoke",
+    "tier": "ryan",
+    "aliases": [
+     "Supreme Leader Snoke"
+    ]
+   },
+   {
+    "name": "General Hux",
+    "tier": "ryan",
+    "aliases": [
+     "Hux"
+    ]
+   },
+   {
+    "name": "Captain Phasma",
+    "tier": "ryan",
+    "aliases": [
+     "Phasma"
+    ]
+   },
+   {
+    "name": "Rose Tico",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maz Kanata",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jyn Erso",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cassian Andor",
+    "tier": "ryan",
+    "aliases": [
+     "Andor"
+    ]
+   },
+   {
+    "name": "K-2SO",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chirrut Imwe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Saw Gerrera",
+    "tier": "ryan"
+   },
+   {
+    "name": "Orson Krennic",
+    "tier": "ryan",
+    "aliases": [
+     "Krennic"
+    ]
+   },
+   {
+    "name": "Cad Bane",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bo-Katan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moff Gideon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cara Dune",
+    "tier": "ryan"
+   },
+   {
+    "name": "Greef Karga",
+    "tier": "ryan"
+   },
+   {
+    "name": "IG-11",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fennec Shand",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kanan Jarrus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ezra Bridger",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hera Syndulla",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sabine Wren",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chopper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Grand Admiral Thrawn",
+    "tier": "ryan",
+    "aliases": [
+     "Thrawn"
+    ]
+   },
+   {
+    "name": "Captain Rex",
+    "tier": "ryan",
+    "aliases": [
+     "Rex"
+    ]
+   },
+   {
+    "name": "Asajj Ventress",
+    "tier": "ryan"
+   },
+   {
+    "name": "Savage Opress",
+    "tier": "ryan"
+   },
+   {
+    "name": "Darth Bane",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cal Kestis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nute Gunray",
+    "tier": "ryan"
+   },
+   {
+    "name": "Watto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shmi Skywalker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Owen Lars",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beru Lars",
+    "tier": "ryan"
+   },
+   {
+    "name": "Biggs Darklighter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bossk",
+    "tier": "ryan"
+   },
+   {
+    "name": "IG-88",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dengar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lobot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mon Mothma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bail Organa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ki-Adi-Mundi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Plo Koon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kit Fisto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aayla Secura",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shaak Ti",
+    "tier": "ryan"
+   },
+   {
+    "name": "Luminara Unduli",
+    "tier": "ryan"
+   },
+   {
+    "name": "Barriss Offee",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dexter Jettster",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sebulba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zam Wesell",
+    "tier": "ryan"
+   },
+   {
+    "name": "Captain Panaka",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rancor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wampa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sarlacc",
+    "tier": "ryan"
+   },
+   {
+    "name": "Porkins",
+    "tier": "triston",
+    "aliases": [
+     "Jek Porkins"
+    ]
+   },
+   {
+    "name": "Salacious Crumb",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bib Fortuna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Max Rebo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sy Snootles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oola",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gamorrean guard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nien Nunb",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mon Calamari",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tusken Raider",
+    "tier": "gelo",
+    "aliases": [
+     "Sand People"
+    ]
+   },
+   {
+    "name": "Jawa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dewback",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bantha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tauntaun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Porg",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vulptex",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rathtar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Unkar Plutt",
+    "tier": "gelo"
+   },
+   {
+    "name": "DJ",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vice Admiral Holdo",
+    "tier": "gelo",
+    "aliases": [
+     "Holdo"
+    ]
+   },
+   {
+    "name": "Zorii Bliss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Babu Frik",
+    "tier": "gelo"
+   },
+   {
+    "name": "Allegiant General Pryde",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lor San Tekka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Enfys Nest",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dryden Vos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Qi'ra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tobias Beckett",
+    "tier": "gelo"
+   },
+   {
+    "name": "L3-37",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rio Durant",
+    "tier": "gelo"
+   },
+   {
+    "name": "Val",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moloch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bodhi Rook",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baze Malbus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Galen Erso",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lyra Erso",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luthen Rael",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dedra Meero",
+    "tier": "gelo"
+   },
+   {
+    "name": "Syril Karn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kino Loy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Perrin Fertha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bix Caleen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maarva Andor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vel Sartha",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cinta Kaz",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nemik",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kleya Marki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Reva",
+    "tier": "gelo",
+    "aliases": [
+     "Third Sister"
+    ]
+   },
+   {
+    "name": "Grand Inquisitor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fifth Brother",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seventh Sister",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baylan Skoll",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shin Hati",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marrok",
+    "tier": "gelo"
+   },
+   {
+    "name": "Morgan Elsbeth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Huyang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peli Motto",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kuiil",
+    "tier": "gelo"
+   },
+   {
+    "name": "The Armorer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paz Vizsla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Koska Reeves",
+    "tier": "gelo"
+   },
+   {
+    "name": "Axe Woves",
+    "tier": "gelo"
+   },
+   {
+    "name": "Black Krrsantan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Garsa Fwip",
+    "tier": "gelo"
+   },
+   {
+    "name": "Omega",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hunter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wrecker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tech",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crosshair",
+    "tier": "gelo"
+   },
+   {
+    "name": "Echo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hondo Ohnaka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pre Vizsla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Satine Kryze",
+    "tier": "gelo"
+   },
+   {
+    "name": "Darth Plagueis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Darth Revan",
+    "tier": "gelo",
+    "aliases": [
+     "Revan"
+    ]
+   },
+   {
+    "name": "Darth Malak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kreia",
+    "tier": "gelo"
+   },
+   {
+    "name": "HK-47",
+    "tier": "gelo"
+   },
+   {
+    "name": "Starkiller",
+    "tier": "gelo",
+    "aliases": [
+     "Galen Marek"
+    ]
+   },
+   {
+    "name": "Mara Jade",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kyle Katarn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jacen Solo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jaina Solo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ben Skywalker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quinlan Vos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yaddle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Even Piell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oppo Rancisis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Depa Billaba",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sifo-Dyas",
+    "tier": "gelo"
+   },
+   {
+    "name": "Poggle the Lesser",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wat Tambor",
+    "tier": "gelo"
+   },
+   {
+    "name": "San Hill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Embo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aurra Sing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Durge",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Spock",
+   "Captain Kirk",
+   "Gandalf"
+  ]
+ },
+ {
+  "id": "chr-potter",
+  "text": "Name a Harry Potter character",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Harry Potter",
+    "tier": "alex",
+    "aliases": [
+     "Harry"
+    ]
+   },
+   {
+    "name": "Hermione Granger",
+    "tier": "alex",
+    "aliases": [
+     "Hermione"
+    ]
+   },
+   {
+    "name": "Ron Weasley",
+    "tier": "alex",
+    "aliases": [
+     "Ron"
+    ]
+   },
+   {
+    "name": "Albus Dumbledore",
+    "tier": "meelad",
+    "aliases": [
+     "Dumbledore"
+    ]
+   },
+   {
+    "name": "Lord Voldemort",
+    "tier": "meelad",
+    "aliases": [
+     "Voldemort",
+     "Tom Riddle",
+     "You-Know-Who"
+    ]
+   },
+   {
+    "name": "Severus Snape",
+    "tier": "meelad",
+    "aliases": [
+     "Snape"
+    ]
+   },
+   {
+    "name": "Rubeus Hagrid",
+    "tier": "meelad",
+    "aliases": [
+     "Hagrid"
+    ]
+   },
+   {
+    "name": "Draco Malfoy",
+    "tier": "meelad",
+    "aliases": [
+     "Draco"
+    ]
+   },
+   {
+    "name": "Sirius Black",
+    "tier": "niall",
+    "aliases": [
+     "Sirius"
+    ]
+   },
+   {
+    "name": "Dobby",
+    "tier": "niall"
+   },
+   {
+    "name": "Neville Longbottom",
+    "tier": "niall",
+    "aliases": [
+     "Neville"
+    ]
+   },
+   {
+    "name": "Luna Lovegood",
+    "tier": "niall",
+    "aliases": [
+     "Luna"
+    ]
+   },
+   {
+    "name": "Ginny Weasley",
+    "tier": "niall",
+    "aliases": [
+     "Ginny"
+    ]
+   },
+   {
+    "name": "Fred Weasley",
+    "tier": "niall",
+    "aliases": [
+     "Fred"
+    ]
+   },
+   {
+    "name": "George Weasley",
+    "tier": "niall",
+    "aliases": [
+     "George"
+    ]
+   },
+   {
+    "name": "Minerva McGonagall",
+    "tier": "niall",
+    "aliases": [
+     "McGonagall"
+    ]
+   },
+   {
+    "name": "Bellatrix Lestrange",
+    "tier": "niall",
+    "aliases": [
+     "Bellatrix"
+    ]
+   },
+   {
+    "name": "Dolores Umbridge",
+    "tier": "niall",
+    "aliases": [
+     "Umbridge"
+    ]
+   },
+   {
+    "name": "Lucius Malfoy",
+    "tier": "niall",
+    "aliases": [
+     "Lucius"
+    ]
+   },
+   {
+    "name": "Cedric Diggory",
+    "tier": "niall",
+    "aliases": [
+     "Cedric"
+    ]
+   },
+   {
+    "name": "Remus Lupin",
+    "tier": "niall",
+    "aliases": [
+     "Lupin"
+    ]
+   },
+   {
+    "name": "Hedwig",
+    "tier": "niall"
+   },
+   {
+    "name": "Molly Weasley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Arthur Weasley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Percy Weasley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bill Weasley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Charlie Weasley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peter Pettigrew",
+    "tier": "ryan",
+    "aliases": [
+     "Wormtail",
+     "Scabbers"
+    ]
+   },
+   {
+    "name": "Cho Chang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nymphadora Tonks",
+    "tier": "ryan",
+    "aliases": [
+     "Tonks"
+    ]
+   },
+   {
+    "name": "Kingsley Shacklebolt",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alastor Moody",
+    "tier": "ryan",
+    "aliases": [
+     "Mad-Eye Moody"
+    ]
+   },
+   {
+    "name": "Gilderoy Lockhart",
+    "tier": "ryan",
+    "aliases": [
+     "Lockhart"
+    ]
+   },
+   {
+    "name": "Quirinus Quirrell",
+    "tier": "ryan",
+    "aliases": [
+     "Quirrell"
+    ]
+   },
+   {
+    "name": "Horace Slughorn",
+    "tier": "ryan",
+    "aliases": [
+     "Slughorn"
+    ]
+   },
+   {
+    "name": "Sybill Trelawney",
+    "tier": "ryan",
+    "aliases": [
+     "Trelawney"
+    ]
+   },
+   {
+    "name": "Filius Flitwick",
+    "tier": "ryan",
+    "aliases": [
+     "Flitwick"
+    ]
+   },
+   {
+    "name": "Pomona Sprout",
+    "tier": "ryan",
+    "aliases": [
+     "Professor Sprout"
+    ]
+   },
+   {
+    "name": "Argus Filch",
+    "tier": "ryan",
+    "aliases": [
+     "Filch"
+    ]
+   },
+   {
+    "name": "Mrs Norris",
+    "tier": "ryan"
+   },
+   {
+    "name": "Madam Pomfrey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Madam Hooch",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vernon Dursley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Petunia Dursley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dudley Dursley",
+    "tier": "ryan",
+    "aliases": [
+     "Dudley"
+    ]
+   },
+   {
+    "name": "Lily Potter",
+    "tier": "ryan"
+   },
+   {
+    "name": "James Potter",
+    "tier": "ryan"
+   },
+   {
+    "name": "Narcissa Malfoy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fenrir Greyback",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kreacher",
+    "tier": "ryan"
+   },
+   {
+    "name": "Winky",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fawkes",
+    "tier": "ryan"
+   },
+   {
+    "name": "Buckbeak",
+    "tier": "ryan"
+   },
+   {
+    "name": "Aragog",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fluffy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nagini",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moaning Myrtle",
+    "tier": "ryan",
+    "aliases": [
+     "Myrtle"
+    ]
+   },
+   {
+    "name": "Nearly Headless Nick",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peeves",
+    "tier": "ryan"
+   },
+   {
+    "name": "Seamus Finnigan",
+    "tier": "ryan",
+    "aliases": [
+     "Seamus"
+    ]
+   },
+   {
+    "name": "Dean Thomas",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lavender Brown",
+    "tier": "ryan"
+   },
+   {
+    "name": "Parvati Patil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Padma Patil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oliver Wood",
+    "tier": "ryan"
+   },
+   {
+    "name": "Viktor Krum",
+    "tier": "ryan",
+    "aliases": [
+     "Krum"
+    ]
+   },
+   {
+    "name": "Fleur Delacour",
+    "tier": "ryan",
+    "aliases": [
+     "Fleur"
+    ]
+   },
+   {
+    "name": "Cornelius Fudge",
+    "tier": "ryan",
+    "aliases": [
+     "Fudge"
+    ]
+   },
+   {
+    "name": "Gellert Grindelwald",
+    "tier": "ryan",
+    "aliases": [
+     "Grindelwald"
+    ]
+   },
+   {
+    "name": "Newt Scamander",
+    "tier": "ryan",
+    "aliases": [
+     "Newt"
+    ]
+   },
+   {
+    "name": "Crookshanks",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hannah Abbott",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ernie Macmillan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mundungus Fletcher",
+    "tier": "triston",
+    "aliases": [
+     "Dung"
+    ]
+   },
+   {
+    "name": "Rufus Scrimgeour",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pius Thicknesse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barty Crouch",
+    "tier": "gelo",
+    "aliases": [
+     "Bartemius Crouch"
+    ]
+   },
+   {
+    "name": "Barty Crouch Jr.",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ludo Bagman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rita Skeeter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Xenophilius Lovegood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aberforth Dumbledore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ariana Dumbledore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bathilda Bagshot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Griphook",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ollivander",
+    "tier": "gelo",
+    "aliases": [
+     "Garrick Ollivander"
+    ]
+   },
+   {
+    "name": "Madam Malkin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Florean Fortescue",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tom the barkeep",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stan Shunpike",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ernie Prang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arabella Figg",
+    "tier": "gelo",
+    "aliases": [
+     "Mrs Figg"
+    ]
+   },
+   {
+    "name": "Marge Dursley",
+    "tier": "gelo",
+    "aliases": [
+     "Aunt Marge"
+    ]
+   },
+   {
+    "name": "Vincent Crabbe",
+    "tier": "gelo",
+    "aliases": [
+     "Crabbe"
+    ]
+   },
+   {
+    "name": "Gregory Goyle",
+    "tier": "gelo",
+    "aliases": [
+     "Goyle"
+    ]
+   },
+   {
+    "name": "Pansy Parkinson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blaise Zabini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Theodore Nott",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marcus Flint",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lee Jordan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Katie Bell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Angelina Johnson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alicia Spinnet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Colin Creevey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dennis Creevey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Romilda Vane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cormac McLaggen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zacharias Smith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Justin Finch-Fletchley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Susan Bones",
+    "tier": "gelo"
+   },
+   {
+    "name": "Terry Boot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Michael Corner",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roger Davies",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marietta Edgecombe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Antonin Dolohov",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rodolphus Lestrange",
+    "tier": "gelo"
+   },
+   {
+    "name": "Augustus Rookwood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Walden Macnair",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yaxley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amycus Carrow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alecto Carrow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corban Yaxley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Igor Karkaroff",
+    "tier": "gelo",
+    "aliases": [
+     "Karkaroff"
+    ]
+   },
+   {
+    "name": "Olympe Maxime",
+    "tier": "gelo",
+    "aliases": [
+     "Madame Maxime"
+    ]
+   },
+   {
+    "name": "Gabrielle Delacour",
+    "tier": "gelo"
+   },
+   {
+    "name": "Andromeda Tonks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ted Tonks",
+    "tier": "gelo"
+   },
+   {
+    "name": "Teddy Lupin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frank Longbottom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alice Longbottom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Augusta Longbottom",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bloody Baron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fat Friar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grey Lady",
+    "tier": "gelo",
+    "aliases": [
+     "Helena Ravenclaw"
+    ]
+   },
+   {
+    "name": "Fat Lady",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sir Cadogan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Firenze",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magorian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grawp",
+    "tier": "gelo"
+   },
+   {
+    "name": "Norbert",
+    "tier": "gelo",
+    "aliases": [
+     "Norberta"
+    ]
+   },
+   {
+    "name": "Errol",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pigwidgeon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hermes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trevor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arnold the Pygmy Puff",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phineas Nigellus Black",
+    "tier": "gelo"
+   },
+   {
+    "name": "Regulus Black",
+    "tier": "gelo"
+   },
+   {
+    "name": "Walburga Black",
+    "tier": "gelo"
+   },
+   {
+    "name": "Merope Gaunt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marvolo Gaunt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Morfin Gaunt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hepzibah Smith",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hokey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Credence Barebone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Queenie Goldstein",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jacob Kowalski",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tina Goldstein",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leta Lestrange",
+    "tier": "gelo"
+   },
+   {
+    "name": "Theseus Scamander",
+    "tier": "gelo"
+   },
+   {
+    "name": "Albus Severus Potter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scorpius Malfoy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Delphini",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rose Granger-Weasley",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Gandalf",
+   "Frodo",
+   "Percy Jackson"
+  ]
+ },
+ {
+  "id": "chr-disney",
+  "text": "Name a Disney or Pixar character",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Mickey Mouse",
+    "tier": "alex",
+    "aliases": [
+     "Mickey"
+    ]
+   },
+   {
+    "name": "Elsa",
+    "tier": "alex"
+   },
+   {
+    "name": "Simba",
+    "tier": "alex"
+   },
+   {
+    "name": "Minnie Mouse",
+    "tier": "meelad",
+    "aliases": [
+     "Minnie"
+    ]
+   },
+   {
+    "name": "Donald Duck",
+    "tier": "meelad",
+    "aliases": [
+     "Donald"
+    ]
+   },
+   {
+    "name": "Goofy",
+    "tier": "meelad"
+   },
+   {
+    "name": "Buzz Lightyear",
+    "tier": "meelad",
+    "aliases": [
+     "Buzz"
+    ]
+   },
+   {
+    "name": "Woody",
+    "tier": "meelad"
+   },
+   {
+    "name": "Ariel",
+    "tier": "meelad"
+   },
+   {
+    "name": "Stitch",
+    "tier": "meelad"
+   },
+   {
+    "name": "Moana",
+    "tier": "meelad"
+   },
+   {
+    "name": "Nemo",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dory",
+    "tier": "meelad"
+   },
+   {
+    "name": "Lightning McQueen",
+    "tier": "meelad",
+    "aliases": [
+     "McQueen"
+    ]
+   },
+   {
+    "name": "Olaf",
+    "tier": "meelad"
+   },
+   {
+    "name": "Anna",
+    "tier": "niall"
+   },
+   {
+    "name": "Cinderella",
+    "tier": "niall"
+   },
+   {
+    "name": "Belle",
+    "tier": "niall"
+   },
+   {
+    "name": "Aladdin",
+    "tier": "niall"
+   },
+   {
+    "name": "Genie",
+    "tier": "niall"
+   },
+   {
+    "name": "Jasmine",
+    "tier": "niall"
+   },
+   {
+    "name": "Mulan",
+    "tier": "niall"
+   },
+   {
+    "name": "Rapunzel",
+    "tier": "niall"
+   },
+   {
+    "name": "Pocahontas",
+    "tier": "niall"
+   },
+   {
+    "name": "Tiana",
+    "tier": "niall"
+   },
+   {
+    "name": "Snow White",
+    "tier": "niall"
+   },
+   {
+    "name": "Aurora",
+    "tier": "niall",
+    "aliases": [
+     "Sleeping Beauty"
+    ]
+   },
+   {
+    "name": "Pluto",
+    "tier": "niall"
+   },
+   {
+    "name": "Winnie the Pooh",
+    "tier": "niall",
+    "aliases": [
+     "Pooh"
+    ]
+   },
+   {
+    "name": "Tigger",
+    "tier": "niall"
+   },
+   {
+    "name": "Eeyore",
+    "tier": "niall"
+   },
+   {
+    "name": "Piglet",
+    "tier": "niall"
+   },
+   {
+    "name": "Mufasa",
+    "tier": "niall"
+   },
+   {
+    "name": "Scar",
+    "tier": "niall"
+   },
+   {
+    "name": "Timon",
+    "tier": "niall"
+   },
+   {
+    "name": "Pumbaa",
+    "tier": "niall"
+   },
+   {
+    "name": "Nala",
+    "tier": "niall"
+   },
+   {
+    "name": "Rafiki",
+    "tier": "niall"
+   },
+   {
+    "name": "Sully",
+    "tier": "niall",
+    "aliases": [
+     "Sulley"
+    ]
+   },
+   {
+    "name": "Mike Wazowski",
+    "tier": "niall",
+    "aliases": [
+     "Mike"
+    ]
+   },
+   {
+    "name": "Boo",
+    "tier": "niall"
+   },
+   {
+    "name": "WALL-E",
+    "tier": "niall",
+    "aliases": [
+     "Wall E"
+    ]
+   },
+   {
+    "name": "Remy",
+    "tier": "niall"
+   },
+   {
+    "name": "Mr. Incredible",
+    "tier": "niall"
+   },
+   {
+    "name": "Elastigirl",
+    "tier": "niall"
+   },
+   {
+    "name": "Dash",
+    "tier": "niall"
+   },
+   {
+    "name": "Violet",
+    "tier": "niall"
+   },
+   {
+    "name": "Edna Mode",
+    "tier": "niall",
+    "aliases": [
+     "Edna"
+    ]
+   },
+   {
+    "name": "Jessie",
+    "tier": "niall"
+   },
+   {
+    "name": "Rex",
+    "tier": "niall"
+   },
+   {
+    "name": "Hamm",
+    "tier": "niall"
+   },
+   {
+    "name": "Slinky",
+    "tier": "niall"
+   },
+   {
+    "name": "Mr. Potato Head",
+    "tier": "niall"
+   },
+   {
+    "name": "Mater",
+    "tier": "niall"
+   },
+   {
+    "name": "Carl Fredricksen",
+    "tier": "niall",
+    "aliases": [
+     "Carl"
+    ]
+   },
+   {
+    "name": "Russell",
+    "tier": "niall"
+   },
+   {
+    "name": "Dug",
+    "tier": "niall"
+   },
+   {
+    "name": "Merida",
+    "tier": "niall"
+   },
+   {
+    "name": "Joy",
+    "tier": "niall"
+   },
+   {
+    "name": "Sadness",
+    "tier": "niall"
+   },
+   {
+    "name": "Anger",
+    "tier": "niall"
+   },
+   {
+    "name": "Fear",
+    "tier": "niall"
+   },
+   {
+    "name": "Disgust",
+    "tier": "niall"
+   },
+   {
+    "name": "Miguel",
+    "tier": "niall"
+   },
+   {
+    "name": "Hector",
+    "tier": "niall"
+   },
+   {
+    "name": "Mirabel",
+    "tier": "niall"
+   },
+   {
+    "name": "Bruno",
+    "tier": "niall"
+   },
+   {
+    "name": "Judy Hopps",
+    "tier": "niall"
+   },
+   {
+    "name": "Nick Wilde",
+    "tier": "niall"
+   },
+   {
+    "name": "Flash the sloth",
+    "tier": "niall",
+    "aliases": [
+     "Flash"
+    ]
+   },
+   {
+    "name": "Baymax",
+    "tier": "niall"
+   },
+   {
+    "name": "Hiro",
+    "tier": "niall"
+   },
+   {
+    "name": "Ursula",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maleficent",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cruella de Vil",
+    "tier": "ryan",
+    "aliases": [
+     "Cruella"
+    ]
+   },
+   {
+    "name": "Jafar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hades",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gaston",
+    "tier": "ryan"
+   },
+   {
+    "name": "Captain Hook",
+    "tier": "ryan"
+   },
+   {
+    "name": "Peter Pan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tinker Bell",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wendy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lumiere",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cogsworth",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mrs. Potts",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chip",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sebastian",
+    "tier": "ryan"
+   },
+   {
+    "name": "Flounder",
+    "tier": "ryan"
+   },
+   {
+    "name": "Iago",
+    "tier": "ryan"
+   },
+   {
+    "name": "Abu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rajah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mushu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Meeko",
+    "tier": "ryan"
+   },
+   {
+    "name": "Flynn Rider",
+    "tier": "ryan",
+    "aliases": [
+     "Eugene"
+    ]
+   },
+   {
+    "name": "Pascal",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maximus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mother Gothel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dr. Facilier",
+    "tier": "ryan"
+   },
+   {
+    "name": "Louis",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ray",
+    "tier": "ryan"
+   },
+   {
+    "name": "Naveen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kristoff",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sven",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hans",
+    "tier": "ryan"
+   },
+   {
+    "name": "Maui",
+    "tier": "ryan"
+   },
+   {
+    "name": "Heihei",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pua",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tamatoa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Te Fiti",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kuzco",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kronk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yzma",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pacha",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lilo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nani",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jumba",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pleakley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hercules",
+    "tier": "ryan"
+   },
+   {
+    "name": "Megara",
+    "tier": "ryan",
+    "aliases": [
+     "Meg"
+    ]
+   },
+   {
+    "name": "Phil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pegasus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quasimodo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Esmeralda",
+    "tier": "ryan"
+   },
+   {
+    "name": "Frollo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tarzan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jane",
+    "tier": "ryan"
+   },
+   {
+    "name": "Terk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bambi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Thumper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dumbo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pinocchio",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jiminy Cricket",
+    "tier": "ryan"
+   },
+   {
+    "name": "Geppetto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lady",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tramp",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pongo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Perdita",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mowgli",
+    "tier": "ryan"
+   },
+   {
+    "name": "Baloo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bagheera",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shere Khan",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kaa",
+    "tier": "ryan"
+   },
+   {
+    "name": "King Louie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Robin Hood",
+    "tier": "ryan"
+   },
+   {
+    "name": "Prince John",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ralph",
+    "tier": "ryan"
+   },
+   {
+    "name": "Vanellope",
+    "tier": "ryan"
+   },
+   {
+    "name": "Raya",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sisu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Asha",
+    "tier": "ryan"
+   },
+   {
+    "name": "Luca",
+    "tier": "ryan"
+   },
+   {
+    "name": "Alberto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mei",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ember",
+    "tier": "ryan"
+   },
+   {
+    "name": "Wade",
+    "tier": "ryan"
+   },
+   {
+    "name": "Riley",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anxiety",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ennui",
+    "tier": "ryan"
+   },
+   {
+    "name": "Envy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Embarrassment",
+    "tier": "ryan"
+   },
+   {
+    "name": "Joe Gardner",
+    "tier": "ryan"
+   },
+   {
+    "name": "22",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ian Lightfoot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Barley Lightfoot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Marlin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crush",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bruce",
+    "tier": "ryan"
+   },
+   {
+    "name": "Squirt",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gill",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hank",
+    "tier": "ryan"
+   },
+   {
+    "name": "Randall",
+    "tier": "ryan"
+   },
+   {
+    "name": "Roz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Syndrome",
+    "tier": "ryan"
+   },
+   {
+    "name": "Frozone",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jack-Jack",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lotso",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ken",
+    "tier": "ryan"
+   },
+   {
+    "name": "Forky",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bo Peep",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zurg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sally",
+    "tier": "ryan"
+   },
+   {
+    "name": "Doc Hudson",
+    "tier": "ryan"
+   },
+   {
+    "name": "Luigi",
+    "tier": "ryan"
+   },
+   {
+    "name": "Guido",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chick Hicks",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kevin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ellie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Charles Muntz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Colette",
+    "tier": "ryan"
+   },
+   {
+    "name": "Anton Ego",
+    "tier": "ryan"
+   },
+   {
+    "name": "Linguini",
+    "tier": "ryan"
+   },
+   {
+    "name": "EVE",
+    "tier": "ryan"
+   },
+   {
+    "name": "M-O",
+    "tier": "ryan"
+   },
+   {
+    "name": "Auto",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oswald the Lucky Rabbit",
+    "tier": "triston",
+    "aliases": [
+     "Oswald"
+    ]
+   },
+   {
+    "name": "Horace Horsecollar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clarabelle Cow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pete",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chip and Dale",
+    "tier": "gelo",
+    "aliases": [
+     "Chip 'n' Dale"
+    ]
+   },
+   {
+    "name": "Daisy Duck",
+    "tier": "gelo",
+    "aliases": [
+     "Daisy"
+    ]
+   },
+   {
+    "name": "Scrooge McDuck",
+    "tier": "gelo",
+    "aliases": [
+     "Scrooge"
+    ]
+   },
+   {
+    "name": "Huey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dewey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Louie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ludwig Von Drake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Launchpad McQuack",
+    "tier": "gelo"
+   },
+   {
+    "name": "Darkwing Duck",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gyro Gearloose",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magica De Spell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beagle Boys",
+    "tier": "gelo"
+   },
+   {
+    "name": "Max Goof",
+    "tier": "gelo"
+   },
+   {
+    "name": "PJ",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roxanne",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bonkers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gummi Bears",
+    "tier": "gelo"
+   },
+   {
+    "name": "Br'er Rabbit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Figaro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cleo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monstro",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stromboli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Honest John",
+    "tier": "gelo"
+   },
+   {
+    "name": "Timothy Q. Mouse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jaq",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lucifer the cat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lady Tremaine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anastasia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Drizella",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fairy Godmother",
+    "tier": "gelo"
+   },
+   {
+    "name": "Flora",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fauna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Merryweather",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prince Phillip",
+    "tier": "gelo"
+   },
+   {
+    "name": "Diablo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hathi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shanti",
+    "tier": "gelo"
+   },
+   {
+    "name": "Little John",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sir Hiss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maid Marian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Friar Tuck",
+    "tier": "gelo"
+   },
+   {
+    "name": "Basil of Baker Street",
+    "tier": "gelo",
+    "aliases": [
+     "Basil"
+    ]
+   },
+   {
+    "name": "Ratigan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Olivia Flaversham",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oliver",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dodger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ichabod Crane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Toad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Taran",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gurgi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eilonwy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horned King",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bernard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miss Bianca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Madame Medusa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Penny",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orville",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wilbur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Copper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tod",
+    "tier": "gelo"
+   },
+   {
+    "name": "Big Mama",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vixey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kida",
+    "tier": "gelo"
+   },
+   {
+    "name": "Milo Thatch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jim Hawkins",
+    "tier": "gelo"
+   },
+   {
+    "name": "Silver",
+    "tier": "gelo"
+   },
+   {
+    "name": "B.E.N.",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kenai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Koda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chicken Little",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bolt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhino",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mittens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lewis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wilbur Robinson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bowler Hat Guy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fix-It Felix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sergeant Calhoun",
+    "tier": "gelo"
+   },
+   {
+    "name": "King Candy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bellwether",
+    "tier": "gelo"
+   },
+   {
+    "name": "Duke Weaselton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Big",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gazelle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tadashi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wasabi",
+    "tier": "gelo"
+   },
+   {
+    "name": "GoGo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Honey Lemon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fred",
+    "tier": "gelo"
+   },
+   {
+    "name": "Callaghan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Abuela Alma",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isabela",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luisa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Camilo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Antonio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pepa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dolores",
+    "tier": "gelo"
+   },
+   {
+    "name": "Namaari",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Noi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boun",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magnifico",
+    "tier": "gelo"
+   },
+   {
+    "name": "Valentino",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bing Bong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rainbow Unicorn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jangles",
+    "tier": "gelo"
+   },
+   {
+    "name": "Terri",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dorothy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fritz",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Shrek",
+   "Bugs Bunny",
+   "SpongeBob",
+   "Pikachu"
+  ]
+ },
+ {
+  "id": "chr-simpsons",
+  "text": "Name a Simpsons character",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Homer Simpson",
+    "tier": "alex",
+    "aliases": [
+     "Homer"
+    ]
+   },
+   {
+    "name": "Bart Simpson",
+    "tier": "alex",
+    "aliases": [
+     "Bart"
+    ]
+   },
+   {
+    "name": "Marge Simpson",
+    "tier": "meelad",
+    "aliases": [
+     "Marge"
+    ]
+   },
+   {
+    "name": "Lisa Simpson",
+    "tier": "meelad",
+    "aliases": [
+     "Lisa"
+    ]
+   },
+   {
+    "name": "Maggie Simpson",
+    "tier": "meelad",
+    "aliases": [
+     "Maggie"
+    ]
+   },
+   {
+    "name": "Mr. Burns",
+    "tier": "meelad",
+    "aliases": [
+     "Montgomery Burns",
+     "Burns"
+    ]
+   },
+   {
+    "name": "Ned Flanders",
+    "tier": "meelad",
+    "aliases": [
+     "Flanders"
+    ]
+   },
+   {
+    "name": "Krusty the Clown",
+    "tier": "niall",
+    "aliases": [
+     "Krusty"
+    ]
+   },
+   {
+    "name": "Milhouse",
+    "tier": "niall",
+    "aliases": [
+     "Milhouse Van Houten"
+    ]
+   },
+   {
+    "name": "Moe",
+    "tier": "niall",
+    "aliases": [
+     "Moe Szyslak"
+    ]
+   },
+   {
+    "name": "Apu",
+    "tier": "niall"
+   },
+   {
+    "name": "Smithers",
+    "tier": "niall",
+    "aliases": [
+     "Waylon Smithers"
+    ]
+   },
+   {
+    "name": "Barney Gumble",
+    "tier": "niall",
+    "aliases": [
+     "Barney"
+    ]
+   },
+   {
+    "name": "Chief Wiggum",
+    "tier": "niall",
+    "aliases": [
+     "Wiggum"
+    ]
+   },
+   {
+    "name": "Ralph Wiggum",
+    "tier": "niall",
+    "aliases": [
+     "Ralph"
+    ]
+   },
+   {
+    "name": "Nelson Muntz",
+    "tier": "niall",
+    "aliases": [
+     "Nelson"
+    ]
+   },
+   {
+    "name": "Principal Skinner",
+    "tier": "niall",
+    "aliases": [
+     "Skinner"
+    ]
+   },
+   {
+    "name": "Sideshow Bob",
+    "tier": "niall"
+   },
+   {
+    "name": "Grampa Simpson",
+    "tier": "niall",
+    "aliases": [
+     "Abe Simpson",
+     "Grampa"
+    ]
+   },
+   {
+    "name": "Patty",
+    "tier": "niall"
+   },
+   {
+    "name": "Selma",
+    "tier": "niall"
+   },
+   {
+    "name": "Comic Book Guy",
+    "tier": "niall"
+   },
+   {
+    "name": "Santa's Little Helper",
+    "tier": "niall"
+   },
+   {
+    "name": "Itchy",
+    "tier": "niall"
+   },
+   {
+    "name": "Scratchy",
+    "tier": "niall"
+   },
+   {
+    "name": "Mrs. Krabappel",
+    "tier": "ryan",
+    "aliases": [
+     "Edna Krabappel"
+    ]
+   },
+   {
+    "name": "Groundskeeper Willie",
+    "tier": "ryan",
+    "aliases": [
+     "Willie"
+    ]
+   },
+   {
+    "name": "Otto",
+    "tier": "ryan",
+    "aliases": [
+     "Otto Mann"
+    ]
+   },
+   {
+    "name": "Lenny",
+    "tier": "ryan"
+   },
+   {
+    "name": "Carl",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mayor Quimby",
+    "tier": "ryan",
+    "aliases": [
+     "Quimby"
+    ]
+   },
+   {
+    "name": "Dr. Hibbert",
+    "tier": "ryan",
+    "aliases": [
+     "Hibbert"
+    ]
+   },
+   {
+    "name": "Dr. Nick",
+    "tier": "ryan",
+    "aliases": [
+     "Dr. Nick Riviera"
+    ]
+   },
+   {
+    "name": "Troy McClure",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lionel Hutz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kent Brockman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sideshow Mel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Professor Frink",
+    "tier": "ryan",
+    "aliases": [
+     "Frink"
+    ]
+   },
+   {
+    "name": "Hans Moleman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cletus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Disco Stu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jimbo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kearney",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dolph",
+    "tier": "ryan"
+   },
+   {
+    "name": "Martin Prince",
+    "tier": "ryan",
+    "aliases": [
+     "Martin"
+    ]
+   },
+   {
+    "name": "Database",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sherri and Terri",
+    "tier": "ryan",
+    "aliases": [
+     "Sherri",
+     "Terri"
+    ]
+   },
+   {
+    "name": "Lunchlady Doris",
+    "tier": "ryan"
+   },
+   {
+    "name": "Superintendent Chalmers",
+    "tier": "ryan",
+    "aliases": [
+     "Chalmers"
+    ]
+   },
+   {
+    "name": "Rod Flanders",
+    "tier": "ryan",
+    "aliases": [
+     "Rod"
+    ]
+   },
+   {
+    "name": "Todd Flanders",
+    "tier": "ryan",
+    "aliases": [
+     "Todd"
+    ]
+   },
+   {
+    "name": "Maude Flanders",
+    "tier": "ryan"
+   },
+   {
+    "name": "Reverend Lovejoy",
+    "tier": "ryan",
+    "aliases": [
+     "Lovejoy"
+    ]
+   },
+   {
+    "name": "Helen Lovejoy",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fat Tony",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snake",
+    "tier": "ryan"
+   },
+   {
+    "name": "Squeaky Voiced Teen",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bumblebee Man",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kang",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kodos",
+    "tier": "ryan"
+   },
+   {
+    "name": "Duffman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snowball II",
+    "tier": "ryan",
+    "aliases": [
+     "Snowball"
+    ]
+   },
+   {
+    "name": "Blinky",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rainier Wolfcastle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ms. Hoover",
+    "tier": "ryan"
+   },
+   {
+    "name": "Luann Van Houten",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kirk Van Houten",
+    "tier": "ryan"
+   },
+   {
+    "name": "Agnes Skinner",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jasper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Old Jewish Man",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crazy Cat Lady",
+    "tier": "ryan"
+   },
+   {
+    "name": "Manjula",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hugo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Poochie",
+    "tier": "triston"
+   },
+   {
+    "name": "Herb Powell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mona Simpson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ling",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jacqueline Bouvier",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arnie Pye",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bill and Marty",
+    "tier": "gelo"
+   },
+   {
+    "name": "Artie Ziff",
+    "tier": "gelo"
+   },
+   {
+    "name": "Frank Grimes",
+    "tier": "gelo",
+    "aliases": [
+     "Grimey"
+    ]
+   },
+   {
+    "name": "Lurleen Lumpkin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plopper",
+    "tier": "gelo",
+    "aliases": [
+     "Spider-Pig"
+    ]
+   },
+   {
+    "name": "Stampy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Teeny",
+    "tier": "gelo"
+   },
+   {
+    "name": "Larry Burns",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dewey Largo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brandine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jebediah Springfield",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lyle Lanley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hank Scorpio",
+    "tier": "gelo"
+   },
+   {
+    "name": "Drederick Tatum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Captain McCallister",
+    "tier": "gelo"
+   },
+   {
+    "name": "Judge Snyder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lou",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eddie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marvin Monroe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Uter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wendell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lewis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Janey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Allison Taylor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Largo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Professor Lombardo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gunter and Ernst",
+    "tier": "gelo"
+   },
+   {
+    "name": "Johnny Tightlips",
+    "tier": "gelo"
+   },
+   {
+    "name": "Legs",
+    "tier": "gelo"
+   },
+   {
+    "name": "Louie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raphael",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cookie Kwan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lindsey Naegle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Roger Meyers Jr.",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gabbo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sideshow Raheem",
+    "tier": "gelo"
+   },
+   {
+    "name": "Laura Powers",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jessica Lovejoy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lugash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Plow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plow King",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lard Lad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Sparkle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chester J. Lampwick",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Peter Griffin",
+   "SpongeBob",
+   "Rick Sanchez"
+  ]
+ },
+ {
+  "id": "chr-lotr",
+  "text": "Name a Lord of the Rings or Hobbit character",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Frodo Baggins",
+    "tier": "alex",
+    "aliases": [
+     "Frodo"
+    ]
+   },
+   {
+    "name": "Gandalf",
+    "tier": "alex"
+   },
+   {
+    "name": "Gollum",
+    "tier": "meelad",
+    "aliases": [
+     "Smeagol"
+    ]
+   },
+   {
+    "name": "Aragorn",
+    "tier": "meelad",
+    "aliases": [
+     "Strider"
+    ]
+   },
+   {
+    "name": "Legolas",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bilbo Baggins",
+    "tier": "meelad",
+    "aliases": [
+     "Bilbo"
+    ]
+   },
+   {
+    "name": "Samwise Gamgee",
+    "tier": "meelad",
+    "aliases": [
+     "Sam",
+     "Samwise"
+    ]
+   },
+   {
+    "name": "Sauron",
+    "tier": "meelad"
+   },
+   {
+    "name": "Gimli",
+    "tier": "niall"
+   },
+   {
+    "name": "Boromir",
+    "tier": "niall"
+   },
+   {
+    "name": "Saruman",
+    "tier": "niall"
+   },
+   {
+    "name": "Merry",
+    "tier": "niall",
+    "aliases": [
+     "Meriadoc Brandybuck"
+    ]
+   },
+   {
+    "name": "Pippin",
+    "tier": "niall",
+    "aliases": [
+     "Peregrin Took"
+    ]
+   },
+   {
+    "name": "Arwen",
+    "tier": "niall"
+   },
+   {
+    "name": "Elrond",
+    "tier": "niall"
+   },
+   {
+    "name": "Galadriel",
+    "tier": "niall"
+   },
+   {
+    "name": "Smaug",
+    "tier": "niall"
+   },
+   {
+    "name": "Thorin Oakenshield",
+    "tier": "niall",
+    "aliases": [
+     "Thorin"
+    ]
+   },
+   {
+    "name": "Faramir",
+    "tier": "niall"
+   },
+   {
+    "name": "Eowyn",
+    "tier": "niall"
+   },
+   {
+    "name": "Theoden",
+    "tier": "niall"
+   },
+   {
+    "name": "Treebeard",
+    "tier": "niall"
+   },
+   {
+    "name": "Witch-king",
+    "tier": "niall",
+    "aliases": [
+     "Witch-king of Angmar"
+    ]
+   },
+   {
+    "name": "Eomer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Denethor",
+    "tier": "ryan"
+   },
+   {
+    "name": "Grima Wormtongue",
+    "tier": "ryan",
+    "aliases": [
+     "Wormtongue"
+    ]
+   },
+   {
+    "name": "Radagast",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tom Bombadil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gothmog",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lurtz",
+    "tier": "ryan"
+   },
+   {
+    "name": "Shelob",
+    "tier": "ryan"
+   },
+   {
+    "name": "Balrog",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nazgul",
+    "tier": "ryan",
+    "aliases": [
+     "Ringwraiths"
+    ]
+   },
+   {
+    "name": "Bard the Bowman",
+    "tier": "ryan",
+    "aliases": [
+     "Bard"
+    ]
+   },
+   {
+    "name": "Thranduil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tauriel",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kili",
+    "tier": "ryan"
+   },
+   {
+    "name": "Fili",
+    "tier": "ryan"
+   },
+   {
+    "name": "Balin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dwalin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Oin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gloin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ori",
+    "tier": "ryan"
+   },
+   {
+    "name": "Nori",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dori",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bifur",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bofur",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bombur",
+    "tier": "ryan"
+   },
+   {
+    "name": "Azog",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bolg",
+    "tier": "ryan"
+   },
+   {
+    "name": "Beorn",
+    "tier": "ryan"
+   },
+   {
+    "name": "Great Goblin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Master of Lake-town",
+    "tier": "ryan"
+   },
+   {
+    "name": "Celeborn",
+    "tier": "ryan"
+   },
+   {
+    "name": "Haldir",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gil-galad",
+    "tier": "ryan"
+   },
+   {
+    "name": "Isildur",
+    "tier": "ryan"
+   },
+   {
+    "name": "Elendil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rosie Cotton",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lobelia Sackville-Baggins",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gaffer",
+    "tier": "ryan",
+    "aliases": [
+     "Hamfast Gamgee"
+    ]
+   },
+   {
+    "name": "Shadowfax",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bill the Pony",
+    "tier": "ryan"
+   },
+   {
+    "name": "Glorfindel",
+    "tier": "triston"
+   },
+   {
+    "name": "Morgoth",
+    "tier": "gelo",
+    "aliases": [
+     "Melkor"
+    ]
+   },
+   {
+    "name": "Feanor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Luthien",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beren",
+    "tier": "gelo"
+   },
+   {
+    "name": "Turin Turambar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hurin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fingolfin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Finrod",
+    "tier": "gelo"
+   },
+   {
+    "name": "Earendil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elwing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ungoliant",
+    "tier": "gelo"
+   },
+   {
+    "name": "Glaurung",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ancalagon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thingol",
+    "tier": "gelo"
+   },
+   {
+    "name": "Melian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Celebrimbor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Annatar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Durin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dain Ironfoot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thror",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thrain",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gwaihir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quickbeam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goldberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Old Man Willow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Barliman Butterbur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fatty Bolger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Farmer Maggot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ted Sandyman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lotho",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ghan-buri-Ghan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Imrahil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beregond",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bergil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ioreth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Grishnakh",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ugluk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shagrat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gorbag",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mouth of Sauron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Khamul",
+    "tier": "gelo"
+   },
+   {
+    "name": "Halbarad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elladan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elrohir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Erestor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cirdan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mirkwood spiders",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tom, Bert and William",
+    "tier": "gelo",
+    "aliases": [
+     "the Trolls"
+    ]
+   },
+   {
+    "name": "Elros",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ar-Pharazon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Miriel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Arondir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bronwyn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nori Brandyfoot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Adar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Disa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Durin IV",
+    "tier": "gelo"
+   },
+   {
+    "name": "Halbrand",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hera (War of the Rohirrim)",
+    "tier": "gelo",
+    "aliases": [
+     "Hera"
+    ]
+   },
+   {
+    "name": "Helm Hammerhand",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Harry Potter",
+   "Dumbledore",
+   "Yoda"
+  ]
+ },
+ {
+  "id": "chr-sitcom-char",
+  "text": "Name a Friends or The Office character",
+  "when": "all-time",
+  "answers": [
+   {
+    "name": "Michael Scott",
+    "tier": "alex"
+   },
+   {
+    "name": "Ross Geller",
+    "tier": "alex",
+    "aliases": [
+     "Ross"
+    ]
+   },
+   {
+    "name": "Rachel Green",
+    "tier": "alex",
+    "aliases": [
+     "Rachel"
+    ]
+   },
+   {
+    "name": "Dwight Schrute",
+    "tier": "meelad",
+    "aliases": [
+     "Dwight"
+    ]
+   },
+   {
+    "name": "Jim Halpert",
+    "tier": "meelad",
+    "aliases": [
+     "Jim"
+    ]
+   },
+   {
+    "name": "Pam Beesly",
+    "tier": "meelad",
+    "aliases": [
+     "Pam",
+     "Pam Halpert"
+    ]
+   },
+   {
+    "name": "Joey Tribbiani",
+    "tier": "meelad",
+    "aliases": [
+     "Joey"
+    ]
+   },
+   {
+    "name": "Chandler Bing",
+    "tier": "meelad",
+    "aliases": [
+     "Chandler"
+    ]
+   },
+   {
+    "name": "Monica Geller",
+    "tier": "meelad",
+    "aliases": [
+     "Monica"
+    ]
+   },
+   {
+    "name": "Phoebe Buffay",
+    "tier": "meelad",
+    "aliases": [
+     "Phoebe"
+    ]
+   },
+   {
+    "name": "Kevin Malone",
+    "tier": "niall",
+    "aliases": [
+     "Kevin"
+    ]
+   },
+   {
+    "name": "Angela Martin",
+    "tier": "niall",
+    "aliases": [
+     "Angela"
+    ]
+   },
+   {
+    "name": "Stanley Hudson",
+    "tier": "niall",
+    "aliases": [
+     "Stanley"
+    ]
+   },
+   {
+    "name": "Creed Bratton",
+    "tier": "niall",
+    "aliases": [
+     "Creed"
+    ]
+   },
+   {
+    "name": "Ryan Howard",
+    "tier": "niall",
+    "aliases": [
+     "Ryan"
+    ]
+   },
+   {
+    "name": "Kelly Kapoor",
+    "tier": "niall",
+    "aliases": [
+     "Kelly"
+    ]
+   },
+   {
+    "name": "Andy Bernard",
+    "tier": "niall",
+    "aliases": [
+     "Andy"
+    ]
+   },
+   {
+    "name": "Oscar Martinez",
+    "tier": "niall",
+    "aliases": [
+     "Oscar"
+    ]
+   },
+   {
+    "name": "Toby Flenderson",
+    "tier": "niall",
+    "aliases": [
+     "Toby"
+    ]
+   },
+   {
+    "name": "Meredith Palmer",
+    "tier": "niall",
+    "aliases": [
+     "Meredith"
+    ]
+   },
+   {
+    "name": "Phyllis Vance",
+    "tier": "niall",
+    "aliases": [
+     "Phyllis"
+    ]
+   },
+   {
+    "name": "Erin Hannon",
+    "tier": "niall",
+    "aliases": [
+     "Erin"
+    ]
+   },
+   {
+    "name": "Darryl Philbin",
+    "tier": "niall",
+    "aliases": [
+     "Darryl"
+    ]
+   },
+   {
+    "name": "Gunther",
+    "tier": "niall"
+   },
+   {
+    "name": "Janice",
+    "tier": "niall"
+   },
+   {
+    "name": "Mike Hannigan",
+    "tier": "niall",
+    "aliases": [
+     "Mike"
+    ]
+   },
+   {
+    "name": "Ben Geller",
+    "tier": "niall",
+    "aliases": [
+     "Ben"
+    ]
+   },
+   {
+    "name": "Jan Levinson",
+    "tier": "ryan",
+    "aliases": [
+     "Jan"
+    ]
+   },
+   {
+    "name": "Holly Flax",
+    "tier": "ryan",
+    "aliases": [
+     "Holly"
+    ]
+   },
+   {
+    "name": "Gabe Lewis",
+    "tier": "ryan",
+    "aliases": [
+     "Gabe"
+    ]
+   },
+   {
+    "name": "Robert California",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jo Bennett",
+    "tier": "ryan"
+   },
+   {
+    "name": "David Wallace",
+    "tier": "ryan"
+   },
+   {
+    "name": "Roy Anderson",
+    "tier": "ryan",
+    "aliases": [
+     "Roy"
+    ]
+   },
+   {
+    "name": "Karen Filippelli",
+    "tier": "ryan",
+    "aliases": [
+     "Karen"
+    ]
+   },
+   {
+    "name": "Todd Packer",
+    "tier": "ryan",
+    "aliases": [
+     "Packer"
+    ]
+   },
+   {
+    "name": "Mose Schrute",
+    "tier": "ryan",
+    "aliases": [
+     "Mose"
+    ]
+   },
+   {
+    "name": "Nellie Bertram",
+    "tier": "ryan",
+    "aliases": [
+     "Nellie"
+    ]
+   },
+   {
+    "name": "Pete Miller",
+    "tier": "ryan",
+    "aliases": [
+     "Plop"
+    ]
+   },
+   {
+    "name": "Clark Green",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bob Vance",
+    "tier": "ryan"
+   },
+   {
+    "name": "Deangelo Vickers",
+    "tier": "ryan"
+   },
+   {
+    "name": "Charles Miner",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hank the security guard",
+    "tier": "ryan",
+    "aliases": [
+     "Hank"
+    ]
+   },
+   {
+    "name": "Carol Stills",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ursula Buffay",
+    "tier": "ryan",
+    "aliases": [
+     "Ursula"
+    ]
+   },
+   {
+    "name": "Emily Waltham",
+    "tier": "ryan",
+    "aliases": [
+     "Emily"
+    ]
+   },
+   {
+    "name": "Carol Willick",
+    "tier": "ryan",
+    "aliases": [
+     "Carol"
+    ]
+   },
+   {
+    "name": "Susan Bunch",
+    "tier": "ryan",
+    "aliases": [
+     "Susan"
+    ]
+   },
+   {
+    "name": "Richard Burke",
+    "tier": "ryan",
+    "aliases": [
+     "Richard"
+    ]
+   },
+   {
+    "name": "Frank Buffay Jr.",
+    "tier": "ryan",
+    "aliases": [
+     "Frank Jr"
+    ]
+   },
+   {
+    "name": "Jack Geller",
+    "tier": "ryan"
+   },
+   {
+    "name": "Judy Geller",
+    "tier": "ryan"
+   },
+   {
+    "name": "Estelle Leonard",
+    "tier": "ryan",
+    "aliases": [
+     "Estelle"
+    ]
+   },
+   {
+    "name": "Tag Jones",
+    "tier": "ryan",
+    "aliases": [
+     "Tag"
+    ]
+   },
+   {
+    "name": "Paolo",
+    "tier": "ryan"
+   },
+   {
+    "name": "Julie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mona",
+    "tier": "ryan"
+   },
+   {
+    "name": "Charlie Wheeler",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mr. Heckles",
+    "tier": "ryan",
+    "aliases": [
+     "Heckles"
+    ]
+   },
+   {
+    "name": "Marcel the monkey",
+    "tier": "ryan",
+    "aliases": [
+     "Marcel"
+    ]
+   },
+   {
+    "name": "Duck",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chick",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ugly Naked Guy",
+    "tier": "triston"
+   },
+   {
+    "name": "Cathy Simms",
+    "tier": "gelo"
+   },
+   {
+    "name": "Val Johnson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Senator Lipton",
+    "tier": "gelo",
+    "aliases": [
+     "Robert Lipton"
+    ]
+   },
+   {
+    "name": "Esther Bruegger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Isabel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Danny Cordray",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hide",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nate Nickerson",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mr. Brown",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gil",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jessica",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cece Halpert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Phillip Halpert",
+    "tier": "gelo"
+   },
+   {
+    "name": "Astrid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brian the boom guy",
+    "tier": "gelo",
+    "aliases": [
+     "Brian"
+    ]
+   },
+   {
+    "name": "Ronni",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hannah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Katy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Helene Beesly",
+    "tier": "gelo"
+   },
+   {
+    "name": "William Beesly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ed Truck",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prison Mike",
+    "tier": "gelo"
+   },
+   {
+    "name": "Date Mike",
+    "tier": "gelo"
+   },
+   {
+    "name": "Michael Klump",
+    "tier": "gelo"
+   },
+   {
+    "name": "Agent Michael Scarn",
+    "tier": "gelo",
+    "aliases": [
+     "Michael Scarn"
+    ]
+   },
+   {
+    "name": "Goldenface",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samuel L. Chang",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cherokee Jack",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rolf Ahl",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trevor",
+    "tier": "gelo"
+   },
+   {
+    "name": "Professor Geller",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fun Bobby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eddie Menuek",
+    "tier": "gelo"
+   },
+   {
+    "name": "Janine Lecroix",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kathy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joanna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elizabeth Stevens",
+    "tier": "gelo"
+   },
+   {
+    "name": "Paul Stevens",
+    "tier": "gelo"
+   },
+   {
+    "name": "David the scientist",
+    "tier": "gelo",
+    "aliases": [
+     "David"
+    ]
+   },
+   {
+    "name": "Pete Becker",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gavin Mitchell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kip",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leonard Hayes",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nora Bing",
+    "tier": "gelo"
+   },
+   {
+    "name": "Charles Bing",
+    "tier": "gelo",
+    "aliases": [
+     "Helena Handbasket"
+    ]
+   },
+   {
+    "name": "Alice Knight",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amy Green",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jill Green",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dr. Drake Ramoray",
+    "tier": "gelo",
+    "aliases": [
+     "Drake Ramoray"
+    ]
+   },
+   {
+    "name": "Ken Adams",
+    "tier": "gelo"
+   },
+   {
+    "name": "Regina Phalange",
+    "tier": "gelo"
+   },
+   {
+    "name": "Princess Consuela Bananahammock",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hugsy",
+    "tier": "gelo"
+   }
+  ],
+  "reject": [
+   "Homer Simpson",
+   "Sheldon Cooper",
+   "Barney Stinson"
+  ]
+ },
+ {
+  "id": "chr-mcu-villain",
+  "text": "Name a villain from an MCU movie",
+  "answers": [
+   {
+    "name": "Thanos",
+    "tier": "alex"
+   },
+   {
+    "name": "Loki",
+    "tier": "alex"
+   },
+   {
+    "name": "Ultron",
+    "tier": "alex"
+   },
+   {
+    "name": "Red Skull",
+    "tier": "alex"
+   },
+   {
+    "name": "Killmonger",
+    "tier": "alex",
+    "aliases": [
+     "Erik Killmonger"
+    ]
+   },
+   {
+    "name": "Hela",
+    "tier": "alex"
+   },
+   {
+    "name": "Vulture",
+    "tier": "meelad",
+    "aliases": [
+     "Adrian Toomes"
+    ]
+   },
+   {
+    "name": "Mysterio",
+    "tier": "meelad",
+    "aliases": [
+     "Quentin Beck"
+    ]
+   },
+   {
+    "name": "Green Goblin",
+    "tier": "meelad",
+    "aliases": [
+     "Norman Osborn"
+    ]
+   },
+   {
+    "name": "Doctor Octopus",
+    "tier": "meelad",
+    "aliases": [
+     "Doc Ock",
+     "Otto Octavius"
+    ]
+   },
+   {
+    "name": "Electro",
+    "tier": "meelad"
+   },
+   {
+    "name": "Kang",
+    "tier": "meelad",
+    "aliases": [
+     "Kang the Conqueror"
+    ]
+   },
+   {
+    "name": "Ronan",
+    "tier": "meelad",
+    "aliases": [
+     "Ronan the Accuser"
+    ]
+   },
+   {
+    "name": "Ego",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dormammu",
+    "tier": "meelad"
+   },
+   {
+    "name": "Zemo",
+    "tier": "meelad",
+    "aliases": [
+     "Helmut Zemo",
+     "Baron Zemo"
+    ]
+   },
+   {
+    "name": "Obadiah Stane",
+    "tier": "meelad",
+    "aliases": [
+     "Iron Monger"
+    ]
+   },
+   {
+    "name": "Whiplash",
+    "tier": "meelad",
+    "aliases": [
+     "Ivan Vanko"
+    ]
+   },
+   {
+    "name": "Abomination",
+    "tier": "meelad",
+    "aliases": [
+     "Emil Blonsky"
+    ]
+   },
+   {
+    "name": "Gorr",
+    "tier": "meelad",
+    "aliases": [
+     "Gorr the God Butcher"
+    ]
+   },
+   {
+    "name": "High Evolutionary",
+    "tier": "meelad"
+   },
+   {
+    "name": "Galactus",
+    "tier": "meelad"
+   },
+   {
+    "name": "Malekith",
+    "tier": "niall"
+   },
+   {
+    "name": "Kurse",
+    "tier": "niall"
+   },
+   {
+    "name": "Ulysses Klaue",
+    "tier": "niall",
+    "aliases": [
+     "Klaue"
+    ]
+   },
+   {
+    "name": "Aldrich Killian",
+    "tier": "niall"
+   },
+   {
+    "name": "Justin Hammer",
+    "tier": "niall"
+   },
+   {
+    "name": "Yellowjacket",
+    "tier": "niall",
+    "aliases": [
+     "Darren Cross"
+    ]
+   },
+   {
+    "name": "Ghost",
+    "tier": "niall",
+    "aliases": [
+     "Ava Starr"
+    ]
+   },
+   {
+    "name": "Sonny Burch",
+    "tier": "niall"
+   },
+   {
+    "name": "Kaecilius",
+    "tier": "niall"
+   },
+   {
+    "name": "Yon-Rogg",
+    "tier": "niall"
+   },
+   {
+    "name": "Supreme Intelligence",
+    "tier": "niall"
+   },
+   {
+    "name": "Taskmaster",
+    "tier": "niall"
+   },
+   {
+    "name": "Dreykov",
+    "tier": "niall"
+   },
+   {
+    "name": "Wenwu",
+    "tier": "niall",
+    "aliases": [
+     "Xu Wenwu"
+    ]
+   },
+   {
+    "name": "Kro",
+    "tier": "niall"
+   },
+   {
+    "name": "Sandman",
+    "tier": "niall"
+   },
+   {
+    "name": "Lizard",
+    "tier": "niall",
+    "aliases": [
+     "Curt Connors"
+    ]
+   },
+   {
+    "name": "M.O.D.O.K.",
+    "tier": "niall",
+    "aliases": [
+     "MODOK"
+    ]
+   },
+   {
+    "name": "Dar-Benn",
+    "tier": "niall"
+   },
+   {
+    "name": "Gargantos",
+    "tier": "niall"
+   },
+   {
+    "name": "Ebony Maw",
+    "tier": "niall"
+   },
+   {
+    "name": "Proxima Midnight",
+    "tier": "niall"
+   },
+   {
+    "name": "Corvus Glaive",
+    "tier": "niall"
+   },
+   {
+    "name": "Cull Obsidian",
+    "tier": "niall"
+   },
+   {
+    "name": "Taserface",
+    "tier": "niall"
+   },
+   {
+    "name": "Ayesha",
+    "tier": "niall"
+   },
+   {
+    "name": "Surtur",
+    "tier": "niall"
+   },
+   {
+    "name": "Alexander Pierce",
+    "tier": "niall"
+   },
+   {
+    "name": "Crossbones",
+    "tier": "niall",
+    "aliases": [
+     "Brock Rumlow"
+    ]
+   },
+   {
+    "name": "Arnim Zola",
+    "tier": "niall"
+   },
+   {
+    "name": "Batroc",
+    "tier": "niall"
+   },
+   {
+    "name": "Namor",
+    "tier": "niall"
+   },
+   {
+    "name": "Laufey",
+    "tier": "ryan"
+   },
+   {
+    "name": "Trevor Slattery",
+    "tier": "ryan",
+    "aliases": [
+     "The Mandarin"
+    ]
+   },
+   {
+    "name": "Ellen Brandt",
+    "tier": "ryan"
+   },
+   {
+    "name": "Eric Savin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cassandra Nova",
+    "tier": "ryan"
+   },
+   {
+    "name": "Paradox",
+    "tier": "ryan",
+    "aliases": [
+     "Mr. Paradox"
+    ]
+   },
+   {
+    "name": "Red Hulk",
+    "tier": "ryan",
+    "aliases": [
+     "Thaddeus Ross",
+     "Thunderbolt Ross"
+    ]
+   },
+   {
+    "name": "The Leader",
+    "tier": "ryan",
+    "aliases": [
+     "Samuel Sterns"
+    ]
+   },
+   {
+    "name": "Sentry",
+    "tier": "ryan",
+    "aliases": [
+     "The Void",
+     "Bob"
+    ]
+   },
+   {
+    "name": "Valentina Allegra de Fontaine",
+    "tier": "ryan",
+    "aliases": [
+     "Valentina"
+    ]
+   },
+   {
+    "name": "Silver Surfer",
+    "tier": "ryan",
+    "aliases": [
+     "Shalla-Bal"
+    ]
+   }
+  ],
+  "when": "since 2008",
+  "reject": [
+   "Iron Man",
+   "Thor",
+   "Captain America",
+   "Spider-Man",
+   "Joker",
+   "Darkseid"
+  ]
+ },
+ {
+  "id": "chr-flying-hero",
+  "text": "Name a superhero who can fly",
+  "answers": [
+   {
+    "name": "Superman",
+    "tier": "alex"
+   },
+   {
+    "name": "Iron Man",
+    "tier": "alex"
+   },
+   {
+    "name": "Thor",
+    "tier": "alex"
+   },
+   {
+    "name": "Captain Marvel",
+    "tier": "alex",
+    "aliases": [
+     "Carol Danvers"
+    ]
+   },
+   {
+    "name": "Wonder Woman",
+    "tier": "alex"
+   },
+   {
+    "name": "Vision",
+    "tier": "meelad"
+   },
+   {
+    "name": "Supergirl",
+    "tier": "meelad"
+   },
+   {
+    "name": "Green Lantern",
+    "tier": "meelad"
+   },
+   {
+    "name": "Storm",
+    "tier": "meelad"
+   },
+   {
+    "name": "Falcon",
+    "tier": "meelad",
+    "aliases": [
+     "Sam Wilson"
+    ]
+   },
+   {
+    "name": "Human Torch",
+    "tier": "meelad",
+    "aliases": [
+     "Johnny Storm"
+    ]
+   },
+   {
+    "name": "Silver Surfer",
+    "tier": "meelad"
+   },
+   {
+    "name": "Shazam",
+    "tier": "meelad"
+   },
+   {
+    "name": "Doctor Strange",
+    "tier": "meelad"
+   },
+   {
+    "name": "War Machine",
+    "tier": "meelad",
+    "aliases": [
+     "Rhodey"
+    ]
+   },
+   {
+    "name": "Scarlet Witch",
+    "tier": "meelad",
+    "aliases": [
+     "Wanda"
+    ]
+   },
+   {
+    "name": "Jean Grey",
+    "tier": "meelad",
+    "aliases": [
+     "Phoenix"
+    ]
+   },
+   {
+    "name": "Hawkman",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hawkgirl",
+    "tier": "meelad"
+   },
+   {
+    "name": "Martian Manhunter",
+    "tier": "meelad"
+   },
+   {
+    "name": "Starfire",
+    "tier": "meelad"
+   },
+   {
+    "name": "Angel",
+    "tier": "meelad",
+    "aliases": [
+     "Archangel",
+     "Warren Worthington"
+    ]
+   },
+   {
+    "name": "Invincible",
+    "tier": "meelad",
+    "aliases": [
+     "Mark Grayson"
+    ]
+   },
+   {
+    "name": "Raven",
+    "tier": "niall"
+   },
+   {
+    "name": "Power Girl",
+    "tier": "niall"
+   },
+   {
+    "name": "Ms. Marvel",
+    "tier": "niall",
+    "aliases": [
+     "Kamala Khan"
+    ]
+   },
+   {
+    "name": "Nova",
+    "tier": "niall"
+   },
+   {
+    "name": "Sentry",
+    "tier": "niall"
+   },
+   {
+    "name": "Captain Atom",
+    "tier": "niall"
+   },
+   {
+    "name": "Black Adam",
+    "tier": "niall"
+   },
+   {
+    "name": "Ironheart",
+    "tier": "niall",
+    "aliases": [
+     "Riri Williams"
+    ]
+   },
+   {
+    "name": "Rescue",
+    "tier": "niall",
+    "aliases": [
+     "Pepper Potts"
+    ]
+   },
+   {
+    "name": "Wasp",
+    "tier": "niall",
+    "aliases": [
+     "Janet van Dyne",
+     "Hope van Dyne"
+    ]
+   },
+   {
+    "name": "Banshee",
+    "tier": "niall"
+   },
+   {
+    "name": "Cannonball",
+    "tier": "niall"
+   },
+   {
+    "name": "Sunfire",
+    "tier": "niall"
+   },
+   {
+    "name": "Static",
+    "tier": "niall",
+    "aliases": [
+     "Static Shock"
+    ]
+   },
+   {
+    "name": "Firestorm",
+    "tier": "niall"
+   },
+   {
+    "name": "Booster Gold",
+    "tier": "niall"
+   },
+   {
+    "name": "Blue Beetle",
+    "tier": "niall"
+   },
+   {
+    "name": "Mon-El",
+    "tier": "niall"
+   },
+   {
+    "name": "Superboy",
+    "tier": "niall",
+    "aliases": [
+     "Conner Kent"
+    ]
+   },
+   {
+    "name": "Doctor Fate",
+    "tier": "niall"
+   },
+   {
+    "name": "Mary Marvel",
+    "tier": "niall"
+   },
+   {
+    "name": "Doctor Manhattan",
+    "tier": "niall"
+   },
+   {
+    "name": "Omni-Man",
+    "tier": "niall"
+   },
+   {
+    "name": "Atom Eve",
+    "tier": "niall"
+   },
+   {
+    "name": "Wiccan",
+    "tier": "niall"
+   },
+   {
+    "name": "Hulkling",
+    "tier": "niall"
+   },
+   {
+    "name": "Rocketeer",
+    "tier": "niall"
+   },
+   {
+    "name": "Beast Boy",
+    "tier": "niall"
+   },
+   {
+    "name": "Homelander",
+    "tier": "niall"
+   },
+   {
+    "name": "Captain Universe",
+    "tier": "ryan"
+   },
+   {
+    "name": "Quasar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Moondragon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Polaris",
+    "tier": "ryan"
+   },
+   {
+    "name": "Iceman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Darkhawk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stardust",
+    "tier": "ryan"
+   },
+   {
+    "name": "Valkyrie",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hyperion",
+    "tier": "ryan"
+   },
+   {
+    "name": "Mister Miracle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Zatanna",
+    "tier": "ryan"
+   },
+   {
+    "name": "Air-Walker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gladiator",
+    "tier": "ryan"
+   }
+  ],
+  "when": "all-time",
+  "reject": [
+   "Batman",
+   "Spider-Man",
+   "Hulk",
+   "Ant-Man",
+   "Black Widow",
+   "Hawkeye",
+   "Wolverine",
+   "Flash"
+  ]
+ }
+]

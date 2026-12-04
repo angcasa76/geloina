@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><body style="margin:0;background:#cfe8b4">
+<svg id="s" viewBox="-70 -60 140 80" width="700" height="400"></svg>
+<script type="module">
+import { carSVG, clamSVG } from '/js/scene/car.js';
+document.getElementById('s').innerHTML = carSVG();
+document.body.insertAdjacentHTML('beforeend', `<svg viewBox="-20 -20 40 40" width="200" height="200">${clamSVG()}</svg>`);
+window.ready = true;
+</script></body></html>

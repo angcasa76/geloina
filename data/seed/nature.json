@@ -1,0 +1,3382 @@
+[
+ {
+  "id": "nat-mammal",
+  "text": "Name a mammal",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Aardvark",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pangolin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Okapi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tapir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Capybara",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wombat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Quokka",
+    "tier": "gelo"
+   },
+   {
+    "name": "Numbat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Echidna",
+    "tier": "gelo"
+   },
+   {
+    "name": "Narwhal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manatee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dugong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Walrus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wolverine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Badger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mongoose",
+    "tier": "gelo"
+   },
+   {
+    "name": "Meerkat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lemur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aye-aye",
+    "tier": "gelo",
+    "aliases": [
+     "aye aye"
+    ]
+   },
+   {
+    "name": "Tarsier",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sloth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Armadillo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anteater",
+    "tier": "gelo"
+   },
+   {
+    "name": "Porcupine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hedgehog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shrew",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mole",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vole",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lemming",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chinchilla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ferret",
+    "tier": "gelo"
+   },
+   {
+    "name": "Stoat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weasel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Otter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beaver",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marmot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Groundhog",
+    "tier": "gelo",
+    "aliases": [
+     "woodchuck"
+    ]
+   },
+   {
+    "name": "Chipmunk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lynx",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bobcat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ocelot",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cheetah",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leopard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jaguar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cougar",
+    "tier": "gelo",
+    "aliases": [
+     "puma",
+     "mountain lion"
+    ]
+   },
+   {
+    "name": "Hyena",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jackal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coyote",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dingo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wolf",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fox",
+    "tier": "gelo"
+   },
+   {
+    "name": "Raccoon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skunk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Opossum",
+    "tier": "gelo",
+    "aliases": [
+     "possum"
+    ]
+   },
+   {
+    "name": "Koala",
+    "tier": "gelo"
+   },
+   {
+    "name": "Kangaroo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wallaby",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moose",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caribou",
+    "tier": "gelo",
+    "aliases": [
+     "reindeer"
+    ]
+   },
+   {
+    "name": "Bison",
+    "tier": "gelo",
+    "aliases": [
+     "buffalo"
+    ]
+   },
+   {
+    "name": "Yak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Llama",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alpaca",
+    "tier": "gelo"
+   },
+   {
+    "name": "Camel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hippopotamus",
+    "tier": "gelo",
+    "aliases": [
+     "hippo"
+    ]
+   },
+   {
+    "name": "Rhinoceros",
+    "tier": "gelo",
+    "aliases": [
+     "rhino"
+    ]
+   },
+   {
+    "name": "Gorilla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chimpanzee",
+    "tier": "gelo",
+    "aliases": [
+     "chimp"
+    ]
+   },
+   {
+    "name": "Orangutan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bonobo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Baboon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gibbon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dolphin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whale",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blue whale",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orca",
+    "tier": "gelo",
+    "aliases": [
+     "killer whale"
+    ]
+   },
+   {
+    "name": "Seal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea lion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zebra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Giraffe",
+    "tier": "gelo"
+   },
+   {
+    "name": "Antelope",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gazelle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Impala",
+    "tier": "gelo"
+   },
+   {
+    "name": "Deer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Squirrel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mouse",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rabbit",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hamster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Guinea pig",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pig",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sheep",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goat",
+    "tier": "gelo"
+   },
+   {
+    "name": "Donkey",
+    "tier": "gelo"
+   },
+   {
+    "name": "Polar bear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Panda",
+    "tier": "gelo",
+    "aliases": [
+     "giant panda"
+    ]
+   },
+   {
+    "name": "Human",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elephant",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tiger",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bear",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lion",
+    "tier": "niall"
+   },
+   {
+    "name": "Monkey",
+    "tier": "niall"
+   },
+   {
+    "name": "Horse",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cow",
+    "tier": "meelad"
+   },
+   {
+    "name": "Platypus",
+    "tier": "triston"
+   },
+   {
+    "name": "Dog",
+    "tier": "alex"
+   },
+   {
+    "name": "Cat",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Mammal",
+   "Animal",
+   "Shark",
+   "Crocodile",
+   "Penguin"
+  ]
+ },
+ {
+  "id": "nat-bird",
+  "text": "Name a bird you can see in Canada (like the blue jay)",
+  "answers": [
+   {
+    "name": "Blue jay",
+    "tier": "alex"
+   },
+   {
+    "name": "Robin",
+    "tier": "alex",
+    "aliases": [
+     "American robin"
+    ]
+   },
+   {
+    "name": "Canada goose",
+    "tier": "alex",
+    "aliases": [
+     "Canadian goose"
+    ]
+   },
+   {
+    "name": "Cardinal",
+    "tier": "alex",
+    "aliases": [
+     "Northern cardinal"
+    ]
+   },
+   {
+    "name": "Crow",
+    "tier": "alex",
+    "aliases": [
+     "American crow"
+    ]
+   },
+   {
+    "name": "Seagull",
+    "tier": "alex",
+    "aliases": [
+     "Gull"
+    ]
+   },
+   {
+    "name": "Bald eagle",
+    "tier": "meelad"
+   },
+   {
+    "name": "Loon",
+    "tier": "meelad",
+    "aliases": [
+     "Common loon"
+    ]
+   },
+   {
+    "name": "Chickadee",
+    "tier": "meelad",
+    "aliases": [
+     "Black-capped chickadee"
+    ]
+   },
+   {
+    "name": "Mallard",
+    "tier": "meelad",
+    "aliases": [
+     "Mallard duck"
+    ]
+   },
+   {
+    "name": "Pigeon",
+    "tier": "meelad",
+    "aliases": [
+     "Rock pigeon"
+    ]
+   },
+   {
+    "name": "Sparrow",
+    "tier": "meelad",
+    "aliases": [
+     "House sparrow"
+    ]
+   },
+   {
+    "name": "Starling",
+    "tier": "meelad",
+    "aliases": [
+     "European starling"
+    ]
+   },
+   {
+    "name": "Woodpecker",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hummingbird",
+    "tier": "meelad",
+    "aliases": [
+     "Ruby-throated hummingbird"
+    ]
+   },
+   {
+    "name": "Owl",
+    "tier": "meelad",
+    "aliases": [
+     "Snowy owl"
+    ]
+   },
+   {
+    "name": "Great horned owl",
+    "tier": "meelad"
+   },
+   {
+    "name": "Raven",
+    "tier": "meelad",
+    "aliases": [
+     "Common raven"
+    ]
+   },
+   {
+    "name": "Red-winged blackbird",
+    "tier": "meelad"
+   },
+   {
+    "name": "Goldfinch",
+    "tier": "meelad",
+    "aliases": [
+     "American goldfinch"
+    ]
+   },
+   {
+    "name": "Mourning dove",
+    "tier": "meelad"
+   },
+   {
+    "name": "Great blue heron",
+    "tier": "meelad",
+    "aliases": [
+     "Heron"
+    ]
+   },
+   {
+    "name": "Wild turkey",
+    "tier": "meelad",
+    "aliases": [
+     "Turkey"
+    ]
+   },
+   {
+    "name": "Hawk",
+    "tier": "meelad",
+    "aliases": [
+     "Red-tailed hawk"
+    ]
+   },
+   {
+    "name": "Osprey",
+    "tier": "meelad"
+   },
+   {
+    "name": "Grey jay",
+    "tier": "meelad",
+    "aliases": [
+     "Gray jay",
+     "Canada jay",
+     "Whiskey jack"
+    ]
+   },
+   {
+    "name": "Downy woodpecker",
+    "tier": "niall"
+   },
+   {
+    "name": "Hairy woodpecker",
+    "tier": "niall"
+   },
+   {
+    "name": "Pileated woodpecker",
+    "tier": "niall"
+   },
+   {
+    "name": "Northern flicker",
+    "tier": "niall",
+    "aliases": [
+     "Flicker"
+    ]
+   },
+   {
+    "name": "Nuthatch",
+    "tier": "niall",
+    "aliases": [
+     "White-breasted nuthatch"
+    ]
+   },
+   {
+    "name": "Junco",
+    "tier": "niall",
+    "aliases": [
+     "Dark-eyed junco"
+    ]
+   },
+   {
+    "name": "House finch",
+    "tier": "niall"
+   },
+   {
+    "name": "Purple finch",
+    "tier": "niall"
+   },
+   {
+    "name": "Cedar waxwing",
+    "tier": "niall"
+   },
+   {
+    "name": "Baltimore oriole",
+    "tier": "niall",
+    "aliases": [
+     "Oriole"
+    ]
+   },
+   {
+    "name": "Grackle",
+    "tier": "niall",
+    "aliases": [
+     "Common grackle"
+    ]
+   },
+   {
+    "name": "Cowbird",
+    "tier": "niall"
+   },
+   {
+    "name": "Killdeer",
+    "tier": "niall"
+   },
+   {
+    "name": "Kingfisher",
+    "tier": "niall",
+    "aliases": [
+     "Belted kingfisher"
+    ]
+   },
+   {
+    "name": "Barn swallow",
+    "tier": "niall",
+    "aliases": [
+     "Swallow"
+    ]
+   },
+   {
+    "name": "Tree swallow",
+    "tier": "niall"
+   },
+   {
+    "name": "Purple martin",
+    "tier": "niall"
+   },
+   {
+    "name": "Bluebird",
+    "tier": "niall",
+    "aliases": [
+     "Eastern bluebird"
+    ]
+   },
+   {
+    "name": "Mountain bluebird",
+    "tier": "niall"
+   },
+   {
+    "name": "Catbird",
+    "tier": "niall",
+    "aliases": [
+     "Gray catbird"
+    ]
+   },
+   {
+    "name": "Mockingbird",
+    "tier": "niall"
+   },
+   {
+    "name": "Brown thrasher",
+    "tier": "niall"
+   },
+   {
+    "name": "Wren",
+    "tier": "niall",
+    "aliases": [
+     "House wren"
+    ]
+   },
+   {
+    "name": "Ptarmigan",
+    "tier": "niall"
+   },
+   {
+    "name": "Ruffed grouse",
+    "tier": "niall",
+    "aliases": [
+     "Grouse"
+    ]
+   },
+   {
+    "name": "Spruce grouse",
+    "tier": "niall"
+   },
+   {
+    "name": "Pheasant",
+    "tier": "niall"
+   },
+   {
+    "name": "Puffin",
+    "tier": "niall",
+    "aliases": [
+     "Atlantic puffin"
+    ]
+   },
+   {
+    "name": "Gannet",
+    "tier": "niall",
+    "aliases": [
+     "Northern gannet"
+    ]
+   },
+   {
+    "name": "Cormorant",
+    "tier": "niall"
+   },
+   {
+    "name": "Pelican",
+    "tier": "niall",
+    "aliases": [
+     "American white pelican"
+    ]
+   },
+   {
+    "name": "Trumpeter swan",
+    "tier": "niall",
+    "aliases": [
+     "Swan"
+    ]
+   },
+   {
+    "name": "Tundra swan",
+    "tier": "niall"
+   },
+   {
+    "name": "Snow goose",
+    "tier": "niall"
+   },
+   {
+    "name": "Wood duck",
+    "tier": "niall"
+   },
+   {
+    "name": "Merganser",
+    "tier": "niall"
+   },
+   {
+    "name": "Bufflehead",
+    "tier": "niall"
+   },
+   {
+    "name": "Sandhill crane",
+    "tier": "niall",
+    "aliases": [
+     "Crane"
+    ]
+   },
+   {
+    "name": "Whooping crane",
+    "tier": "niall"
+   },
+   {
+    "name": "Peregrine falcon",
+    "tier": "niall"
+   },
+   {
+    "name": "Kestrel",
+    "tier": "niall",
+    "aliases": [
+     "American kestrel"
+    ]
+   },
+   {
+    "name": "Turkey vulture",
+    "tier": "niall",
+    "aliases": [
+     "Vulture"
+    ]
+   },
+   {
+    "name": "Magpie",
+    "tier": "niall",
+    "aliases": [
+     "Black-billed magpie"
+    ]
+   },
+   {
+    "name": "Steller's jay",
+    "tier": "niall"
+   },
+   {
+    "name": "Rufous hummingbird",
+    "tier": "niall"
+   },
+   {
+    "name": "Barred owl",
+    "tier": "niall"
+   },
+   {
+    "name": "Great grey owl",
+    "tier": "niall",
+    "aliases": [
+     "Great gray owl"
+    ]
+   },
+   {
+    "name": "Saw-whet owl",
+    "tier": "niall"
+   },
+   {
+    "name": "Bobolink",
+    "tier": "niall"
+   },
+   {
+    "name": "Meadowlark",
+    "tier": "niall"
+   },
+   {
+    "name": "Indigo bunting",
+    "tier": "niall"
+   },
+   {
+    "name": "Scarlet tanager",
+    "tier": "niall"
+   },
+   {
+    "name": "Rose-breasted grosbeak",
+    "tier": "niall"
+   },
+   {
+    "name": "Evening grosbeak",
+    "tier": "niall"
+   },
+   {
+    "name": "Pine siskin",
+    "tier": "niall"
+   },
+   {
+    "name": "Redpoll",
+    "tier": "niall",
+    "aliases": [
+     "Common redpoll"
+    ]
+   },
+   {
+    "name": "Snow bunting",
+    "tier": "niall"
+   },
+   {
+    "name": "Horned lark",
+    "tier": "niall"
+   },
+   {
+    "name": "Yellow warbler",
+    "tier": "ryan"
+   },
+   {
+    "name": "Yellow-rumped warbler",
+    "tier": "ryan"
+   },
+   {
+    "name": "American redstart",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ovenbird",
+    "tier": "ryan"
+   },
+   {
+    "name": "Common yellowthroat",
+    "tier": "ryan"
+   },
+   {
+    "name": "Chimney swift",
+    "tier": "ryan"
+   },
+   {
+    "name": "Whip-poor-will",
+    "tier": "ryan"
+   },
+   {
+    "name": "Common nighthawk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sora",
+    "tier": "ryan"
+   },
+   {
+    "name": "Virginia rail",
+    "tier": "ryan"
+   },
+   {
+    "name": "American bittern",
+    "tier": "ryan"
+   },
+   {
+    "name": "Black-crowned night heron",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sandpiper",
+    "tier": "ryan",
+    "aliases": [
+     "Spotted sandpiper"
+    ]
+   },
+   {
+    "name": "Yellowlegs",
+    "tier": "ryan"
+   },
+   {
+    "name": "Dunlin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Common tern",
+    "tier": "ryan",
+    "aliases": [
+     "Tern"
+    ]
+   },
+   {
+    "name": "Black guillemot",
+    "tier": "ryan"
+   },
+   {
+    "name": "Razorbill",
+    "tier": "ryan"
+   },
+   {
+    "name": "Common murre",
+    "tier": "ryan"
+   },
+   {
+    "name": "Northern harrier",
+    "tier": "ryan"
+   },
+   {
+    "name": "Merlin",
+    "tier": "ryan"
+   },
+   {
+    "name": "Gyrfalcon",
+    "tier": "ryan"
+   },
+   {
+    "name": "Golden eagle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rough-legged hawk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sharp-shinned hawk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cooper's hawk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Goshawk",
+    "tier": "ryan"
+   },
+   {
+    "name": "Boreal chickadee",
+    "tier": "ryan"
+   },
+   {
+    "name": "Red crossbill",
+    "tier": "ryan"
+   },
+   {
+    "name": "White-winged crossbill",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pine grosbeak",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bohemian waxwing",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lapland longspur",
+    "tier": "ryan"
+   },
+   {
+    "name": "Clark's nutcracker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Varied thrush",
+    "tier": "ryan"
+   },
+   {
+    "name": "Harlequin duck",
+    "tier": "ryan"
+   },
+   {
+    "name": "Common eider",
+    "tier": "ryan",
+    "aliases": [
+     "Eider"
+    ]
+   },
+   {
+    "name": "Long-tailed duck",
+    "tier": "ryan"
+   },
+   {
+    "name": "Ross's goose",
+    "tier": "ryan"
+   },
+   {
+    "name": "Brant",
+    "tier": "ryan"
+   }
+  ],
+  "when": "current",
+  "generic": [
+   "bird"
+  ],
+  "reject": [
+   "Penguin",
+   "Ostrich",
+   "Flamingo",
+   "Toucan",
+   "Kiwi",
+   "Emu",
+   "Parrot",
+   "Peacock"
+  ]
+ },
+ {
+  "id": "nat-tree",
+  "text": "Name a type of tree (like oak)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Beech",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ash",
+    "tier": "gelo"
+   },
+   {
+    "name": "Elm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aspen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Poplar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cottonwood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sycamore",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chestnut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horse chestnut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hickory",
+    "tier": "gelo"
+   },
+   {
+    "name": "Walnut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pecan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hazel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hawthorn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rowan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Linden",
+    "tier": "gelo",
+    "aliases": [
+     "lime tree",
+     "basswood"
+    ]
+   },
+   {
+    "name": "Magnolia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dogwood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cherry",
+    "tier": "gelo",
+    "aliases": [
+     "cherry blossom"
+    ]
+   },
+   {
+    "name": "Apple",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pear",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plum",
+    "tier": "gelo"
+   },
+   {
+    "name": "Peach",
+    "tier": "gelo"
+   },
+   {
+    "name": "Fig",
+    "tier": "gelo"
+   },
+   {
+    "name": "Olive",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lemon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orange",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mango",
+    "tier": "gelo"
+   },
+   {
+    "name": "Avocado",
+    "tier": "gelo"
+   },
+   {
+    "name": "Coconut",
+    "tier": "gelo"
+   },
+   {
+    "name": "Banana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Eucalyptus",
+    "tier": "gelo",
+    "aliases": [
+     "gum tree"
+    ]
+   },
+   {
+    "name": "Acacia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Banyan",
+    "tier": "gelo"
+   },
+   {
+    "name": "Teak",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mahogany",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ebony",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rosewood",
+    "tier": "gelo"
+   },
+   {
+    "name": "Balsa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cedar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cypress",
+    "tier": "gelo"
+   },
+   {
+    "name": "Juniper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yew",
+    "tier": "gelo"
+   },
+   {
+    "name": "Larch",
+    "tier": "gelo",
+    "aliases": [
+     "tamarack"
+    ]
+   },
+   {
+    "name": "Fir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Douglas fir",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hemlock",
+    "tier": "gelo"
+   },
+   {
+    "name": "Spruce",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sequoia",
+    "tier": "gelo",
+    "aliases": [
+     "redwood"
+    ]
+   },
+   {
+    "name": "Giant sequoia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ginkgo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monkey puzzle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Joshua tree",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dragon tree",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bonsai",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jacaranda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Holly",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mulberry",
+    "tier": "gelo"
+   },
+   {
+    "name": "Catalpa",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tulip tree",
+    "tier": "gelo"
+   },
+   {
+    "name": "Willow",
+    "tier": "ryan",
+    "aliases": [
+     "weeping willow"
+    ]
+   },
+   {
+    "name": "Palm",
+    "tier": "ryan",
+    "aliases": [
+     "palm tree"
+    ]
+   },
+   {
+    "name": "Christmas tree",
+    "tier": "ryan"
+   },
+   {
+    "name": "Pine",
+    "tier": "niall"
+   },
+   {
+    "name": "Birch",
+    "tier": "niall"
+   },
+   {
+    "name": "Oak",
+    "tier": "meelad"
+   },
+   {
+    "name": "Baobab",
+    "tier": "triston"
+   },
+   {
+    "name": "Maple",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Tree",
+   "Bush",
+   "Grass",
+   "Bamboo"
+  ]
+ },
+ {
+  "id": "nat-flower",
+  "text": "Name a flower (like the tulip)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Peony",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hydrangea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chrysanthemum",
+    "tier": "gelo",
+    "aliases": [
+     "mum"
+    ]
+   },
+   {
+    "name": "Carnation",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dahlia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Begonia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Petunia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Geranium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Marigold",
+    "tier": "gelo"
+   },
+   {
+    "name": "Zinnia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Aster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Snapdragon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Foxglove",
+    "tier": "gelo"
+   },
+   {
+    "name": "Larkspur",
+    "tier": "gelo"
+   },
+   {
+    "name": "Delphinium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hollyhock",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gladiolus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iris",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crocus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hyacinth",
+    "tier": "gelo"
+   },
+   {
+    "name": "Freesia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gardenia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Jasmine",
+    "tier": "gelo"
+   },
+   {
+    "name": "Camellia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Azalea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Rhododendron",
+    "tier": "gelo"
+   },
+   {
+    "name": "Wisteria",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bougainvillea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hibiscus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plumeria",
+    "tier": "gelo",
+    "aliases": [
+     "frangipani"
+    ]
+   },
+   {
+    "name": "Bird of paradise",
+    "tier": "gelo"
+   },
+   {
+    "name": "Protea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anemone",
+    "tier": "gelo"
+   },
+   {
+    "name": "Ranunculus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Buttercup",
+    "tier": "gelo"
+   },
+   {
+    "name": "Poppy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cornflower",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bluebell",
+    "tier": "gelo"
+   },
+   {
+    "name": "Forget-me-not",
+    "tier": "gelo",
+    "aliases": [
+     "forget me not"
+    ]
+   },
+   {
+    "name": "Snowdrop",
+    "tier": "gelo"
+   },
+   {
+    "name": "Primrose",
+    "tier": "gelo"
+   },
+   {
+    "name": "Violet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pansy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sweet pea",
+    "tier": "gelo"
+   },
+   {
+    "name": "Morning glory",
+    "tier": "gelo"
+   },
+   {
+    "name": "Honeysuckle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clematis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Edelweiss",
+    "tier": "gelo"
+   },
+   {
+    "name": "Heather",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lavender",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lotus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Water lily",
+    "tier": "gelo"
+   },
+   {
+    "name": "Calla lily",
+    "tier": "gelo"
+   },
+   {
+    "name": "Amaryllis",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gerbera",
+    "tier": "gelo",
+    "aliases": [
+     "gerbera daisy"
+    ]
+   },
+   {
+    "name": "Cosmos",
+    "tier": "gelo"
+   },
+   {
+    "name": "Trillium",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bleeding heart",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lily of the valley",
+    "tier": "gelo"
+   },
+   {
+    "name": "Magnolia",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cherry blossom",
+    "tier": "gelo",
+    "aliases": [
+     "sakura"
+    ]
+   },
+   {
+    "name": "Dandelion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clover",
+    "tier": "gelo"
+   },
+   {
+    "name": "Thistle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orchid",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lily",
+    "tier": "ryan"
+   },
+   {
+    "name": "Daffodil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lilac",
+    "tier": "ryan"
+   },
+   {
+    "name": "Sunflower",
+    "tier": "niall"
+   },
+   {
+    "name": "Daisy",
+    "tier": "niall"
+   },
+   {
+    "name": "Tulip",
+    "tier": "meelad"
+   },
+   {
+    "name": "Corpse flower",
+    "tier": "triston",
+    "aliases": [
+     "titan arum",
+     "rafflesia"
+    ]
+   },
+   {
+    "name": "Rose",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Flower",
+   "Tree",
+   "Weed"
+  ]
+ },
+ {
+  "id": "nat-insect",
+  "text": "Name a bug or insect (like a ladybug)",
+  "answers": [
+   {
+    "name": "Ant",
+    "tier": "alex"
+   },
+   {
+    "name": "Bee",
+    "tier": "alex",
+    "aliases": [
+     "Honeybee"
+    ]
+   },
+   {
+    "name": "Butterfly",
+    "tier": "alex"
+   },
+   {
+    "name": "Mosquito",
+    "tier": "alex"
+   },
+   {
+    "name": "Fly",
+    "tier": "alex",
+    "aliases": [
+     "Housefly"
+    ]
+   },
+   {
+    "name": "Ladybug",
+    "tier": "alex",
+    "aliases": [
+     "Ladybird"
+    ]
+   },
+   {
+    "name": "Beetle",
+    "tier": "meelad"
+   },
+   {
+    "name": "Wasp",
+    "tier": "meelad"
+   },
+   {
+    "name": "Hornet",
+    "tier": "meelad"
+   },
+   {
+    "name": "Moth",
+    "tier": "meelad"
+   },
+   {
+    "name": "Grasshopper",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cricket",
+    "tier": "meelad"
+   },
+   {
+    "name": "Cockroach",
+    "tier": "meelad",
+    "aliases": [
+     "Roach"
+    ]
+   },
+   {
+    "name": "Dragonfly",
+    "tier": "meelad"
+   },
+   {
+    "name": "Firefly",
+    "tier": "meelad",
+    "aliases": [
+     "Lightning bug"
+    ]
+   },
+   {
+    "name": "Termite",
+    "tier": "meelad"
+   },
+   {
+    "name": "Flea",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bumblebee",
+    "tier": "meelad"
+   },
+   {
+    "name": "Caterpillar",
+    "tier": "meelad"
+   },
+   {
+    "name": "Praying mantis",
+    "tier": "meelad",
+    "aliases": [
+     "Mantis"
+    ]
+   },
+   {
+    "name": "Cicada",
+    "tier": "meelad"
+   },
+   {
+    "name": "Stick insect",
+    "tier": "meelad",
+    "aliases": [
+     "Walking stick"
+    ]
+   },
+   {
+    "name": "Gnat",
+    "tier": "meelad"
+   },
+   {
+    "name": "Louse",
+    "tier": "meelad",
+    "aliases": [
+     "Lice"
+    ]
+   },
+   {
+    "name": "Bed bug",
+    "tier": "meelad",
+    "aliases": [
+     "Bedbug"
+    ]
+   },
+   {
+    "name": "Fruit fly",
+    "tier": "meelad"
+   },
+   {
+    "name": "Horsefly",
+    "tier": "meelad"
+   },
+   {
+    "name": "Yellowjacket",
+    "tier": "meelad",
+    "aliases": [
+     "Yellow jacket"
+    ]
+   },
+   {
+    "name": "Monarch butterfly",
+    "tier": "meelad"
+   },
+   {
+    "name": "Earwig",
+    "tier": "niall"
+   },
+   {
+    "name": "Aphid",
+    "tier": "niall"
+   },
+   {
+    "name": "Weevil",
+    "tier": "niall"
+   },
+   {
+    "name": "Damselfly",
+    "tier": "niall"
+   },
+   {
+    "name": "Silverfish",
+    "tier": "niall"
+   },
+   {
+    "name": "Stink bug",
+    "tier": "niall"
+   },
+   {
+    "name": "June bug",
+    "tier": "niall"
+   },
+   {
+    "name": "Dung beetle",
+    "tier": "niall"
+   },
+   {
+    "name": "Stag beetle",
+    "tier": "niall"
+   },
+   {
+    "name": "Scarab",
+    "tier": "niall"
+   },
+   {
+    "name": "Katydid",
+    "tier": "niall"
+   },
+   {
+    "name": "Locust",
+    "tier": "niall"
+   },
+   {
+    "name": "Mayfly",
+    "tier": "niall"
+   },
+   {
+    "name": "Lacewing",
+    "tier": "niall"
+   },
+   {
+    "name": "Water strider",
+    "tier": "niall"
+   },
+   {
+    "name": "Leafhopper",
+    "tier": "niall"
+   },
+   {
+    "name": "Thrips",
+    "tier": "niall"
+   },
+   {
+    "name": "Mealybug",
+    "tier": "niall"
+   },
+   {
+    "name": "Firebug",
+    "tier": "niall"
+   },
+   {
+    "name": "Hercules beetle",
+    "tier": "niall"
+   },
+   {
+    "name": "Rhinoceros beetle",
+    "tier": "niall"
+   },
+   {
+    "name": "Atlas moth",
+    "tier": "niall"
+   },
+   {
+    "name": "Luna moth",
+    "tier": "niall"
+   },
+   {
+    "name": "Swallowtail",
+    "tier": "niall"
+   },
+   {
+    "name": "Painted lady",
+    "tier": "niall"
+   },
+   {
+    "name": "Carpenter ant",
+    "tier": "niall"
+   },
+   {
+    "name": "Fire ant",
+    "tier": "niall"
+   },
+   {
+    "name": "Bullet ant",
+    "tier": "niall"
+   },
+   {
+    "name": "Army ant",
+    "tier": "niall"
+   },
+   {
+    "name": "Leafcutter ant",
+    "tier": "niall"
+   },
+   {
+    "name": "Tsetse fly",
+    "tier": "niall"
+   },
+   {
+    "name": "Botfly",
+    "tier": "niall"
+   },
+   {
+    "name": "Crane fly",
+    "tier": "niall",
+    "aliases": [
+     "Daddy longlegs"
+    ]
+   },
+   {
+    "name": "Blowfly",
+    "tier": "niall"
+   },
+   {
+    "name": "Mosquito hawk",
+    "tier": "niall"
+   },
+   {
+    "name": "Antlion",
+    "tier": "ryan"
+   },
+   {
+    "name": "Caddisfly",
+    "tier": "ryan"
+   },
+   {
+    "name": "Stonefly",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scorpionfly",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snakefly",
+    "tier": "ryan"
+   },
+   {
+    "name": "Webspinner",
+    "tier": "ryan"
+   },
+   {
+    "name": "Booklice",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bark beetle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Emerald ash borer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Japanese beetle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Colorado potato beetle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Boll weevil",
+    "tier": "ryan"
+   },
+   {
+    "name": "Assassin bug",
+    "tier": "ryan"
+   },
+   {
+    "name": "Water boatman",
+    "tier": "ryan"
+   },
+   {
+    "name": "Backswimmer",
+    "tier": "ryan"
+   },
+   {
+    "name": "Giant water bug",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cochineal",
+    "tier": "ryan"
+   },
+   {
+    "name": "Treehopper",
+    "tier": "ryan"
+   },
+   {
+    "name": "Spittlebug",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hoverfly",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "reject": [
+   "Spider",
+   "Scorpion",
+   "Worm",
+   "Snail",
+   "Tick"
+  ]
+ },
+ {
+  "id": "nat-fish",
+  "text": "Name a fish people eat (like salmon)",
+  "answers": [
+   {
+    "name": "Salmon",
+    "tier": "alex"
+   },
+   {
+    "name": "Tuna",
+    "tier": "alex"
+   },
+   {
+    "name": "Cod",
+    "tier": "alex"
+   },
+   {
+    "name": "Trout",
+    "tier": "alex"
+   },
+   {
+    "name": "Tilapia",
+    "tier": "alex"
+   },
+   {
+    "name": "Halibut",
+    "tier": "meelad"
+   },
+   {
+    "name": "Haddock",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mackerel",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sardine",
+    "tier": "meelad",
+    "aliases": [
+     "Sardines"
+    ]
+   },
+   {
+    "name": "Anchovy",
+    "tier": "meelad",
+    "aliases": [
+     "Anchovies"
+    ]
+   },
+   {
+    "name": "Herring",
+    "tier": "meelad"
+   },
+   {
+    "name": "Catfish",
+    "tier": "meelad"
+   },
+   {
+    "name": "Bass",
+    "tier": "meelad",
+    "aliases": [
+     "Sea bass"
+    ]
+   },
+   {
+    "name": "Snapper",
+    "tier": "meelad",
+    "aliases": [
+     "Red snapper"
+    ]
+   },
+   {
+    "name": "Swordfish",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mahi-mahi",
+    "tier": "meelad",
+    "aliases": [
+     "Mahi mahi"
+    ]
+   },
+   {
+    "name": "Pollock",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sole",
+    "tier": "meelad"
+   },
+   {
+    "name": "Flounder",
+    "tier": "meelad"
+   },
+   {
+    "name": "Perch",
+    "tier": "meelad"
+   },
+   {
+    "name": "Pickerel",
+    "tier": "meelad",
+    "aliases": [
+     "Walleye"
+    ]
+   },
+   {
+    "name": "Carp",
+    "tier": "meelad"
+   },
+   {
+    "name": "Eel",
+    "tier": "meelad"
+   },
+   {
+    "name": "Sea bream",
+    "tier": "meelad",
+    "aliases": [
+     "Bream"
+    ]
+   },
+   {
+    "name": "Grouper",
+    "tier": "meelad"
+   },
+   {
+    "name": "Arctic char",
+    "tier": "niall",
+    "aliases": [
+     "Char"
+    ]
+   },
+   {
+    "name": "Whitefish",
+    "tier": "niall"
+   },
+   {
+    "name": "Pike",
+    "tier": "niall"
+   },
+   {
+    "name": "Smelt",
+    "tier": "niall"
+   },
+   {
+    "name": "Monkfish",
+    "tier": "niall"
+   },
+   {
+    "name": "Turbot",
+    "tier": "niall"
+   },
+   {
+    "name": "Plaice",
+    "tier": "niall"
+   },
+   {
+    "name": "Hake",
+    "tier": "niall"
+   },
+   {
+    "name": "Branzino",
+    "tier": "niall",
+    "aliases": [
+     "European sea bass"
+    ]
+   },
+   {
+    "name": "Barramundi",
+    "tier": "niall"
+   },
+   {
+    "name": "Orange roughy",
+    "tier": "niall"
+   },
+   {
+    "name": "Rockfish",
+    "tier": "niall"
+   },
+   {
+    "name": "Sablefish",
+    "tier": "niall",
+    "aliases": [
+     "Black cod"
+    ]
+   },
+   {
+    "name": "Shad",
+    "tier": "niall"
+   },
+   {
+    "name": "Sturgeon",
+    "tier": "niall"
+   },
+   {
+    "name": "Bluefish",
+    "tier": "niall"
+   },
+   {
+    "name": "Yellowtail",
+    "tier": "niall",
+    "aliases": [
+     "Hamachi"
+    ]
+   },
+   {
+    "name": "Kingfish",
+    "tier": "niall"
+   },
+   {
+    "name": "Wahoo",
+    "tier": "niall"
+   },
+   {
+    "name": "Skate",
+    "tier": "niall"
+   },
+   {
+    "name": "Shark",
+    "tier": "niall",
+    "aliases": [
+     "Mako"
+    ]
+   },
+   {
+    "name": "Pompano",
+    "tier": "niall"
+   },
+   {
+    "name": "Tilefish",
+    "tier": "niall"
+   },
+   {
+    "name": "Lingcod",
+    "tier": "niall"
+   },
+   {
+    "name": "Butterfish",
+    "tier": "niall"
+   },
+   {
+    "name": "Sprat",
+    "tier": "niall",
+    "aliases": [
+     "Sprats"
+    ]
+   },
+   {
+    "name": "Whiting",
+    "tier": "niall"
+   },
+   {
+    "name": "Dory",
+    "tier": "niall",
+    "aliases": [
+     "John Dory"
+    ]
+   },
+   {
+    "name": "Basa",
+    "tier": "niall",
+    "aliases": [
+     "Swai",
+     "Pangasius"
+    ]
+   },
+   {
+    "name": "Milkfish",
+    "tier": "niall"
+   },
+   {
+    "name": "Lamprey",
+    "tier": "niall"
+   },
+   {
+    "name": "Opah",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hoki",
+    "tier": "ryan"
+   },
+   {
+    "name": "Cobia",
+    "tier": "ryan"
+   },
+   {
+    "name": "Tautog",
+    "tier": "ryan"
+   },
+   {
+    "name": "Scup",
+    "tier": "ryan",
+    "aliases": [
+     "Porgy"
+    ]
+   },
+   {
+    "name": "Croaker",
+    "tier": "ryan"
+   },
+   {
+    "name": "Drum",
+    "tier": "ryan",
+    "aliases": [
+     "Red drum"
+    ]
+   },
+   {
+    "name": "Sheepshead",
+    "tier": "ryan"
+   },
+   {
+    "name": "Triggerfish",
+    "tier": "ryan"
+   },
+   {
+    "name": "Amberjack",
+    "tier": "ryan"
+   },
+   {
+    "name": "Escolar",
+    "tier": "ryan"
+   },
+   {
+    "name": "Lionfish",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bonito",
+    "tier": "ryan"
+   },
+   {
+    "name": "Bombay duck",
+    "tier": "ryan"
+   },
+   {
+    "name": "Rohu",
+    "tier": "ryan"
+   },
+   {
+    "name": "Hilsa",
+    "tier": "ryan"
+   },
+   {
+    "name": "Kingklip",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snoek",
+    "tier": "ryan"
+   },
+   {
+    "name": "Barracuda",
+    "tier": "ryan"
+   }
+  ],
+  "when": "timeless",
+  "generic": [
+   "fish"
+  ],
+  "reject": [
+   "Shrimp",
+   "Lobster",
+   "Crab",
+   "Squid",
+   "Octopus",
+   "Clam",
+   "Oyster",
+   "Goldfish"
+  ]
+ },
+ {
+  "id": "nat-reptile",
+  "text": "Name a reptile or amphibian (like a gecko or a frog)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Gecko",
+    "tier": "gelo"
+   },
+   {
+    "name": "Iguana",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chameleon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Komodo dragon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Monitor lizard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gila monster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Skink",
+    "tier": "gelo"
+   },
+   {
+    "name": "Anole",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bearded dragon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horned lizard",
+    "tier": "gelo"
+   },
+   {
+    "name": "Basilisk",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tuatara",
+    "tier": "gelo"
+   },
+   {
+    "name": "Python",
+    "tier": "gelo"
+   },
+   {
+    "name": "Boa",
+    "tier": "gelo",
+    "aliases": [
+     "boa constrictor"
+    ]
+   },
+   {
+    "name": "Anaconda",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cobra",
+    "tier": "gelo"
+   },
+   {
+    "name": "King cobra",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mamba",
+    "tier": "gelo",
+    "aliases": [
+     "black mamba"
+    ]
+   },
+   {
+    "name": "Rattlesnake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Viper",
+    "tier": "gelo"
+   },
+   {
+    "name": "Adder",
+    "tier": "gelo"
+   },
+   {
+    "name": "Copperhead",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cottonmouth",
+    "tier": "gelo",
+    "aliases": [
+     "water moccasin"
+    ]
+   },
+   {
+    "name": "Garter snake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Corn snake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea snake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tortoise",
+    "tier": "gelo"
+   },
+   {
+    "name": "Galapagos tortoise",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea turtle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Snapping turtle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leatherback",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caiman",
+    "tier": "gelo"
+   },
+   {
+    "name": "Gharial",
+    "tier": "gelo"
+   },
+   {
+    "name": "Salamander",
+    "tier": "gelo"
+   },
+   {
+    "name": "Newt",
+    "tier": "gelo"
+   },
+   {
+    "name": "Toad",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bullfrog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tree frog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Poison dart frog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Caecilian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hellbender",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mudpuppy",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lizard",
+    "tier": "ryan"
+   },
+   {
+    "name": "Turtle",
+    "tier": "ryan"
+   },
+   {
+    "name": "Snake",
+    "tier": "niall"
+   },
+   {
+    "name": "Frog",
+    "tier": "meelad"
+   },
+   {
+    "name": "Axolotl",
+    "tier": "triston"
+   },
+   {
+    "name": "Crocodile",
+    "tier": "alex"
+   },
+   {
+    "name": "Alligator",
+    "tier": "alex"
+   }
+  ],
+  "reject": [
+   "Dinosaur",
+   "Fish",
+   "Dragon",
+   "Eel"
+  ]
+ },
+ {
+  "id": "nat-dog-breed",
+  "text": "Name a dog breed",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Dachshund",
+    "tier": "gelo",
+    "aliases": [
+     "wiener dog",
+     "sausage dog"
+    ]
+   },
+   {
+    "name": "Corgi",
+    "tier": "gelo",
+    "aliases": [
+     "Pembroke Welsh corgi"
+    ]
+   },
+   {
+    "name": "Shih Tzu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pomeranian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Maltese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Chihuahua",
+    "tier": "gelo"
+   },
+   {
+    "name": "Yorkshire terrier",
+    "tier": "gelo",
+    "aliases": [
+     "Yorkie"
+    ]
+   },
+   {
+    "name": "Jack Russell terrier",
+    "tier": "gelo",
+    "aliases": [
+     "Jack Russell"
+    ]
+   },
+   {
+    "name": "Bull terrier",
+    "tier": "gelo"
+   },
+   {
+    "name": "Staffordshire bull terrier",
+    "tier": "gelo",
+    "aliases": [
+     "Staffie"
+    ]
+   },
+   {
+    "name": "Pit bull",
+    "tier": "gelo",
+    "aliases": [
+     "American pit bull terrier"
+    ]
+   },
+   {
+    "name": "Boxer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Doberman",
+    "tier": "gelo",
+    "aliases": [
+     "Doberman pinscher"
+    ]
+   },
+   {
+    "name": "Rottweiler",
+    "tier": "gelo"
+   },
+   {
+    "name": "Great Dane",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mastiff",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bullmastiff",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saint Bernard",
+    "tier": "gelo",
+    "aliases": [
+     "St Bernard"
+    ]
+   },
+   {
+    "name": "Bernese mountain dog",
+    "tier": "gelo",
+    "aliases": [
+     "Bernese"
+    ]
+   },
+   {
+    "name": "Newfoundland",
+    "tier": "gelo"
+   },
+   {
+    "name": "Great Pyrenees",
+    "tier": "gelo"
+   },
+   {
+    "name": "Akita",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shiba Inu",
+    "tier": "gelo"
+   },
+   {
+    "name": "Samoyed",
+    "tier": "gelo"
+   },
+   {
+    "name": "Alaskan Malamute",
+    "tier": "gelo",
+    "aliases": [
+     "malamute"
+    ]
+   },
+   {
+    "name": "Chow Chow",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shar Pei",
+    "tier": "gelo"
+   },
+   {
+    "name": "Basenji",
+    "tier": "gelo"
+   },
+   {
+    "name": "Greyhound",
+    "tier": "gelo"
+   },
+   {
+    "name": "Whippet",
+    "tier": "gelo"
+   },
+   {
+    "name": "Afghan hound",
+    "tier": "gelo"
+   },
+   {
+    "name": "Saluki",
+    "tier": "gelo"
+   },
+   {
+    "name": "Borzoi",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bloodhound",
+    "tier": "gelo"
+   },
+   {
+    "name": "Basset hound",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beagle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cocker spaniel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Springer spaniel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cavalier King Charles spaniel",
+    "tier": "gelo",
+    "aliases": [
+     "cavalier"
+    ]
+   },
+   {
+    "name": "Pointer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Weimaraner",
+    "tier": "gelo"
+   },
+   {
+    "name": "Vizsla",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dalmatian",
+    "tier": "gelo"
+   },
+   {
+    "name": "Border collie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Collie",
+    "tier": "gelo"
+   },
+   {
+    "name": "Australian shepherd",
+    "tier": "gelo",
+    "aliases": [
+     "Aussie"
+    ]
+   },
+   {
+    "name": "Sheepdog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Shetland sheepdog",
+    "tier": "gelo",
+    "aliases": [
+     "sheltie"
+    ]
+   },
+   {
+    "name": "Schnauzer",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scottish terrier",
+    "tier": "gelo",
+    "aliases": [
+     "Scottie"
+    ]
+   },
+   {
+    "name": "West Highland terrier",
+    "tier": "gelo",
+    "aliases": [
+     "Westie"
+    ]
+   },
+   {
+    "name": "Boston terrier",
+    "tier": "gelo"
+   },
+   {
+    "name": "French bulldog",
+    "tier": "gelo",
+    "aliases": [
+     "Frenchie"
+    ]
+   },
+   {
+    "name": "Bulldog",
+    "tier": "gelo"
+   },
+   {
+    "name": "Pug",
+    "tier": "gelo"
+   },
+   {
+    "name": "Bichon Frise",
+    "tier": "gelo",
+    "aliases": [
+     "bichon"
+    ]
+   },
+   {
+    "name": "Havanese",
+    "tier": "gelo"
+   },
+   {
+    "name": "Papillon",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cane Corso",
+    "tier": "gelo"
+   },
+   {
+    "name": "Belgian Malinois",
+    "tier": "gelo",
+    "aliases": [
+     "Malinois"
+    ]
+   },
+   {
+    "name": "Labradoodle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Goldendoodle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cockapoo",
+    "tier": "gelo"
+   },
+   {
+    "name": "Irish wolfhound",
+    "tier": "gelo"
+   },
+   {
+    "name": "Leonberger",
+    "tier": "gelo"
+   },
+   {
+    "name": "Puli",
+    "tier": "gelo"
+   },
+   {
+    "name": "Komondor",
+    "tier": "gelo"
+   },
+   {
+    "name": "German shepherd",
+    "tier": "ryan"
+   },
+   {
+    "name": "Husky",
+    "tier": "ryan",
+    "aliases": [
+     "Siberian husky"
+    ]
+   },
+   {
+    "name": "Poodle",
+    "tier": "niall"
+   },
+   {
+    "name": "Golden retriever",
+    "tier": "meelad",
+    "aliases": [
+     "golden"
+    ]
+   },
+   {
+    "name": "Xoloitzcuintli",
+    "tier": "triston",
+    "aliases": [
+     "Xolo"
+    ]
+   },
+   {
+    "name": "Labrador",
+    "tier": "alex",
+    "aliases": [
+     "Labrador retriever",
+     "lab"
+    ]
+   }
+  ],
+  "reject": [
+   "Dog",
+   "Wolf",
+   "Puppy",
+   "Mutt",
+   "Fox"
+  ],
+  "broad": true
+ },
+ {
+  "id": "nat-sea-creature",
+  "text": "Name a sea creature that isn't a fish (like an octopus)",
+  "when": "timeless",
+  "answers": [
+   {
+    "name": "Squid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Giant squid",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cuttlefish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Nautilus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea urchin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea cucumber",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea anemone",
+    "tier": "gelo",
+    "aliases": [
+     "anemone"
+    ]
+   },
+   {
+    "name": "Coral",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sponge",
+    "tier": "gelo",
+    "aliases": [
+     "sea sponge"
+    ]
+   },
+   {
+    "name": "Barnacle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Mussel",
+    "tier": "gelo"
+   },
+   {
+    "name": "Clam",
+    "tier": "gelo"
+   },
+   {
+    "name": "Oyster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Scallop",
+    "tier": "gelo"
+   },
+   {
+    "name": "Cockle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Conch",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea slug",
+    "tier": "gelo",
+    "aliases": [
+     "nudibranch"
+    ]
+   },
+   {
+    "name": "Sea snail",
+    "tier": "gelo"
+   },
+   {
+    "name": "Krill",
+    "tier": "gelo"
+   },
+   {
+    "name": "Plankton",
+    "tier": "gelo"
+   },
+   {
+    "name": "Hermit crab",
+    "tier": "gelo"
+   },
+   {
+    "name": "King crab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Horseshoe crab",
+    "tier": "gelo"
+   },
+   {
+    "name": "Lobster",
+    "tier": "gelo"
+   },
+   {
+    "name": "Crayfish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Prawn",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea turtle",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea lion",
+    "tier": "gelo"
+   },
+   {
+    "name": "Seal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Walrus",
+    "tier": "gelo"
+   },
+   {
+    "name": "Manatee",
+    "tier": "gelo"
+   },
+   {
+    "name": "Dugong",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea otter",
+    "tier": "gelo"
+   },
+   {
+    "name": "Narwhal",
+    "tier": "gelo"
+   },
+   {
+    "name": "Beluga",
+    "tier": "gelo"
+   },
+   {
+    "name": "Humpback whale",
+    "tier": "gelo"
+   },
+   {
+    "name": "Blue whale",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sperm whale",
+    "tier": "gelo"
+   },
+   {
+    "name": "Orca",
+    "tier": "gelo",
+    "aliases": [
+     "killer whale"
+    ]
+   },
+   {
+    "name": "Porpoise",
+    "tier": "gelo"
+   },
+   {
+    "name": "Penguin",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sand dollar",
+    "tier": "gelo"
+   },
+   {
+    "name": "Portuguese man o' war",
+    "tier": "gelo",
+    "aliases": [
+     "man of war"
+    ]
+   },
+   {
+    "name": "Box jellyfish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Moon jellyfish",
+    "tier": "gelo"
+   },
+   {
+    "name": "Geloina",
+    "tier": "gelo",
+    "aliases": [
+     "mangrove clam"
+    ]
+   },
+   {
+    "name": "Sea pen",
+    "tier": "gelo"
+   },
+   {
+    "name": "Tube worm",
+    "tier": "gelo"
+   },
+   {
+    "name": "Brittle star",
+    "tier": "gelo"
+   },
+   {
+    "name": "Sea snake",
+    "tier": "gelo"
+   },
+   {
+    "name": "Octopus",
+    "tier": "ryan"
+   },
+   {
+    "name": "Crab",
+    "tier": "ryan"
+   },
+   {
+    "name": "Jellyfish",
+    "tier": "niall"
+   },
+   {
+    "name": "Shrimp",
+    "tier": "niall"
+   },
+   {
+    "name": "Whale",
+    "tier": "meelad"
+   },
+   {
+    "name": "Dolphin",
+    "tier": "meelad"
+   },
+   {
+    "name": "Mantis shrimp",
+    "tier": "triston"
+   },
+   {
+    "name": "Starfish",
+    "tier": "alex",
+    "aliases": [
+     "sea star"
+    ]
+   }
+  ],
+  "reject": [
+   "Fish",
+   "Shark",
+   "Tuna",
+   "Salmon",
+   "Mermaid"
+  ]
+ }
+]

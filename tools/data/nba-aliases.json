@@ -1,0 +1,918 @@
+{
+ "los angeles lakers": [
+  "Lakers",
+  "LA Lakers"
+ ],
+ "toronto raptors": [
+  "Raptors"
+ ],
+ "golden state warriors": [
+  "Warriors"
+ ],
+ "boston celtics": [
+  "Celtics"
+ ],
+ "chicago bulls": [
+  "Bulls"
+ ],
+ "miami heat": [
+  "Heat"
+ ],
+ "new york knicks": [
+  "Knicks"
+ ],
+ "brooklyn nets": [
+  "Nets"
+ ],
+ "cleveland cavaliers": [
+  "Cavaliers",
+  "Cavs"
+ ],
+ "oklahoma city thunder": [
+  "Thunder",
+  "OKC"
+ ],
+ "dallas mavericks": [
+  "Mavericks",
+  "Mavs"
+ ],
+ "milwaukee bucks": [
+  "Bucks"
+ ],
+ "denver nuggets": [
+  "Nuggets"
+ ],
+ "phoenix suns": [
+  "Suns"
+ ],
+ "san antonio spurs": [
+  "Spurs"
+ ],
+ "philadelphia 76ers": [
+  "76ers",
+  "Sixers"
+ ],
+ "houston rockets": [
+  "Rockets"
+ ],
+ "los angeles clippers": [
+  "Clippers"
+ ],
+ "detroit pistons": [
+  "Pistons"
+ ],
+ "atlanta hawks": [
+  "Hawks"
+ ],
+ "minnesota timberwolves": [
+  "Timberwolves",
+  "Wolves"
+ ],
+ "memphis grizzlies": [
+  "Grizzlies"
+ ],
+ "orlando magic": [
+  "Magic"
+ ],
+ "indiana pacers": [
+  "Pacers"
+ ],
+ "utah jazz": [
+  "Jazz"
+ ],
+ "sacramento kings": [
+  "Kings"
+ ],
+ "portland trail blazers": [
+  "Trail Blazers",
+  "Blazers"
+ ],
+ "new orleans pelicans": [
+  "Pelicans"
+ ],
+ "charlotte hornets": [
+  "Hornets"
+ ],
+ "washington wizards": [
+  "Wizards"
+ ],
+ "seattle supersonics": [
+  "SuperSonics",
+  "Sonics"
+ ],
+ "charlotte bobcats": [
+  "Bobcats"
+ ],
+ "washington bullets": [
+  "Bullets"
+ ],
+ "stephen curry": [
+  "Steph Curry",
+  "Curry",
+  "Steph"
+ ],
+ "kobe bryant": [
+  "Kobe"
+ ],
+ "michael jordan": [
+  "Jordan",
+  "MJ"
+ ],
+ "magic johnson": [
+  "Magic"
+ ],
+ "shai gilgeous alexander": [
+  "SGA",
+  "Shai"
+ ],
+ "luka doncic": [
+  "Luka"
+ ],
+ "allen iverson": [
+  "Iverson",
+  "AI"
+ ],
+ "chris paul": [
+  "CP3"
+ ],
+ "dwyane wade": [
+  "Wade",
+  "D-Wade"
+ ],
+ "james harden": [
+  "Harden"
+ ],
+ "russell westbrook": [
+  "Westbrook"
+ ],
+ "kyrie irving": [
+  "Kyrie"
+ ],
+ "damian lillard": [
+  "Dame",
+  "Lillard"
+ ],
+ "ja morant": [
+  "Ja"
+ ],
+ "trae young": [
+  "Trae"
+ ],
+ "kyle lowry": [
+  "Lowry"
+ ],
+ "steve nash": [
+  "Nash"
+ ],
+ "jason kidd": [
+  "Kidd"
+ ],
+ "klay thompson": [
+  "Klay"
+ ],
+ "devin booker": [
+  "Booker"
+ ],
+ "donovan mitchell": [
+  "Spida"
+ ],
+ "anthony edwards": [
+  "Ant",
+  "Ant-Man"
+ ],
+ "derrick rose": [
+  "D-Rose"
+ ],
+ "john stockton": [
+  "Stockton"
+ ],
+ "gary payton": [
+  "The Glove"
+ ],
+ "tracy mcgrady": [
+  "T-Mac"
+ ],
+ "vince carter": [
+  "Vince",
+  "Air Canada"
+ ],
+ "rajon rondo": [
+  "Rondo"
+ ],
+ "jalen brunson": [
+  "Brunson"
+ ],
+ "tyrese haliburton": [
+  "Haliburton"
+ ],
+ "deaaron fox": [
+  "Fox"
+ ],
+ "demar derozan": [
+  "DeRozan"
+ ],
+ "fred vanvleet": [
+  "FVV"
+ ],
+ "manu ginobili": [
+  "Manu"
+ ],
+ "oscar robertson": [
+  "Big O"
+ ],
+ "pete maravich": [
+  "Pistol Pete"
+ ],
+ "penny hardaway": [
+  "Penny"
+ ],
+ "tyrese maxey": [
+  "Maxey"
+ ],
+ "cade cunningham": [
+  "Cade"
+ ],
+ "lamelo ball": [
+  "Melo Ball"
+ ],
+ "muggsy bogues": [
+  "Muggsy"
+ ],
+ "bob cousy": [
+  "Cousy"
+ ],
+ "walt frazier": [
+  "Clyde"
+ ],
+ "nate archibald": [
+  "Tiny Archibald"
+ ],
+ "george gervin": [
+  "Iceman"
+ ],
+ "stephon marbury": [
+  "Starbury"
+ ],
+ "gilbert arenas": [
+  "Agent Zero"
+ ],
+ "chauncey billups": [
+  "Mr. Big Shot",
+  "Billups"
+ ],
+ "jeremy lin": [
+  "Linsanity"
+ ],
+ "tyler herro": [
+  "Herro"
+ ],
+ "rj barrett": [
+  "RJ"
+ ],
+ "rip hamilton": [
+  "Richard Hamilton"
+ ],
+ "lebron james": [
+  "LeBron",
+  "King James"
+ ],
+ "shaquille oneal": [
+  "Shaq"
+ ],
+ "kevin durant": [
+  "KD",
+  "Durant"
+ ],
+ "giannis antetokounmpo": [
+  "Giannis",
+  "Greek Freak"
+ ],
+ "nikola jokic": [
+  "Jokic",
+  "Joker"
+ ],
+ "victor wembanyama": [
+  "Wemby",
+  "Wembanyama"
+ ],
+ "tim duncan": [
+  "Duncan"
+ ],
+ "kareem abdul jabbar": [
+  "Kareem"
+ ],
+ "kawhi leonard": [
+  "Kawhi"
+ ],
+ "dirk nowitzki": [
+  "Dirk"
+ ],
+ "kevin garnett": [
+  "KG"
+ ],
+ "joel embiid": [
+  "Embiid"
+ ],
+ "anthony davis": [
+  "AD"
+ ],
+ "hakeem olajuwon": [
+  "Hakeem",
+  "The Dream"
+ ],
+ "wilt chamberlain": [
+  "Wilt"
+ ],
+ "larry bird": [
+  "Bird"
+ ],
+ "charles barkley": [
+  "Barkley",
+  "Chuck"
+ ],
+ "jayson tatum": [
+  "Tatum"
+ ],
+ "paul george": [
+  "PG13"
+ ],
+ "karl malone": [
+  "The Mailman",
+  "Malone"
+ ],
+ "dennis rodman": [
+  "Rodman"
+ ],
+ "pascal siakam": [
+  "Siakam",
+  "Spicy P"
+ ],
+ "scottie pippen": [
+  "Pippen"
+ ],
+ "patrick ewing": [
+  "Ewing"
+ ],
+ "david robinson": [
+  "The Admiral"
+ ],
+ "dwight howard": [
+  "Dwight"
+ ],
+ "yao ming": [
+  "Yao"
+ ],
+ "pau gasol": [
+  "Pau"
+ ],
+ "chris bosh": [
+  "Bosh"
+ ],
+ "carmelo anthony": [
+  "Melo"
+ ],
+ "blake griffin": [
+  "Blake"
+ ],
+ "draymond green": [
+  "Draymond"
+ ],
+ "jimmy butler": [
+  "Jimmy Buckets"
+ ],
+ "zion williamson": [
+  "Zion"
+ ],
+ "paolo banchero": [
+  "Paolo"
+ ],
+ "bam adebayo": [
+  "Bam"
+ ],
+ "karl anthony towns": [
+  "KAT"
+ ],
+ "domantas sabonis": [
+  "Sabonis"
+ ],
+ "rudy gobert": [
+  "Gobert"
+ ],
+ "chet holmgren": [
+  "Chet"
+ ],
+ "evan mobley": [
+  "Mobley"
+ ],
+ "jaren jackson jr": [
+  "JJJ"
+ ],
+ "scottie barnes": [
+  "Barnes"
+ ],
+ "amare stoudemire": [
+  "Amare"
+ ],
+ "julius erving": [
+  "Dr. J"
+ ],
+ "dominique wilkins": [
+  "Nique"
+ ],
+ "alonzo mourning": [
+  "Zo"
+ ],
+ "dikembe mutombo": [
+  "Mutombo"
+ ],
+ "ben wallace": [
+  "Big Ben"
+ ],
+ "rasheed wallace": [
+  "Sheed"
+ ],
+ "chris webber": [
+  "C-Webb"
+ ],
+ "shawn kemp": [
+  "Reign Man"
+ ],
+ "george mikan": [
+  "Mikan"
+ ],
+ "robert parish": [
+  "The Chief"
+ ],
+ "paul pierce": [
+  "The Truth"
+ ],
+ "shawn marion": [
+  "The Matrix"
+ ],
+ "demarcus cousins": [
+  "Boogie"
+ ],
+ "kristaps porzingis": [
+  "KP"
+ ],
+ "michael porter jr": [
+  "MPJ"
+ ],
+ "og anunoby": [
+  "OG"
+ ],
+ "alperen sengun": [
+  "Sengun"
+ ],
+ "serge ibaka": [
+  "Ibaka"
+ ],
+ "jonas valanciunas": [
+  "JV"
+ ],
+ "immanuel quickley": [
+  "IQ"
+ ],
+ "jakob poeltl": [
+  "Poeltl"
+ ],
+ "damon stoudamire": [
+  "Mighty Mouse"
+ ],
+ "andrea bargnani": [
+  "Bargnani"
+ ],
+ "jose calderon": [
+  "Calderon"
+ ],
+ "terrence ross": [
+  "T-Ross"
+ ],
+ "bismack biyombo": [
+  "Biyombo"
+ ],
+ "gary trent jr": [
+  "GTJ"
+ ],
+ "chris boucher": [
+  "Boucher"
+ ],
+ "morris peterson": [
+  "Mo Pete"
+ ],
+ "charles oakley": [
+  "Oak"
+ ],
+ "jerome williams": [
+  "Junkyard Dog"
+ ],
+ "matt bonner": [
+  "Red Mamba"
+ ],
+ "lucas nogueira": [
+  "Bebe"
+ ],
+ "slam dunk": [
+  "dunk"
+ ],
+ "three pointer": [
+  "three",
+  "3 pointer"
+ ],
+ "jump shot": [
+  "jumper"
+ ],
+ "alley oop": [
+  "alley oop"
+ ],
+ "travel": [
+  "travelling",
+  "traveling"
+ ],
+ "double dribble": [
+  "double dribble"
+ ],
+ "triple double": [
+  "triple double"
+ ],
+ "double double": [
+  "double double"
+ ],
+ "free throw line": [
+  "charity stripe"
+ ],
+ "paint": [
+  "the key"
+ ],
+ "three second violation": [
+  "3 seconds"
+ ],
+ "technical foul": [
+  "tech"
+ ],
+ "hook shot": [
+  "sky hook"
+ ],
+ "floater": [
+  "teardrop"
+ ],
+ "step back": [
+  "stepback"
+ ],
+ "full court press": [
+  "press"
+ ],
+ "jump ball": [
+  "tip-off"
+ ],
+ "backcourt violation": [
+  "over and back"
+ ],
+ "and one": [
+  "and one"
+ ],
+ "posterize": [
+  "posterized"
+ ],
+ "iso": [
+  "isolation"
+ ],
+ "mid range": [
+  "midrange"
+ ],
+ "3 and d": [
+  "three and D"
+ ],
+ "andre iguodala": [
+  "Iguodala"
+ ],
+ "joe dumars": [
+  "Dumars"
+ ],
+ "john havlicek": [
+  "Havlicek"
+ ],
+ "los angeles dodgers": [
+  "Dodgers"
+ ],
+ "las vegas raiders": [
+  "Raiders"
+ ],
+ "los angeles rams": [
+  "Rams"
+ ],
+ "indianapolis colts": [
+  "Colts"
+ ],
+ "los angeles chargers": [
+  "Chargers"
+ ],
+ "san francisco giants": [
+  "Giants"
+ ],
+ "baltimore ravens": [
+  "Ravens"
+ ],
+ "tennessee titans": [
+  "Titans"
+ ],
+ "colorado avalanche": [
+  "Avalanche"
+ ],
+ "atlanta braves": [
+  "Braves"
+ ],
+ "athletics": [
+  "Oakland Athletics",
+  "A's"
+ ],
+ "washington nationals": [
+  "Nationals",
+  "Nats"
+ ],
+ "dallas stars": [
+  "Stars"
+ ],
+ "carolina hurricanes": [
+  "Hurricanes"
+ ],
+ "winnipeg jets": [
+  "Jets"
+ ],
+ "calgary flames": [
+  "Flames"
+ ],
+ "kansas city chiefs": [
+  "Chiefs"
+ ],
+ "arizona cardinals": [
+  "Cardinals"
+ ],
+ "minnesota twins": [
+  "Twins"
+ ],
+ "baltimore orioles": [
+  "Orioles"
+ ],
+ "new jersey devils": [
+  "Devils"
+ ],
+ "texas rangers": [
+  "Rangers"
+ ],
+ "milwaukee brewers": [
+  "Brewers"
+ ],
+ "arizona coyotes": [
+  "Coyotes"
+ ],
+ "washington commanders": [
+  "Commanders"
+ ],
+ "wayne gretzky": [
+  "Gretzky"
+ ],
+ "lionel messi": [
+  "Messi"
+ ],
+ "cristiano ronaldo": [
+  "Ronaldo",
+  "CR7"
+ ],
+ "tom brady": [
+  "Brady"
+ ],
+ "usain bolt": [
+  "Bolt"
+ ],
+ "sidney crosby": [
+  "Crosby"
+ ],
+ "connor mcdavid": [
+  "McDavid"
+ ],
+ "muhammad ali": [
+  "Ali"
+ ],
+ "roger federer": [
+  "Federer"
+ ],
+ "rafael nadal": [
+  "Nadal"
+ ],
+ "novak djokovic": [
+  "Djokovic"
+ ],
+ "michael phelps": [
+  "Phelps"
+ ],
+ "simone biles": [
+  "Biles"
+ ],
+ "shohei ohtani": [
+  "Ohtani"
+ ],
+ "diego maradona": [
+  "Maradona"
+ ],
+ "mario lemieux": [
+  "Lemieux"
+ ],
+ "eddie the eagle": [
+  "Eddie Edwards"
+ ],
+ "patrick mahomes": [
+  "Mahomes"
+ ],
+ "maurice richard": [
+  "Rocket Richard"
+ ],
+ "jaromir jagr": [
+  "Jagr"
+ ],
+ "alexander ovechkin": [
+  "Ovechkin",
+  "Ovi"
+ ],
+ "zinedine zidane": [
+  "Zidane"
+ ],
+ "kylian mbappe": [
+  "Mbappe"
+ ],
+ "erling haaland": [
+  "Haaland"
+ ],
+ "david beckham": [
+  "Beckham"
+ ],
+ "ayrton senna": [
+  "Senna"
+ ],
+ "michael schumacher": [
+  "Schumacher"
+ ],
+ "max verstappen": [
+  "Verstappen"
+ ],
+ "eliud kipchoge": [
+  "Kipchoge"
+ ],
+ "andre de grasse": [
+  "De Grasse"
+ ],
+ "floyd mayweather": [
+  "Mayweather"
+ ],
+ "manny pacquiao": [
+  "Pacquiao"
+ ],
+ "conor mcgregor": [
+  "McGregor"
+ ],
+ "georges st pierre": [
+  "GSP"
+ ],
+ "mohamed salah": [
+  "Salah"
+ ],
+ "florence griffith joyner": [
+  "Flo-Jo"
+ ],
+ "toronto blue jays": [
+  "Blue Jays",
+  "Jays"
+ ],
+ "new york yankees": [
+  "Yankees"
+ ],
+ "dallas cowboys": [
+  "Cowboys"
+ ],
+ "new england patriots": [
+  "Patriots",
+  "Pats"
+ ],
+ "boston red sox": [
+  "Red Sox"
+ ],
+ "green bay packers": [
+  "Packers"
+ ],
+ "pittsburgh steelers": [
+  "Steelers"
+ ],
+ "san francisco 49ers": [
+  "49ers",
+  "Niners"
+ ],
+ "chicago cubs": [
+  "Cubs"
+ ],
+ "buffalo bills": [
+  "Bills"
+ ],
+ "philadelphia eagles": [
+  "Eagles"
+ ],
+ "detroit lions": [
+  "Lions"
+ ],
+ "detroit tigers": [
+  "Tigers"
+ ],
+ "montreal expos": [
+  "Expos"
+ ],
+ "seattle seahawks": [
+  "Seahawks"
+ ],
+ "cincinnati bengals": [
+  "Bengals"
+ ],
+ "cleveland browns": [
+  "Browns"
+ ],
+ "denver broncos": [
+  "Broncos"
+ ],
+ "miami dolphins": [
+  "Dolphins"
+ ],
+ "new york giants": [
+  "Giants"
+ ],
+ "minnesota vikings": [
+  "Vikings"
+ ],
+ "new orleans saints": [
+  "Saints"
+ ],
+ "tampa bay buccaneers": [
+  "Buccaneers",
+  "Bucs"
+ ],
+ "atlanta falcons": [
+  "Falcons"
+ ],
+ "jacksonville jaguars": [
+  "Jaguars",
+  "Jags"
+ ],
+ "houston texans": [
+  "Texans"
+ ],
+ "chicago bears": [
+  "Bears"
+ ],
+ "new york mets": [
+  "Mets"
+ ],
+ "philadelphia phillies": [
+  "Phillies"
+ ],
+ "st louis cardinals": [
+  "St Louis Cardinals",
+  "Cardinals"
+ ],
+ "houston astros": [
+  "Astros"
+ ],
+ "seattle mariners": [
+  "Mariners"
+ ],
+ "san diego padres": [
+  "Padres"
+ ],
+ "cincinnati reds": [
+  "Reds"
+ ],
+ "pittsburgh pirates": [
+  "Pirates"
+ ],
+ "tampa bay rays": [
+  "Rays"
+ ],
+ "kansas city royals": [
+  "Royals"
+ ],
+ "cleveland guardians": [
+  "Guardians"
+ ],
+ "chicago white sox": [
+  "White Sox"
+ ],
+ "colorado rockies": [
+  "Rockies"
+ ],
+ "arizona diamondbacks": [
+  "Diamondbacks",
+  "D-backs"
+ ],
+ "miami marlins": [
+  "Marlins"
+ ],
+ "los angeles angels": [
+  "Angels"
+ ]
+}
