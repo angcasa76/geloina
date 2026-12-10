@@ -1,11 +1,11 @@
 // Scoring tiers, highest first. 1 point = 10 meters.
 export const TIERS = [
   { id: 'gelo', label: 'One in a Gelo', points: 100, meters: 1000, place: 'Taylor Library' },
-  { id: 'ryan', label: 'Ryan', points: 85, meters: 850, place: 'Weldon Library' },
-  { id: 'niall', label: 'Niall', points: 60, meters: 600, place: 'Amit Chakma Engineering Building' },
-  { id: 'meelad', label: 'Meelad', points: 30, meters: 300, place: 'UCC' },
-  { id: 'triston', label: 'Triston', subtitle: 'Too Clever', points: 15, meters: 150, place: 'Middlesex College' },
-  { id: 'alex', label: 'Alex', points: 10, meters: 100, place: 'Alumni Hall' },
+  { id: 'ryan', label: 'Ryan', points: 85, meters: 850, place: 'Ball Knowledge' },
+  { id: 'niall', label: 'Niall', points: 60, meters: 600, place: 'Chi Knowledge' },
+  { id: 'meelad', label: 'Meelad', points: 30, meters: 300, place: 'Hit the Books' },
+  { id: 'triston', label: 'Triston', points: 15, meters: 150, place: "You're Not Clever" },
+  { id: 'alex', label: 'Alex', points: 10, meters: 100, place: 'Fries' },
 ];
 
 export const MISS = { id: 'miss', label: 'Miss', points: 0, meters: 0, place: 'Richmond Gates' };

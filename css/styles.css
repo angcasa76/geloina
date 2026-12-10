@@ -138,6 +138,7 @@ button:focus-visible, input:focus-visible { outline: 3px dashed var(--gold); out
 #btn-go { min-width: 70px; }
 
 .reveal { text-align: center; box-shadow: 0 0 0 3px var(--tier, var(--line)), 0 0 0 6px var(--night), 0 10px 0 6px rgba(0,0,0,0.25); }
+.reveal:focus { outline: none; }
 .reveal-kicker { font: 10px var(--px); letter-spacing: 2px; color: var(--muted); }
 .reveal-tier { font: clamp(20px, 7vw, 30px)/1.25 var(--px); color: var(--tier, #fff); margin: 12px 0 8px; text-shadow: 3px 3px 0 #0b0617; }
 .reveal.gelo .reveal-tier { animation: shine 0.6s steps(3) infinite; }

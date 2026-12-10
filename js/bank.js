@@ -16,9 +16,10 @@ export async function loadBank(fetchJson) {
       // Big generated genre: only ids and text now; answers load when a prompt is picked.
       const m = await fetchJson('data/' + g.manifest);
       return m.prompts.flatMap(e => [
-        { id: e.id, genre: g.id, genreName: g.name, text: e.text, when: e.when, chunk: 'data/' + e.chunk, answers: null },
+        { id: e.id, genre: g.id, genreName: g.name, text: e.text, when: e.when, chunk: 'data/' + e.chunk, answers: null,
+          ...(isGeneralEntry(e) ? { general: true } : {}) },
         ...(e.variants || (e.letters || []).map(L => 's:' + L)).map(key => ({
-          id: variantId(e.id, key), family: e.id, genre: g.id, genreName: g.name,
+          id: variantId(e.id, key), family: e.id, genre: g.id, genreName: g.name, ...(isGeneralEntry(e) ? { general: true } : {}),
           text: variantText(e.text, key), when: e.when, chunk: 'data/' + e.chunk, variantKey: key, answers: null,
         })),
       ]);
@@ -225,7 +226,37 @@ export function balancedOrder(list, rng) {
   return out;
 }
 
-// Same 7 prompts for everyone on a given Toronto date, at most 2 per genre.
+// A dive takes one prompt from each broad category: sports, then space, then general knowledge,
+// then nature, and so on. Every NBA, NFL, soccer, UFC and sport prompt is one category.
+const CATEGORY = {
+  nba: 'sports', 'gen-nba': 'sports', nfl: 'sports', 'gen-nfl': 'sports', soccer: 'sports', 'gen-soccer': 'sports',
+  ufc: 'sports', 'gen-ufc': 'sports', sport: 'sports',
+  space: 'space', nature: 'nature', science: 'science', body: 'science', technology: 'technology',
+  geography: 'geography', history: 'history', 'mythology-religion': 'mythology',
+  'film-tv': 'screen', characters: 'screen', anime: 'screen', music: 'music', 'music-modern': 'music',
+  'arts-lit': 'art', language: 'language', food: 'food', transport: 'transport',
+  'business-brands': 'brands', 'games-toys': 'games',
+  everyday: 'general', oddballs: 'general', twists: 'general',
+};
+// General knowledge mixes topics; its sports questions still count as sports.
+const SPORTY = /\b(World Cup|Euros|Copa America|Gold Cup|soccer|NBA|NFL|NHL|MLB|quarterback|Olympic)\b|Super Bowl(?! halftime)/i;
+export function categoryOf(p) {
+  const g = p.genre || '';
+  const c = CATEGORY[g] || g.replace(/^gen-/, '');
+  return c === 'general' && SPORTY.test(p.text || '') ? 'sports' : c;
+}
+
+// General-knowledge prompts: the broad ones ("Name an NBA player", "Name a country") and their
+// letter twists, not a team, decade or stat. Only these may repeat a category in a dive.
+const GENERAL_ID = /-(any|current)$/;
+function isGeneralEntry(e) {
+  return GENERAL_ID.test(e.id) || (e.variants || e.letters || []).length > 0;
+}
+export function isGeneral(p) {
+  return p.general === true || p.broad === true || GENERAL_ID.test(p.family || p.id);
+}
+
+// Same 7 prompts for everyone on a given Toronto date, one per category.
 // At most this many letter-twist prompts per dive; the rest are plain prompts.
 const MAX_TWISTS = 2;
 
@@ -235,15 +266,17 @@ export function pickDaily(bank, dateStr, n = 7) {
   const out = [];
   const perGenre = {};
   const fams = new Set();
+  const take = p => { const g = categoryOf(p); perGenre[g] = (perGenre[g] || 0) + 1; fams.add(p.family || p.id); out.push(p); };
+  const twistOk = p => !p.family || out.filter(o => o.family).length < MAX_TWISTS;
   for (const p of order) {
-    const g = p.genre || '';
-    const f = p.family || p.id;
-    if ((perGenre[g] || 0) >= 2 || fams.has(f)) continue;
-    if (p.family && out.filter(o => o.family).length >= MAX_TWISTS) continue;
-    perGenre[g] = (perGenre[g] || 0) + 1;
-    fams.add(f);
-    out.push(p);
+    if (perGenre[categoryOf(p)] || fams.has(p.family || p.id) || !twistOk(p)) continue;
+    take(p);
     if (out.length === n) return out;
+  }
+  for (const p of order) { // fewer categories than prompts: a repeated one gets a general prompt
+    if (out.length === n) return out;
+    if (out.includes(p) || fams.has(p.family || p.id) || !isGeneral(p) || !twistOk(p)) continue;
+    take(p);
   }
   for (const p of order) { // tiny banks: relax the genre cap
     if (out.length === n) break;
@@ -270,7 +303,15 @@ export function createUnlimitedPicker(bank, seenIds = [], rng = Math.random) {
         // skip prompts from a family already in this dive (try a few, then accept)
         const clash = q => out.some(o => (o.family || o.id) === (q.family || q.id))
           || (q.family && out.filter(o => o.family).length >= MAX_TWISTS);
-        const idx = queue.findIndex(q => !clash(q));
+        // one prompt per category; a category already in this dive only comes back as a general prompt
+        const repeat = q => out.some(o => categoryOf(o) === categoryOf(q));
+        let idx = queue.findIndex(q => !clash(q) && !repeat(q));
+        if (idx < 0) idx = queue.findIndex(q => !clash(q) && isGeneral(q));
+        if (idx < 0) {
+          const general = shuffle(bank, rng).find(q => !clash(q) && (!repeat(q) || isGeneral(q)));
+          if (general) { out.push(general); continue; }
+          idx = queue.findIndex(q => !clash(q));
+        }
         if (idx < 0) {
           // only same-family prompts left this cycle: borrow any other prompt instead
           const spare = shuffle(bank, rng).find(q => !clash(q));

@@ -142,5 +142,5 @@ export const BUILDINGS = {
 
 export const BUILDING_WIDTH = { gates: 150, uc: 80, alumni: 70, middlesex: 60, ucc: 74, aceb: 80, weldon: 96, taylor: 76 };
 export const BUILDING_NAME = {
-  alumni: 'ALUMNI HALL', middlesex: 'MIDDLESEX', ucc: 'UCC', aceb: 'ACEB', weldon: 'WELDON', taylor: 'TAYLOR LIBRARY', gates: 'WESTERN',
+  alumni: 'FRIES', middlesex: "YOU'RE NOT CLEVER", ucc: 'HIT THE BOOKS', aceb: 'CHI KNOWLEDGE', weldon: 'BALL KNOWLEDGE', taylor: 'TAYLOR LIBRARY', gates: 'WESTERN',
 };

@@ -7,7 +7,7 @@ const has = (n, k) => p => (p[k] || 0) >= n;
 export const ACHIEVEMENTS = [
   { id: 'first-dive', name: 'First Drive', desc: 'Finish a dive', test: has(1, 'dives') },
   { id: 'first-gelo', name: 'One in a Gelo', desc: 'Get a One in a Gelo answer', test: has(1, 'gelos') },
-  { id: 'too-clever', name: 'Too Clever', desc: 'Get a Triston answer', test: p => (p.tiers?.triston || 0) >= 1 },
+  { id: 'too-clever', name: "You're Not Clever", desc: 'Get a Triston answer', test: p => (p.tiers?.triston || 0) >= 1 },
   { id: 'no-miss', name: 'Clean Sweep', desc: 'Finish a dive without a miss', test: has(1, 'cleanDives') },
   { id: 'streak-3', name: 'On a Roll', desc: 'Reach a 3-day Daily streak', test: has(3, 'bestStreak') },
   { id: 'long-haul', name: 'Long Haul', desc: 'Drive 5,000 m in one dive', test: has(5000, 'bestDive') },

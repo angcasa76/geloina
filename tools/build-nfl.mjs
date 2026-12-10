@@ -70,7 +70,6 @@ const POS = {
 };
 const POS_BONUS = { QB: 1.5, RB: 0.7, WR: 0.7, TE: 0.3, K: -1.5, P: -1.5, LS: -2, OL: -0.5, T: -0.5, G: -0.5, C: -0.5 };
 const CURATED_BONUS = { alex: 20, meelad: 15, niall: 10, ryan: 5, triston: 5, gelo: 2 };
-const slug = s => normalize(s).replace(/ /g, '-');
 
 export function buildNflPrompts({ rows, players, stats, curated = {}, aliases = {}, now }) {
   const draft = new Map(players.map(p => [p.gsis_id, p]));
@@ -135,12 +134,7 @@ export function buildNflPrompts({ rows, players, stats, curated = {}, aliases = 
   for (let d = 1960; d <= Math.floor(now / 10) * 10; d += 10) {
     add(`decade-${d}`, `Name an NFL player from the ${d}s`, `${d}-${d + 9}`, answersFor(people.filter(p => [...p.seasons].some(s => s >= d && s <= d + 9))));
   }
-  const colleges = new Map();
-  for (const p of people) for (const c of p.colleges) colleges.set(c, [...(colleges.get(c) || []), p]);
-  for (const [c, list] of [...colleges].sort((a, b) => b[1].length - a[1].length).slice(0, 30)) {
-    if (list.length < 40) break;
-    add(`college-${slug(c)}`, `Name an NFL player who went to ${c}`, 'all-time', answersFor(list));
-  }
+  // No college prompts: sports questions stay about the pros.
   return prompts;
 }
 

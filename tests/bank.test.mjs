@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { torontoDate, pickDaily, createUnlimitedPicker, validateBank, loadBank } from '../js/bank.js';
+import { torontoDate, pickDaily, createUnlimitedPicker, validateBank, loadBank, categoryOf } from '../js/bank.js';
 
 const tiers = ['gelo', 'ryan', 'niall', 'meelad', 'triston', 'alex'];
 function mkPrompt(id, genre, n = 24) {
@@ -39,9 +39,44 @@ test('unlimited picker cycles the whole bank before repeating', () => {
 });
 
 test('unlimited picker respects previously seen ids', () => {
-  const p = createUnlimitedPicker(bank, bank.slice(0, 25).map(x => x.id));
+  const unseen = genres.map(g => `${g}-5`);
+  const p = createUnlimitedPicker(bank, bank.map(x => x.id).filter(id => !unseen.includes(id)));
   const ids = p.next(5).map(x => x.id);
-  assert.deepEqual(ids.sort(), bank.slice(25).map(x => x.id).sort());
+  assert.deepEqual(ids.sort(), [...unseen].sort());
+});
+
+test('a dive has one prompt per category, and every sport counts as one', () => {
+  const many = Array.from({ length: 12 }, (_, g) => Array.from({ length: 4 }, (_, i) => mkPrompt(`g${g}-${i}`, `g${g}`))).flat();
+  const all = [...many, mkPrompt('nba-a', 'nba'), mkPrompt('gen-nba-team-x', 'gen-nba'), mkPrompt('gen-nfl-x', 'gen-nfl'),
+    mkPrompt('soc-x', 'gen-soccer'), mkPrompt('sport-x', 'sport'), { ...mkPrompt('odd-x', 'oddballs'), text: 'Name a player who has won NBA Finals MVP' }];
+  const group = categoryOf;
+  for (const d of ['2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05']) {
+    const g = pickDaily(all, d).map(group);
+    assert.equal(new Set(g).size, 7, d);
+  }
+  const p = createUnlimitedPicker(all, [], () => 0.3);
+  for (let k = 0; k < 8; k++) {
+    const g = p.next(7).map(group);
+    assert.equal(new Set(g).size, 7);
+  }
+});
+
+test('when a genre has to repeat, the repeat is a general prompt', () => {
+  const nba = [
+    ...Array.from({ length: 10 }, (_, i) => mkPrompt(`gen-nba-team-${i}`, 'gen-nba')),
+    mkPrompt('gen-nba-any', 'gen-nba'), mkPrompt('gen-nba-current', 'gen-nba'),
+    { ...mkPrompt('nba-broad', 'nba'), broad: true },
+  ];
+  const all = [...nba, mkPrompt('geo-1', 'geo'), mkPrompt('sci-1', 'sci')];
+  const general = new Set(['gen-nba-any', 'gen-nba-current', 'nba-broad']);
+  const check = list => {
+    const nbaIds = list.filter(p => p.genre.endsWith('nba')).map(p => p.id);
+    assert.ok(nbaIds.filter(id => !general.has(id)).length <= 1, nbaIds.join(', '));
+  };
+  // 3 genres for 5 slots: the two extra NBA prompts are general ones
+  for (const d of ['2026-12-01', '2026-12-02', '2026-12-03']) check(pickDaily(all, d, 5));
+  const p = createUnlimitedPicker(all, [], () => 0.6);
+  for (let k = 0; k < 4; k++) check(p.next(5));
 });
 
 test('validateBank flags problems', () => {
@@ -251,4 +286,13 @@ test('genre list and filtering for Unlimited categories', () => {
   assert.equal(filterByGenres(bank, null).length, 3, 'no choice means every category');
   assert.equal(filterByGenres(bank, []).length, 3);
   assert.equal(filterByGenres(bank, ['gone']).length, 3, 'categories that no longer exist are ignored');
+});
+
+test('categories: every sport is one category, and sports questions in general knowledge count as sports', () => {
+  for (const genre of ['nba', 'gen-nba', 'gen-nfl', 'gen-soccer', 'ufc', 'sport']) assert.equal(categoryOf({ genre, text: 'x' }), 'sports');
+  assert.equal(categoryOf({ genre: 'oddballs', text: 'Name a player who has won NBA Finals MVP' }), 'sports');
+  assert.equal(categoryOf({ genre: 'oddballs', text: 'Name a country that has won the Euros, the Copa America or the Gold Cup' }), 'sports');
+  assert.equal(categoryOf({ genre: 'oddballs', text: 'Name a singer, rapper or band that has performed at a Super Bowl halftime show' }), 'general');
+  assert.equal(categoryOf({ genre: 'twists', text: 'Name a word that rhymes with DAY' }), 'general');
+  assert.equal(categoryOf({ genre: 'characters', text: 'x' }), categoryOf({ genre: 'film-tv', text: 'y' }));
 });

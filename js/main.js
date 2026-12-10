@@ -568,8 +568,10 @@ function showReveal(r, prompt) {
   $('#reveal-note').textContent = note;
   show($('#prompt-card'), false);
   show(card);
-  $('#btn-next').textContent = app.dive.done() ? 'SEE RESULTS' : 'NEXT';
-  $('#btn-next').focus({ preventScroll: true });
+  // The next prompt only comes on a click of NEXT DRIVE. Focus goes to the card, not the button,
+  // so a held or repeated Enter from the answer box cannot skip ahead.
+  $('#btn-next').textContent = app.dive.done() ? 'SEE RESULTS' : 'NEXT DRIVE';
+  card.focus({ preventScroll: true });
   app.sfx.blip(t.points);
   app.driveAbort = new AbortController();
   app.world.drive(t.id, {

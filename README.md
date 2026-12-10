@@ -7,11 +7,11 @@ Each dive gives you 7 prompts, with 25 seconds for each one. Rarer correct answe
 | Tier | Points | Distance | Destination |
 |---|---|---|---|
 | One in a Gelo | 100 | 1000 m | Taylor Library |
-| Ryan | 85 | 850 m | Weldon Library |
-| Niall | 60 | 600 m | Amit Chakma Engineering Building |
-| Meelad | 30 | 300 m | UCC |
-| Triston (Too Clever) | 15 | 150 m | Middlesex College |
-| Alex | 10 | 100 m | Alumni Hall |
+| Ryan | 85 | 850 m | Ball Knowledge |
+| Niall | 60 | 600 m | Chi Knowledge |
+| Meelad | 30 | 300 m | Hit the Books |
+| Triston | 15 | 150 m | You're Not Clever |
+| Alex | 10 | 100 m | Fries |
 
 There are two modes:
 - **Daily:** the same 7 prompts for everyone, with a leaderboard.

@@ -12,7 +12,6 @@ const FILES = { totals: 'Player Totals', abbrev: 'Team Abbrev', career: 'Player 
 
 export { parseCsv };
 
-const COLLEGE_NAME = { UNC: 'North Carolina', USC: 'USC', LSU: 'LSU', UCLA: 'UCLA', UConn: 'UConn', UNLV: 'UNLV', 'NC State': 'NC State' };
 const slug = s => normalize(s).replace(/ /g, '-');
 const num = x => (x === '' || x === 'NA' ? 0 : +x || 0);
 const isCombined = team => /^\dTM$|^TOT$/.test(team);
@@ -90,12 +89,7 @@ export function buildNbaPrompts({ totals, abbrev, career, allstars, teams, award
   add('ast-3k', 'Name an NBA player with 3,000 or more career assists', 'all-time', answersFor(nbaPlayers.filter(p => p.ast >= 3000)));
   add('3pt-1k', 'Name an NBA player with 1,000 or more career three-pointers', 'all-time', answersFor(nbaPlayers.filter(p => p.x3p >= 1000)));
 
-  const colleges = new Map();
-  for (const p of nbaPlayers) for (const c of p.colleges) colleges.set(c, [...(colleges.get(c) || []), p]);
-  for (const [c, ps] of [...colleges].sort((a, b) => b[1].length - a[1].length)) {
-    if (ps.length < 40) break;
-    add(`college-${slug(c)}`, `Name an NBA player who went to ${COLLEGE_NAME[c] || c}`, 'all-time', answersFor(ps));
-  }
+  // No college prompts: sports questions stay about the pros.
   return prompts;
 }
 

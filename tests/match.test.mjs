@@ -19,7 +19,7 @@ const m = buildMatcher(prompt);
 test('tier points are exact', () => {
   assert.deepEqual(TIERS.map(t => t.points), [100, 85, 60, 30, 15, 10]);
   assert.deepEqual(TIERS.map(t => t.meters), [1000, 850, 600, 300, 150, 100]);
-  assert.equal(tierById('triston').subtitle, 'Too Clever');
+  assert.equal(tierById('triston').subtitle, undefined);
   assert.equal(MISS.points, 0);
 });
 
