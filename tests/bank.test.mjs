@@ -75,8 +75,31 @@ test('when a genre has to repeat, the repeat is a general prompt', () => {
   };
   // 3 genres for 5 slots: the two extra NBA prompts are general ones
   for (const d of ['2026-12-01', '2026-12-02', '2026-12-03']) check(pickDaily(all, d, 5));
+  // Unlimited prefers general prompts for the repeat while unseen ones remain...
   const p = createUnlimitedPicker(all, [], () => 0.6);
-  for (let k = 0; k < 4; k++) check(p.next(5));
+  check(p.next(5));
+  // ...but never brings back a played prompt to do it: the rest of the pool comes first.
+  const ids = [];
+  for (let k = 0; k < 2; k++) ids.push(...p.next(5).map(x => x.id));
+  assert.equal(new Set(ids).size, 10);
+});
+
+test('Unlimited with one category: 7 prompts a dive, none repeat until all are played', () => {
+  const pool = [
+    ...Array.from({ length: 30 }, (_, i) => mkPrompt(`gen-nba-team-${i}`, 'gen-nba')),
+    mkPrompt('gen-nba-any', 'gen-nba'),
+    ...Array.from({ length: 4 }, (_, i) => mkPrompt(`nba-${i}`, 'nba')),
+  ];
+  let seen = [];
+  const ids = [];
+  for (let d = 0; d < 5; d++) {
+    const p = createUnlimitedPicker(pool, seen);
+    const dive = p.next(7);
+    assert.equal(dive.length, 7);
+    ids.push(...dive.map(x => x.id));
+    seen = p.seen();
+  }
+  assert.equal(new Set(ids).size, 35);
 });
 
 test('validateBank flags problems', () => {

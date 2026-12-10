@@ -58,6 +58,8 @@ export function createDive({ mode, prompts, date = null, now = () => Date.now(),
     started() { return state.deadline != null; },
     start() {
       if (state.deadline != null || this.done()) return;
+      // Get the answer list ready before the clock starts, so a huge list never costs the player time.
+      matcherFor(promptAt(state.index));
       state.startedAt = now();
       state.deadline = state.startedAt + LIMIT;
     },
@@ -73,7 +75,7 @@ export function createDive({ mode, prompts, date = null, now = () => Date.now(),
       const input = String(text ?? '').trim();
       if (!input) return { done: false, empty: true };
       const m = matchAnswer(matcherFor(promptAt(state.index)), input);
-      // A spelling fix or a surname alone is only a suggestion: the player confirms it by sending it.
+      // A spelling fix is only a suggestion: the player confirms it by sending it.
       if (m.accepted && m.fuzzy) return { done: false, input, suggest: m.answer.name };
       if (m.accepted) return { done: true, result: record(input, m) };
       if (!state.wrong.includes(input)) state.wrong.push(input);

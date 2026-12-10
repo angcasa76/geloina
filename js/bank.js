@@ -305,18 +305,14 @@ export function createUnlimitedPicker(bank, seenIds = [], rng = Math.random) {
           || (q.family && out.filter(o => o.family).length >= MAX_TWISTS);
         // one prompt per category; a category already in this dive only comes back as a general prompt
         const repeat = q => out.some(o => categoryOf(o) === categoryOf(q));
+        // Every pick comes from the unseen queue, so nothing repeats until the whole pool has
+        // been played. When the chosen categories can't fill a dive with different ones, the
+        // category repeats rather than an old prompt coming back.
+        const sameFamily = q => out.some(o => (o.family || o.id) === (q.family || q.id));
         let idx = queue.findIndex(q => !clash(q) && !repeat(q));
         if (idx < 0) idx = queue.findIndex(q => !clash(q) && isGeneral(q));
-        if (idx < 0) {
-          const general = shuffle(bank, rng).find(q => !clash(q) && (!repeat(q) || isGeneral(q)));
-          if (general) { out.push(general); continue; }
-          idx = queue.findIndex(q => !clash(q));
-        }
-        if (idx < 0) {
-          // only same-family prompts left this cycle: borrow any other prompt instead
-          const spare = shuffle(bank, rng).find(q => !clash(q));
-          if (spare) { out.push(spare); continue; }
-        }
+        if (idx < 0) idx = queue.findIndex(q => !clash(q));
+        if (idx < 0) idx = queue.findIndex(q => !sameFamily(q));
         const [p] = queue.splice(Math.max(0, idx), 1);
         seen.add(p.id);
         out.push(p);

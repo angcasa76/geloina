@@ -24,8 +24,9 @@ export function damerauLevenshtein(a, b) {
   return d[n][m];
 }
 
+// Spelling fixes allowed for a typed key of this length. Under 4 letters it must be exact.
 export function maxEdits(len) {
-  if (len <= 4) return 0;
+  if (len <= 3) return 0;
   if (len <= 8) return 1;
   return 2;
 }
@@ -39,39 +40,106 @@ export function makeStripper(generic = []) {
   return s => s.replace(re, ' ').replace(/\s+/g, ' ').trim();
 }
 
+// Name suffixes are optional on both sides: "Neymar Jr" finds Neymar, "Larry Nance" finds Larry Nance Jr.
+const SUFFIX = /^(jr|sr|ii|iii|iv)$/;
+export function dropSuffix(s) {
+  const w = s.split(' ');
+  while (w.length > 1 && SUFFIX.test(w[w.length - 1])) w.pop();
+  return w.join(' ');
+}
+
+// Surname particles, so "van dijk", "de bruyne" and "debruyne" all work.
+const PARTICLES = new Set(['van', 'von', 'de', 'da', 'di', 'del', 'della', 'der', 'den', 'dos', 'das', 'du', 'la', 'le', 'st', 'ten', 'ter', 'al', 'el', 'bin', 'ibn']);
+function surnameForms(key) {
+  const words = dropSuffix(key).split(' ');
+  if (words.length < 2) return [];
+  const out = new Set([words[words.length - 1]]);
+  const i = words.findIndex((w, k) => k >= 1 && k < words.length - 1 && PARTICLES.has(w));
+  if (i >= 1) {
+    const rest = words.slice(i);
+    out.add(rest.join(' '));
+    out.add(rest.join(''));
+  }
+  return [...out].filter(s => s.length >= 2);
+}
+
+// Adds extra keys for answers, skipping any key that two answers would share.
+function addUnique(keys, extra) {
+  const owner = new Map();
+  for (const [k, a] of extra) {
+    if (!k || keys.has(k)) continue;
+    owner.set(k, owner.has(k) && owner.get(k) !== a ? null : a);
+  }
+  for (const [k, a] of owner) if (a) keys.set(k, a);
+}
+
 export function buildMatcher(prompt) {
   const strip = makeStripper(prompt.generic);
   const keys = new Map(); // normalized key -> answer
+  const nameKeys = []; // each answer's own normalized name, worked out once
   for (const a of prompt.answers) {
-    for (const k of [a.name, ...(a.aliases || [])].map(normalize)) {
+    const ks = [a.name, ...(a.aliases || [])].map(normalize);
+    nameKeys.push(ks[0]);
+    for (const k of ks) {
       if (k && !keys.has(k)) keys.set(k, a);
     }
   }
-  // Stripped forms ("atacama desert" -> "atacama"), skipped when two answers collide.
-  const stripped = new Map();
-  const clash = new Set();
-  for (const [k, a] of keys) {
-    const s = strip(k);
-    if (!s || s === k || keys.has(s)) continue;
-    if (stripped.has(s) && stripped.get(s) !== a) clash.add(s);
-    stripped.set(s, a);
-  }
-  for (const [s, a] of stripped) if (!clash.has(s)) keys.set(s, a);
+  // Stripped forms ("atacama desert" -> "atacama") and suffix-free forms ("larry nance jr" -> "larry nance").
+  const base = [...keys];
+  addUnique(keys, base.map(([k, a]) => [strip(k), a]).filter(([s], i) => s !== base[i][0]));
+  addUnique(keys, base.map(([k, a]) => [dropSuffix(k), a]).filter(([s], i) => s !== base[i][0]));
   const reject = new Set((prompt.reject || []).map(normalize));
   // For lists of people, a surname alone counts when only one answer has it ("lin" -> Jeremy Lin).
+  // A surname or first name shared by several answers only suggests the clearly most famous one
+  // ("virgil" -> Did you mean Virgil van Dijk?), and nothing when two equally famous answers share it.
   const surnames = new Map();
+  const partial = new Map();
   if (prompt.surnames) {
+    // per name: how many answers have it, the best known of them, and whether that is a tie
     const owners = new Map();
-    for (const a of prompt.answers) {
-      const words = normalize(a.name).split(' ').filter(w => !/^(jr|sr|ii|iii|iv)$/.test(w));
-      if (words.length < 2) continue;
-      const last = words[words.length - 1];
-      if (last.length < 2 || keys.has(last)) continue;
-      owners.set(last, owners.has(last) && owners.get(last) !== a ? null : a);
-    }
-    for (const [w, a] of owners) if (a) surnames.set(w, a);
+    const firsts = new Map();
+    const note = (map, k, a) => {
+      const e = map.get(k);
+      if (!e) { map.set(k, { last: a, count: 1, top: a, tie: false }); return; }
+      if (e.last === a) return; // one answer's keys are added together
+      e.last = a; e.count++;
+      const d = fame(a) - fame(e.top);
+      if (d < 0) { e.top = a; e.tie = false; } else if (d === 0) e.tie = true;
+    };
+    prompt.answers.forEach((a, i) => {
+      for (const s of surnameForms(nameKeys[i])) if (!keys.has(s)) note(owners, s, a);
+      const words = dropSuffix(nameKeys[i]).split(' ');
+      if (words.length >= 2 && words[0].length >= 3 && !keys.has(words[0])) note(firsts, words[0], a);
+    });
+    for (const [w, e] of owners) if (e.count === 1) surnames.set(w, e.top);
+    const best = new Map();
+    const consider = (w, e) => {
+      if (surnames.has(w)) return;
+      const prev = best.get(w);
+      // the same word can be a first name for some answers and a surname for others: keep the better known
+      if (!prev) best.set(w, { top: e.top, tie: e.tie });
+      else if (e.top !== prev.top) {
+        const d = fame(e.top) - fame(prev.top);
+        if (d < 0) best.set(w, { top: e.top, tie: e.tie });
+        else if (d === 0) prev.tie = true;
+      }
+    };
+    for (const [w, e] of owners) if (e.count > 1) consider(w, e);
+    for (const [w, e] of firsts) consider(w, e);
+    for (const [w, e] of best) if (!e.tie) partial.set(w, e.top);
   }
-  return { prompt, keys, reject, strip, surnames };
+  // Plural forms help with things ("ivory coasts"), never with people's names.
+  return { prompt, keys, reject, strip, surnames, partial, plurals: !prompt.surnames };
+}
+
+// How well known an answer is: Alex answers are the obvious picks, One in a Gelo the deepest cut.
+const FAME = { alex: 0, meelad: 1, niall: 2, ryan: 3, gelo: 4, triston: 5 };
+const fame = a => FAME[a.tier] ?? 9;
+// The one answer strictly better known than every other, or null when the top is a tie.
+function mostFamous(list) {
+  const uniq = [...new Set(list)].sort((x, y) => fame(x) - fame(y));
+  if (uniq.length <= 1) return uniq[0] || null;
+  return fame(uniq[0]) < fame(uniq[1]) ? uniq[0] : null;
 }
 
 function hit(answer, key) {
@@ -83,35 +151,59 @@ function hit(answer, key) {
   };
 }
 
+// The forms of what was typed that are checked as-is: with and without generic words and name suffixes.
+function inputForms(matcher, raw) {
+  const out = [];
+  for (const s of [raw, matcher.strip(raw)]) {
+    if (!s) continue;
+    out.push(s);
+    const d = dropSuffix(s);
+    if (d !== s) out.push(d);
+  }
+  return [...new Set(out)];
+}
+
+// One rule for every prompt: a correctly spelled name, alias or unique surname is accepted;
+// a spelling mistake is never accepted outright, it comes back as a suggestion (fuzzy) to confirm.
 export function matchAnswer(matcher, input) {
   const miss = { accepted: false, tier: MISS, corrected: false };
   const raw = normalize(input);
   if (!raw) return miss;
   if (matcher.reject.has(raw)) return miss;
-  if (matcher.keys.has(raw)) return hit(matcher.keys.get(raw), raw);
-  const n = matcher.strip(raw);
-  if (!n) return miss;
-  if (matcher.keys.has(n)) return hit(matcher.keys.get(n), n);
-  for (const v of variants(n)) {
-    if (matcher.reject.has(v)) return miss;
-    if (matcher.keys.has(v)) return { ...hit(matcher.keys.get(v), v), corrected: true };
+  const forms = inputForms(matcher, raw);
+  if (!forms.length) return miss;
+  for (const f of forms) if (matcher.keys.has(f)) return hit(matcher.keys.get(f), f);
+  for (const f of forms) if (matcher.surnames?.has(f)) return { ...hit(matcher.surnames.get(f), f), corrected: true };
+  if (matcher.plurals !== false) {
+    for (const f of forms) {
+      for (const v of variants(f)) {
+        if (matcher.reject.has(v)) return miss;
+        if (matcher.keys.has(v)) return { ...hit(matcher.keys.get(v), v), corrected: true };
+      }
+    }
   }
-  if (matcher.surnames?.has(n)) return { ...hit(matcher.surnames.get(n), n), corrected: true, fuzzy: true };
-  const limit = maxEdits(n.length);
+  // A shared surname or a first name: suggest the clearly most famous answer with it.
+  for (const f of forms) if (matcher.partial?.has(f)) return { ...hit(matcher.partial.get(f), f), corrected: true, fuzzy: true };
+  // Spelling fix: the closest name, alias or unique surname. If several answers are equally close,
+  // suggest the clearly most famous of them, and nothing if that is a tie too.
+  const n = forms[forms.length - 1];
+  const limit = maxEdits(n.replace(/ /g, '').length);
   if (!limit) return miss;
   let best = Infinity;
   let winners = new Set();
-  for (const [k, a] of matcher.keys) {
-    if (Math.abs(k.length - n.length) > limit) continue;
+  const consider = (k, a) => {
+    if (Math.abs(k.length - n.length) > limit) return;
     const d = damerauLevenshtein(n, k);
-    if (d > limit) continue;
-    if (d < best) { best = d; winners = new Set([a]); }
-    else if (d === best) winners.add(a);
-  }
+    if (d > limit || d > best) return;
+    if (d < best) { best = d; winners = new Set([a]); } else winners.add(a);
+  };
+  for (const [k, a] of matcher.keys) consider(k, a);
+  for (const [k, a] of matcher.surnames || []) consider(k, a);
   // A reject entry at least as close as the best answer means it's ambiguous.
   for (const r of matcher.reject) {
     if (Math.abs(r.length - n.length) <= limit && damerauLevenshtein(n, r) <= best) return miss;
   }
-  if (winners.size !== 1) return miss;
-  return { ...hit([...winners][0], null), corrected: true, fuzzy: true };
+  const pick = mostFamous([...winners]);
+  if (!pick) return miss;
+  return { ...hit(pick, null), corrected: true, fuzzy: true };
 }

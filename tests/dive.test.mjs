@@ -159,10 +159,21 @@ test('a typo is not accepted straight away: the dive suggests the corrected answ
   assert.equal(a.done, false);
   assert.equal(a.suggest, 'Jeremy Lin');
   assert.deepEqual(d.wrongs(), []);
-  assert.equal(d.attempt('Lin').suggest, 'Jeremy Lin');
+  assert.equal(d.attempt('Lni').suggest, undefined); // under 4 letters: exact only
   const b = d.attempt('Jeremy Lin');
   assert.equal(b.done, true);
   assert.equal(b.result.answerName, 'Jeremy Lin');
+});
+
+test('a correctly spelled unique surname is accepted straight away, like a full name', async () => {
+  const { createDive } = await import('../js/dive.js');
+  const tiers = ['alex', 'meelad', 'niall', 'ryan', 'gelo'];
+  const prompt = { id: 'p', text: 'Name a player', surnames: true, answers: Array.from({ length: 20 }, (_, i) => ({ name: i === 3 ? 'Jeremy Lin' : `Player Number${i}`, tier: tiers[i % 5] })) };
+  const d = createDive({ mode: 'unlimited', prompts: [prompt], now: () => 0 });
+  d.start();
+  const a = d.attempt('Lin');
+  assert.equal(a.done, true);
+  assert.equal(a.result.answerName, 'Jeremy Lin');
 });
 
 test('an unconfirmed typo left in the box when time runs out does not count', async () => {

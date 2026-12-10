@@ -52,9 +52,13 @@ test('reject list near-miss is not accepted', () => {
   assert.equal(matchAnswer(m, 'austria').accepted, false);
 });
 
-test('short words need exact match', () => {
-  assert.equal(matchAnswer(m, 'chda').accepted, false);
-  assert.equal(matchAnswer(m, 'chad').accepted, true);
+test('words under 4 letters need an exact match; from 4 letters a typo is suggested', () => {
+  const short = buildMatcher({ answers: [{ name: 'Chad', tier: 'alex' }, { name: 'Iraq', tier: 'alex' }, { name: 'Oman', tier: 'alex' }, { name: 'UK', tier: 'alex' }] });
+  assert.equal(matchAnswer(short, 'ku').accepted, false);
+  assert.equal(matchAnswer(short, 'chad').fuzzy, undefined);
+  const r = matchAnswer(short, 'chda');
+  assert.equal(r.answer.name, 'Chad');
+  assert.equal(r.fuzzy, true);
 });
 
 test('plural variant accepted', () => {
@@ -120,7 +124,39 @@ test('people prompts accept a unique surname alone, never an ambiguous one', asy
   const m = buildMatcher({ answers, surnames: true });
   assert.equal(matchAnswer(m, 'Lin').answer?.name, 'Jeremy Lin');
   assert.equal(matchAnswer(m, 'trent').answer?.name, 'Gary Trent Jr.');
-  assert.equal(matchAnswer(m, 'Carter').accepted, false);
+  // shared surname: never accepted outright, only a suggestion of the clearly better known player
+  const carter = matchAnswer(m, 'Carter');
+  assert.equal(carter.answer.name, 'Vince Carter');
+  assert.equal(carter.fuzzy, true);
   const states = buildMatcher({ answers: [{ name: 'New Mexico', tier: 'alex' }, { name: 'Ohio', tier: 'alex' }] });
   assert.equal(matchAnswer(states, 'Mexico').accepted, false);
+});
+
+test('names are matched the same way whatever form they take', () => {
+  const answers = [
+    { name: 'Lionel Messi', tier: 'alex' }, { name: 'Luka Dončić', tier: 'alex' }, { name: 'Neymar', tier: 'alex' },
+    { name: 'Larry Nance Jr.', tier: 'niall' }, { name: 'Patrick Mahomes', tier: 'alex' }, { name: 'Virgil van Dijk', tier: 'alex' },
+    { name: 'Joe van Dijk', tier: 'gelo' }, { name: 'Virgil Smith', tier: 'gelo' }, { name: 'Mike James', tier: 'alex' }, { name: 'LeBron James', tier: 'alex' },
+    { name: 'Lionel Mesa', tier: 'gelo' },
+  ];
+  const m = buildMatcher({ answers, surnames: true });
+  const exact = (s, name) => { const r = matchAnswer(m, s); assert.equal(r.answer?.name, name, s); assert.equal(r.fuzzy, undefined, s); };
+  const suggest = (s, name) => { const r = matchAnswer(m, s); assert.equal(r.answer?.name, name, s); assert.equal(r.fuzzy, true, s); };
+  // spelled right: accepted, whether full name, surname, accents or a Jr./II
+  exact('Doncic', 'Luka Dončić');
+  exact('Dončić', 'Luka Dončić');
+  exact('messi', 'Lionel Messi');
+  exact('Neymar Jr', 'Neymar');
+  exact('Patrick Mahomes II', 'Patrick Mahomes');
+  exact('larry nance', 'Larry Nance Jr.');
+  // spelled wrong: always a suggestion, including short surnames and with no plural tricks
+  suggest('Mesi', 'Lionel Messi');
+  suggest('Lebron Jame', 'LeBron James');
+  suggest('Luka Doncix', 'Luka Dončić');
+  // shared names suggest the better known player
+  suggest('van dijk', 'Virgil van Dijk');
+  suggest('virgil', 'Virgil van Dijk');
+  suggest('vandijk', 'Virgil van Dijk');
+  // equally well known: no guess
+  assert.equal(matchAnswer(m, 'james').accepted, false);
 });
